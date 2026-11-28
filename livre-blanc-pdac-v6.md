@@ -277,6 +277,7 @@ Inventaire tlog28 confirmé : données réelles présentes = TCGA PAAD via cBioP
 | 107 | 28 nov. 2026 | **Consolidation GSE184585 à 200 nuls — FRAGILE (§8.101)** (lot §8.101 terminé 28 nov. 07h33, 100/100 locaux + 90/90 GitHub ; réel maxsep 0,3712 > p95 des nuls 0,3014 MAIS seulement 188/200 nuls sous le plancher 0,07 (94,0 %, il en fallait 190/200) ; rang 200/201, un seul nul au-dessus ; deux nuls à < 0,0001 du plancher (s9335 +0,0699, s9469 +0,0699942) ; le SOLIDE à 10 nuls du §8.99 ne survit pas à la consolidation ; MC réel 0,3552 (nuls médiane 0,3337, p95 0,3494), Delta 1,2804, falsification 0,2974 non significative, L7a down (0,1914), L7b FRAGILE (light), F1 0,6418, F2 0,1415 ; A2-distrib 5/16 paires PDAC (6/16 avec HP35), LOO 5/15 (4/14 paires PDAC) ; scores compagnons extraits, dette §8.99.7 soldée). Détail au §8.101. |
 | 108 | 27 nov. 2026 | **Nouvelle paire : GSE313117 — FRAGILE à 10 nuls (§8.102)** (79 patients PDAC, essai PANCREAS NCT04683315, TPM 24 416 gènes × 79 ; 11/12 gènes exacts + MUCL3 pour DPCR1, remappage re-vérifié HGNC:21666 ; réel maxsep 0,4261 > p95 0,3614 MAIS 9/10 écarts > 0,07 (90,0 %, il fallait 95 %) ; Δρ médian +0,3070, 11/12 positifs ; nul graine 42 : écart +0,1278, A2 classique 11/16 → 12/17, LOO pire cas 10/15 → 11/16 ; première candidate GSE55643 écartée (cas complets 24/45 < 40, sans imputation) ; consolidation à 200 nuls proposée comme décisive). Détail au §8.102. |
 | 109 | 27 nov. 2026 | **Delta, nouvelle tentative d'élucidation — NON ÉLUCIDÉ (§8.103)** (6e tentative ; corpus 3 015 runs §8.98 ; Delta(w) est une courbe irrégulière non monotone — 10 niveaux distincts sur 11 w, pas un escalier ; à w fixe, réel et nuls coïncident presque partout SAUF à w = 30 (le w du réel, +0,34 à +0,40 au-dessus des 10 nuls) ; la médiane LOO prédit chaque build à ±0,10 sur 113/121 ; extension B4b (~19 h, 800 builds) validée NON lancée — le critère (i) tranche déjà le verdict ; ne pas rouvrir Delta sans angle réellement nouveau). Détail au §8.103. |
+| 110 | 28 nov. 2026 | **Matrice de preuves — les 17 paires jugées contre le nul (§8.104)** (table 17 lignes × 7 colonnes : verdict classique (graine 42) 12/17, à 10 nuls 6 SOLIDES / 6 FRAGILES / 5 NON, à 200 nuls 6 SOLIDES / 5 FRAGILES / 5 NON sur 16 paires jugées (GSE313117 non consolidée) ; tests directs et survie quand mesurés ; lacunes nommées « non mesuré ». Compilation en lecture seule du livre blanc SHA 680e89a7… ; figures des paires insérées dans leurs sections. Détail au §8.104. |
 
 ---
 
@@ -428,6 +429,7 @@ clinique, pas du pipeline. Le pipeline n'a prédit aucun d'entre eux.
 | 6/16 SOLIDES à 200 nuls (5/16 paires PDAC + HP35) | 16 paires × 200 nuls, règle gelée §8.93 §4 | Consolidation à 200 nuls de GSE313117 (FRAGILE, proposée) |
 | Daraxonrasib / vopimetostat | Essais publiés (phase III / phase 1-2) | Phase 3 randomisée 1H 2027 (vopimetostat), RASolute 303/304 |
 | Aucun remède démontré par le pipeline | Tous les lots ci-dessus | Un nouveau lot avec des données nouvelles (pas un re-run : v6.2 est déterministe) |
+Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests directs, survie) : voir §8.104.
 
 ## 7. Ce qui est en cours et ce qui manque
 
@@ -528,6 +530,18 @@ chaque nombre renvoie à sa section.*
 
 **Ce que ça ne prouve pas :** ce n'est pas un remède, pas une cible validée, pas un pronostic (aucune donnée de survie n'a servi ici). C'est un sous-groupe moléculaire mesuré, reproductible (protocole gelé, SHA, nul), qui demande une confirmation indépendante (autre cohorte : CPTAC protéine, GEO, ou DepMap/GDSC pour la réponse aux médicaments). Les pistes qui en sortent sont au §9 — des pistes, pas des candidats.
 
+### TCGA v4 — threshold-scan
+
+![TCGA v4 — threshold-scan](figures/fig_tcga-v4_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), TCGA v4.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_tcga_v4` (n=178, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4623, médiane des nuls 0,1852, p95 des nuls 0,2716, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_tcga_v4`, SHA-256 `3591405e6a48…` ; `master_results.json` du run, SHA-256 `1506f23dcfe4…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### TCGA v4 — separation-heatmap
+
+![TCGA v4 — separation-heatmap](figures/fig_tcga-v4_separation-heatmap.png)
+
+**Figure — Séparation des régimes, TCGA v4.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_tcga_v4` (n=178, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4623, médiane des nuls 0,1852, p95 des nuls 0,2716, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_tcga_v4`, SHA-256 `ed90a1db34e1…` ; `master_results.json` du run, SHA-256 `1506f23dcfe4…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 ### 8.6 Couche CRISPR — test « plus que mesurer » nº 1 (15 nov. 2026, 08h34)
 
 **Question :** dans DepMap 24Q4 (47 lignées pancréatiques, effets Chronos), les lignées les plus dépendantes de KRAS dépendent-elles différemment des gènes de la v4 ? Autrement dit : CLDN18, MUC16, CEACAM5 sont-ils des vulnérabilités génétiques du sous-groupe, ou seulement des marqueurs ?
@@ -579,6 +593,18 @@ chaque nombre renvoie à sa section.*
 
 **Ce que ça n'invalide pas :** le résultat TCGA v4 reste debout dans sa cohorte (rotations §8.9). Hypothèses non testées sur la différence : technologie (puce Agilent contre ARN-seq), cohortes différentes (Moffitt 2015, chirurgie, contre TCGA mixte), ou chaîne spécifique à la cohorte TCGA.
 
+### GSE71729 — threshold-scan
+
+![GSE71729 — threshold-scan](figures/fig_gse71729_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE71729.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_geo71729` (n=145, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,2593, médiane des nuls 0,1916, p95 des nuls 0,2722, 45,5 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_geo71729`, SHA-256 `f38a62bd9564…` ; `master_results.json` du run, SHA-256 `34f557bbe985…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE71729 — separation-heatmap
+
+![GSE71729 — separation-heatmap](figures/fig_gse71729_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE71729.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_geo71729` (n=145, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,2593, médiane des nuls 0,1916, p95 des nuls 0,2722, 45,5 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_geo71729`, SHA-256 `31102306fdbf…` ; `master_results.json` du run, SHA-256 `34f557bbe985…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 ### 8.11 Test décisif : l'effondrement est-il dans les données brutes ? (15 nov. 2026, 10h05)
 
 **Question :** la moitié « effondrement » de la chaîne v4 (PGC, DPCR1, CLDN18 qui tombent) existe-t-elle dans les valeurs brutes, ou est-elle créée par la correction de pureté de la v4 ? Test direct sur la matrice Firehose (log2 RSEM+1, sans correction), mêmes 12 patients que la v4 (11/12 communs entre l'ordre par résidu KRAS et l'ordre par KRAS brut).
@@ -623,6 +649,18 @@ chaque nombre renvoie à sa section.*
 **Illustration vivante de l'avertissement de l'utilisateur (10h11) :** le T_0 de la variante (a) tombe au step 66 — il ne reste que 3 points après. La lecture par flux à ce seuil donne MUC16 **−0,83 sd** (3 points), alors que le test top 12 donne **+0,48** et le top 7 **+0,29**. Un seul seuil, 3 points, et le signe de MUC16 se retourne. Le verdict ne doit pas venir de ce seuil : il vient des tests directs (12 et 7 points) et des Spearman, cohérents entre eux et entre les 3 cohortes.
 
 **État du résultat robuste après 4 cohortes :** le groupe KRAS-le-plus-fort a CA125 et CEA élevés — 3/4 (TCGA, GSE71729, GSE62452 oui ; ICGC non, §8.16). L'effondrement des marqueurs de différenciation est une observation TCGA seule. **Survie : CA125 prédit une survie plus courte dans 2 cohortes sur 3** (TCGA : HR 1,44 univarié / 1,32 multivarié ; ICGC : 1,57 / 1,56 ; GSE71729 : non, 1,06) ; KRAS pointe dans le même sens partout (1,42 / 1,24 / 1,25) mais n'est significatif qu'en TCGA ; CEA ne tient nulle part en multivarié.
+
+### GSE62452 — threshold-scan
+
+![GSE62452 — threshold-scan](figures/fig_gse62452_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE62452.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_geo62452` (n=69, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,3100, médiane des nuls 0,2415, p95 des nuls 0,3539, 48,5 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_geo62452`, SHA-256 `a7593ffd7314…` ; `master_results.json` du run, SHA-256 `0d4196f1da60…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE62452 — separation-heatmap
+
+![GSE62452 — separation-heatmap](figures/fig_gse62452_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE62452.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_geo62452` (n=69, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,3100, médiane des nuls 0,2415, p95 des nuls 0,3539, 48,5 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_geo62452`, SHA-256 `fc8ccf73981e…` ; `master_results.json` du run, SHA-256 `0d4196f1da60…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
 
 ### 8.14 Diagnostic L7a NaN — cause trouvée, de bout en bout (15 nov. 2026, 11h08–11h20)
 
@@ -680,6 +718,24 @@ chaque nombre renvoie à sa section.*
 **Cox continu (aucun seuil, HR par +1 écart-type) — vrais univariés, vérifiés indépendamment (2 implémentations, accord exact) :** KRAS 1,25 (p=0,12) ; **MUC16 1,57 (p=0,008)** ; CEACAM5 0,80 (p=0,16) ; PGC 0,78 ; DPCR1 0,83 ; CLDN18 0,79. Multivarié (KRAS+MUC16+CEACAM5) : KRAS 1,28 (p=0,084) ; **MUC16 1,56 (p=0,008)** ; CEACAM5 0,78. Survie spécifique de la maladie (DSS) : MUC16 1,68 (p=0,004). **Contrôle sous-type Bailey :** MUC16 suit le sous-type Squamous (8,23 contre 3,39 Immunogenic), MAIS le Cox MUC16 ajusté sur le sous-type reste **HR 1,75 (p=0,004)** et les sous-types eux-mêmes ne sont pas significatifs — le signal CA125 n'est pas un proxy du sous-type. KRAS est plat entre sous-types (6,28–6,48).
 
 **Lecture d'ensemble :** expression « KRAS fort = CA125/CEA élevés » : **3/4 cohortes**. Survie CA125 : **2/3 cohortes** (TCGA 1,44/1,32 ; ICGC 1,57/1,56 ; GSE71729 non). Survie KRAS : direction partout, significatif seulement en TCGA. Survie CEA : non. Limites honnêtes : n=70 (petite cohorte) ; technologie différente encore (ARN-seq CPM contre RSEM et puces) — hypothèse, pas verdict ; variante (b) non faite ; fichier donneur ICGC original inaccessible (survie via Bailey Suppl. Table 1, mêmes patients). Note de méthode : la survie ICGC et GSE71729 est calculée sur l'expression brute, celle de TCGA sur les résidus corrigés de la pureté — chaque cohorte tient sur ses propres données, la comparaison entre cohortes en tient compte.
+
+### ICGC — threshold-scan
+
+![ICGC — threshold-scan](figures/fig_icgc_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), ICGC.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_icgc` (n=70, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4080, médiane des nuls 0,2372, p95 des nuls 0,3365, 95,5 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_icgc`, SHA-256 `a494e42aae9a…` ; `master_results.json` du run, SHA-256 `81c7e2a94359…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### ICGC — separation-heatmap
+
+![ICGC — separation-heatmap](figures/fig_icgc_separation-heatmap.png)
+
+**Figure — Séparation des régimes, ICGC.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_icgc` (n=70, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4080, médiane des nuls 0,2372, p95 des nuls 0,3365, 95,5 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_icgc`, SHA-256 `3c4be1dbb00b…` ; `master_results.json` du run, SHA-256 `81c7e2a94359…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### ICGC — csd-correlation
+
+![ICGC — csd-correlation](figures/fig_icgc_csd-correlation.png)
+
+**Figure — Corrélation CSD vs dérivée première (f'), ICGC.** À gauche, corrélation du signal CSD de chaque flux avec la dérivée première ; à droite, corrélation de chaque estimateur CSD avec f'. Run réel `results_fast_v62_icgc` (n=70, 12 flux). Pertinente ici parce que le §8.47 explique l'inversion immunitaire ICGC par la structure du signal (falaise, pas gradient) et le plancher du nul ; la figure donne la structure de corrélation CSD du run réel ICGC, pièce du dossier. Scores `maxsep` (§8.98, 200 nuls) : réel 0,4080, médiane des nuls 0,2372, p95 des nuls 0,3365, 95,5 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `csd_correlation.png` du run réel `results_fast_v62_icgc`, SHA-256 `e67b86fefedc…` ; `master_results.json` du run, SHA-256 `81c7e2a94359…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
 
 ### 8.17 Médicaments ciblés KRAS en dose-réponse (GDSC2) — NON (16 nov. 2026, 07h08–07h28)
 
@@ -815,6 +871,24 @@ Effet de classe : voie « ERK MAPK signaling » médiane rho +0,085 (13 composé
 
 **Limite majeure :** ARN en vrac sans correction de pureté — la baisse des marqueurs T peut être une composition (moins de T / plus de tumeur) autant qu'une expression par cellule ; le mécanisme n'est pas établi. **Ce que ça veut dire :** la cible (PD-L1) n'est pas plus haute là où KRAS est fort, et les T à débloquer sont moins nombreux. La piste qui reste : comprendre pourquoi les T disparaissent quand KRAS monte. Fichiers : `immune_v6.md`, `PROVENANCE_immune_v6.md`, `build_fluxes_immune.py`, `immune_direct_tests.csv`, `immune_v6_runs_summary.json`, `results_fast_immune_*(_nul)/` (8 dossiers).
 
+### Immunitaire TCGA — threshold-scan
+
+![Immunitaire TCGA — threshold-scan](figures/fig_immune-tcga_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), Immunitaire TCGA.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_immune_tcga` (n=178, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,5309, médiane des nuls 0,1802, p95 des nuls 0,3047, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_immune_tcga`, SHA-256 `63890a57f5be…` ; `master_results.json` du run, SHA-256 `c6cccebfa4ba…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### Immunitaire TCGA — separation-heatmap
+
+![Immunitaire TCGA — separation-heatmap](figures/fig_immune-tcga_separation-heatmap.png)
+
+**Figure — Séparation des régimes, Immunitaire TCGA.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_immune_tcga` (n=178, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,5309, médiane des nuls 0,1802, p95 des nuls 0,3047, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_immune_tcga`, SHA-256 `f99063af77be…` ; `master_results.json` du run, SHA-256 `c6cccebfa4ba…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### Immunitaire TCGA — csd-correlation
+
+![Immunitaire TCGA — csd-correlation](figures/fig_immune-tcga_csd-correlation.png)
+
+**Figure — Corrélation CSD vs dérivée première (f'), Immunitaire TCGA.** À gauche, corrélation du signal CSD de chaque flux avec la dérivée première ; à droite, corrélation de chaque estimateur CSD avec f'. Run réel `results_fast_v62_immune_tcga` (n=178, 12 flux). Pertinente ici parce que la corrélation inter-flux est le sujet même de la section : le §8.48 montre que la domination immunitaire est un effet de corrélation (|r| moyen 0,556 entre flux immunitaires). La figure montre que les 12 flux immunitaires corrèlent tous négativement avec la dérivée première (f'), entre −0,65 et −0,72 environ. Scores `maxsep` (§8.98, 200 nuls) : réel 0,5309, médiane des nuls 0,1802, p95 des nuls 0,3047, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `csd_correlation.png` du run réel `results_fast_v62_immune_tcga`, SHA-256 `05fcb448ef87…` ; `master_results.json` du run, SHA-256 `c6cccebfa4ba…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 ### 8.24 Paysage réparation / PARP le long de l'axe KRAS (v6) — axe BRCA2/ATR/RAD51, KRAS + PARP NON (16 nov. 2026, 08h57–09h11)
 
 **Verdict : oui, le paysage de la réparation change le long de l'axe KRAS — mais PAS du côté PARP.** Ce qui monte avec KRAS, répliqué, c'est l'axe **BRCA2 / ATR / RAD51**. PARP1/PARP2 sont plats dans les deux cohortes. **Combinaison KRAS + PARP : NON** — trois angles indépendants convergent vers le négatif (expression plate ici, CRISPR sans dépendance, PRISM sans effet de classe). La piste cohérente qui sort de ce bras, c'est **ATR / CHEK1 (stress de réplication)**, à tester — pas une conclusion.
@@ -826,6 +900,24 @@ Effet de classe : voie « ERK MAPK signaling » médiane rho +0,085 (13 composé
 **Runs v6 : ne séparent pas réel et nul** (MC 0,355 vs 0,331 ; Delta 4,30 vs 4,04 ; L7a UP 16,84 % désaccord vs UP 39,28 %). **Faits cités sans être réimportés :** CRISPR PARP1 +0,157 (FDR 0,89), PARP2 −0,120, BRCA1 −0,131, CHEK1 +0,260 (FDR 0,75) — tous NS ; PRISM aucun effet de classe PARP (médiane rho +0,032, 25 inhibiteurs). **Limites :** ARN bulk sans correction de pureté ; prolifération non contrôlée (BRCA2/ATR/CHEK1/RAD51 sont aussi des gènes du cycle) ; expression ≠ protéine ≠ mutation — l'indication PARP validée (mutation germinale BRCA, olaparib/POLO) n'est pas testée et n'est pas remise en cause. Fichiers : `parp_v6.md`, `PROVENANCE_parp_v6.md`, `pdac_tcga_fluxes_parp.csv` (SHA `c9549b68…c4309`), `results_fast_parp/` et `results_fast_parp_nul/`, `parp_direct_tests.csv`, contrôle GEO `parp_direct_tests_geo71729.csv`.
 
 **Rapport combiné des deux bras :** `immune_parp_v6.md`, `PROVENANCE_immune_parp_v6.md`.
+
+### PARP TCGA — threshold-scan
+
+![PARP TCGA — threshold-scan](figures/fig_parp-tcga_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), PARP TCGA.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_parp_tcga` (n=178, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,3680, médiane des nuls 0,1763, p95 des nuls 0,2804, 97,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_parp_tcga`, SHA-256 `487472ba3231…` ; `master_results.json` du run, SHA-256 `bd4f1427158b…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### PARP TCGA — separation-heatmap
+
+![PARP TCGA — separation-heatmap](figures/fig_parp-tcga_separation-heatmap.png)
+
+**Figure — Séparation des régimes, PARP TCGA.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_parp_tcga` (n=178, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,3680, médiane des nuls 0,1763, p95 des nuls 0,2804, 97,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_parp_tcga`, SHA-256 `d406f6b43fff…` ; `master_results.json` du run, SHA-256 `bd4f1427158b…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### PARP TCGA — csd-correlation
+
+![PARP TCGA — csd-correlation](figures/fig_parp-tcga_csd-correlation.png)
+
+**Figure — Corrélation CSD vs dérivée première (f'), PARP TCGA.** À gauche, corrélation du signal CSD de chaque flux avec la dérivée première ; à droite, corrélation de chaque estimateur CSD avec f'. Run réel `results_fast_v62_parp_tcga` (n=178, 12 flux). Pertinente ici parce que l'axe BRCA2/ATR/RAD51 est un axe de flux corrélés ; la figure montre comment chaque flux de réparation corrèle avec la dérivée première, ce qui éclaire pourquoi l'axe tient ensemble. Scores `maxsep` (§8.98, 200 nuls) : réel 0,3680, médiane des nuls 0,1763, p95 des nuls 0,2804, 97,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `csd_correlation.png` du run réel `results_fast_v62_parp_tcga`, SHA-256 `ae490a97c7a9…` ; `master_results.json` du run, SHA-256 `bd4f1427158b…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
 
 ### 8.25 Re-test ATR/CHEK1 — la piste est redressée, pas fermée (16 nov. 2026, 09h28–09h45)
 
@@ -930,6 +1022,18 @@ Effet de classe : voie « ERK MAPK signaling » médiane rho +0,085 (13 composé
 **Lots v6.1 TERMINÉS le 18 nov. 2026 (140/140, vérifié par comptage des `master_results.json`) :** lot étendu 44/44 (§8.31) et rotations 96/96 (§8.32) ; surveillance arrêtée d'elle-même à 140/140. Lanceur reprenable `run_v61_lot.sh` (lancé 16 nov. 18h23, plusieurs redémarrages de la machine, relances par la surveillance toutes les 15 min, 0 échec non récupéré). Audit des flux au §8.33.
 
 **Phase 2 — étude de discrimination réel / nul (protocole gelé, pas de code).** Protocole `PROTOCOL_phase2_discrimination.md` : sur les paires réel/nul connues (HP35, TCGA v4, GSE71729, GSE62452, ICGC, immunitaire, PARP, DepMap + lots), tester 8 indicateurs dérivés (Delta, MC optimum, MC best_score, max_separation, position de T_0, delta de falsification, cohérence par flux à T_0, L7a). Critère de succès écrit d'avance : un indicateur sépare s'il dépasse la gigue run-to-run connue ET si la direction de l'écart est cohérente sur ≥ 6 des 8 paires principales ; sinon le verdict est « sépare sur X/8 paires » avec les chiffres — et si aucun indicateur ne tient, « le pipeline, en l'état, ne sépare pas réel et nul sur ces séries PDAC ». **Exécution et tout changement de code attendent le go de Zackary après la phase 1.**
+
+### DepMap — threshold-scan
+
+![DepMap — threshold-scan](figures/fig_depmap_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), DepMap.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_depmap` (n=45, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4436, médiane des nuls 0,2777, p95 des nuls 0,4087, 87,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_depmap`, SHA-256 `689247b9d0f7…` ; `master_results.json` du run, SHA-256 `5859c6fd6599…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### DepMap — separation-heatmap
+
+![DepMap — separation-heatmap](figures/fig_depmap_separation-heatmap.png)
+
+**Figure — Séparation des régimes, DepMap.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_depmap` (n=45, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4436, médiane des nuls 0,2777, p95 des nuls 0,4087, 87,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_depmap`, SHA-256 `9a344e6ee3a1…` ; `master_results.json` du run, SHA-256 `5859c6fd6599…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
 
 ### 8.31 Lot étendu v6.1 — 43/44 runs, comparaison v6.1/v6 et lecture flux par flux des 3 pistes (17 nov. 2026)
 
@@ -1049,6 +1153,18 @@ CSV : pureté `41e11870…35fb` / nul `5382bbed…0731` ; CLDN18 `ef90c6de…70b
 - **Le groupe estomac/mucus bouge encore — mais il bouge aussi dans le nul.** Lecture flux par flux sur copie du script (`pistes_dedup.py`, SHA `247feb23…`, sortie `/tmp/pistes_dedup.md`, SHA `06e009ba…`), même méthode que ci-dessus. Réel sans doublon, aux seuils : T_-2 MUC17 +0,83, DPCR1 +0,67, PGC +0,64, CEACAM5 +0,61 ; T_0 DPCR1 +0,86, PGC +0,85, REG4 −0,65 ; T_+1 DPCR1 +0,88, PGC +0,60, MUC17 +0,54 ; seuil MC DPCR1 +1,52, CEACAM5 +1,25, PGC +1,02, MUC17 +0,79 — **les mêmes valeurs qu'avec le doublon, à CLDN18.1 près**. Le seul seuil où le doublon dominait, c'était T_-1 (CLDN18.1 +3,08 ; sans doublon : aucun flux à |d| ≥ 0,5, max CLCA1 −0,36). Dans le nul sans doublon, le même groupe bouge à T_0, en sens inverse : MUC17 −1,13, DPCR1 −0,81, REG4 −0,65, PGC −0,52. La co-expression du groupe est donc réelle (elle survit au retrait du doublon), mais **son mouvement ne distingue pas le réel du nul** : elle bouge des deux côtés, seule la direction diffère à T_0. Ce n'est pas une preuve.
 - **Deux observations, pas des preuves.** (a) F1/F2 (« Tous », 29 estimateurs) : le réel chute après le seuil (médiane |F1| ×0,03 ; avec doublon ×0,02), le nul monte (×30,17 ; avec doublon ×4,13) — le sens s'inverse entre réel et nul, mais le changement de signe de F1 est de 25/29 des deux côtés. (b) Retirer le doublon a déplacé la cascade du nul (1,06 / 34,29 / 60,38 / 97,39 % → 0,53 / 49,11 / 77,87 / 81,51 %) alors que celle du réel n'a pas bougé d'un centième — le réel est insensible au doublon, le nul non. Test de bruit : réel MEDIUM_HIGH 0,720 (0,723 avec doublon), nul MEDIUM_HIGH 0,668 (MEDIUM 0,536 avec doublon).
 - **Conclusion de la piste CLDN18.** Le doublon n'était pas ce qui faisait le résultat : sans lui, tout est pareil, sauf T_-1. La co-expression gastrique/mucineuse sous l'ordre CLDN18 est réelle, mais elle ne sépare pas le réel du nul. La piste est **fermée comme test de séparation** ; le groupe reste une co-expression à noter, pas une structure validée par le pipeline.
+
+### HP35 (biophysique) — threshold-scan
+
+![HP35 (biophysique) — threshold-scan](figures/fig_hp35_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), HP35 (biophysique).** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_hp35` (n=1000, 7 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 1,7718, médiane des nuls 0,1056, p95 des nuls 0,1787, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_hp35`, SHA-256 `8ee7fafd84b6…` ; `master_results.json` du run, SHA-256 `07a1b5e03ed2…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### HP35 (biophysique) — separation-heatmap
+
+![HP35 (biophysique) — separation-heatmap](figures/fig_hp35_separation-heatmap.png)
+
+**Figure — Séparation des régimes, HP35 (biophysique).** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_hp35` (n=1000, 7 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 1,7718, médiane des nuls 0,1056, p95 des nuls 0,1787, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_hp35`, SHA-256 `df06138a1f08…` ; `master_results.json` du run, SHA-256 `07a1b5e03ed2…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
 
 ### 8.32 Rotations de contrôle systématiques v6.1 — 96/96 runs, aucun contrôle ne sépare réel et nul (18 nov. 2026)
 
@@ -14031,6 +14147,18 @@ et pdf !!! »), avec la présente section fusionnée.
 - Section : `section_8.69_maxsep_independent.md` (ce fichier ;
   SHA noté au rapport).
 
+### GSE21501 — threshold-scan
+
+![GSE21501 — threshold-scan](figures/fig_gse21501_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE21501.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_869_geo21501` (n=132, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,2121, médiane des nuls 0,2016, p95 des nuls 0,2820, 3,0 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_869_geo21501`, SHA-256 `533ba995f612…` ; `master_results.json` du run, SHA-256 `684a51fe58ee…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE21501 — separation-heatmap
+
+![GSE21501 — separation-heatmap](figures/fig_gse21501_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE21501.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_869_geo21501` (n=132, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,2121, médiane des nuls 0,2016, p95 des nuls 0,2820, 3,0 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_869_geo21501`, SHA-256 `1fd2aaea94e6…` ; `master_results.json` du run, SHA-256 `684a51fe58ee…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 — Fin de la §8.69. —
 
 ---
@@ -14648,6 +14776,18 @@ rouverte ni conditionnée.
 
 — Fin de l'addendum du 20 nov. 2026 (§8.72). —
 
+### GSE79668 — threshold-scan
+
+![GSE79668 — threshold-scan](figures/fig_gse79668_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE79668.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_870_geo79668` (n=51, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4104, médiane des nuls 0,2811, p95 des nuls 0,3666, 90,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_870_geo79668`, SHA-256 `183ad486af36…` ; `master_results.json` du run, SHA-256 `e985c1362128…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE79668 — separation-heatmap
+
+![GSE79668 — separation-heatmap](figures/fig_gse79668_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE79668.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_870_geo79668` (n=51, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4104, médiane des nuls 0,2811, p95 des nuls 0,3666, 90,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_870_geo79668`, SHA-256 `5a3ec63164e7…` ; `master_results.json` du run, SHA-256 `e985c1362128…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 — Fin de la §8.70. —
 
 ---
@@ -15197,6 +15337,18 @@ pdf !!! »), avec la présente section fusionnée.
   aucune Release dans ce chantier.
 - Section : `section_8.71_gse60979.md` (ce fichier ;
   SHA noté au rapport).
+
+### GSE60979 — threshold-scan
+
+![GSE60979 — threshold-scan](figures/fig_gse60979_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE60979.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_871_geo60979` (n=49, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4418, médiane des nuls 0,2842, p95 des nuls 0,3879, 92,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_871_geo60979`, SHA-256 `8b1a63c89239…` ; `master_results.json` du run, SHA-256 `9a6559a540d3…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE60979 — separation-heatmap
+
+![GSE60979 — separation-heatmap](figures/fig_gse60979_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE60979.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_871_geo60979` (n=49, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,4418, médiane des nuls 0,2842, p95 des nuls 0,3879, 92,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_871_geo60979`, SHA-256 `7b26d7c9d918…` ; `master_results.json` du run, SHA-256 `9a6559a540d3…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
 
 — Fin de la §8.71. —
 
@@ -16585,6 +16737,18 @@ celle-ci.
 - **Livre blanc NON édité. PDF NON régénéré. Rien poussé sur
   GitHub** (convention des chantiers ; fusion par le
   coordinateur).
+
+### GSE131050 Yeh FF — threshold-scan
+
+![GSE131050 Yeh FF — threshold-scan](figures/fig_gse131050-yeh-ff_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE131050 Yeh FF.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_874_yeh_ff` (n=42, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,3220, médiane des nuls 0,2110, p95 des nuls 0,2900, 78,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_874_yeh_ff`, SHA-256 `2cab844e9b29…` ; `master_results.json` du run, SHA-256 `0a8d9503fc9d…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE131050 Yeh FF — separation-heatmap
+
+![GSE131050 Yeh FF — separation-heatmap](figures/fig_gse131050-yeh-ff_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE131050 Yeh FF.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_874_yeh_ff` (n=42, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,3220, médiane des nuls 0,2110, p95 des nuls 0,2900, 78,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_874_yeh_ff`, SHA-256 `69e7c92aca78…` ; `master_results.json` du run, SHA-256 `0a8d9503fc9d…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
 
 — Fin de la §8.74. —
 
@@ -19250,6 +19414,18 @@ de clinique.
   (0,6381160120056911 − 0,1887249135434316). A2 : **9/13,
   11/13 positifs, LOO 8/12.** C3 reste levée.
 
+### GSE57495 — threshold-scan
+
+![GSE57495 — threshold-scan](figures/fig_gse57495_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE57495.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_879_geo57495` (n=63, 11 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,6381, médiane des nuls 0,2712, p95 des nuls 0,4177, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_879_geo57495`, SHA-256 `b67c9559c66b…` ; `master_results.json` du run, SHA-256 `4b97f49377e4…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE57495 — separation-heatmap
+
+![GSE57495 — separation-heatmap](figures/fig_gse57495_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE57495.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_879_geo57495` (n=63, 11 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,6381, médiane des nuls 0,2712, p95 des nuls 0,4177, 100,0 % des nuls sous le plancher 0,07 — verdict **SOLIDE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_879_geo57495`, SHA-256 `2b0e5d5e861d…` ; `master_results.json` du run, SHA-256 `4b97f49377e4…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 — Fin de la §8.79. —
 
 ---
@@ -21379,6 +21555,18 @@ clinique.
   +0,0376 / +0,0936 (min / max, médiane +0,0884). A2 :
   **10/14, 12/14 positifs, LOO 9/13.** C3 reste levée.
 
+### GDC ORGANOID — threshold-scan
+
+![GDC ORGANOID — threshold-scan](figures/fig_gdc-organoid_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GDC ORGANOID.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_885_gdc_organoid` (n=44, 12 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,2542, médiane des nuls 0,2079, p95 des nuls 0,2778, 24,0 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_885_gdc_organoid`, SHA-256 `e446e8fe837c…` ; `master_results.json` du run, SHA-256 `c39032996432…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GDC ORGANOID — separation-heatmap
+
+![GDC ORGANOID — separation-heatmap](figures/fig_gdc-organoid_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GDC ORGANOID.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_885_gdc_organoid` (n=44, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,2542, médiane des nuls 0,2079, p95 des nuls 0,2778, 24,0 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_885_gdc_organoid`, SHA-256 `c256dbc745c9…` ; `master_results.json` du run, SHA-256 `c39032996432…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 — Fin de la §8.85. —
 
 ---
@@ -22615,6 +22803,18 @@ clinique.
   (0,23059240234506262 − 0,2545160157551329) ; nuls frais
   +0,0517 / +0,0354 (min / max, médiane +0,0354). A2 :
   **10/15, 12/15 positifs, LOO 9/14.** C3 reste levée.
+
+### GSE194249 — threshold-scan
+
+![GSE194249 — threshold-scan](figures/fig_gse194249_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE194249.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_888_gse194249` (n=84, 11 flux). Scores `maxsep` (§8.98, 200 nuls) : réel 0,2306, médiane des nuls 0,2244, p95 des nuls 0,2825, 0,5 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_888_gse194249`, SHA-256 `8c758b10d292…` ; `master_results.json` du run, SHA-256 `d0386564d562…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE194249 — separation-heatmap
+
+![GSE194249 — separation-heatmap](figures/fig_gse194249_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE194249.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_888_gse194249` (n=84, 11 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.98, 200 nuls) : réel 0,2306, médiane des nuls 0,2244, p95 des nuls 0,2825, 0,5 % des nuls sous le plancher 0,07 — verdict **NON**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_888_gse194249`, SHA-256 `713adf21aecb…` ; `master_results.json` du run, SHA-256 `d0386564d562…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
 
 — Fin de la §8.88. —
 
@@ -27667,6 +27867,18 @@ prédictions — correction de Zackary du 21 novembre 2026, 12h03
   clinique ; aucune formulation de prédiction (formulations
   d'analyse uniquement).
 
+### GSE184585 — threshold-scan
+
+![GSE184585 — threshold-scan](figures/fig_gse184585_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE184585.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_899_gse184585` (n=82, 12 flux). Scores `maxsep` (§8.101, 200 nuls) : réel 0,3712, médiane des nuls 0,2257, p95 des nuls 0,3014, 94,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_899_gse184585`, SHA-256 `b6121c37bb8e…` ; `master_results.json` du run, SHA-256 `2571c58bc38d…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE184585 — separation-heatmap
+
+![GSE184585 — separation-heatmap](figures/fig_gse184585_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE184585.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_899_gse184585` (n=82, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.101, 200 nuls) : réel 0,3712, médiane des nuls 0,2257, p95 des nuls 0,3014, 94,0 % des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_899_gse184585`, SHA-256 `5ccd04a94aaf…` ; `master_results.json` du run, SHA-256 `2571c58bc38d…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 — Fin de la §8.101. —
 
 ### 8.102 Nouvelle paire : GSE313117 (bras whole-transcriptome) FRAGILE à 10 nuls, avec remappage DPCR1 → MUCL3 re-vérifié ; première candidate GSE55643 écartée (cas complets 24/45) (27 novembre 2026)
@@ -28220,6 +28432,18 @@ compte donc dans le registre A2 classique : **A2 11/16 → 12/17**, LOO pire cas
 l'A2 classique et le verdict à 10 nuls sont deux lectures différentes de la
 même paire. Texte d'origine ci-dessus inchangé.
 
+### GSE313117 — threshold-scan
+
+![GSE313117 — threshold-scan](figures/fig_gse313117_threshold-scan.png)
+
+**Figure — Cascade (seuil critique), GSE313117.** Courbe d'émergence du seuil critique produite par le pipeline v6.2 : score de séparation moyen en fonction du seuil candidat (%), seuil optimal en pointillés rouges. Run réel `results_fast_v62_8102_gse313117` (n=79, 12 flux). Scores `maxsep` (§8.102, 10 nuls) : réel 0,4261, médiane des nuls 0,2536, p95 des nuls 0,3614, 90,0 % (9/10) des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `threshold_scan.png` du run réel `results_fast_v62_8102_gse313117`, SHA-256 `c35387fa795d…` ; `master_results.json` du run, SHA-256 `9884a278dea0…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
+### GSE313117 — separation-heatmap
+
+![GSE313117 — separation-heatmap](figures/fig_gse313117_separation-heatmap.png)
+
+**Figure — Séparation des régimes, GSE313117.** Carte de chaleur des caractéristiques regroupées par classe (saturation, criticality, divergence, null reference) et par question Q1–Q5, produite par le pipeline v6.2 sur le run réel `results_fast_v62_8102_gse313117` (n=79, 12 flux). C'est sur ces séparations par caractéristique que se lit le `maxsep` (|d de Cohen| maximal). Scores `maxsep` (§8.102, 10 nuls) : réel 0,4261, médiane des nuls 0,2536, p95 des nuls 0,3614, 90,0 % (9/10) des nuls sous le plancher 0,07 — verdict **FRAGILE**. Provenance : PNG `separation_heatmap.png` du run réel `results_fast_v62_8102_gse313117`, SHA-256 `8467afb53081…` ; `master_results.json` du run, SHA-256 `9884a278dea0…` (SHAs complets : `figures/MANIFESTE.md`). Copie bit-à-bit, aucune régénération.
+
 — Fin de la §8.102. —
 
 ### 8.103 Delta, nouvelle tentative d'élucidation — chantier D (27 novembre 2026)
@@ -28649,6 +28873,210 @@ protocole gelé neuf.
 
 — Fin de la §8.103. —
 
+### 8.104 Matrice des preuves — les 17 paires jugées contre le nul (28 novembre 2026)
+
+*Note de fusion (28 nov. 2026) : cette compilation a été fusionnée comme §8.104, suivant la recommandation de placement en fin de section ; le renvoi sans chiffre a été ajouté après la table du §6.*
+
+## 8.104.1 — En-tête — provenance et méthode
+
+- **Date de compilation :** 28 novembre 2026.
+- **Source unique :** livre blanc PDAC `livre-blanc-pdac-v6.md`
+  (`~/workspace/goals/pdac-pseudo-time-validation-tlog28-cancer-project/files/livre-blanc-pdac-v6.md`),
+  **28 865 lignes**, SHA-256
+  `680e89a70a0b3e4b395178a188664c0b91f3ebf2ffadb10f8366e96482c4e14b`
+  (relevé le 28 nov. 2026 avant compilation ; le livre blanc couvre §8.1–§8.103).
+- **Méthode : relecture seule.** Aucun run, aucun calcul, aucune re-saisie recalculée :
+  chaque nombre ci-dessous est relu dans la section source citée, jamais
+  recomputé autrement. Quand un nombre n'existe pas dans le livre blanc,
+  la case dit « non mesuré » avec la raison — jamais un tiret muet, jamais
+  une valeur devinée.
+- **Règle de verdict gelée (§8.93 §4, plancher 0,07) :** SOLIDE si réel >
+  p95 des nuls ET ≥ 95 % des nuls sous le plancher (écart réel − nul >
+  0,07) ; FRAGILE si réel > médiane mais ≤ p95, ou 50–95 % sous le
+  plancher ; NON si réel ≤ médiane ou < 50 % sous le plancher.
+  Les verdicts décrivent la position du réel dans la distribution des
+  nuls observée ; ils ne prédisent rien (correction de Zackary,
+  21 nov. 2026, 12h03).
+- **Lecture des colonnes.**
+  - *Classique* = verdict contre UN seul nul, graine 42 : PASSE si
+    l'écart réel − s42 dépasse le plancher 0,07, NON sinon
+    (l'écart est donné dans tous les cas).
+  - *À 10 nuls* = verdict selon la règle gelée §8.93 §4 appliquée à la
+    distribution de 10 nuls frais (réplique 1000 permutations +
+    10 nuls frais pour les 15 paires du §8.93 ; 10 nuls frais seuls
+    pour GSE184585 et GSE313117).
+  - *À 200 nuls* = verdict selon la même règle contre 200 nuls frais
+    pipeline (§8.98, §8.101).
+  - *Tests directs* = ρ de Spearman de chaque flux contre le pas
+    (ordre KRAS), réel vs nul graine 42 ; Δρ = ρ réel − ρ nul ;
+    Δρ médian = médiane des Δρ sur les flux. Pour les quatre paires
+    antérieures à la méthode (§8.70), le livre blanc ne publie pas
+    de ρ contre le pas : on y reporte le test direct publié à
+    l'époque (top 12 KRAS contre le reste, en écart-type), étiqueté
+    comme tel.
+  - *Survie* = Cox continu (HR par +1 écart-type, sans seuil) quand
+    il existe ; sinon « non mesuré ».
+- **Périmètre :** 16 paires PDAC + HP35. HP35 est un témoin positif
+  biophysique (série de repliement, n = 1000, 7 flux), pas une paire
+  PDAC : il est compté à part dans tous les totaux. Le lot FNA de
+  GSE131050 (§8.76, mêmes tumeurs que le lot FF, autre prélèvement)
+  n'est pas une paire distincte : il est signalé en note de la ligne
+  GSE131050_YehFF, sans ligne propre.
+- **Ce fichier ne fusionne rien, ne publie rien.** Il est une compilation
+  en lecture seule, en attente d'une décision de placement (voir
+  « Placement recommandé » en fin de fichier).
+
+## 8.104.2 — Matrice complète — une seule table
+
+| Paire | Classique (nul graine 42 : écart réel − s42 vs plancher 0,07) | À 10 nuls (règle §8.93 §4) | À 200 nuls (réel ; médiane ; p95 ; % sous plancher ; rang) | Tests directs (MUC16 ρ réel ; CEACAM5 ρ réel ; Δρ médian) | Survie | Source |
+|---|---|---|---|---|---|---|
+| TCGA_v4 | PASSE : +0,2928 (réel 0,4623) | SOLIDE (réel 0,4623 > p95 réplique 0,2644 ; 100,0 % sous plancher) | SOLIDE — réel 0,4623 ; médiane 0,1852 ; p95 0,2716 ; 100,0 % ; rang 201/201 | MUC16 +0,64 sd, CEACAM5 +0,43 sd (top 12 KRAS contre reste, §8.10/§8.13) ; Δρ médian non mesuré — le test de Spearman contre le pas n'existait pas encore pour cette paire (méthode introduite au §8.70) | §8.12 : Cox univarié (n = 177, 92 décès) KRAS HR 1,4232 (p = 0,0003), MUC16 HR 1,4386 (p = 0,0011), CEACAM5 HR 1,3081 (p = 0,0106) ; multivarié KRAS 1,3265 (p = 0,0146), MUC16 1,3155 (p = 0,0191), CEACAM5 1,0708 (p = 0,5716, NS) ; médiane KM de cohorte 20,2 mois (correction 27 nov. 2026) ; top 12 KRAS : OS médiane 9,1 contre 20,6 mois (log-rank p = 0,017) | §8.93.2.2, §8.98.3, §8.10, §8.12, §8.13 |
+| DEPMAP | PASSE : +0,1904 (réel 0,4436) | FRAGILE (réel 0,4436 > p95 réplique 0,3977 ; 90,5 % sous plancher) | FRAGILE — réel 0,4436 ; médiane 0,2777 ; p95 0,4087 ; 87,0 % ; rang 200/201 | Non mesuré — les 12 flux sont des scores de dépendance CRISPR (EFR3A, RAB10, CCND1, UROD, CFLAR, DOCK5, MYH9, SCAP, RAB6A, CRKL, MYC, ACO2), MUC16 et CEACAM5 n'y figurent pas ; aucun Δρ médian publié pour cette paire | Non mesuré — aucune analyse de survie publiée pour ces lignées cellulaires dans le livre blanc | §8.93.2.2, §8.98.3, §8.31 (liste des flux) |
+| IMMUNE_TCGA | PASSE : +0,3675 (réel 0,5309) | SOLIDE (réel 0,5309 > p95 réplique 0,3444 ; 99,6 % sous plancher) | SOLIDE — réel 0,5309 ; médiane 0,1802 ; p95 0,3047 ; 100,0 % ; rang 201/201 | Non mesuré — les 12 flux sont des marqueurs immunitaires (famille IMMROT), MUC16 et CEACAM5 n'y figurent pas ; aucun Δρ médian publié pour cette paire | Non mesuré — aucune analyse de survie publiée pour cette paire dans le livre blanc (la survie des gènes de privilège, §8.83, porte sur TCGA/ICGC/GSE71729 avec d'autres gènes) | §8.93.2.2, §8.98.3, §8.23 |
+| PARP_TCGA | PASSE : +0,1688 (réel 0,3680) | SOLIDE (réel 0,3680 > p95 réplique 0,2773 ; 97,5 % sous plancher) | SOLIDE — réel 0,3680 ; médiane 0,1763 ; p95 0,2804 ; 97,0 % ; rang 201/201 | Non mesuré — les 12 flux sont des gènes de réparation de l'ADN (famille PARPROT : PARP1, BRCA1, POLQ, ATM…), MUC16 et CEACAM5 n'y figurent pas ; aucun Δρ médian publié pour cette paire | Non mesuré — aucune analyse de survie publiée pour cette paire dans le livre blanc | §8.93.2.2, §8.98.3, §8.32/§8.41 (famille PARPROT) |
+| ICGC | PASSE : +0,0970 (réel 0,4080) | FRAGILE (réel 0,4080 > p95 réplique 0,3489 ; 93,3 % sous plancher) | SOLIDE — réel 0,4080 ; médiane 0,2372 ; p95 0,3365 ; 95,5 % (191/200) ; rang 201/201 — seul changement de verdict entre §8.93 et §8.98 | MUC16 +0,13 sd (ρ +0,048, p = 0,69), CEACAM5 +0,28 sd (ρ +0,062, p = 0,61) (top 12, §8.16) ; Δρ médian non mesuré — le test de Spearman contre le pas n'existait pas encore pour cette paire (méthode introduite au §8.70) | §8.16 : Cox univarié (n = 70, 47 décès) MUC16 HR 1,57 (p = 0,008), CEACAM5 0,80 (p = 0,16), KRAS 1,25 (p = 0,12) ; multivarié MUC16 1,56 (p = 0,008) ; quartile sup. MUC16 : OS médiane 9,5 contre 23,8 mois (log-rank p = 0,002) ; médiane de cohorte 16,6 mois | §8.93.2.2, §8.98.3, §8.98.5, §8.16 |
+| GSE71729 | NON : +0,0402, sous le plancher (réel 0,2593) | NON (réel 0,2593 < p95 réplique 0,2747 ; 46,1 % sous plancher) | NON — réel 0,2593 ; médiane 0,1916 ; p95 0,2722 ; 45,5 % ; rang 183/201 | MUC16 +0,67 sd, CEACAM5 +0,38 sd (top 12 KRAS contre reste, §8.10) ; Δρ médian non mesuré — le test de Spearman contre le pas n'existait pas encore pour cette paire (méthode introduite au §8.70) | §8.15 : Cox univarié (n = 125, 84 décès) MUC16 HR 1,06 (p = 0,58, NS), CEACAM5 1,00 (p = 0,97, NS), KRAS 1,24 (p = 0,075) ; quartile KRAS seul : OS médiane 10,0 contre 19,0 mois (log-rank p = 0,020) ; OS médiane de cohorte 17,0 mois | §8.93.2.2, §8.98.3, §8.10, §8.15 |
+| GSE62452 | NON : −0,0036, négatif (réel 0,3100) | NON (réel 0,3100 < p95 réplique 0,3378 ; 45,4 % sous plancher) | NON — réel 0,3100 ; médiane 0,2415 ; p95 0,3539 ; 48,5 % ; rang 176/201 | MUC16 +0,48 sd (ρ non cité), CEACAM5 +0,63 sd, ρ +0,441 (p = 0,0001) (top 12, §8.13) ; Δρ médian non mesuré — le test de Spearman contre le pas n'existait pas encore pour cette paire (méthode introduite au §8.70) | Non mesuré — survie absente de la matrice (§8.13) | §8.93.2.2, §8.98.3, §8.13 |
+| GSE57495 | PASSE : +0,4494 (réel 0,6381) | SOLIDE (réel 0,6381 > p95 réplique 0,4292 ; 99,5 % sous plancher) | SOLIDE — réel 0,6381 ; médiane 0,2712 ; p95 0,4177 ; 100,0 % ; rang 201/201 | MUC16 ρ réel +0,120 (Δρ +0,304) ; CEACAM5 ρ réel +0,438 (Δρ +0,562) ; Δρ médian +0,337, 11/11 positifs (§8.79.6 ; 11 flux) ; holdout indépendant KRAS–CEACAM5 ρ = 0,4377 (p permutation 0,00024) | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc | §8.93.2.2, §8.98.3, §8.79.6 |
+| GSE60979 | PASSE : +0,2045 (réel 0,4418) | FRAGILE (réel 0,4418 > p95 réplique 0,4143 ; 88,3 % sous plancher) | FRAGILE — réel 0,4418 ; médiane 0,2842 ; p95 0,3879 ; 92,0 % ; rang 199/201 | MUC16 : ρ réel non cité au §8.71 (non mesuré dans le texte publié — seuls les plus forts et les négatifs sont nommés) ; CEACAM5 ρ réel +0,547 (Δρ +0,713) ; Δρ médian +0,180, 8/12 positifs (§8.71) | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc | §8.93.2.2, §8.98.3, §8.71 |
+| GSE79668 | NON : +0,0567, sous le plancher (réel 0,4104) | FRAGILE (réel 0,4104 > p95 réplique 0,3535 ; 90,8 % sous plancher) | FRAGILE — réel 0,4104 ; médiane 0,2811 ; p95 0,3666 ; 90,0 % ; rang 200/201 | MUC16 : ρ réel non cité au §8.70 (non mesuré dans le texte publié — seuls les plus forts et les négatifs sont nommés) ; CEACAM5 ρ réel +0,443 (Δρ +0,513) ; Δρ médian +0,186, 9/12 positifs (§8.70) | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc | §8.93.2.2, §8.98.3, §8.70 ; voir aussi §8.72 (13 nuls : 12/13 écarts > 0,07, réel > p95 0,3344 — lecture cohérente avec FRAGILE) |
+| GSE21501 | NON : −0,0100, négatif (réel 0,2121) | NON (réel 0,2121 < p95 réplique 0,2789 ; 2,7 % sous plancher) | NON — réel 0,2121 ; médiane 0,2016 ; p95 0,2820 ; 3,0 % ; rang 124/201 | Non mesuré — le §8.69 ne publie pas de Spearman de chaque flux contre le pas (ni ρ MUC16/CEACAM5, ni Δρ médian) ; seuls Delta, L7a, falsification et F1/F2 y sont rapportés (§8.69.5) | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc | §8.93.2.2, §8.98.3, §8.69.5 |
+| GSE131050_YehFF | PASSE : +0,0739, de justesse (réel 0,3220) | FRAGILE (réel 0,3220 > p95 réplique 0,2891 ; 84,0 % sous plancher) | FRAGILE — réel 0,3220 ; médiane 0,2110 ; p95 0,2900 ; 78,0 % ; rang 198/201 | MUC16 ρ réel +0,468 (Δρ +0,821) ; CEACAM5 ρ réel +0,629 (Δρ +0,944) ; Δρ médian +0,386, 10/12 positifs (§8.74.6). Note : lot FNA, mêmes tumeurs, autre prélèvement (§8.76) — MUC16 +0,351, CEACAM5 +0,671, Δρ médian +0,524, 12/12, écart classique +0,1642 — ce lot n'est pas une paire distincte et n'est pas compté dans les totaux | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc | §8.93.2.2, §8.98.3, §8.74.6, §8.76 |
+| GDC_ORGANOID | PASSE : +0,0884 (réel 0,2542) | NON (réel 0,2542 < p95 réplique 0,2767 ; 32,4 % sous plancher) | NON — réel 0,2542 ; médiane 0,2079 ; p95 0,2778 ; 24,0 % ; rang 171/201 | MUC16 ρ réel +0,326 (Δρ +0,464) ; CEACAM5 ρ réel +0,106 (Δρ +0,256) ; Δρ médian +0,088, 8/12 positifs (§8.85.6) | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc | §8.93.2.2, §8.98.3, §8.85.6 ; voir aussi §8.87 (règle antérieure différente, seuil de consolidation 0,09 : « FRAGILE CONFIRMÉ », d_médian +0,0314 — ne pas confondre avec le verdict §8.93 §4, qui est NON) |
+| GSE194249 | NON : −0,0239, négatif (réel 0,2306) | NON (réel 0,2306 < p95 réplique 0,2793 ; 0,8 % sous plancher) | NON — réel 0,2306 ; médiane 0,2244 ; p95 0,2825 ; 0,5 % ; rang 111/201 | MUC16 ρ réel +0,003 (Δρ +0,072) ; CEACAM5 ρ réel +0,166 (Δρ +0,295) ; Δρ médian +0,191, 9/11 positifs (§8.88.6 ; 11 flux, DPCR1 absent de la matrice) | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc | §8.93.2.2, §8.98.3, §8.88.6 |
+| GSE184585 | PASSE : +0,1879 (réel 0,3712 ; nul s42 0,1833) | SOLIDE (réel 0,3712 > p95 0,2884 ; 10/10 écarts > 0,07, min +0,0777 ; rang 11/11) | FRAGILE — réel 0,3712 ; médiane 0,2257 ; p95 0,3014 ; 94,0 % (188/200, il en fallait 190/200) ; rang 200/201 ; 1 nul au-dessus du réel (s9337, 0,3969) ; 2 nuls à < 0,0001 du plancher (s9335 +0,0699, s9469 +0,0699942) | MUC16 ρ +0,057 ; CEACAM5 ρ +0,550 ; Δρ médian −0,0098, 6/12 positifs (§8.99.5) — `maxsep` sépare sans gradient médian par flux | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc | §8.99.3–§8.99.5 (dont addendum A2 §8.99.4), §8.101.3–§8.101.5 |
+| GSE313117 | PASSE : +0,1278 (réel 0,4261 ; nul s42 0,2983) | FRAGILE (réel 0,4261 > p95 0,3614 ; 9/10 écarts > 0,07, min +0,0205, nul s9518 0,4056 ; rang 11/11) | Non mesuré — consolidation à 200 nuls non faite : elle est proposée comme décisive au §8.102.7 (200 runs ≈ 12 h, hors du temps du chantier), pas supposée acquise | MUC16 ρ +0,416 ; CEACAM5 ρ +0,410 ; Δρ médian +0,3070, 11/12 positifs (§8.102.5) — `maxsep` et l'ordre direct convergent ici | Non mesuré — aucune analyse de survie publiée pour cette cohorte dans le livre blanc (les appels PurIST, sous-types et survie du fichier clinique n'entrent ni dans le pipeline ni dans le jugement, §8.102.1) | §8.102.3–§8.102.5 (dont addendum A2 daté 27 nov. 2026 13h00), §8.102.7 |
+| HP35 (témoin positif biophysique, pas une paire PDAC) | PASSE : +1,6512 (réel 1,7718) | SOLIDE (réel 1,7718 > p95 réplique 0,2097 ; 100,0 % sous plancher) | SOLIDE — réel 1,7718 ; médiane 0,1056 ; p95 0,1787 ; 100,0 % ; rang 201/201 | Non mesuré — série biophysique (repliement, 7 flux), sans gènes MUC16/CEACAM5 et sans ordre KRAS ; aucun test direct de ce type n'existe pour HP35 dans le livre blanc | Non mesuré — pas de patients, pas de survie | §8.93.2.2, §8.98.3, §8.31 |
+
+## 8.104.3 — Totaux (recomptés à partir de la table ci-dessus, sans recalcul des valeurs)
+
+- **Classique (nul graine 42) : 12/17 passent** (écart > 0,07). Passantes :
+  HP35, TCGA_v4, ICGC, IMMUNE_TCGA, PARP_TCGA, DEPMAP, GSE60979,
+  GSE131050_YehFF, GSE57495, GDC_ORGANOID, GSE184585, GSE313117.
+  Non passantes : GSE71729 (+0,0402), GSE62452 (−0,0036), GSE21501
+  (−0,0100), GSE79668 (+0,0567), GSE194249 (−0,0239). LOO pire cas
+  11/16 (source : résumé exécutif, §8.102 addendum).
+- **À 10 nuls (règle §8.93 §4) : 6 SOLIDES, 6 FRAGILES, 5 NON** sur 17.
+  SOLIDES : HP35, TCGA_v4, IMMUNE_TCGA, PARP_TCGA, GSE57495, GSE184585.
+  FRAGILES : ICGC, DEPMAP, GSE60979, GSE79668, GSE131050_YehFF, GSE313117.
+  NON : GSE71729, GSE62452, GSE21501, GDC_ORGANOID, GSE194249.
+- **À 200 nuls (règle §8.93 §4) : 16 paires jugées** (GSE313117 non
+  consolidée). **6 SOLIDES, 5 FRAGILES, 5 NON.** SOLIDES : HP35, TCGA_v4,
+  IMMUNE_TCGA, PARP_TCGA, GSE57495, ICGC. FRAGILES : DEPMAP, GSE60979,
+  GSE79668, GSE131050_YehFF, GSE184585. NON : GSE71729, GSE62452,
+  GSE21501, GDC_ORGANOID, GSE194249.
+  **Paires PDAC seules à 200 nuls : 5/16 SOLIDES** (TCGA_v4, IMMUNE_TCGA,
+  PARP_TCGA, GSE57495, ICGC) ; **6/16 en comptant HP35** (§8.101.7).
+  LOO pire cas à 200 nuls : 5/15 (6 SOLIDES sur 16), 4/14 paires PDAC
+  seules (§8.101.7).
+- **Stabilité des verdicts entre 10 et 200 nuls :** 14/15 inchangés
+  (§8.98.5) ; seul ICGC passe de FRAGILE à SOLIDE (93,3 % → 95,5 %
+  sous le plancher) ; GSE184585 passe de SOLIDE (10 nuls) à FRAGILE
+  (200 nuls) de deux nuls (§8.101.4).
+
+## 8.104.4 — Ce qui manque, et pourquoi (lacunes nommées, pas comblées)
+
+1. **Verdict à 200 nuls de GSE313117 : non mesuré.** Consolidation
+   proposée comme décisive au §8.102.7, non faite (200 runs ≈ 12 h).
+   Sans elle, le total à 200 nuls reste sur 16 paires, pas 17.
+2. **Δρ médian des quatre paires antérieures à §8.70 (TCGA_v4, GSE71729,
+   GSE62452, ICGC) : non mesuré.** Le test de Spearman de chaque flux
+   contre le pas n'a été introduit qu'au §8.70 (correction de méthode).
+   On y substitue le test direct publié à l'époque (top 12 en sd),
+   étiqueté comme tel — ce n'est pas la même mesure, et les deux ne
+   doivent pas être comparés comme si elles l'étaient.
+3. **MUC16 ρ réel de GSE79668 et de GSE60979 : non cité dans le texte
+   publié.** Les §8.70 et §8.71 ne nomment que les flux les plus forts
+   et les négatifs ; MUC16 n'y figure pas. La valeur existe peut-être
+   dans les JSON d'extraction (`direct_tests_870.json`,
+   `direct_tests_871.json`) cités au §8.74.6, mais elle n'est pas
+   dans le livre blanc : elle n'est donc pas reprise ici.
+4. **Tests directs de DEPMAP, IMMUNE_TCGA, PARP_TCGA : non mesurés
+   dans ce cadre.** Leurs flux ne sont pas les 12 gènes v4 : MUC16 et
+   CEACAM5 n'y existent pas. Leurs propres tests directs (blocs de
+   co-expression, rotations) vivent aux §8.32–§8.48, hors du format
+   de cette matrice.
+5. **Tests directs de GSE21501 : non mesurés.** Le §8.69 ne publie pas
+   de Spearman contre le pas ; seuls Delta, L7a, falsification et
+   F1/F2 y sont rapportés.
+6. **Survie : mesurée pour 3 paires seulement** (TCGA_v4 §8.12,
+   GSE71729 §8.15, ICGC §8.16). GSE62452 : survie absente de la
+   matrice (§8.13). Toutes les autres paires et HP35 : aucune analyse
+   de survie publiée dans le livre blanc.
+7. **GDC_ORGANOID, piège de lecture :** le §8.87 dit « FRAGILE
+   CONFIRMÉ » selon une règle antérieure différente (seuil de
+   consolidation 0,09 sur d_médian), pas selon la règle gelée
+   §8.93 §4, qui donne NON. La matrice retient le verdict §8.93 §4
+   et signale la divergence en ligne.
+8. **GSE131050 FNA (§8.76) :** lot distinct sur les mêmes tumeurs
+   (d classique +0,1642, Δρ médian +0,524, 12/12), signalé en note
+   de la ligne FF, non compté comme 18e paire.
+
+## 8.104.5 — Placement recommandé (recommandation suivie)
+
+**Recommandation : nouvelle section §8.104 dans le corps du livre blanc,
+et garder la matrice courte du résumé exécutif (ligne 419) telle quelle,
+avec une seule ligne de renvoi ajoutée.**
+
+Justification, point par point :
+
+1. **Les deux matrices n'ont pas la même fonction.** Celle du résumé
+   exécutif (« ## 6. Matrice des preuves (lecture en une page) »,
+   ligne 419) est une matrice d'**affirmations** : 8 lignes, chacune
+   une thèse (« CA125/CEA élevés chez KRAS-forts », « PRMT5 suit
+   MTAP », « 6/16 SOLIDES à 200 nuls »…), avec sa base et ce qui
+   pourrait la renverser. Elle se lit en une page. La matrice
+   compilée ici est une matrice de **paires** : 17 lignes × 7
+   colonnes de valeurs numériques sourcées. La remplacer par
+   celle-ci casserait le contrat du résumé (« lecture en une page »)
+   ; la fondre dedans noierait les 8 affirmations sous 119 cases.
+2. **Garder les deux évite la divergence.** Si la matrice complète
+   remplaçait la courte, chaque future consolidation (GSE313117 à
+   200 nuls, en premier) devrait être reportée à deux endroits
+   avec le même détail — deux sources de vérité, c'est une
+   divergence annoncée. Avec le placement recommandé, il n'y a
+   qu'une seule source de vérité détaillée (§8.104) et une seule
+   ligne de renvoi dans le résumé, qui ne porte aucun nombre
+   (donc rien à mettre à jour quand un verdict bouge, sauf si le
+   total « 6/16 SOLIDES » change — et ce total vit déjà dans la
+   matrice courte, ligne 428, qu'il faudra alors mettre à jour
+   comme aujourd'hui).
+3. **Le corps est le bon endroit.** Les sections §8.93, §8.98, §8.99,
+   §8.101, §8.102 sont les sources ; une §8.104 placée après §8.103
+   les referme comme synthèse de série, avant la prochaine
+   publication, et elle peut porter les notes de méthode (règle
+   gelée, piège §8.87, statut FNA) que le résumé ne peut pas porter.
+4. **Ce qu'il faut ajouter au résumé exécutif : une seule ligne**
+   dans la table de la ligne 419, du type : « 17 paires jugées
+   contre le nul (6 SOLIDES, 5 FRAGILES, 5 NON à 200 nuls, 16
+   paires ; GSE313117 en attente) — détail complet au §8.104 ».
+   Une ligne, pas une table : le résumé reste d'une page, et le
+   lecteur sait où trouver le détail.
+5. **Ce qu'il ne faut pas faire :** ne pas recopier la table
+   complète dans le résumé ; ne pas réécrire la matrice courte
+   en matrice de paires ; ne pas créer de §8.104 bis ou d'annexe
+   séparée (le livre blanc numérote ses sections en série, §8.104
+   est le numéro libre suivant).
+
+## 8.104.6 — Provenance de cette compilation
+
+- Compilateur : chantier B — Matrice de preuves, lot « Améliorations
+  du livre blanc », 28 nov. 2026.
+- Source unique : livre blanc SHA-256
+  `680e89a70a0b3e4b395178a188664c0b91f3ebf2ffadb10f8366e96482c4e14b`,
+  28 865 lignes, §8.1–§8.103.
+- Nature des lignes : chaque ligne de la table est une paire
+  (cohorte ou série) jugée contre ses nuls ; chaque nombre est une
+  valeur relue dans la section source citée, jamais recalculée,
+  jamais inventée. Les « non mesuré » sont des absences du livre
+  blanc, nommées avec leur raison.
+- Ce qui n'a pas été fait : aucune fusion dans le livre blanc, aucun
+  PDF, aucune poussée GitHub, aucune Release, aucune modification
+  du pipeline v6.2 ou d'un code gelé ; `tlogNext-pdac-phase2`,
+  `universal-log-research` et Kaggle non touchés.
+
+— Fin de la §8.104. —
+
 ### 8.5 Synthèse des 4 versions — ce qui bouge, ce qui ne bouge pas
 
 | | v1 (brute) | v2 (hors pureté) | v3 (+ correction) | v4 (+ hors sexe) |
@@ -28859,5 +29287,9 @@ protocole gelé neuf.
 - **27 nov. 2026, 12h08 (heure de Montréal) : POUSSÉE GITHUB tlogNext-cancer-pdac — tête `8bff1293`, §8.100, RELEASE v6.2-8.100 À CRÉER PAR LE PARENT.** Go de Zackary (règle permanente « Toujours github et pdf !!! »). Dépôt https://github.com/FindPrint/tlogNext-cancer-pdac, branche `main`, ancienne tête `0aaf7116` → nouvelle tête `8bff1293` (2 commits, vérifiés en lecture directe : `53ed9518` (1/2, 17:08:09 UTC — livre blanc, README, PROVENANCE_8100, section_8.100, fuse_8100), `8bff1293` (2/2, 17:08:32 UTC — MANIFEST_SHA256.txt) ; 6 fichiers, 2 382 411 octets). Contenu : livre blanc §8.1–§8.100 (27 115 lignes, SHA `a3b8e2cf…`, blob git `1acb71dd…`), PDF 1516 pages (15 547 251 octets, SHA `e35f8b75…`), MANIFEST 1 721 entrées (identique bit à bit à distance). Pas de poussée suite : `tlogNext-cancer-pdac-suite` est archivé depuis le 27 nov. (lecture seule). Release `v6.2-8.100` : PDF 1516 p. + tarball TCGA à créer par le parent (pas par le finisseur). Cette entrée clôt la mention « Poussée GitHub à venir » de l'entrée de fusion §8.100 ci-dessus.
 
 - **28 nov. 2026 : FUSION §8.101/§8.102/§8.103 AU LIVRE BLANC + RÉSUMÉ EXÉCUTIF EN TÊTE + PDF RÉGÉNÉRÉ — 1561 PAGES.** Sections rédigées par le lot du 27–28 nov. : §8.101 `section_8.101_consolidation_gse184585_200nuls.md` (554 lignes, SHA `cb443b8a…c0037`), §8.102 `section_8.102_gse313117.md` (552 lignes, SHA `c01c15f9…9b00f`, addendum graine 42 inclus), §8.103 `section_8.103_delta_elucidation.md` (426 lignes, SHA `ce8f20df…ef38d`) ; provenances `PROVENANCE_8101.md` (453 lignes, SHA `4f7d4275…be9c`), `PROVENANCE_8102.md` (SHA `991dda3d…9d3b`), `PROVENANCE_8103.md` (SHA `92ce3f57…8555`) ; fusionnées par le parent avant « ### 8.5 Synthèse des 4 versions » (§8.101 ligne 27115, §8.5 ligne 28652) ; entrées 107/108/109 au §7 ; résumé exécutif (`RESUME_EXECUTIF_draft.md`, complété 28 nov., verdict §8.101 FRAGILE) inséré en tête du livre blanc avant « ## 8. Résultats et analyses » (ligne 283) ; sauvegarde avant fusion `livre-blanc-pdac-v6.md.bak-8103`, SHA-256 `201a12d4…` (27 117 lignes) ; zéro titre doublé, zéro marqueur en double, zéro résidu de token ; le marqueur « — Fin de la §8.101. — » a été ajouté par le script de fusion (absent du fichier source, contrairement à §8.102/§8.103) ; fausse alerte en cours de fusion : l'assert « ## Ligne §7 » == 0 a échoué car 1 occurrence pré-existe (prose de l'entrée de journal §8.100, ligne 28857) — la fusion n'en a introduit aucune, script corrigé (assert = compte pré-fusion). Kicker de couverture passé de « 27 novembre 2026 » à « 28 novembre 2026 » dans la chaîne live `.src/build_pdf.py` (ligne 111) ; divergence nommée : `pdf-build/build_pdf.py` du dépôt est la copie repro (`af47d112…`), distincte de la chaîne live — kicker mis à jour dans la chaîne live seulement, alignement des deux copies = piste future. Corrections de l'audit externe du 27 nov. 2026 incluses dans cette publication (décision de Zackary « Corrige tout dans la prochaine publication ») : correctif SHA du smoke-test YAML (poussé 27 nov., commit `0f4da33b`), `scripts/build_null_894.py` (successeur de `build_null_893.py`, --control obligatoire, tests 4/4, réservé aux lots futurs), `VERSION_STATUS.md` à la racine, résumé exécutif en tête, copie v6.2.1 (masque inf dans `compute_harmonic_mc_progress_axis`, SHA `11a533e6…`, candidate NON adoptée — v6.2 reste la version de travail) : non-régression sur données propres EXACTE à 0,0 (TCGA v4 réel + nul graine 42, maxsep 0,46234232/0,16958013, MC 0,372047/0,326773, seuils 10,8696/81,5217) et test inf synthétique (1 cellule MUC16 = inf) : scores identiques entre v6.2 et v6.2.1 (maxsep 0,46167456, MC 0,371953, Delta 4,19, exit 0), 5 feuilles NaN/inf identiques (diagnostics Q6) — le masque ne change rien d'observable sur ce test, défense en profondeur. PDF régénéré avec la chaîne `.src/` (`build_appendix.py` puis `build_pdf.py`, WeasyPrint 70.0, unité systemd `pdf-build-8103`, FIN 13:23:19 UTC, soit 08h23:19 heure de Montréal, EXIT 0) : **1561 pages A4, 15806587 octets, SHA-256 `8087fac15112c6d2d3bcaaa59066e02b46877a0dfbd9100887153ce377cd1732`** (ancien 1516 pages, SHA `e35f8b75…`) ; couverture §8.1–§8.103. §8.101, §8.102, §8.103, résumé exécutif, avertissement en tête et chiffres clés vérifiés présents par lecture du PDF : avertissement intégral en page 1 ; kicker 28 novembre 2026 en couverture ; résumé exécutif page 45 ; §8.101 page 516 ; §8.102 page 523 ; §8.103 page 532 ; marqueurs de fin §8.90–§8.103 14/14 présents. Codes v6/v6.1/v6.2 revérifiés inchangés (`bb8bbdba…` / `2af5e5ce…` / `f07567c4…`, SHA complet v6.2 `f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`) ; dépôts `tlogNext-pdac-phase2` (autre IA) et Kaggle jamais touchés. Verdicts : §8.101 FRAGILE à 200 nuls (94,0 % sous le plancher, il en fallait 95 %), §8.102 FRAGILE à 10 nuls, §8.103 Delta NON ÉLUCIDÉ (6e tentative) — aucun remède. Poussée GitHub à venir ; le hash du commit GitHub n'existe pas encore ; Release `v6.2-8.103` à créer par le parent. Note : cette entrée a été ajoutée APRÈS la régénération du PDF, comme aux publications précédentes — le PDF ne la contient pas encore, elle sera dans le PDF de la prochaine publication.
+
+- **28 nov. 2026, 08h29 (heure de Montréal) : POUSSÉE GITHUB tlogNext-cancer-pdac — tête `1caf28b3`, §8.101/§8.102/§8.103, RELEASE v6.2-8.103 À CRÉER PAR LE PARENT.** Go de Zackary (règle permanente « Toujours github et pdf !!! »). Dépôt https://github.com/FindPrint/tlogNext-cancer-pdac, branche `main`, ancienne tête `0f4da33b` → nouvelle tête `1caf28b3` (2 commits, vérifiés en lecture directe : `07015bbd` (1/2 — livre blanc, README, VERSION_STATUS.md, universal_v6.2.1_cohen.py, 3 provenances, 3 sections, fuse_8101_8102_8103.py, build_null_894.py, 2 tables §8.101, 14 fichiers) ; `1caf28b3` (2/2 — MANIFEST_SHA256.txt) ; 15 fichiers, 3 257 429 octets). Contenu : livre blanc §8.1–§8.103 (28 863 lignes, SHA `ec7fd45e…`, vérifié par raw bit à bit), PDF 1561 pages (15 806 587 octets, SHA `8087fac1…`), MANIFEST 1 734 entrées (identique bit à bit à distance, SHA `c8eff136…`). Réconciliation MANIFEST : entrée pipeline-nulls-lot-899-consolidation.yml ajoutée (SHA `5e4587b1…`, commit `8bb5d29c` du 27 nov.) et SHA du smoke-test mis à jour (`056df7a7…` → `bc6d4794…`, correctif de l'audit). Pas de poussée suite : `tlogNext-cancer-pdac-suite` est archivé depuis le 27 nov. (lecture seule). Release `v6.2-8.103` : PDF 1561 p. + tarball TCGA à créer par le parent (pas par le finisseur). Cette entrée clôt la mention « Poussée GitHub à venir » de l'entrée de fusion §8.101/§8.102/§8.103 ci-dessus.
+
+- **28 nov. 2026 : AMÉLIORATIONS DU LIVRE BLANC §8.104 (FIGURES + MATRICE DES PREUVES + TRADUCTION ANGLAISE) — PDF FRANÇAIS 1618 PAGES, PDF ANGLAIS 594 PAGES.** Go de Zackary « Fait tout cela » (28 nov. 08h53, trois chantiers) puis « Oui, publie les améliorations » (28 nov. 10h37). Question d'origine (28 nov. 08h46–08h51) : pourquoi le PDF est-il « aussi court » (~1 500 pages) avec tout le travail fait ensemble — réponse vérifiée sur le disque : le PDF est une synthèse (28 865 lignes à 10,5 pt A4 ≈ 18,5 lignes Markdown par page ; une run = ~8 Mo de `master_results.json`, des milliers de runs = 81 Go sur le disque, l'archive brute = 2,2 Go sur GitHub). Les trois chantiers ont été exécutés par un lot coordonné (coordinateur `3031a1e7`, 25 agents, rapport final 28 nov. 11h45, corroboré par vérification indépendante sur le disque) ; fusion, PDF, poussée et Release faits par le parent. **Figures :** 37 PNG (33 Mo), copies bit-à-bit des PNG des runs réels v6.2, 17/17 paires couvertes (cascade + carte de séparation par paire, corrélation CSD pour 3 paires) ; manifeste `figures/MANIFESTE.md` (SHA `3c8752ca…`) ; texte d'insertion `insertion_figures.md` (SHA `54892b96…`) ; rapport `figures.md` (SHA `afc258dc…`). Manque nommé : l'histogramme réel contre nuls (aucun PNG de ce type dans les runs — un chantier séparé avec protocole gelé serait nécessaire). **Matrice des preuves :** section §8.104 (source `matrice_preuves.md`, 199 lignes, SHA `43d1a49e…`), 17 paires × 7 colonnes, nombres re-lus depuis leurs sections sources, jamais recalculés ; classique 12/17, à 10 nuls 6 SOLIDES / 6 FRAGILES / 5 NON, à 200 nuls 6 SOLIDES / 5 FRAGILES / 5 NON sur 16 paires jugées ; renvoi sans chiffre ajouté après le tableau du §6. **Traduction anglaise :** `livre-blanc-pdac-v6-en.md`, 12 vagues vérifiées, 0 différence globale (91 007 nombres, 662 SHAs complets, 1 551 SHAs tronqués) ; ajouts traduits après la fusion (vague 9a §8.104 : 203 lignes, SHA `b5105338…`, vérifiée 877 nombres = 877, 0 différence ; vague 9b 37 légendes : 374 lignes, SHA `9eb90d91…`, 1 004 nombres = 1 004, 0 différence). Fusions par le parent : FR `fuse_8104.py` (SHA `c5666134…`) — 37 blocs de figures dans leurs 17 sections, §8.104 avant « ### 8.5 », ligne 110 au §7, renvoi au §6, 0 titre doublé, 37 images, sauvegarde `livre-blanc-pdac-v6.md.bak-8104` ; EN `fuse_8104_en.py` (SHA `14f42e6b…`) — mêmes ancres, 28 218 lignes, SHA `ee1cb6e9…` (avant journal). Contrôle global FR ↔ EN après insertion : 424 SHAs complets de chaque côté, 0 différence ; 571 titres §8.x de chaque côté, ordre identique ; « 8.104 » 18 = 18 ; images 37 = 37. **PDF français** régénéré avec la chaîne `.src/` (`build_appendix.py` puis `build_pdf.py`, WeasyPrint 70.0) : construction nº 1 (1 660 pages, SHA `56b3a1bd…`) NON publiée — figures débordant la marge droite (images `<img>` nues, la règle `figure img` ne s'appliquait pas) ; construction nº 2 (1 634 pages, SHA `c7d7cf5d…`) NON publiée — cartes de séparation tronquées en bas de page (2 872 × 6 961 px ≈ 412 mm de haut à pleine largeur) ; correctif CSS appliqué aux deux chaînes (`img { max-width: 100%; max-height: 260mm; height: auto; }`) ; construction nº 3, unité systemd `pdf-build-8104c`, FIN 12:09:11 heure de Montréal, EXIT 0 : **1618 pages A4, 47227495 octets, SHA-256 `d5e29cbade63a505ebc7b4db94b097a07f7a5f69273515bd5eee22e208453a1d`** (ancien 1561 pages, SHA `8087fac1…`) ; couverture §8.1–§8.104 + 37 figures + matrice §8.104. Vérifications par lecture du PDF : cascade TCGA v4 p.51, carte de séparation TCGA v4 COMPLÈTE p.52 (4 panneaux, dans les marges), légende p.53, table §8.104.2 p.575 ; annexe régénérée (+21 557 caractères entre les constructions nº 1 et nº 2 = l'ajout des scripts `translate_captions_9b.py` et `fuse_8104_en.py`, créés entre les deux — l'annexe embarque le texte intégral des scripts). **PDF anglais** (chaîne `.src/build_pdf_en.py`, sans annexe en v1, même correctif CSS ; unité `pdf-build-en-8104b`, FIN 12:12:31 heure de Montréal, EXIT 0) : **594 pages A4, 34995421 octets, SHA-256 `04146171eba86f687f31384a54005e145ccac45eaa43cbb1e09c3e3a7b70d2d4`**. Codes v6/v6.1/v6.2 revérifiés inchangés (`bb8bbdba…` / `2af5e5ce…` / `f07567c4…`) ; dépôts `tlogNext-pdac-phase2` (autre IA) et Kaggle jamais touchés. Verdicts : aucun nouveau verdict scientifique — ce lot est une amélioration du livre blanc, pas un lot de science ; les verdicts §8.101 FRAGILE, §8.102 FRAGILE à 10 nuls, §8.103 Delta NON ÉLUCIDÉ sont inchangés ; aucun remède. Poussée GitHub à venir (figures par commit navigateur, 33 Mo > limite snapshot 16 Mo ; MANIFEST 1 780 entrées) ; le hash du commit GitHub n'existe pas encore ; Release `v6.2-8.104` à créer par le parent. Note : cette entrée a été ajoutée APRÈS la régénération des PDF, comme aux publications précédentes — les PDF ne la contiennent pas encore, elle sera dans le PDF de la prochaine publication.
 
 *Fin de la version initiale du livre blanc — 15 novembre 2026. Le reste se mesure.*
