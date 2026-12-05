@@ -279,6 +279,11 @@ Confirmed tlog28 inventory: real data present = TCGA PAAD via cBioPortal (RNA-se
 | 109 | 27 Nov. 2026 | **Delta, new elucidation attempt — NOT ELUCIDATED (§8.103)** (6th attempt; corpus 3,015 runs §8.98; Delta(w) is an irregular non-monotone curve — 10 distinct levels over 11 w, not a staircase; at fixed w, real and nulls coincide almost everywhere EXCEPT at w = 30 (the real's w, +0.34 to +0.40 above the 10 nulls); the LOO median predicts each build at ±0.10 on 113/121; extension B4b (~19 h, 800 builds) validated NOT launched — criterion (i) already decides the verdict; do not reopen Delta without a genuinely new angle). Detail in §8.103. |
 | 110 | 28 Nov. 2026 | **Evidence matrix — the 17 pairs judged against the null (§8.104)** (table 17 rows × 7 columns: classic verdict (seed 42) 12/17, at 10 nulls 6 SOLID / 6 FRAGILE / 5 NO, at 200 nulls 6 SOLID / 5 FRAGILE / 5 NO over 16 judged pairs (GSE313117 unconsolidated); direct tests and survival when measured; gaps named "not measured". Read-only compilation of the white book SHA 680e89a7…; pair figures inserted in their sections. Detail in §8.104. |
 | 111 | 28 Nov. 2026 | **Consolidation of GSE313117 to 200 nulls — SOLID (§8.105)** (lot §8.105 completed 28 Nov.; 180/180 GitHub (run 46178766261, ~29 min) + 10/10 local; real maxsep 0.4261 > null p95 0.3470 and 193/200 nulls under the 0.07 floor (96.5%, 190/200 required); rank 201/201, 0 nulls above; margin of 3 nulls on the second branch, highest null at 0.0110 (s9667); the FRAGILE at 10 nulls in §8.102 does not survive — in the opposite direction from §8.101; real MC 0.3637 (null median 0.3363, p95 0.3965, 20/200 above — does not separate), Delta 1.3785, falsification 1.0426 significant, L7a up (0.3479), L7b FRAGILE (light), F1 50.1368, F2 20.5942; A2-distrib 6/17 PDAC pairs (7/17 with HP35), LOO 6/16 (5/15 PDAC pairs); classic A2 unchanged 12/17). Detail in §8.105. |
+| 112 | 4–5 Dec. 2026 | **Stratified nulls of the SOLID pairs (§8.106)** (protocol frozen 4 Dec. 17:46; builder `build_null_895_stratifie.py` SHA `d93eb2f6…`, permutation within strata, control and stratum preserved; 6 testable pairs × 200 stratified nulls = 1,200 runs: GitHub run 47447394432, 114/114 jobs success, + local anchor 60/60; GSE313117 unusable as held, never forced): **5 SOLID-stratified out of 6** — TCGA v4, IMMUNE_TCGA, GSE57495, HP35 at 200/200 nulls below the floor, rank 201/201; PARP_TCGA SOLID-stratified at the exact limit (190/200, zero-null margin); **ICGC falls FRAGILE-stratified** (177/200 = 88.5% below the floor, 4 nulls above the real) — its ordinary SOLID is re-read as carried by the Bailey subtype structure, executive summary corrected at this merge; MC does not separate on the PDAC pairs (13 to 83 MC nulls ≥ real), only HP35 also separates in MC (0/200). Details in §8.106. |
+| 113 | 4 Dec. 2026 | **Vopimetostat + daraxonrasib check (§8.107)** : **UNCHANGED for the combination** (no new data since ESMO 2026; randomised phase 3 still without an NCT number as of 4 Dec. 2026; two PRMT5+RAS combinations announced without data); **CHANGED for European access to daraxonrasib alone** (Italy 3 Dec., Germany and Austria 4 Dec. 2026 — access facts, not efficacy); named limit: ClinicalTrials.gov inaccessible in direct reading on 4 Dec. (reCAPTCHA), absence of NCT from press releases, the Tango pipeline page and dated inventories. Details in §8.107. |
+| 114 | 4 Dec. 2026 | **Real-vs-null histograms, 17 pairs (§8.108)** (figure named missing in §8.104; no run, no recomputation: 200 maxsep null scores per pair, real, median, p95, floor real − 0.07, verdict; automated verification 98 numbers + 17 verdicts against the held tables, difference 0; complete extraction of the 3,400 values written; visual check 3/17; 17 PNG, 2.92 MB). Details in §8.108. |
+| 115 | 4 Dec. 2026 | **Eighteenth pair GSE310252 — SOLID at 10 nulls (§8.109)** (118 resected primary PDAC tumors, Dutch Pancreas Parel / Amsterdam UMC; frozen gates passed: 12/12 genes + KRAS, 118/118 complete cases, 0 NaN; real maxsep 0.4090 vs median of the 10 fresh nulls 0.2147 and p95 0.2614; 10/10 gaps > 0.07, smallest +0.1308, rank 11/11; s42 0.1630, gap +0.2461 → classic A2 13/18; direct tests median Δρ +0.0557, 10/12 positive; real MC 0.3611 below the MC p95 of the nulls, Delta 1.953 inside the null distribution — companions named, not deciding). Details in §8.109. |
+| 116 | 4–5 Dec. 2026 | **Consolidation of GSE310252 to 200 nulls — SOLID (§8.110)** (protocol frozen 4 Dec. 18:30; 190 fresh nulls seeds 12001–12190: GitHub run 47453560189, 18/18 jobs success, + 10 local; real 0.4090 > p95 of the 200 nulls 0.3050 (+0.1040) and 195/200 nulls below the floor (97.5%, margin 5 nulls); rank 200/201, one null above the real (s12151, 0.5497), named; the SOLID at 10 nulls holds — neither the §8.101 reversal nor the §8.105 one; MC does not separate (25/200 MC nulls ≥ real); registry: 8 SOLID out of 18 pairs judged at 200 nulls (7 PDAC + HP35), A2-distrib 7/17 PDAC pairs / 8/18 with HP35, classic A2 unchanged 13/18). Details in §8.110. |
 
 ---
 
@@ -290,10 +295,11 @@ publication", decision by Zackary, 27 Nov.). Placed at the head of the white
 book, before §8.1, and completed with the §8.101 verdict (GSE184585
 consolidation to 200 nulls: FRAGILE).
 Completed on 28 November 2026 with the §8.105 verdict (consolidation of GSE313117 to 200 nulls: SOLID).
+Completed on 5 December 2026 with the §8.106–§8.110 verdicts (stratified nulls: 5/6 SOLID-stratified, ICGC FRAGILE-stratified; GSE310252 SOLID at 200 nulls, 18th pair).
 
 Project: find a remedy for pancreatic cancer (PDAC) with the
 UNIVERSAL_LOG pipeline. Single repository: `FindPrint/tlogNext-cancer-pdac` (public).
-White book: `livre-blanc-pdac-v6.md`, 28,759 lines (§8.105 version, 28 November 2026). Working version of the pipeline: **v6.2** (SHA
+White book: `livre-blanc-pdac-v6.md`, 30,546 lines (§8.110 version, 5 December 2026). Working version of the pipeline: **v6.2** (SHA
 `f07567c4…`, deterministic, jitter 0); reference version: v6.1.
 Mandate from Zackary (15 Nov. 2026): "Continue until you find a
 remedy". Honest framework, held throughout the document: a "remedy" is a
@@ -343,8 +349,8 @@ the real exceeds the null p95 AND if ≥ 95% of the real − null gaps exceed
 | Three confirmed co-expression blocks | Stomach/mucus (PGC/REG4/CLDN18/MUC17/DPCR1/CEACAM5), immune (PDCD1/CD8A/GZMB/IFNG), DNA repair (ATR/BRCA2/POLQ/CHEK1/RAD51) — present in the real, never in the nulls; stomach/mucus block confirmed on 3 cohorts, its core on a 4th | §8.32, §8.58, §8.66 |
 | The PRMT5 effect follows MTAP, not CDKN2A | PRMT5 Chronos −1.385 (MTAP-deleted) vs −1.010 (intact), p = 0.0036; 4 independent confirmations; the CDKN2A effect disappears when MTAP is fixed (p = 0.76) | §8.28, §8.29, §8.36, §8.40, §8.50 |
 | The MTAP level step (S_sep) is real | Consolidated on 10 fresh nulls: 10/10 gaps > 0.07, median +0.1595; it is a multi-flux level step, not a rupture | §8.46, §8.50 |
-| 7 SOLID pairs at 200 nulls | GSE313117, GSE57495, HP35, ICGC, IMMUNE_TCGA, PARP_TCGA, TCGA_v4 — out of 17 pairs judged at 200 nulls, 200 nulls per pair (GSE184585 FRAGILE, §8.101) | §8.98, §8.101, §8.105 |
-| Classic A2: 12/17 | Register of pairs whose real − seed-42 null gap exceeds 0.07; latest entry: GSE313117 (+0.1278, 27 Nov. 2026), worst-case LOO 11/16 | §8.71–§8.102 |
+| 8 SOLID pairs at 200 nulls | GSE310252, GSE313117, GSE57495, HP35, ICGC, IMMUNE_TCGA, PARP_TCGA, TCGA_v4 — out of 18 pairs judged at 200 nulls, 200 nulls per pair (GSE184585 FRAGILE, §8.101); at the stratified null (§8.106), 5 of the 6 testable SOLID survive, ICGC falls FRAGILE-stratified (88.5% below the floor), PARP_TCGA passes at the exact limit (190/200), GSE313117 not tested stratified | §8.98, §8.101, §8.105, §8.106, §8.110 |
+| Classic A2: 13/18 | Registry of pairs whose real − seed-42 null gap exceeds 0.07; latest entry: GSE310252 (+0.2461, 4 Dec. 2026), worst-case LOO 12/17 | §8.71–§8.109 |
 | Independent confirmation lifted (C3) | GSE60979: maxsep gap +0.2045, ~3× the floor | §8.71 |
 | Reproducibility repaired | 19/19 gaps closed (URL + re-download + verified SHA); cold test TCGA v4 reproduces the values at 0.0 exact | §8.77 |
 | BRCA confirms partially, LUAD does not | BRCA: maxsep gap +0.2182 (3× the floor), 2/2 fresh nulls above the floor; LUAD: +0.0140, below the floor | §8.96 |
@@ -387,7 +393,7 @@ the real exceeds the null p95 AND if ≥ 95% of the real − null gaps exceed
 - **Survival outside KRAS**: TGFB2, HLA-G and the combined 7-gene score
   predict survival like CA125 (3/8 tested), but none rises with
   KRAS in ≥ 2/3 cohorts.
-- **Levels of proof**: A2-distrib 6/17 PDAC pairs (7/17 counting HP35, §8.98 + §8.101 + §8.105) vs classic A2 12/17 — the two readings coexist; the 200-null distribution is the most demanding.
+- **Levels of proof**: A2-distrib 7/17 PDAC pairs (8/18 counting HP35; §8.101.7 reading, denominator = 18 pairs judged: 7/18 and 8/18; §8.98 + §8.101 + §8.105 + §8.110) vs classic A2 13/18 — the two readings coexist; the 200-null distribution is the most demanding; the stratified null (§8.106) is the hardest test to date: 5/6 testable SOLID survive it, ICGC does not.
 
 ## 5. Clinical positives — found in the literature, never predicted by the pipeline
 
@@ -398,13 +404,13 @@ literature, not from the pipeline. The pipeline predicted none of them.
   on 26 August 2026 (pretreated metastatic PDAC, without
   mutation restriction); phase III RASolute 302: median overall survival 13.2 vs
   6.7 months (HR 0.40), PFS 7.2 vs 3.6, ORR 31.6% vs 11.2%; European
-  approval on 16 Nov. 2026; first line ongoing (ORR 60.7%,
+  approval on 16 Nov. 2026, access Italy/Germany/Austria in early Dec. 2026 (§8.107); first line ongoing (ORR 60.7%,
   PFS 12.8 months with gemcitabine + nab-paclitaxel).
 - **Vopimetostat (PRMT5 inhibitor, TNG462) + daraxonrasib, MTAP-deleted
   patients**: ORR 82% (18/22), DCR 100%, median PFS not reached
   (phase 1/2, ESMO 2026; non-randomised, n = 22, no overall survival
   yet); randomised phase 3 planned 1st half of 2027, **still without
-  NCT number as of 21 Nov. 2026** (verified §8.92). The rationale is strengthened
+  NCT number as of 4 Dec. 2026** (verified §8.107). The rationale is strengthened
   by our measurements (PRMT5 effect follows MTAP, 4 confirmations); the combination
   itself is not proven.
 - **IBI343 (anti-CLDN18.2 ADC)**: phase I ORR 22.7% at 6 mg/kg
@@ -425,42 +431,44 @@ literature, not from the pipeline. The pipeline predicted none of them.
 |---|---|---|
 | High CA125/CEA in KRAS-strong patients | 4 RNA cohorts + independent review 4/4 | A 5th flat cohort, or an as yet untested composition bias |
 | CA125 survival (2/3) | TCGA + ICGC strong, GSE71729 null | Independent prospective cohort |
-| Co-expression blocks | 3 cohorts + 4th core, never in the nulls | Stratified nulls (batch, subtype) — audit lead |
+| Co-expression blocks | 3 cohorts + 4th core, never in the nulls | Tested at the stratified null on the SOLID pairs (§8.106): 5/6 survive, ICGC falls; GSE313117 stratified remains |
 | PRMT5 follows MTAP | 4 confirmations, CDKN2A effect cancelled at fixed MTAP | Broader dependency data (newer DepMap) |
 | MTAP level step | 10/10 fresh nulls below the real | Stratified nulls, another step metric |
-| 7/17 SOLID at 200 nulls (6/17 PDAC pairs + HP35) | 17 pairs × 200 nulls, frozen rule §8.93 §4 | An 18th pair at 200 nulls, or stratified nulls (audit) |
+| 8/18 SOLID at 200 nulls (7/17 PDAC pairs + HP35) | 18 pairs × 200 nulls, frozen rule §8.93 §4; stratified null §8.106: 5/6 testable survive, ICGC FRAGILE-stratified | GSE313117 at the stratified null; validation on a measured therapeutic variable |
 | Daraxonrasib / vopimetostat | Published trials (phase III / phase 1-2) | Randomised phase 3 1H 2027 (vopimetostat), RASolute 303/304 |
 | No remedy demonstrated by the pipeline | All the batches above | A new batch with new data (not a re-run: v6.2 is deterministic) |
-Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direct tests, survival): see §8.104.
+Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direct tests, survival): see §8.104; 18th pair GSE310252: §8.109–§8.110; real-vs-null histograms of the 17 pairs: §8.108.
 
 ## 7. What is in progress and what is missing
 
-- **§8.101 — GSE184585, FRAGILE at 200 nulls** (28 Nov. 2026).
-  Consolidation finished: 100 local runs (seeds 9311–9410) + 90
-  GitHub Actions runs (seeds 9411–9500, run 46045446830, 9 jobs) + 10 initial
-  nulls. Real maxsep 0.3712 (threshold 72.5); nulls: median 0.2257, p95
-  0.3014, max 0.3969; 188/200 nulls below the 0.07 floor (94.0%, 190/200
-  were needed); real rank 200/201. The SOLID at 10 nulls of §8.99
-  does not survive consolidation — by a narrow margin: two nulls pass at
-  less than 0.0001 from the floor (s9335 +0.0699, s9469 +0.0699942). Companion
-  scores: real MC 0.3552 (null median 0.3337, p95 0.3494), Delta
-  1.2804, falsification 0.2974 (not significant), L7a down (confidence
-  0.1914), L7b FRAGILE (light), F1 0.6418, F2 0.1415. A2-distrib: 5/16
-  PDAC pairs (6/16 counting HP35); LOO 5/15 (4/14 PDAC pairs).
-- **§8.102 — GSE313117, FRAGILE at 10 nulls** (real 0.4261, p95 0.3614,
-  9/10 gaps > 0.07; median Δρ +0.3070; classic A2 12/17 (it counts). Decisive follow-up proposed: consolidation to 200 nulls (~12 h).
-- **§8.103 — Delta, NOT ELUCIDATED** (6th attempt; B4b extension of ~19 h
-  validated not launched — criterion (i) already decides the verdict).
+- **§8.106 — Stratified nulls: 5/6 SOLID-stratified, ICGC FRAGILE-stratified**
+  (4–5 Dec. 2026). 1,200 runs (GitHub 114/114 jobs + local anchor 60/60).
+  TCGA v4, IMMUNE_TCGA, GSE57495, HP35: 200/200 stratified nulls below the
+  floor. PARP_TCGA: 190/200, exact limit, zero-null margin. ICGC:
+  177/200 (88.5%), 4 nulls above the real — its ordinary SOLID is
+  re-read as carried by the Bailey subtype structure. GSE313117 not
+  tested stratified (unusable as held, never forced).
+- **§8.107 — Vopimetostat + daraxonrasib: UNCHANGED for the combination**
+  (4 Dec. 2026); European access to daraxonrasib alone: Italy 3 Dec.,
+  Germany and Austria 4 Dec. 2026. Phase 3 still without an NCT number.
+- **§8.108 — Real-vs-null histograms of the 17 pairs** (4 Dec. 2026):
+  figure named missing in §8.104, produced without run or recomputation,
+  verification difference 0 (98 numbers + 17 verdicts).
+- **§8.109–§8.110 — GSE310252, 18th pair, SOLID at 10 then 200 nulls**
+  (4–5 Dec. 2026). Real 0.4090, p95 of the 200 nulls 0.3050, 195/200 below
+  the floor, rank 200/201 (one null above, named). Registry: 8 SOLID
+  out of 18 pairs judged at 200 nulls (7 PDAC + HP35); classic A2 13/18.
 - **External audit corrections (27 Nov. 2026)**: smoke-test YAML
   corrected (SHA comparison, pushed 27 Nov.); `build_null_894.py`
   (explicit control, tests 4/4) and this summary; inf-mask corrected on the
   v6.2.1 copy (SHA `11a533e6…`, never on v6.2) — non-regression 28 Nov. 2026: TCGA v4 real + seed-42 null, decision scores identical to v6.2 at 0.0 exact (maxsep 0.46234232 / 0.16958013, MC 0.372047 / 0.326773, thresholds 10.8696 / 81.5217); synthetic inf input (1 MUC16 cell = inf): scores identical between v6.2 and v6.2.1 (maxsep 0.46167456, MC 0.371953, Delta 4.19, exit 0), 5 identical NaN/inf sheets (Q6 diagnostics) — the mask changes nothing observable on this test (defence in depth); v6.2
   remains the working version, v6.2.1 is a candidate, not adopted.
-- **Named gaps**: stratified nulls (batch, subtype, patient groups); pre-registered validation on a measured therapeutic variable
-  (e.g. gemcitabine response in independent organoids);
-  English translation of the white book (README_EN.md exists; the white
-  book itself is in French); alignment of the three copies of
-  `build_pdf.py` (divergence named in §8.100).
+- **Named gaps**: GSE313117 at the stratified null (deposited PurIST
+  clinical file not held; reserve seeds 11201–11400, frozen addendum
+  required); pre-registered validation on a measured therapeutic
+  variable (e.g. gemcitabine response in independent organoids);
+  alignment of the three copies of `build_pdf.py` (divergence named
+  in §8.100).
 - **Kaggle**: 3rd computing track ready (token installed, dataset +
   validation notebook) — awaiting Zackary's go-ahead.
 - **Clinical watch points**: NCT number of the vopimetostat + daraxonrasib phase 3
@@ -470,19 +478,23 @@ Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direc
 
 1. Finish §8.101 (local + GitHub), aggregate, complete this summary. — Done on 28 Nov. 2026: FRAGILE at 200 nulls.
 2. Publish §8.101 + §8.102 + §8.103 together (merge, PDF, push,
-   Release) with the audit corrections.
+   Release) with the audit corrections. — Done on 28 Nov. 2026.
 3. Consolidate GSE313117 to 200 nulls (decisive for FRAGILE → SOLID).
+   — Done on 28 Nov. 2026: SOLID (§8.105).
 4. Post the §8.98 batch archive (2,850 nulls, ~2.3 GB, ~46 pieces)
    in a dedicated Release. — Done on 27 Nov. 2026 (Release v6.2-8.98-nulls-2850, 46 assets).
-5. Launch the pre-registered validation on a measured therapeutic
-   variable (independent organoids) — the strongest step after
-   §8.101, according to the external audit.
-6. Stratified nulls as secondary nulls.
+5. Stratified nulls as secondary nulls. — Done on 4–5 Dec. 2026
+   (§8.106: 5/6 SOLID-stratified, ICGC FRAGILE-stratified); GSE313117
+   stratified remains (clinical file to retrieve and hash, frozen
+   addendum).
+6. Launch the pre-registered validation on a measured therapeutic
+   variable (independent organoids) — the strongest step according to
+   the external audit, still open.
 
 ---
 
 *End of the executive summary. Complete sources: white book `livre-blanc-pdac-v6.md`
-(§8.1–§8.103), `PROVENANCE_*.md`, `DATA_SOURCES.md`, register
+(§8.1–§8.110), `PROVENANCE_*.md`, `DATA_SOURCES.md`, register
 `nulls_lot_next/LEDGER.md`. No value without provenance in this summary:
 every number refers back to its section.*
 ## 8. Results and analyses
@@ -28561,6 +28573,1777 @@ direction.
 
 — End of §8.105. —
 
+### 8.106 Stratified nulls of the SOLID pairs — 5 SOLID-stratified out of 6 testable, ICGC falls to FRAGILE-stratified, PARP exactly at the threshold (4–5 December 2026)
+
+Track from the external audit, reversal condition of the executive
+summary; protocol frozen 4 December 2026 17:46 EST (22:46 UTC) before
+any null construction and any run of the lot
+(`PROTOCOL_8106_nulls_stratifies.md`, SHA-256
+`04c5694b8acb4a439a9103f093c78842dea8965b76c8c4c6d9d50df99d076d89`);
+provenance `PROVENANCE_8106.md`. Pipeline v6.2, SHA
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+never modified, no new real run: the reals are those of the
+verdicts at 200 ordinary nulls, reread as they stand. 1200 stratified
+null runs (200 per pair × 6 testable pairs): 1140 GitHub
+Actions (run 47447394432, 114 jobs of 10, finished in success 114/114
+on 4 December 2026 22:43 EST) + 60 local (anchor block 19, 10 per pair,
+marker `LOT_8106_LOCAL_DONE 60/60`). Zackary's go: "Launch the
+two lots, publish everything together", 4 December 18:29 EST.
+
+## Verdict first
+
+**Five of the six testable SOLID pairs remain SOLID against the
+stratified null; ICGC falls to FRAGILE-stratified; PARP TCGA passes
+exactly at the threshold.** The stratified null permutes whole rows
+inside the strata only (subtype, stage, time
+block), control column `step` unchanged: it preserves the
+order↔stratum association and breaks only the intra-stratum order.
+Frozen rule §8.93 §4 (floor 0.07) applied to the distribution of the
+200 stratified nulls of each pair, reported ALONGSIDE the ordinary-null
+verdict — never as a replacement, the old A2-distrib count
+is not rewritten by this lot.
+
+| Pair | Real | Strat. med. | Strat. p95 | % under floor | Rank /201 | Stratified verdict | Ordinary §8.98 (med. / p95 / %) |
+|---|---|---|---|---|---|---|---|
+| TCGA v4 | 0.4623 | 0.1921 | 0.2678 | 100.0% (200/200) | 201 | **SOLID-stratified** | 0.1852 / 0.2716 / 100.0% SOLID |
+| Immune TCGA | 0.5309 | 0.1930 | 0.3417 | 100.0% (200/200) | 201 | **SOLID-stratified** | 0.1802 / 0.3047 / 100.0% SOLID |
+| PARP TCGA | 0.3680 | 0.1973 | 0.2907 | **95.0% (190/200)** | 200 | **SOLID-stratified, at the exact limit** | 0.1763 / 0.2804 / 97.0% SOLID |
+| GSE57495 | 0.6381 | 0.2518 | 0.4161 | 100.0% (200/200) | 201 | **SOLID-stratified** | 0.2712 / 0.4177 / 100.0% SOLID |
+| ICGC | 0.4080 | 0.2519 | 0.3756 | **88.5% (177/200)** | 197 | **FRAGILE-stratified** | 0.2372 / 0.3365 / 95.5% SOLID |
+| HP35 | 1.7718 | 1.1734 | 1.5154 | 100.0% (200/200) | 201 | **SOLID-stratified** | 0.1056 / 0.1787 / 100.0% SOLID |
+
+Reading according to the criteria written before any result (protocol
+§4): for TCGA v4, Immune TCGA, PARP TCGA, GSE57495 and HP35,
+the measured gap survives preservation of the retained stratum — the
+stratum structure is not enough to explain it, for that stratum.
+For ICGC, the verdict falls to FRAGILE-stratified: the
+order↔Bailey subtype association is enough to produce a substantial share of
+the gap measured against the ordinary null, and its ordinary SOLID must
+be reread as carried by the stratum structure — correction of the
+executive summary to be made by the parent at the merge, not made here.
+**GSE313117 remains ordinary SOLID not tested in stratified** (no
+joinable metadata held, deposited PurIST clinical file not held):
+no "7/7 stratified" count can be stated. Wording in
+analysis only, never in prediction; no clinical judgment.
+
+Two honest nuances from the outset. PARP TCGA passes the branch
+"≥ 95% under the floor" with exactly 190/200: one more null
+above the floor and the verdict fell to FRAGILE-stratified; one
+stratified null (s10538, 0.3700) even exceeds the real (0.3680). HP35:
+the stratified distribution (median 1.1734) is far above the
+ordinary one (median 0.1056) — the time blocks carry
+most of the separation level — but the real (1.7718) remains
+above the 200 stratified nulls, smallest gap +0.1024.
+
+## 8.106.1 — Question, method, frozen rule
+
+### The question
+
+Do the 7 SOLID pairs at 200 ordinary nulls (§8.98, §8.105)
+hold against a stricter null that preserves the structure?
+The ordinary null (permutation of whole rows, control unchanged)
+breaks every association between the order (`step`) and the fluxes; the
+stratified null preserves the association between the order and the stratum
+(subtype / stage / time block) and breaks only the order
+inside each stratum. If the real−null gap survives, the
+stratum structure is not enough to explain it; if it falls,
+the order↔stratum association is enough to produce most of the gap.
+
+### Pairs and strata (protocol §1, frozen before any run)
+
+Frozen stratum minimum: ≥ 10 rows per stratum, ≥ 2 strata. A
+pair that does not satisfy this minimum with a held variable is
+unusable, never forced or regrouped after the fact (only
+pre-registered regrouping: GSE57495 stage).
+
+| Pair | n | Real | Retained stratum (sizes) |
+|---|---|---|---|
+| tcga_v4 | 178 | 0.4623 | Moffitt Classical 85 / Basal-like 65 / unclassified 28 |
+| immune_tcga | 178 | 0.5309 | Moffitt 85 / 65 / 28 |
+| parp_tcga | 178 | 0.3680 | Moffitt 85 / 65 / 28 |
+| geo57495 | 63 | 0.6381 | Stage I 13 / II 50 |
+| icgc | 70 | 0.4080 | Bailey Progenitor 19 / Immunogenic 19 / Squamous 18 / ADEX 14 |
+| hp35 | 1000 | 1.7718 | 10 time blocks × 100 frames (50 ns) |
+| gse313117 | 79 | 0.4261 | **UNUSABLE as held** |
+
+Exact sources of the strata: TCGA, column `Moffitt.Clusters` of
+`purity_855_sampinfo.csv` (transcription of the pdacR sampInfo /
+Raphael et al., Cancer Cell 2017, Table S1), barcode join
+178/178, the 28 non-whitelisted in an explicit `non_classe` stratum;
+GSE57495, `Stage` from the GEO characteristics (Moffitt Cancer Center,
+GPL15048), regrouped I (1, 1B) vs II (2A, 2B) before any run, no
+held subtype; ICGC, column `expression subtype` Bailey et al.,
+Nature 2016 (PACA-AU via Xena), joined 70/70; HP35, contiguous blocks
+of 100 frames on `step` (Wang, Bian and Ma trajectory, Zenodo
+23895045, step 0.5 ns). Detail and limits: `audit_8106_strates.md`
+(SHA `44dd504761095f0936d1dee17aedc02d88ff3f23b7d506877095e3410a7a79e3`).
+Nature of the rows: fluxes = held measurements unchanged; labels =
+published classifications (subtype, stage) or human time
+cutting; nulls = whole rows permuted intra-stratum (hypothetical
+samples, not measurements). The subtype is a published expression
+classifier, not computed here; it can share
+information with the fluxes — that is the preserved structure, named.
+
+### The lot — 1200 stratified nulls, seeds 10001–11200
+
+Builder `build_null_895_stratifie.py` (SHA
+`d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2`,
+`--control` and `--strata` mandatory, separate strata file —
+never a column of the flux CSV; tests 3/3, including byte-identical
+non-regression to builder 894 without strata). 200 stratified nulls per
+pair, 6 pairs = 1200 runs. Frozen split: GitHub blocks 0–18
+(190 per pair, 1140 runs, 114 jobs of 10, max-parallel 20,
+timeout 120 min/job) + local block 19 (10 per pair, 60 runs, cross-check
+anchor). Fresh seeds disjoint per pair and from all
+previous ones: tcga_v4 10001–10200, immune_tcga 10201–10400,
+parp_tcga 10401–10600, geo57495 10601–10800, icgc 10801–11000,
+hp35 11001–11200; reserve 11201–11400 unallocated (possible GSE313117,
+unusable without a frozen addendum). Formula
+`FIRST = pair_start + bloc*10`.
+
+### Frozen verdict rule (§8.93 §4, protocol §4)
+
+Applied to the distribution of the 200 stratified nulls of each pair,
+reported alongside the ordinary-null verdict: **SOLID-stratified** if
+real > p95 of the stratified nulls AND ≥ 95% of the stratified nulls under the
+floor (real − null > 0.07); **FRAGILE-stratified** if real >
+median but ≤ p95, or 50–95% under the floor;
+**NO-stratified** if real ≤ median or < 50% under the floor.
+Principal score `maxsep`; MC secondary, never alone; battery
+(Delta, L7a/L7b, falsification) reported in analysis, not as a
+condition of the verdict. Definitions: p95 = `numpy.percentile(x, 95)`,
+linear interpolation (same definition as `extract_8110.py`);
+median `numpy.median`; % under floor =
+100·mean(real − null > 0.07); rank = 1 + #{nulls < real} /201.
+
+### Applying Zackary's correction of 21 November 2026
+
+The `step` control is never an analysed flux; the strata are
+never fluxes and the pipeline does not see them (separate file,
+read by the builder alone). Even a non-monotone flux as a control axis
+can give a different threshold: that is information, not an
+error. The pipeline is first and foremost an analysis pipeline: the
+verdicts below describe what the data show, never
+a prediction.
+
+## 8.106.2 — The lot: execution
+
+GitHub: workflow `pipeline-nulls-lot-8106-stratifies.yml` (corrected SHA
+`ad88e8d3b1bea6336d6505dc538c7f981c8640081dc918e52d31593f6fd8b5c2`;
+SHA typo corrected before push, see provenance), real matrix
+`pair × block`, `workflow_dispatch` only, SHA checks of
+pipeline + flux CSV + strata file + builder before run,
+artefacts `nulls-8106-<paire>-s<first>-s<last>`. Run 47447394432,
+114 jobs, finished in success 114/114 on 4 December 2026 22:43 EST
+(105/114 at 21:52, 108/114 at 22:20, the HP35 jobs last; no
+cancellation at the 120 min timeout, unlike the §8.98 precedent).
+Artefacts downloaded by the parent: 114 zips in
+`~/workspace/browser_downloads/sess-4076545776/`, each exactly
+10 `master_results.json.gz` (1140 in total).
+
+Local: 60 runs block 19, same builder and v6.2 fast command,
+resumable launcher + surveillance; marker
+`LOT_8106_LOCAL_DONE 60/60 2026-12-05T02:39:29Z V6_SHA_OK`. One
+machine restart during the local lot (16/60 valid at the
+restart): resumed without loss, 0 folders overwritten.
+
+Extraction (phase B, 5 December 2026): `unzip -t` 114/114 OK,
+internal structure checked before extraction (1140 unique entries,
+190 per pair, no pre-existing target folder — no overwriting),
+`gzip -t` 1140/1140 OK, decompression into `master_results.json`
+in `results_fast_gha_8106_<paire>_nulstrat_s<graine>/`, `.gz`
+kept. Complete lot: 200 stratified nulls per pair (190 GitHub +
+10 local), **0 invalid JSON, 0 missing, 0 seed duplicates**,
+seeds exactly in the frozen ranges. Aggregation
+`extract_8106.py` (SHA
+`7247b3e6348362e613526bffde4b79410800483f7bda14ba452d6050571a337c`),
+outputs `extraction_8106.json` (SHA
+`b07b78b8d085ca557a23c00acbcbcf888249ff1748c16990c398cec4757bec09`)
+and `nulls_8106_table.csv` (SHA
+`3530af6f0bcc4b386a5aa960af8f289693f2e4db2569dd7245bf42719bf1507f`,
+1206 data rows: 1140 github + 60 local + 6 real).
+
+Independent cross-check (`verify_8106_independent.py`, SHA
+`1bdfdc6214d04abc9d82c1b17c6b565e91e5d444daa6d197052483d010c38b0c`,
+separate code, direct rereading of the 1206 `master_results.json`):
+**maximum gap 0.0 exact** on the 1200 null maxsep + 6 reals,
+the MCs, the thresholds, the re-derived aggregates (median, p95, % under
+floor, rank, verdicts) and the CSV row by row. The 6 announced verdicts
+are confirmed by the second route.
+
+Held reals, no new run: tcga_v4
+`results_fast_v62_tcga_v4` (master_results SHA `1506f23d…`),
+immune_tcga `results_fast_v62_immune_tcga` (`c6cccebf…`), parp_tcga
+`results_fast_v62_parp_tcga` (`bd4f1427…`), geo57495
+`results_fast_v62_879_geo57495` (`4b97f493…`), icgc
+`results_fast_v62_icgc` (`81c7e2a9…`), hp35 `results_fast_v62_hp35`
+(`07a1b5e0…`) — full SHAs in `extraction_8106.json`. Exact reals
+in line with the protocol to rounding. Ordinary distributions §8.98
+held in `histogrammes_8108/extraction_8108.json`
+(SHA `e716973d…`, 200 ordinary nulls per pair, seeds
+s9101–s9300); ordinary aggregates recomputed with the exact real and
+the same p95 definition, identical to the published summaries
+(`histogrammes_8108/valeurs_tracees_8108.json`, SHA `1f166c71…`) to
+rounding.
+
+## 8.106.3 — Complete table — real vs 200 stratified nulls, ordinary alongside
+
+| Pair | Exact real | Strat. med. | Strat. p95 | Strat. min–max | Med. gap | p95 gap | Smallest gap | % under floor | Rank |
+|---|---|---|---|---|---|---|---|---|---|
+| tcga_v4 | 0.4623423210 | 0.1921 | 0.2678 | 0.1054–0.3244 | +0.2702 | +0.1945 | +0.1379 (s10152) | 100.0% | 201/201 |
+| immune_tcga | 0.5308805471 | 0.1930 | 0.3417 | 0.0642–0.4177 | +0.3379 | +0.1892 | +0.1132 (s10262) | 100.0% | 201/201 |
+| parp_tcga | 0.3680484450 | 0.1973 | 0.2907 | 0.0437–0.3700 | +0.1708 | +0.0774 | −0.0020 (s10538) | 95.0% | 200/201 |
+| geo57495 | 0.6381160120 | 0.2518 | 0.4161 | 0.1056–0.5279 | +0.3863 | +0.2220 | +0.1102 (s10743) | 100.0% | 201/201 |
+| icgc | 0.4079739797 | 0.2519 | 0.3756 | 0.1518–0.4840 | +0.1561 | +0.0324 | −0.0760 (s10895) | 88.5% | 197/201 |
+| hp35 | 1.7717831624 | 1.1734 | 1.5154 | 1.0847–1.6694 | +0.5984 | +0.2564 | +0.1024 (s11038) | 100.0% | 201/201 |
+
+Nulls above the floor (real − null ≤ 0.07), named by seed.
+tcga_v4, immune_tcga, geo57495, hp35: none. parp_tcga (10, all
+GitHub): s10538 (0.3700, gap −0.0020), s10428 (0.3504, +0.0176),
+s10483 (0.3293, +0.0387), s10480 (0.3222, +0.0459), s10556 (0.3106,
++0.0575), s10555 (0.3101, +0.0579), s10502 (0.3079, +0.0602),
+s10539 (0.3070, +0.0610), s10410 (0.3061, +0.0619), s10463 (0.3027,
++0.0653); a single null ≥ real: s10538. icgc (23): s10895 (0.4840,
+−0.0760), s10859 (0.4401, −0.0321), s10927 (0.4337, −0.0257),
+s10871 (0.4248, −0.0168), s10886 (0.4049, +0.0031), s10919 (0.4005,
++0.0074), s10998 (local, 0.3896, +0.0184), s10876 (0.3861, +0.0219),
+s10910 (0.3828, +0.0251), s10878 (0.3787, +0.0292), s10942 (0.3754,
++0.0326), s10811 (0.3721, +0.0359), s10975 (0.3674, +0.0405),
+s10874 (0.3668, +0.0412), s10936 (0.3639, +0.0441), s10914 (0.3620,
++0.0460), s10831 (0.3616, +0.0464), s10944 (0.3598, +0.0482),
+s10822 (0.3521, +0.0559), s10897 (0.3462, +0.0618), s10906 (0.3407,
++0.0672), s10838 (0.3399, +0.0680), s10894 (0.3384, +0.0696);
+four nulls ≥ real: s10859, s10871, s10895, s10927.
+
+Local anchor (descriptive, no verdict): the 10 locals of each
+pair are in the GitHub range of their pair, 10/10 for the 6
+pairs. Local vs GitHub medians: tcga_v4 0.1782 vs 0.1922;
+immune_tcga 0.1947 vs 0.1930; parp_tcga 0.1854 vs 0.1981;
+geo57495 0.2732 vs 0.2481; icgc 0.2718 vs 0.2502; hp35 1.1859 vs
+1.1721. No visible platform effect (descriptive, 10 locals per
+pair). Cross-check of the 60 locals against `extraction_8106_local.json`
+(SHA `407d18e3…`): identical maxsep and MC.
+
+## 8.106.4 — Reading per pair
+
+**TCGA v4 — SOLID-stratified, wide margin.** Real 0.4623 above
+the 200 stratified nulls (max 0.3244), smallest gap +0.1379,
+nearly twice the floor. The stratified distribution resembles
+the ordinary one (median 0.1921 vs 0.1852, p95 0.2678 vs 0.2716): the
+Moffitt subtype does not carry this pair's gap.
+
+**Immune TCGA — SOLID-stratified, wide margin.** Real 0.5309
+above the 200 nulls (max 0.4177), smallest gap +0.1132. The
+stratified p95 rises relative to the ordinary one (0.3417 vs 0.3047) —
+preserving the subtype widens the high tail — but the real
+remains clearly above.
+
+**PARP TCGA — SOLID-stratified at the exact limit.** Real 0.3680 >
+stratified p95 0.2907 (branch 1 passed, gap +0.0774), but
+exactly 190/200 nulls under the floor (branch 2 passed at the
+≥ 95% threshold, zero-null margin). One stratified null exceeds the real (s10538,
+0.3700). Against the ordinary null, the pair was at 97.0% under the
+floor: stratification costs 2 points and the whole margin. The
+verdict holds under the frozen rule; its fragility is named.
+
+**GSE57495 — SOLID-stratified, wide margin, weak stratum.** Real
+0.6381 above the 200 nulls (max 0.5279), smallest gap
++0.1102. The stratum is stage (I 13 / II 50), not subtype —
+no subtype is held for this cohort: the test is weaker
+than for the TCGA/ICGC pairs, and the verdict says so. The
+stratified distribution is close to the ordinary one (median 0.2518
+vs 0.2712, p95 0.4161 vs 0.4177).
+
+**ICGC — FRAGILE-stratified: the reversal of the lot.** Real 0.4080 >
+stratified p95 0.3756 (branch 1 passed narrowly, gap +0.0324),
+but only 177/200 nulls under the floor (88.5% < 95%,
+branch 2 failed); four stratified nulls exceed the real, rank
+197/201. Against the ordinary null, the pair passed at 95.5%
+(191/200): preserving the Bailey subtype shifts the
+distribution toward the real (median 0.2372 → 0.2519, p95 0.3365 →
+0.3756). Under the criterion written before results, the
+order↔subtype association is enough to produce a substantial share of the gap
+measured against the ordinary null; ICGC's ordinary SOLID must
+be reread as carried by the stratum structure. That does not rewrite
+the ordinary A2-distrib count (§8.98); it qualifies what the
+ordinary ICGC verdict demonstrates.
+
+**HP35 — SOLID-stratified, level carried by the blocks.** Real
+1.7718 above the 200 stratified nulls (max 1.6694), smallest
+gap +0.1024. But the stratified distribution (median 1.1734,
+p95 1.5154) has nothing to do with the ordinary one (median 0.1056, p95
+0.1787): preserving time blocks of 100 frames preserves
+the trajectory's autocorrelation, and most of the separation
+level comes from there. What survives the strict null is the real's
+gap above this already high distribution — not the absolute
+level.
+
+**GSE313117 — not tested.** Ordinary SOLID (§8.105) unchanged,
+no joinable stratum held; seeds 11201–11400 reserved,
+unusable without recovery and hashing of the official GEO
+clinical file then a frozen addendum before run. No "7/7 stratified"
+statable.
+
+## 8.106.5 — Companion scores (without deciding)
+
+MC = 0.3·s_norm + 0.3·stability + 0.2·robustness + 0.2·sharpness
+from `best_config.metrics` (not a stored key). MC never alone,
+consistent with §8.35: on the PDAC pairs, stratified nulls
+exceed the real MC in number (13 to 83 out of 200); only HP35 separates
+in MC as well (0/200).
+
+| Pair | Real MC | Strat. null MC med. / p95 / max | Nulls MC ≥ real | Real Delta | Falsification Δ vs null (signif.) | L7a (direction, confidence) | L7b | Real threshold |
+|---|---|---|---|---|---|---|---|---|
+| tcga_v4 | 0.3720 | 0.3321 / 0.5220 / 0.5401 | 26/200 | 4.181387 | 0.849386 (yes) | down, 0.4052 | FRAGILE | 10.8696 |
+| immune_tcga | 0.3785 | 0.3491 / 0.5320 / 0.5478 | 83/200 | 4.209604 | 0.985052 (yes) | down, 0.1835 | FRAGILE | 79.3478 |
+| parp_tcga | 0.3555 | 0.3343 / 0.5200 / 0.5316 | 43/200 | 4.298945 | 0.867062 (yes) | up, 0.1726 | FRAGILE | 35.8696 |
+| geo57495 | 0.3920 | 0.3381 / 0.4343 / 0.5456 | 13/200 | 1.403249 | 0.447639 (no) | up, 0.3386 | FRAGILE | 29.0323 |
+| icgc | 0.3600 | 0.3381 / 0.4025 / 0.4871 | 18/200 | 1.444299 | 0.237857 (no) | up, 0.1811 | FRAGILE | 70.5882 |
+| hp35 | 0.7544 | 0.5499 / 0.6663 / 0.7367 | 0/200 | 4.482534 | 1.265592 (yes) | up, 0.3779 | FRAGILE | 6.6239 |
+
+All the exact values (reals, 1200 nulls, aggregates, companions,
+local anchor, held ordinary): `extraction_8106.json`.
+
+## 8.106.6 — What this changes and does not change
+
+What changes: out of 6 testable SOLID pairs, 5 survive the strict
+null that preserves the retained stratum; ICGC does not survive
+(FRAGILE-stratified) and its ordinary SOLID is reread as carried by
+the Bailey subtype structure; PARP TCGA survives with no margin
+(exactly 190/200). The executive summary must be corrected
+accordingly at the merge (reversal condition written before
+results, protocol §4) — correction for the parent, not made here.
+
+What does not change: the ordinary verdicts at 200 nulls (§8.98,
+§8.105, §8.110) and the A2-distrib count are not rewritten; the
+stratified verdict is reported alongside, never as a replacement.
+GSE313117 remains ordinary SOLID not tested in stratified. No
+clinical judgment; no prediction; the "remedy" is neither
+confirmed nor refuted by this lot — it is a robustness test of
+the analysis, not a therapeutic test.
+
+## 8.106.7 — Limits and debts
+
+- GSE313117 not testable as held (deposited PurIST clinical file
+  not held): the stratified count covers 6 pairs, not 7.
+- Weak stage stratum for GSE57495 (I 13 / II 50, not subtype,
+  no subtype held): its SOLID-stratified is a weaker
+  test than that of the subtype pairs.
+- Moffitt/Bailey subtypes = published expression classifiers:
+  they can share information with the fluxes — that is the
+  preserved structure, named; a stratified failure (ICGC) shows that
+  the order↔stratum association is enough, not which mechanism produces it.
+- 28 unclassified TCGA regrouped in one heterogeneous stratum
+  (`non_classe`); a single stratum per pair (no crossing of
+  subtype × purity × batch); single HP35 block size (100
+  frames, no sensitivity) — any variant = a new protocol.
+- PARP TCGA exactly at the 95.0% threshold: the verdict depends on one null;
+  named, not rounded.
+- The CSVs of the 1140 GitHub stratified nulls are not held
+  locally (artefacts = master_results only, 7-day retention);
+  reconstructible by the frozen builder, the seeds and the strata files
+  pushed to the repository.
+
+## 8.106.8 — Provenance
+
+Frozen protocol `PROTOCOL_8106_nulls_stratifies.md` (SHA
+`04c5694b8acb4a439a9103f093c78842dea8965b76c8c4c6d9d50df99d076d89`,
+4 December 2026 17:46 EST, before any null and any run of the lot). Audit
+`audit_8106_strates.md` (SHA `44dd5047…`). Builder
+`build_null_895_stratifie.py` (SHA `d93eb2f6…`, tests 3/3). Pipeline
+v6.2 (SHA `f07567c4…`), never modified. GitHub lot run 47447394432
+(114/114 success, 4 December 2026 22:43 EST), artefacts 114 zips
+(`~/workspace/browser_downloads/sess-4076545776/`), extraction
+`results_fast_gha_8106_*/` (1140 folders, `.json` + `.gz`). Local
+anchor `results_fast_v62_8106_*/` (60 folders, marker
+`LOT_8106_LOCAL_DONE 60/60`), `extraction_8106_local.json` (SHA
+`407d18e3…`). Aggregation `extract_8106.py` (SHA `7247b3e6…`),
+`extraction_8106.json` (SHA `b07b78b8…`), `nulls_8106_table.csv`
+(SHA `3530af6f…`). Independent cross-check
+`verify_8106_independent.py` (SHA `1bdfdc62…`, maximum gap 0.0).
+Held ordinary `histogrammes_8108/extraction_8108.json` (SHA
+`e716973d…`). Full detail, including the YAML SHA typo
+corrected before push: `PROVENANCE_8106.md`. FR+EN merge, PDF,
+push and Release by the parent after this report. Repositories
+`tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never
+touched.
+
+— End of §8.106. —
+
+### 8.107 Verification of vopimetostat + daraxonrasib — UNCHANGED for the combination, CHANGED for European access to daraxonrasib alone (4 December 2026)
+
+**Project:** PDAC — white book v6.2
+**Section:** §8.107 (following §8.92, verified on 21 November 2026)
+**Period covered:** from 21 November 2026 to 4 December 2026
+**Provenance:** `PROVENANCE_8107.md` (same folder)
+**Status:** documentary watch — no new data measured here, no pipeline run; all the clinical facts below are external, found in the literature and press releases, not predicted by the pipeline.
+
+---
+
+## 8.107.0 Verdict
+
+**UNCHANGED for the vopimetostat + daraxonrasib combination: still no NCT number found for the randomized phase 3 announced for the 1st half of 2027, still no new TNG462-C102 data cut since ESMO 2026 (cut-off of 20 August 2026, ORR 82%, 18/22), and no new PRMT5 + RAS combination with data.** The central figure remains that of a non-randomized phase 1/2 study, n=22, without overall survival. This is not a demonstrated remedy; only the randomized phase 3 will be able to confirm or refute it.
+
+**CHANGED, on the other hand, for daraxonrasib alone in Europe:** on 3 December 2026, the Italian Medicines Agency (AIFA) placed daraxonrasib on the early-access list paid for by the Italian national health service; on 4 December 2026, Revolution Medicines announced its commercial availability in Germany and Austria, the first European Union countries to market it, a little over two weeks after the European approval of 16 November 2026. These are facts about access and reimbursement, not new efficacy data.
+
+In simple words: the already approved drug (daraxonrasib alone, after a first treatment) is starting to actually arrive in European countries. The two-drug combination that interests us (vopimetostat + daraxonrasib, for tumors that have lost the MTAP gene) has not moved: no registered phase 3 trial found, no new figures.
+
+## 8.107.1 Reminder — the state at §8.92 (21 November 2026)
+
+- **Daraxonrasib (RMC-6236, brand name RASONQUE)** blocks the RAS proteins, a growth switch left "on" in many pancreatic cancers. Approved by the FDA on 26 August 2026 and by the European Commission on 16 November 2026, for already treated metastatic pancreatic cancer, with or without an identified RAS mutation. Phase III RASolute 302 trial: median survival 13.2 versus 6.7 months (HR 0.40), median progression-free survival 7.2 versus 3.6 months, responses 31.6% versus 11.2%.
+- **Vopimetostat (TNG462, Tango Therapeutics)** blocks the PRMT5 enzyme, mainly in cells that have lost the MTAP gene. Combined with daraxonrasib in 22 evaluable already treated MTAP-deleted patients (phase 1/2 study TNG462-C102, NCT06922591, ESMO 2026): responses in 18 patients out of 22 (82%), disease controlled in 100%, median progression-free survival not yet reached, median follow-up 7.1 months, data cut-off on 20 August 2026. Non-randomized, small sample size, no overall survival.
+- **Announced phase 3** (Tango, 9 November 2026): global, randomized 1:1, first line, MTAP-deleted pancreatic cancer, vopimetostat + daraxonrasib versus standard chemotherapy, start planned in the 1st half of 2027, **without an NCT number** as of 21 November 2026. Tango's quarterly 10-Q report of 9 November 2026 warned that there is "no assurance" of obtaining the clinical supply of daraxonrasib for this trial within the planned timelines.
+- **Two other PRMT5 + RAS combinations announced without data:** vopimetostat + ERAS-0015 (NCT07897734, recruitment announced open on 4 November 2026) and MountainTAP-5 (navlimetostat + daraxonrasib, NCT07492680, recruiting).
+- **Rationale measured in this project (DepMap):** the PRMT5 effect follows the loss of MTAP, not CDKN2A (4 confirmations). The combination is not clinically proven.
+
+## 8.107.2 What was verified, and where
+
+Verification done on 4 December 2026, primary sources first: official press releases from Tango Therapeutics and Revolution Medicines (GlobeNewswire), the Italian Medicines Agency (AIFA), records and histories from the ClinicalTrials.gov registry as indexed and reproduced by dated mirrors, then specialist press as a cross-check. Full detail, queries and URLs in `PROVENANCE_8107.md`.
+
+**Limit named from the outset:** direct reading of the ClinicalTrials.gov pages was blocked that day by an anti-robot check (reCAPTCHA) on the four records attempted (NCT06922591, NCT07897734, NCT07492680, NCT07491445). Unlike in §8.92, this verification therefore could **not** query the registry itself exhaustively. The registry update dates cited below come from the search index and dated mirrors of the registry, named one by one. The absence of an NCT number is therefore an absence observed in the sources consulted, not exhaustive proof drawn from the registry.
+
+Four questions, in the order of the mandate:
+
+1. Has an NCT number appeared for the vopimetostat + daraxonrasib phase 3?
+2. Has a new TNG462-C102 data cut (or another vopimetostat study) come out since 21 November 2026?
+3. New PRMT5 + RAS combinations with data?
+4. Any other material news on daraxonrasib (RASolute 303/304, approvals) since 21 November 2026?
+
+## 8.107.3 Question 1 — Phase 3: still no NCT number found
+
+- **No NCT number for the phase 3 appears in any source consulted as of 4 December 2026.** Tango's most recent press release, on 3 December 2026 (appointment of David Chang to the board of directors), speaks of vopimetostat "toward potential late-stage development" without announcing a trial registration, an NCT number or a first patient: https://www.globenewswire.com/news-release/2026/12/03/3415257/0/en/tango-therapeutics-appoints-david-chang-m-d-ph-d-to-board-of-directors.html (Tango Therapeutics, 3 December 2026, accessed on 4 December 2026).
+- Tango's pipeline page, accessed on 4 December 2026, still describes the MTAP-deleted/RAS-mutant vopimetostat program as phase 1/2: https://www.tangotx.com/pipeline/ (Tango Therapeutics, undated page, accessed on 4 December 2026).
+- An inventory of vopimetostat trials drawn from ClinicalTrials.gov (BioRadar, page accessed on 4 December 2026) lists 4 registered trials — NCT07897734 (vopimetostat + ERAS-0015), NCT06922591 (TNG462-C102), NCT05732831 (vopimetostat alone ± pembrolizumab), NCT07938463 (TAP-ALK, lung) — and **no phase 3**: https://bioradar.io/drugs/vopimetostat/ (BioRadar, accessed on 4 December 2026; secondary inventory, not the registry itself).
+- An inventory of daraxonrasib studies verified on 4 December 2026 still counts 16 studies found by ClinicalTrials.gov — the same count as in §8.92 — with a single study alongside vopimetostat, the phase 1/2 NCT06922591: https://clinicaltrials.gg/interventions/daraxonrasib (ClinicalTrials.gg, verified on 4 December 2026 according to the page, accessed on 4 December 2026; secondary mirror).
+- The timeline therefore remains the one announced on 9 November 2026: start in the 1st half of 2027, conditioned on the supply of daraxonrasib (10-Q of 9 November 2026, §8.92). No announcement that this supply has been secured has been found since.
+
+**Conclusion question 1: unchanged, within the limits named in §8.107.2** — no NCT number found, no first patient announced, no new timeline.
+
+## 8.107.4 Question 2 — No new vopimetostat data cut
+
+- **No new TNG462-C102 data cut has come out since 21 November 2026.** The figures cited everywhere remain those of ESMO 2026: cut-off of 20 August 2026, ORR 82% (18/22), PFS at 9 months 88%, median PFS not reached, median follow-up 7.1 months. Example of a dated reproduction: https://www.targetedonc.com/view/vopimetostat-plus-daraxonrasib-yields-82-orr-in-mtap-deleted-pdac (Targeted Oncology, 23 October 2026, accessed on 4 December 2026).
+- **Registry fact, administrative:** the NCT06922591 record was updated after §8.92 — last update published on 27 November 2026 (version 15 submitted on 24 November 2026, "Study Status" section), status still "Recruiting", estimated enrollment still 183, estimated primary completion June 2027: https://clinicaltrials.gov/study/NCT06922591?term=NCT06922591&rank=1&tab=history (history of the ClinicalTrials.gov record, as indexed, accessed on 4 December 2026; direct reading blocked, see §8.107.2). A registry status update is not a data cut: no results are published on the record in the sources consulted, and no Tango press release reports new figures.
+- **No other new vopimetostat data** were found in the window. The next announced data remain those of January 2027 (vopimetostat alone in lung cancer, and TNG456), announced on 9 November 2026 and still on the calendar in the sources consulted on 4 December 2026.
+
+**Conclusion question 2: unchanged.** The 82% remains a non-randomized phase 1/2 figure, n=22, without overall survival, neither confirmed in a larger sample nor refuted.
+
+## 8.107.5 Question 3 — No new PRMT5 + RAS combination with data
+
+- **Vopimetostat + ERAS-0015 (TNG462-C103, NCT07897734):** still no data. The registry record, as indexed, bears a last update on 27 October 2026 and the status "Not yet recruiting", whereas the Tango/Erasca press release of 4 November 2026 announced recruitment open — a discrepancy already present in §8.92, still unresolved in the sources consulted: https://clinicaltrials.gov/study/NCT07897734?tab=history (indexed record history, accessed on 4 December 2026) and https://www.nasdaq.com/press-release/tango-and-erasca-initiate-phase-1-2-study-oral-prmt5-inhibitor-vopimetostat (Tango/Erasca press release, 4 November 2026, accessed on 4 December 2026).
+- **MountainTAP-5 (navlimetostat + daraxonrasib, NCT07492680, Bristol-Myers Squibb):** still recruiting, still no efficacy data found. Registry fact: record updated on 25 November 2026 (after §8.92), estimated enrollment 254, estimated primary completion August 2028: https://clinicaltrials.gg/study/NCT07492680 (registry mirror, accessed on 4 December 2026; official record: https://clinicaltrials.gov/study/NCT07492680 , direct reading blocked that day).
+- **Anvumetostat (AMG 193, Amgen), another PRMT5 inhibitor:** no new PRMT5 + RAS combination data found in the window; a review of the field accessed on 4 December 2026 reports that Amgen stopped the development of AMG 193 in 2026 — a fact reported by a secondary source, not verified at the primary source in this workstream, therefore reported as such and without weight in the verdict: https://www.labiotech.eu/in-depth/epigenetic-modulation/ (Labiotech, accessed on 4 December 2026).
+- The general search "PRMT5 + RAS, data, December 2026" brings up only the already known data (ESMO 2026 for vopimetostat + daraxonrasib; ERAS-0015 alone at ESMO, outside a PRMT5 combination). **No new PRMT5 + RAS combination with data.**
+
+**Conclusion question 3: unchanged.**
+
+## 8.107.6 Question 4 — Daraxonrasib alone: European access under way, RASolute 303/304 without new data
+
+### 8.107.6.1 Italy, 3 December 2026 — early access paid for by the national health service
+
+AIFA (Agenzia Italiana del Farmaco) announced on 3 December 2026 the inclusion of daraxonrasib on the list of medicines that can be dispensed under law 648/1996: the treatment will be available at the expense of the Italian national health service for all eligible patients, whatever their region, while the negotiation of the final price and reimbursement continues. Primary source: https://www.aifa.gov.it/en/-/tumore-del-pancreas-via-libera-al-daraxonrasib-a-carico-del-servizio-sanitario-nazionale (AIFA, press release no. 45/2026, published on 3 December 2026, accessed on 4 December 2026). In simple words: in Italy, eligible patients will not have to pay for the drug out of their own pocket while waiting for the final reimbursement decision.
+
+### 8.107.6.2 Germany and Austria, 4 December 2026 — first marketing in the European Union
+
+Revolution Medicines announced on 4 December 2026 the commercial availability of RASONQUE (daraxonrasib) in Germany and Austria, the first European Union countries to market it, a little over two weeks after the European Commission approval of 16 November 2026. The company specifies that availability in the other European Union countries will depend on national pricing, assessment and reimbursement processes. Official press release (GlobeNewswire, 4 December 2026), read via its syndication: https://crweworld.com/article/news-provided-by-globenewswire/3971170/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-metastatic-pancreatic-cancer (Revolution Medicines via GlobeNewswire, 4 December 2026, accessed on 4 December 2026; concordant reproduction: https://oncodaily.com/gastrointestinal-oncology/daraxonrasib-mpdac , OncoDaily, 4 December 2026, accessed on 4 December 2026).
+
+### 8.107.6.3 RASolute 303 and 304 — recruitment under way, no new data
+
+- **RASolute 303 (NCT07491445, first line, daraxonrasib alone or + GnP chemotherapy versus GnP):** still recruiting, estimated enrollment 900, estimated primary completion April 2028. Registry fact: record updated on 2 December 2026 with the addition of 7 sites (Italy, Switzerland, Germany, Spain, United Kingdom) — progress in recruitment, not a result: https://clinicaltrials.gg/study/NCT07491445 (registry mirror, accessed on 4 December 2026; official record: https://clinicaltrials.gov/study/NCT07491445 , direct reading blocked that day).
+- **RASolute 304 (NCT07252232, adjuvant after surgery):** still recruiting, estimated enrollment 500, no data; registry record unchanged since 23 October 2026 in the sources consulted, European registry concordant as of 4 December 2026: https://ctis.eu/trial/2025-523495-23-00 (European CTIS registry, data as of 4 December 2026, accessed on 4 December 2026).
+- **No new approval** of daraxonrasib in a new country was found in the window: the approvals remain FDA (26 August 2026) and European Commission (16 November 2026). In Canada, still no approval or publicly reported submission; a petition to the House of Commons (e-8013) asking to accelerate the Canadian review opened on 27 November 2026 and runs until 25 February 2027 — an access fact reported by concordant secondary sources, the official petition page not having been read directly in this workstream: https://www.civicsproject.org/regions/canada/petitions (The Civics Project, accessed on 4 December 2026).
+
+**Conclusion question 4: changed for European access** (Italy 3 December, Germany/Austria 4 December), **unchanged for the data** (RASolute 303/304 without new results, no new approval).
+
+## 8.107.7 What this changes — and does not change — for the MTAP/PRMT5 rationale
+
+- **The rationale measured here is intact:** the PRMT5 effect follows MTAP, not CDKN2A (§8.28/§8.29/§8.40, 4 confirmations). No fact from this window confirms or refutes it clinically.
+- **The central clinical figure is unchanged:** ORR 82% (18/22), DCR 100%, median PFS not reached, n=22, non-randomized, without overall survival.
+- **The phase 3 remains the decisive test and still has no registered existence found.** Its "1st half of 2027" start remains conditioned on the supply of daraxonrasib, with no announcement that it has been secured since the 10-Q of 9 November 2026.
+- **Access to daraxonrasib alone is advancing in Europe** (early reimbursement in Italy, marketing in Germany and Austria). This concerns the drug alone, already approved after a first treatment — not the combination, which remains experimental and without approval anywhere.
+- No clinical recommendation: this section reports published facts. The white book is not medical advice; any treatment question is discussed with an oncologist.
+
+## 8.107.8 What is missing / next checkpoint
+
+| Milestone | Announced deadline | Status as of 4 December 2026 |
+|---|---|---|
+| Phase 3 vopimetostat + daraxonrasib: NCT number, first patient | 1st half of 2027 | No NCT found; supply still not announced as secured |
+| New TNG462-C102 data cut (median PFS? overall survival?) | Undated | None; registry record updated on 27 Nov. 2026 (status only, in the sources consulted) |
+| Vopimetostat alone (lung) and TNG456: data | January 2027 | Pending, calendar unchanged |
+| Vopimetostat + ERAS-0015 (NCT07897734): first data | Undated | No data; registry/press-release discrepancy on recruitment still open |
+| MountainTAP-5 (NCT07492680): first data | Undated | Recruiting, no data; record updated on 25 Nov. 2026 |
+| RASolute 303 (NCT07491445): end of global recruitment | 1st half of 2027 (announced before the window) | Recruiting, 7 sites added on 2 Dec. 2026, no data |
+| RASolute 304 (NCT07252232): data | Undated | Recruiting, no data, record unchanged since 23 Oct. 2026 |
+| Daraxonrasib: other European Union countries (price/reimbursement) | As national processes proceed | Italy (early access, 3 Dec.), Germany/Austria (commercial, 4 Dec.); other countries pending |
+| Daraxonrasib in Canada | No public date | No approval or publicly reported submission; petition e-8013 open until 25 Feb. 2027 |
+
+**What could not be verified in this workstream** (detail in `PROVENANCE_8107.md`): direct and exhaustive reading of ClinicalTrials.gov (blocked by reCAPTCHA on 4 December 2026); official page of the Canadian petition e-8013; stopping of Amgen's anvumetostat program at the primary source; detailed content of the 27 November 2026 status change on the NCT06922591 record beyond the "Study Status" section.
+
+*Next proposed verification: when an NCT number appears for the vopimetostat + daraxonrasib phase 3, or at the vopimetostat/TNG456 data of January 2027, or at the next TNG462-C102 cut — at the latest at the end of the 1st half of 2027.*
+
+— End of §8.107. —
+
+### 8.108 Real-vs-null histograms — the 17 pairs (4 December 2026)
+
+**Verdict first: 17/17 histograms produced, gap 0 on verification.** For each of the 17 pairs judged at 200 nulls (7 SOLID, 5 FRAGILE, 5 NO), the distribution of the 200 null `maxsep` scores is plotted with the real marker, the null median and p95, and the floor line (real − 0.07). This is the figure named as missing in §8.104: no real-vs-null PNG existed, the aggregation scripts producing only JSON/CSV. No pipeline run, no score recalculation, no new judgment: the plotted numbers are those of the published verdicts (§8.98 for 15 pairs, §8.101 for GSE184585, §8.105 for GSE313117), verified by automated re-reading — 98 numbers and 17 verdicts compared, gap 0 at the published rounding (4 decimals, % to 1 decimal). Analysis pipeline, not prediction: each figure describes an observed distribution and its reading under the frozen rule §8.93 §4 (floor 0.07).
+
+**Method.** Protocol frozen and hashed before generation (`PROTOCOL_8108_histogrammes.md`, SHA-256 `fcb9e95c7f50…`). One figure per pair, 25 equal-width bins over the [min, max] interval of the pair's nulls — the null distribution defines the bins, the real does not crush the scale (HP35 case: real 1.7718, nulls ≤ 0.2263, the red marker stands far to the right, and that is the information). Linear x axis extended to include real, median, p95 and floor. Quantiles by linear interpolation p·(n−1), same definition as the held aggregator `analyse_lot_next.py`. Finding verified before freezing: the §8.98 table (`nulls_lot_next_table.json`) holds the summaries and verdicts of the 15 pairs, not their 200 values; those live in the `master_results.json` of the null runs, referenced by `ledger.csv` (source of truth). The §8.108 script reads them through the same JSON path as the held aggregator, without recalculation, and writes the complete extraction of the 3400 values (`histogrammes_8108/extraction_8108.json`) so that a figure never again has to re-read 3000 folders. For GSE184585 and GSE313117, the values are read in the held tables `nulls_8101_gse184585_table.csv` and `nulls_8105_gse313117_table.csv` (200 null lines each, rounded to 6 decimals; gap to the full precision of the JSON extractions < 5×10⁻⁷, with no effect at the published rounding).
+
+| Pair | Section | Real | Null median | Null p95 | Under floor | Verdict |
+|---|---|---|---|---|---|---|
+| TCGA v4 | §8.4 | 0.4623 | 0.1852 | 0.2716 | 100.0% | SOLID |
+| GSE71729 | §8.10 | 0.2593 | 0.1916 | 0.2722 | 45.5% | NO |
+| GSE62452 | §8.13 | 0.3100 | 0.2415 | 0.3539 | 48.5% | NO |
+| ICGC | §8.16 | 0.4080 | 0.2372 | 0.3365 | 95.5% | SOLID |
+| Immune TCGA | §8.23 | 0.5309 | 0.1802 | 0.3047 | 100.0% | SOLID |
+| PARP TCGA | §8.24 | 0.3680 | 0.1763 | 0.2804 | 97.0% | SOLID |
+| DepMap | §8.30 | 0.4436 | 0.2777 | 0.4087 | 87.0% | FRAGILE |
+| HP35 (biophysical) | §8.31 | 1.7718 | 0.1056 | 0.1787 | 100.0% | SOLID |
+| GSE21501 | §8.69 | 0.2121 | 0.2016 | 0.2820 | 3.0% | NO |
+| GSE79668 | §8.70 | 0.4104 | 0.2811 | 0.3666 | 90.0% | FRAGILE |
+| GSE60979 | §8.71 | 0.4418 | 0.2842 | 0.3879 | 92.0% | FRAGILE |
+| GSE131050 Yeh FF | §8.74 | 0.3220 | 0.2110 | 0.2900 | 78.0% | FRAGILE |
+| GSE57495 | §8.79 | 0.6381 | 0.2712 | 0.4177 | 100.0% | SOLID |
+| GDC ORGANOID (organoid) | §8.85 | 0.2542 | 0.2079 | 0.2778 | 24.0% | NO |
+| GSE194249 | §8.88 | 0.2306 | 0.2244 | 0.2825 | 0.5% | NO |
+| GSE184585 | §8.101 | 0.3712 | 0.2257 | 0.3014 | 94.0% | FRAGILE |
+| GSE313117 | §8.102 | 0.4261 | 0.2374 | 0.3470 | 96.5% | SOLID |
+
+**Overall reading (analysis, not prediction).** The 7 SOLID show a real beyond the null tail with at least 95% of the nulls under the floor; the 5 FRAGILE all exceed the p95 but fail the floor criterion (78.0% to 94.0%) — their histogram shows exactly where the null tail crosses the floor line; the 5 NO have a real inside the null distribution, below its p95. The figure changes no verdict: it makes visible the distance that the table numbers summarize.
+
+## 8.108.1 TCGA v4 — SOLID
+
+![TCGA v4 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_tcga_v4_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, TCGA v4.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.4623, null median 0.1852, null p95 0.2716, 100.0% of the nulls under the 0.07 floor — verdict **SOLID**. Analysis reading: the real stands beyond the null p95 and at least 95% of the nulls are under the floor — the observed separation exceeds the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `494cefc4b1ac…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.2 GSE71729 — NO
+
+![GSE71729 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_geo71729_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE71729.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.2593, null median 0.1916, null p95 0.2722, 45.5% of the nulls under the 0.07 floor — verdict **NO**. Analysis reading: the real remains below the null p95 and fewer than 50% of the nulls are under the floor — the observed separation does not stand out from the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `a37d1c7484af…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.3 GSE62452 — NO
+
+![GSE62452 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_geo62452_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE62452.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.3100, null median 0.2415, null p95 0.3539, 48.5% of the nulls under the 0.07 floor — verdict **NO**. Analysis reading: the real remains below the null p95 and fewer than 50% of the nulls are under the floor — the observed separation does not stand out from the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `1f3a7d2fcb04…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.4 ICGC — SOLID
+
+![ICGC — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_icgc_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, ICGC.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.4080, null median 0.2372, null p95 0.3365, 95.5% of the nulls under the 0.07 floor — verdict **SOLID**. Analysis reading: the real stands beyond the null p95 and at least 95% of the nulls are under the floor — the observed separation exceeds the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `f2c30c67c875…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.5 Immune TCGA — SOLID
+
+![Immune TCGA — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_immune_tcga_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, Immune TCGA.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.5309, null median 0.1802, null p95 0.3047, 100.0% of the nulls under the 0.07 floor — verdict **SOLID**. Analysis reading: the real stands beyond the null p95 and at least 95% of the nulls are under the floor — the observed separation exceeds the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `258cc3f5093e…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.6 PARP TCGA — SOLID
+
+![PARP TCGA — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_parp_tcga_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, PARP TCGA.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.3680, null median 0.1763, null p95 0.2804, 97.0% of the nulls under the 0.07 floor — verdict **SOLID**. Analysis reading: the real stands beyond the null p95 and at least 95% of the nulls are under the floor — the observed separation exceeds the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `b8c26463639d…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.7 DepMap — FRAGILE
+
+![DepMap — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_depmap_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, DepMap.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.4436, null median 0.2777, null p95 0.4087, 87.0% of the nulls under the 0.07 floor — verdict **FRAGILE**. Analysis reading: the real exceeds the null p95, but fewer than 95% of the nulls are under the floor — the observed separation does not satisfy the full criterion of the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `7e11d4e20f27…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.8 HP35 (biophysical) — SOLID
+
+![HP35 (biophysical) — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_hp35_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, HP35 (biophysical).** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 1.7718, null median 0.1056, null p95 0.1787, 100.0% of the nulls under the 0.07 floor — verdict **SOLID**. Analysis reading: the real stands beyond the null p95 and at least 95% of the nulls are under the floor — the observed separation exceeds the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `1b43cff9d874…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.9 GSE21501 — NO
+
+![GSE21501 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_geo21501_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE21501.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.2121, null median 0.2016, null p95 0.2820, 3.0% of the nulls under the 0.07 floor — verdict **NO**. Analysis reading: the real remains below the null p95 and fewer than 50% of the nulls are under the floor — the observed separation does not stand out from the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `90bdf66a4221…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.10 GSE79668 — FRAGILE
+
+![GSE79668 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_geo79668_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE79668.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.4104, null median 0.2811, null p95 0.3666, 90.0% of the nulls under the 0.07 floor — verdict **FRAGILE**. Analysis reading: the real exceeds the null p95, but fewer than 95% of the nulls are under the floor — the observed separation does not satisfy the full criterion of the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `6f35d1b939f8…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.11 GSE60979 — FRAGILE
+
+![GSE60979 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_geo60979_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE60979.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.4418, null median 0.2842, null p95 0.3879, 92.0% of the nulls under the 0.07 floor — verdict **FRAGILE**. Analysis reading: the real exceeds the null p95, but fewer than 95% of the nulls are under the floor — the observed separation does not satisfy the full criterion of the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `6d0e3285d6b4…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.12 GSE131050 Yeh FF — FRAGILE
+
+![GSE131050 Yeh FF — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_yeh_ff_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE131050 Yeh FF.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.3220, null median 0.2110, null p95 0.2900, 78.0% of the nulls under the 0.07 floor — verdict **FRAGILE**. Analysis reading: the real exceeds the null p95, but fewer than 95% of the nulls are under the floor — the observed separation does not satisfy the full criterion of the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `2b64d64df6f1…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.13 GSE57495 — SOLID
+
+![GSE57495 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_geo57495_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE57495.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.6381, null median 0.2712, null p95 0.4177, 100.0% of the nulls under the 0.07 floor — verdict **SOLID**. Analysis reading: the real stands beyond the null p95 and at least 95% of the nulls are under the floor — the observed separation exceeds the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `6c84889a0533…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.14 GDC ORGANOID (organoid) — NO
+
+![GDC ORGANOID (organoid) — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_gdc_organoid_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GDC ORGANOID (organoid).** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.2542, null median 0.2079, null p95 0.2778, 24.0% of the nulls under the 0.07 floor — verdict **NO**. Analysis reading: the real remains below the null p95 and fewer than 50% of the nulls are under the floor — the observed separation does not stand out from the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `e8d3f5c9528f…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.15 GSE194249 — NO
+
+![GSE194249 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_gse194249_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE194249.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.98, 200 nulls): real 0.2306, null median 0.2244, null p95 0.2825, 0.5% of the nulls under the 0.07 floor — verdict **NO**. Analysis reading: the real remains below the null p95 and fewer than 50% of the nulls are under the floor — the observed separation does not stand out from the null distribution under the frozen rule §8.93 §4. Provenance: values read in master_results.json of the 200 null runs (ledger.csv, seeds 9101-9300), SHA-256 `10669164ef4f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `6da30c356f76…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.16 GSE184585 — FRAGILE
+
+![GSE184585 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_gse184585_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE184585.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.101, 200 nulls): real 0.3712, null median 0.2257, null p95 0.3014, 94.0% of the nulls under the 0.07 floor — verdict **FRAGILE**. Analysis reading: the real exceeds the null p95, but fewer than 95% of the nulls are under the floor — the observed separation does not satisfy the full criterion of the frozen rule §8.93 §4. Provenance: values read in nulls_8101_gse184585_table.csv, SHA-256 `c3dfc1f932ba…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `67328f3d1f6d…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+## 8.108.17 GSE313117 — SOLID
+
+![GSE313117 — real-vs-null histogram (200 nulls)](figures/histogrammes/fig_gse313117_histogramme-reel-nuls.png)
+
+**Figure — Real-vs-null histogram, GSE313117.** Distribution of the 200 `maxsep` scores of the null runs (25 bins over the null interval), red marker = real, blue dash-dot = null median, orange dotted = null p95, grey dotted = floor (real − 0.07). `maxsep` scores (§8.105, 200 nulls): real 0.4261, null median 0.2374, null p95 0.3470, 96.5% of the nulls under the 0.07 floor — verdict **SOLID**. Analysis reading: the real stands beyond the null p95 and at least 95% of the nulls are under the floor — the observed separation exceeds the null distribution under the frozen rule §8.93 §4. Provenance: values read in nulls_8105_gse313117_table.csv, SHA-256 `f91b76f7687f…` ; PNG generated by `generer_histogrammes_8108.py` (§8.108, frozen protocol `PROTOCOL_8108_histogrammes.md`), SHA-256 `23782ee5f40e…` (full SHAs: `figures/histogrammes/MANIFESTE.md`). No score recalculation.
+
+**Limits.** (1) The bins depend on each pair's null interval: bin widths are not comparable between figures, only the markers and the numbers are. (2) For the 15 §8.98 pairs, the reading of the `master_results.json` is established by the simultaneous agreement real/median/p95/min/max/%/verdict with the published table (gap 0); the verification does not re-parse the 3000 folders a second time. (3) Visual check: 3 figures opened and read as images (HP35 SOLID at extreme scale, GSE184585 FRAGILE, GSE71729 NO) — markers legible, no overflow; the other 14 are produced by the same code and verified by the numbers, not looked at one by one. (4) The histogram shows only `maxsep`: neither MC, nor the 29 estimators, nor F1/F2 — it complements the §8.104 figures, it does not replace them.
+
+**What is missing, named.** No held table contained the distributions of the 15 §8.98 pairs before this work (extraction written here); the plotted §8.101/§8.105 values are those of the CSV tables rounded to 6 decimals, not full precision; no real-vs-null MC histogram is produced (outside the frozen protocol).
+
+— End of §8.108. —
+
+### 8.109 Eighteenth pair GSE310252 — SOLID at 10 nulls (4 December 2026)
+
+Eighteenth main pair; protocol frozen 4 December 2026
+22:46 UTC before any CSV construction and any run
+(`PROTOCOL_8109_gse310252.md`, SHA-256
+`56a7cec5e7e086fcefdb7df2b06ecfef13a390ff5524c10d9615acc6fda0dede`);
+provenance `PROVENANCE_8109.md`. Pipeline v6.2, SHA
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`
+verified before and after the lot, never modified. No
+association was read before the choice of the cohort
+(§8.109.1). No new GEO series from November–December
+2026 passed the gates; the retained cohort is a bulk cohort
+that the November screening had not returned
+(return ceiling 100/181 in §8.102), absent from the white book
+and from its exclusion lists.
+
+## Verdict first
+
+**SOLID — the eighteenth main pair, GSE310252
+(118 resected primary PDAC tumors, Dutch Pancreas Parel,
+12 fluxes including MUCL3 ex-DPCR1), gives real `maxsep` 0.4090
+against a median of the 10 fresh nulls of 0.2147 and a null p95
+of 0.2614: gap against the median +0.1943, gap against
+the p95 +0.1477, rank 11/11, and 10/10 real−null gaps above
+the 0.07 floor (100.0%), the smallest gap being +0.1308
+(null s9716).** Both branches of the frozen rule §8.93 §4
+are satisfied with margin: real > p95, and ≥ 95% of the nulls
+under the floor.
+
+**And, in the same sentence, what bounds this SOLID:** it is a
+verdict at 10 nulls — the consolidation to 200 nulls was not
+done in this workstream and is not assumed acquired (§8.101
+showed a SOLID at 10 nulls become FRAGILE at 200, and
+§8.105 the reverse). The real MC (0.3611) exceeds the MC median
+of the nulls (0.3349) but remains under their MC p95 (0.3723):
+the MC is reported, it does not decide, and it does not fully
+confirm. The direct order is weakly convergent
+(median Δρ +0.0557, 10/12 positive fluxes, §8.109.5) — less
+clear-cut than in §8.102 (+0.3070), more clear-cut than in §8.99
+(−0.0098). Delta does not separate (real 1.953, nulls
+1.844–2.039) and the falsification is under its threshold
+(0.177 < 0.5): these companions are recorded as they are, they
+neither save nor condemn the verdict, whose frozen criterion is
+`maxsep`.
+
+| Gate (protocol §8.109, frozen) | Required | Measured 4 December 2026 | Outcome |
+|---|---|---|---|
+| Real `maxsep` > p95 of the 10 nulls | > 0.2614 | **0.4090** | **PASS** |
+| % of the nulls under the 0.07 floor | ≥ 95% | **100.0% (10/10)** | **PASS** |
+| Real − median of the nulls gap | — | **+0.1943** | — |
+| Real − p95 of the nulls gap | — | **+0.1477** | — |
+| Smallest real − null gap | > 0.07 | **+0.1308** (null s9716) | **PASS** |
+| Rank of the real / 11 | — | **11/11** | — |
+| Null s42 (classic A2, outside verdict) | gap > 0.07 | **+0.2461** (s42 0.1630) | **PASS** |
+| 12 fluxes present including MUCL3, KRAS present | 12/12 + KRAS | **12/12 + KRAS, 1 ENSG row each** | **PASS** |
+| Complete cases ≥ 40 | ≥ 40 | **118/118, 0 NaN** | **PASS** |
+| v6.2 fast runs, exit 0 | 12/12 | **12/12** | **PASS** |
+| Extraction accuracy | 12/12 at 0.0 exact | **12/12, max gap 0.0** | **PASS** |
+| Null integrity | 11/11 | **11/11 (control, multiset, 0 NaN)** | **PASS** |
+
+**What this verdict says, and what it does not say.** It says that
+the data show a `maxsep` separation of the real against
+the distribution of 10 fresh nulls on an eighteenth independent
+primary PDAC cohort — the first pair on GSE310252,
+a Dutch multicenter cohort of resected tumors
+never used in this project — with the largest margin
+above the p95 of the last three pairs (+0.1477, against
++0.0647 in §8.102). It does not say that `maxsep` is validated in
+general: it is an eighteenth pair, solid at 10 nulls, not
+a proof. It says nothing clinical: no claim
+about pancreatic cancer is drawn from this lot, and no
+remedy is at stake here. It does not by itself update the
+A2/LOO registry or the count at 200 nulls: the null s42 is run
+and reported (gap +0.2461, above the floor), the registry
+update belongs to the parent/coordinator with the
+merge of the section.
+
+## 8.109.1 — Question, screening, gates, frozen rule
+
+### The question
+
+The 17 pairs judged at 200 nulls count 7 SOLID, 5 FRAGILE,
+5 NO (state at the launch of the workstream). The question here is
+that of an eighteenth pair: does the `maxsep` signal
+separate from the null on an independent primary PDAC cohort,
+never used either for selection or as a pair, at the
+frozen gates of §8.102, with 10 fresh nulls and the null s42?
+
+### The screening — new series, then series never returned
+
+GEO screening by E-utilities (NCBI, `gds` database, 4 December
+2026): (a) PDAC, *Homo sapiens*, series, 1 November–4 December
+2026 → 19 series; (b) "pancreatic cancer" variant → 23 series.
+**None passes gate (a)** (n ≥ 40 bulk primary PDAC
+tumors): the largest are plasma
+chromatin (GSE318228, 705), preneoplastic IPMN
+(GSE312870, 271), preclinical anti-KRAS (GSE349790, 186),
+KRAS resistance models (GSE353716/GSE353717, 94/47),
+spatial/organoids (GSE283850, 44) and a prostate
+cancer (GSE354543, 40); all the others are at n < 40,
+in cell lines or in cell treatment (full table in the
+frozen protocol §0.2).
+
+The screening therefore widened to ArrayExpress/BioStudies and —
+a documented new fact — to the full GEO query: the
+RNA-seq query of §8.102 returned 100 series out of 181
+(return ceiling), so bulk cohorts ≥ 40 had
+never been examined or set aside. Full query of 4 December
+2026 (PDAC, *Homo sapiens*, array or high-throughput expression):
+**624 series, all returned (500 + 124), 106 with
+n ≥ 40 samples**. Plausible bulk candidates examined
+one by one, before any association (detail in protocol §0.3):
+
+| Candidate | n | Outcome |
+|---|---|---|
+| **GSE310252** | **118 resected** | **RETAINED — all gates OK** |
+| GSE205154 | 289 (218 primary) | Fallback: FFPE, exome capture, selection of liver/lung metastatic primaries (OHSU) |
+| GSE181273 | 61 stage I/II | Fallback: FFPE (Fudan, Shanghai) |
+| GSE293744 | 40 PDAC + 8 normal | Fallback: n at the threshold, FFPE |
+| GSE196524 | 48 | Set aside (e): 21 KB supplement, processed matrix not established |
+| GSE124230 / GSE124231 | 97 / 48 | Set aside (a): sorted EpCAM+ cells |
+| GSE143584 / GSE93326 | 401 / 204 | Set aside (a): paired epithelium/stroma laser microdissection |
+| GSE242915 | 79 | Set aside (a): tumor + lymph nodes mixed |
+| GSE197613 | 91 | Set aside (a): paired pre/post treatment, sorted cells |
+| GSE248014 | 45 | Set aside (a): phase 2 trial, advanced disease |
+| GSE208732 / GSE209952 | 102 / 200 | Set aside (a): morphological regions, not 1 bulk tumor/patient |
+| E-MTAB-6830 | 90 resected | Set aside (e): ArrayExpress without processed matrix (raw ENA only) |
+| E-MTAB-13007 | 50 | Set aside (e): ditto, QuantSeq FFPE |
+| E-MTAB-6134 | 309 | Already set aside (§8.66/§8.69) — not reopened without new reason |
+
+The exclusions of §8.102 (GSE55643 complete cases 24/45,
+GSE50827 ICGC overlap, PDX/xenografts, spatial,
+cell lines…) are taken up as they are, none is
+re-proposed. Choice hierarchy fixed in the protocol before
+association: bulk whole-transcriptome resected first,
+then sample size; FFPE/capture/QuantSeq/microdissection as
+documented fallbacks.
+
+### The retained cohort — GSE310252, gates one by one
+
+**Source:** NCBI GEO GSE310252, "Transcriptome-based
+classification of resected pancreatic ductal adenocarcinoma
+enhances prognostic modelling accuracy of overall survival
+following adjuvant treatment", Lansbergen, Lanting,
+Manoukian et al., *Int J Cancer* 2026 (PMID 42041032).
+GEO contact: Richard Volckmann, Cancer Center Amsterdam,
+Amsterdam UMC, Netherlands. URL:
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310252
+Submitted 18 November 2025, public 14 April 2026, GEO updated
+3 December 2026. Platform GPL24676 (Illumina NovaSeq 6000).
+
+- **(a) n ≥ 40 bulk primaries:** 118 samples, 118
+  unique titles, 118 unique GSM (GSM9292492–GSM9292609),
+  all "tissue: Pancreatic ductal adenocarcinoma", fresh-frozen
+  resection material from the Dutch Pancreas Parel biobank,
+  cellularity > 30% (461 patients collected, 118 sequenced).
+  Patients with and without neoadjuvant treatment included by the
+  authors; no per-sample NAT characteristic in
+  the series matrix, so no sorting is done — named limit.
+  **118 ≥ 40, PASS.**
+- **(b) 12/12 genes, complete cases:** deposited matrix in
+  Ensembl identifiers. HGNC approved symbol → ENSG mapping
+  verified live on 4 December 2026 (rest.genenames.org):
+  PGC HGNC:8890 ENSG00000096088, REG4 HGNC:22977
+  ENSG00000134193, CLDN18 HGNC:2039 ENSG00000066405, MUC17
+  HGNC:16800 ENSG00000169876, **MUCL3 HGNC:21666
+  ENSG00000168631 (prev_symbol DPCR1, changed 2018-03-19)**,
+  CR2 HGNC:2336 ENSG00000117322, KRT20 HGNC:20412
+  ENSG00000171431, MUC2 HGNC:7512 ENSG00000198788, GSTM1
+  HGNC:4632 ENSG00000134184, CEACAM5 HGNC:1817
+  ENSG00000105388, CLCA1 HGNC:2015 ENSG00000016490, MUC16
+  HGNC:15582 ENSG00000181143, KRAS HGNC:6407
+  ENSG00000133703. DPCR1: 0 result as HGNC symbol, only 1
+  as prev_symbol — MUCL3. Each ENSG present exactly once
+  (33129 rows, 0 duplicate), 118/118 values, 0
+  missing on the 13 genes. **Complete cases 118/118, PASS.**
+  The flux is named MUCL3 (ex-DPCR1) everywhere.
+- **(c) KRAS present:** 1 row, 118/118 values; ordering
+  axis, never a column. **PASS.**
+- **(d) Independence:** absent from the white book (grep = 0) and
+  from the exclusion lists; Dutch multicenter biobank
+  distinct from the centers of the held cohorts;
+  no declared overlap; 0 GSM of this series in the
+  project's local files (grep, 4 December 2026). Honest
+  limit: without common patient identifiers between deposits,
+  the absence of overlap rests on center, biobank,
+  dates and absence of declaration — same standard as §8.102.
+  A possible overlap with E-MTAB-6830 (Amsterdam, not
+  held) is named in the protocol; it does not concern the
+  held cohorts. **PASS at the project standard.**
+- **(e) Free data:** official supplement
+  `GSE310252_matrix2log_20251117.txt.gz` (19711328 bytes,
+  SHA-256 `d902a680…80159c`) from
+  https://ftp.ncbi.nlm.nih.gov/geo/series/GSE310nnn/GSE310252/suppl/GSE310252_matrix2log_20251117.txt.gz
+  Raw data not deposited (personal data, GEO declaration).
+  **PASS.**
+- **Nature of the values:** isofox TPM (Hartwig), RIN-corrected
+  by `removeBatchEffect` (limma), log2, Ensembl GRCh37 v75,
+  KAPA RiboErase libraries (total RNA). Values min
+  −4.3743 / median 1.1844 / max 24.8513 over the whole
+  matrix, 0 NaN. Taken as deposited, without
+  re-transformation or imputation. Named difference of nature:
+  these are not raw TPM as in §8.102.
+
+### Construction and frozen rule
+
+Real CSV `pdac_8109_gse310252_fluxes.csv` (SHA-256
+`32e87453…a19ed`, 118 rows × 13 columns): `step` 0..117
+(increasing KRAS rank, stable sort) + 12 fluxes in v4 order,
+MUCL3 in place of DPCR1. KRAS (log2): min 1.8992 /
+median 4.3029 / max 6.0185 — axis only, never read by
+the pipeline as a flux. Builder
+`build_fluxes_8109_gse310252.py` (SHA `a6dad295…3cd1`),
+gates verified at construction: 17/17 OK.
+
+Frozen verdict rule (§8.93 §4, 0.07 floor): SOLID if
+real > p95 of the 10 nulls AND ≥ 95% of the nulls under the
+floor; FRAGILE if real > median but ≤ p95, or 50–95% under the
+floor; NO if real ≤ median or < 50% under the floor.
+Main score `maxsep`; MC secondary, never alone.
+Analysis formulations only, no prediction, no
+clinical claim. The control (`step`) is never an
+analysed flux; the pipeline sees neither T nor Tc.
+
+## 8.109.2 — The lot: execution
+
+- 12 v6.2 fast mode runs, command
+  `python3 universal_v6.2.0_cohen.py --input <csv> --mode fast --output <folder>`,
+  resumable sequential launcher `run_8109.sh` (SHA
+  `89ed56d5…d83`) via `systemd-run` (unit
+  `v62-8109-gse310252`), never `nohup`, no folder overwritten.
+- Lot 4 December 2026 22:47:00 → 23:24:44 UTC (~38 min, ~3–4 min
+  per run, no restart): real, nulls s9711–s9720, null
+  s42 — **12/12 exit 0** (`runs_8109.log`, SHA
+  `9c4f914c…2f1`), 12 folders × 36 files.
+- v6.2 SHA-256 verified before and after the lot:
+  `f07567c4…3abf` unchanged.
+- Fresh nulls seeds 9711–9720 + s42, frozen builder
+  `build_null_894.py` (SHA `298a7791…683`, `--control step`):
+  whole-row permutation, control unchanged.
+  Integrity verified: 11/11 (identical control, same
+  row multiset, 0 NaN, shape 118 × 13, KRAS absent).
+- Extraction `extract_8109.py` (SHA `fb9b1918…2af`, written
+  before the results): `extraction_8109.json` (SHA
+  `d5dd6b72…6f1`). Accuracy verified by a second route
+  (`best_config` vs `raw_best_config`): **12/12 at 0.0 exact**.
+
+## 8.109.3 — Full table — real vs 10 fresh nulls (+ s42)
+
+| Run | maxsep | MC | real−null gap |
+|---|---|---|---|
+| **Real GSE310252** | **0.4090** | **0.3611** | — |
+| Null s9711 | 0.2407 | 0.3363 | +0.1683 |
+| Null s9712 | 0.2038 | 0.3312 | +0.2053 |
+| Null s9713 | 0.1986 | 0.3299 | +0.2105 |
+| Null s9714 | 0.2322 | 0.3352 | +0.1769 |
+| Null s9715 | 0.2257 | 0.3338 | +0.1833 |
+| Null s9716 | 0.2783 | 0.3452 | **+0.1308** |
+| Null s9717 | 0.1700 | 0.3262 | +0.2390 |
+| Null s9718 | 0.1644 | 0.3546 | +0.2447 |
+| Null s9719 | 0.1863 | 0.3868 | +0.2227 |
+| Null s9720 | 0.2322 | 0.3346 | +0.1768 |
+| **Median of the nulls** | **0.2147** | **0.3349** | **+0.1943** |
+| **p95 of the nulls** | **0.2614** | **0.3723** | **+0.1477** |
+| Null s42 (classic A2) | 0.1630 | 0.3250 | +0.2461 |
+
+Real: `maxsep` 0.4090, threshold 13.3333 (on `step` 0..117,
+i.e. ~11% of the KRAS-ordered axis — no temporal
+interpretation), s_norm 0.2017, stability 0.9832, robustness
+1.4×10⁻³⁵, sharpness 0.0282. Nulls: min 0.1644, max 0.2783,
+range 0.1139. **10/10 gaps above the 0.07 floor
+(100.0%)**; smallest gap +0.1308, i.e. 0.0608 above
+the floor. Rank of the real: 11/11.
+
+## 8.109.4 — Reading — SOLID verdict at 10 nulls
+
+Both branches of the frozen rule are satisfied:
+real 0.4090 > null p95 0.2614 (gap +0.1477) and
+100.0% of the nulls under the floor (≥ 95% required).
+**Verdict: SOLID at 10 nulls.** The real beats the 10 nulls, and
+the highest null (s9716, 0.2783) is beaten by 0.1308 —
+almost twice the floor. The null tail is
+relatively tight (range 0.1139, against 0.2307 in
+§8.102): no isolated null carries the verdict alone.
+
+Two cautious readings, in the verdict itself:
+(1) verdict at 10 nulls — the p95 is interpolated between the two
+highest nulls (0.2407 and 0.2783); the consolidation to
+200 nulls remains to be done and can move the verdict in both
+directions (§8.101, §8.105); (2) the margin above the p95
+(+0.1477) is comfortable but the MC and Delta do not follow
+(§8.109.6): the separation is carried by `maxsep`, not by
+all the scores.
+
+Registry: the null s42 gives a gap of +0.2461, above the
+0.07 floor — the pair therefore counts in the classic A2
+registry if the coordinator enters it there (state at launch:
+classic A2 12/17, A2-distrib 6/17 PDAC, 7/17 with HP35).
+Updating the counts and the LOO belongs to the
+parent/coordinator, with the merge of this section; no
+count is rewritten here.
+
+## 8.109.5 — Direct tests in support (do not decide)
+
+Spearman of each flux vs KRAS (KRAS values re-read from the
+deposited matrix, in the row order of the real CSV):
+
+| Flux | ρ vs KRAS |
+|---|---|
+| PGC | +0.034 |
+| REG4 | +0.313 |
+| CLDN18 | +0.329 |
+| MUC17 | +0.187 |
+| MUCL3 (ex-DPCR1) | +0.078 |
+| CR2 | +0.011 |
+| KRT20 | +0.187 |
+| MUC2 | +0.033 |
+| GSTM1 | **−0.285** |
+| CEACAM5 | **+0.348** |
+| CLCA1 | +0.015 |
+| MUC16 | −0.043 |
+
+**Median Δρ +0.0557; positive fluxes 10/12.** The data
+show a weakly convergent direct order: three fluxes
+exceed +0.31 (CEACAM5 +0.348, CLDN18 +0.329, REG4
++0.313), two are negative (GSTM1 −0.285, MUC16 −0.043) and
+the rest is close to zero. This is between §8.99 (Δρ
+−0.0098, separation without median gradient) and §8.102
+(Δρ +0.3070, clear-cut convergence). Recorded as it is, without
+elucidation without proof. The direct tests do not decide
+the verdict.
+
+## 8.109.6 — Companion scores: `maxsep` passes, the others follow in part
+
+- **MC (secondary, does not decide).** Real MC 0.3611
+  (0.3·s_norm + 0.3·stability + 0.2·robustness +
+  0.2·sharpness). Null MC: median 0.3349, p95 0.3723.
+  The real MC exceeds the median (+0.0262) but remains under the
+  p95 (−0.0112), pulled by the null s9719 (MC 0.3868). As in
+  §8.93/§8.102, a SOLID `maxsep` with MC under the MC p95
+  is not a contradiction — it is recorded, not spirited away.
+- **Stability.** Real 0.9832 — high, like the other SOLID
+  and FRAGILE pairs.
+- **Delta.** Real 1.953 (`criticality` regime, D_sat 1.564 /
+  D_crit 2.665 / D_div 3.517 / D_null 2.488); nulls
+  1.844–2.039, s42 2.038, all `criticality`. **Delta does not
+  separate the real from the nulls on this pair** — it is in
+  the null distribution. Delta remains not elucidated (§8.103).
+- **L7a / L7b.** Real L7a: UP, overall confidence 0.336
+  (probabilities up 0.771 / flat 0.229 / down 0.000); nulls
+  mostly UP too (8/10 UP, 2/10 DOWN), s42 UP.
+  Real L7b: FRAGILE (light mode, walk-forward check FAIL,
+  t0_std 17.679) — like the 11 nulls/s42, all FRAGILE.
+  L7a/L7b do not distinguish the real here; descriptive.
+- **Falsification.** Real: gap 0.177 < threshold 0.5,
+  `is_significant_nonlinearity` = false; nulls 0.043–0.223,
+  all under 0.5. The falsification does not confirm.
+- **F1/F2 cascade.** Real, zones in % of the axis: [4.15 /
+  29.01 / 60.76 / 64.31 / 100.00] (T_-2 F2, T_-1 F1, T_0 MC,
+  T_+1 F1, T_+2 F2), max F1 velocity 0.656, max F2 curvature
+  0.244. The `maxsep` threshold (13.33 on `step`, ~11%) does not
+  coincide with the cascade T_0 (60.76%): two
+  readings of the same run, reported without forcing them to
+  converge. The "All" F1/F2 reports of the old lots are not
+  produced in this form by master_results v6.2
+  fast: not extracted, not invented.
+- **Q1–Q6, 29 estimators, 4 noise tests.** Present and
+  complete in the real run: Q1–Q6 (8 keys with Q5/Q6
+  variants), 29 transition estimators, noise tests
+  `completed` on 29 trajectories (label "Mixed —
+  coexistence of white noise and residual variance
+  proxies", mean variance proxy score 0.581,
+  12/12 fluxes complete), CSD consensus `completed`
+  (325 estimators computed, 134 signatures). Head
+  signatures Q1/Q3: CR2_PersistentHomology, CLDN18_PersistentHomology,
+  MUCL3_PersistentHomology; Q2: CEACAM5_PermutationEntropy,
+  MUC17_PCAIntrinsic, CLCA1_PermutationEntropy. MC is
+  never reported alone: this paragraph is its frozen cortege.
+
+## 8.109.7 — What the verdict says, and what it does not say; limits and debts
+
+**What the verdict says.** The data show that the
+`maxsep` signal separates from the null on GSE310252, an eighteenth
+independent primary PDAC cohort (118 resected, Dutch
+Pancreas Parel), with 10/10 gaps above the floor, a
+real above the null p95 by +0.1477, an s42 gap of
++0.2461 and a weakly convergent direct order (median Δρ
++0.0557, 10/12 positive). This is the fourth pair made
+possible by the verified DPCR1 → MUCL3 remapping (§8.85,
+§8.99, §8.102), here via the HGNC symbol → ENSG mapping.
+
+**What the verdict does not say.** It does not say that `maxsep`
+is validated in general. It says nothing clinical and
+proposes no remedy. It does not say that the separation
+would survive at 200 nulls, or that a flux "explains" the
+separation (no removed flux tested here), or that Delta, the MC
+or the falsification confirm — they do not confirm, and
+that is written.
+
+**Limits.**
+
+1. **Verdict at 10 nulls.** Consolidation to 200 nulls not done
+   (outside the workstream's time): sequel to be frozen by the
+   coordinator (seeds without collision with 9711–9720),
+   re-judgment under the same rule. The precedents §8.101
+   (SOLID→FRAGILE) and §8.105 (FRAGILE→SOLID) forbid
+   presenting this SOLID as consolidated.
+2. **MC under the MC p95, Delta in the nulls, falsification
+   under threshold, L7b FRAGILE everywhere.** The separation is
+   carried by `maxsep` alone among the reported scores.
+3. **Nature of the values.** Log2 of RIN-corrected TPM
+   (`removeBatchEffect`), GRCh37 v75 reference: the RIN
+   correction is a processing by the authors, taken as it is; part
+   of the signal or of its absence could stem from this
+   nature — not tested here, named.
+4. **Mixed neoadjuvant treatment.** NAT and immediate surgery
+   included without per-sample characteristic:
+   no subgroup was built, no NAT reading
+   is possible in this lot.
+5. **Independence at the project standard, not proven patient
+   by patient** (see §8.109.1(d)); possible overlap
+   with E-MTAB-6830 (not held) named.
+6. **Remapping.** One flux out of twelve carries the name MUCL3
+   (ex-DPCR1, 2018) and all the fluxes go through an HGNC
+   symbol → ENSG mapping: verified live, 1 row each,
+   but it is a mapping — named everywhere, never hidden.
+7. **A2/LOO registry and counts at 200 nulls not updated
+   here**: parent/coordinator, with the merge.
+8. **Screening.** No November–December 2026 candidate
+   passed the gates; the retained cohort comes from the
+   full screening of the 624 series. The fallbacks GSE205154
+   (218 FFPE capture primaries) and GSE181273 (61 FFPE)
+   remain documented candidates for a future pair,
+   with their own frozen protocols — not results.
+
+## 8.109.8 — Provenance
+
+- **Frozen protocol:** `PROTOCOL_8109_gse310252.md`
+  (SHA-256 `56a7cec5e7e086fcefdb7df2b06ecfef13a390ff5524c10d9615acc6fda0dede`,
+  frozen 4 December 2026 22:46 UTC, before construction and runs).
+- **Pipeline:** `universal_v6.2.0_cohen.py`, SHA-256
+  `f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`
+  (verified before/after the lot, unchanged, never modified).
+- **Data source:** NCBI GEO GSE310252, Lansbergen et
+  al., *Int J Cancer* 2026, PMID 42041032, Dutch Pancreas
+  Parel / Amsterdam UMC, GPL24676.
+  https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310252
+  Supplement `GSE310252_matrix2log_20251117.txt.gz`
+  (SHA-256 `d902a680aa7b6e2e26d0f477e6c457263e11797421cc5ac6c700afb75f80159c`,
+  19711328 bytes, 33129 ENSG × 118 samples, 0 NaN):
+  https://ftp.ncbi.nlm.nih.gov/geo/series/GSE310nnn/GSE310252/suppl/GSE310252_matrix2log_20251117.txt.gz
+  Series matrix (metadata, SHA-256 `aef313ec…ac25`,
+  5736 bytes).
+- **Annotation:** HGNC REST (rest.genenames.org, 4 December
+  2026) approved symbol → ENSG for the 12 fluxes + KRAS;
+  MUCL3 HGNC:21666 prev_symbol DPCR1 (see §8.109.1).
+- **Construction:** `build_fluxes_8109_gse310252.py` (SHA
+  `a6dad29534066e387504e65eadb8b1f43fa5a27adee9167293f0268e48923cd1`),
+  log2 values as deposited, increasing KRAS order,
+  KRAS = axis never a flux. Real CSV
+  `pdac_8109_gse310252_fluxes.csv` (SHA-256
+  `32e874537fc6de7ff3120d5882e24bed1c1e30c47bf664014ebbdc8a0e2a19ed`,
+  118 × 13).
+- **Nulls:** `build_null_894.py` (SHA
+  `298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683`),
+  seeds 9711–9720 + 42, `--control step`, whole-row
+  permutation. SHA of the null CSVs in `PROVENANCE_8109.md`.
+- **Runs:** `run_8109.sh` (SHA `89ed56d5…d83`), log
+  `runs_8109.log` (SHA `9c4f914c…2f1`), systemd unit
+  `v62-8109-gse310252`, 4 December 2026 22:47:00 → 23:24:44 UTC,
+  12/12 exit 0. Folders `results_fast_v62_8109_gse310252`,
+  `…_nul_s9711` … `s9720`, `…_nul_s42` (36 files each;
+  real `master_results.json` SHA-256 `cc60d951…e88c`,
+  s42 `6003589b…dcd`).
+- **Extraction:** `extract_8109.py` (SHA `fb9b1918…2af`),
+  `extraction_8109.json` (SHA
+  `d5dd6b72f577cc8f9263157778dcbf4c7e573aab18d1e03959a94b89576c36f1`),
+  cross-verification 12/12 at 0.0 exact.
+- **Nature of the rows:** each row of the real CSV is a
+  resected primary PDAC tumor (1 RNA-seq measurement per
+  deposited sample); each flux column is an instrumental
+  expression measurement (log2 RIN-corrected TPM, deposited);
+  `step` is a human rank (0..117, increasing KRAS order),
+  not a measurement; MUCL3 is the measurement of the gene historically
+  named DPCR1. No value invented, imputed or scaled
+  by this workstream.
+- **What is missing:** consolidation to 200 nulls; A2/LOO
+  registry and counts update (coordinator); per-sample NAT
+  characteristic (absent from the deposit); raw RNA-seq
+  files (not deposited by the authors); "All" F1/F2
+  reports in the old form (not produced by
+  master_results v6.2 fast).
+- **What was not done:** no merge into the white
+  book, no PDF, no Release, no GitHub push;
+  `tlogNext-pdac-phase2` and `universal-log-research` not
+  touched; Kaggle not touched; pipeline never modified.
+
+— End of §8.109. —
+
+### 8.110 Consolidation of GSE310252 to 200 nulls — SOLID: the SOLID at 10 nulls holds, one null above the real (4 December 2026)
+
+Eighteenth main pair, consolidation of §8.109; protocol frozen
+4 December 2026 18:30 EST (23:30 UTC) before any null construction and
+any run of the lot (`PROTOCOL_8110_gse310252_200nulls.md`, SHA-256
+`46bdc2b37e8de88d768e842f40ffde6a3b81edf99b6057dcc37de7c175dfd46a`);
+provenance `PROVENANCE_8110.md`. Pipeline v6.2, SHA `f07567c4…`
+verified before and after the lot. 200 pipeline nulls (10 old
+s9711–s9720 from §8.109 + 190 new s12001–s12190), 201 v6.2
+fast runs, 0 missing. Frozen split, mostly GitHub (Zackary's go "Launch
+both lots, publish everything together", 4 December 18:29 EST): 180
+GitHub Actions runs (blocks 0–17, seeds 12001–12180) + 10 local runs
+(block 18, seeds 12181–12190, cross-check anchor).
+
+## Verdict first
+
+**SOLID at 200 nulls — the eighteenth pair, GSE310252 (n = 118
+resected primary PDAC tumors, Dutch Pancreas Parel / Amsterdam
+UMC, 12 fluxes including MUCL3 ex-DPCR1), gives real `maxsep` 0.4090
+(0.4090395028144837) against a null median of 0.2058 and a
+null p95 of 0.3050: gap against the median +0.2033, gap
+against the p95 +0.1040, rank 200/201, and 195/200 real−null gaps
+above the 0.07 floor (97.5%).** The frozen rule §8.93 §4
+requires both branches for SOLID: real > p95 of the nulls AND
+≥ 95% of the nulls under the floor. Both branches pass:
+0.4090 > 0.3050, and 195/200 ≥ 190/200, a margin of 5 nulls. **The
+SOLID verdict at 10 nulls in §8.109 holds at 200 nulls** — neither the
+reversal of §8.101 (SOLID at 10 nulls turned FRAGILE at 200),
+nor that of §8.105 (FRAGILE turned SOLID): a confirmation.
+The p95 rises by +0.0436 (0.2614 → 0.3050) and the % under the
+floor falls from 100.0% to 97.5%, verdict unchanged. The real
+did not move (0.4090, same run as in §8.109).
+
+**And, in the same sentence, what bounds this SOLID: one null exceeds
+the real.** Null s12151 (GitHub) gives `maxsep` 0.5497
+(0.5496801275942244), i.e. a real−null gap of −0.1406: the
+real is rank 200/201, not 201/201. Five nulls in total are
+above the floor (gap ≤ 0.07), all GitHub; the 6th highest null
+(s12159, 0.3361, gap +0.0729) is already under the
+floor, by 0.0029. The margin on the second branch is
+5 nulls (195/200 against 190/200 required) — measured in §8.110.4,
+it is part of the verdict.
+
+| Gate (frozen rule §8.93 §4) | Required | Measured at 200 nulls | Outcome |
+|---|---|---|---|
+| Real `maxsep` > p95 of the 200 nulls | > 0.3050 | **0.4090** | **PASS** |
+| % of the nulls under the 0.07 floor | ≥ 95% | **97.5% (195/200)** | **PASS** |
+| Real − null median gap | — | **+0.2033** | — |
+| Real − null p95 gap | — | **+0.1040** | — |
+| Smallest real − null gap | > 0.07 | **−0.1406** (null s12151, 0.5497) | **FAIL** |
+| Rank of the real / 201 | — | **200/201** | — |
+| Nulls above the real | — | **1/200 (s12151)** | — |
+| v6.2 fast runs, exit 0 | 201/201 | **201/201** | **PASS** |
+| Extraction accuracy | 201/201 at 0.0 exact | **201/201, max gap 0.0** | **PASS** |
+| GitHub artifact integrity | 18/18, 180/180 | **18/18 `unzip -t`, 180/180 `gzip -t`, 0 corrupted** | **PASS** |
+
+**What this verdict says, and what it does not say.** It says that the
+`maxsep` signal is above the p95 of the 200 nulls and that 97.5%
+of the nulls are more than 0.07 from the real: the pair passes both
+branches of the frozen rule, and the SOLID at 10 nulls in §8.109 is
+confirmed at 200 nulls. It does not say that the real is at the top of
+its distribution: a permutation null (s12151, 0.5497) exceeds it
+clearly, and the upper tail counts 5 nulls above the
+floor. SOLID means "both branches of the frozen rule
+pass", not "no null exceeds the real". It says nothing
+clinical: the study concerns the instrument, not a remedy
+— no claim about pancreatic cancer is drawn from this
+lot. It does not update the A2/LOO registry: the registry
+belongs to the coordinator/parent (§8.99.4) — the accounting
+readings, under the two conventions in use, are in
+§8.110.7, the registry itself is not touched here.
+
+## 8.110.1 — Question, method, frozen rule
+
+### The question
+
+In §8.109, GSE310252 (118 resected primary PDAC tumors,
+Dutch Pancreas Parel / Amsterdam UMC, Lansbergen et al.,
+*Int J Cancer* 2026, PMID 42041032; RIN-corrected log2 TPM values
+as deposited) gave, against 10 fresh nulls
+s9711–s9720: real 0.4090 > p95 0.2614, and 10/10 gaps
+above the 0.07 floor (100.0%) — **SOLID at 10 nulls**,
+rank 11/11, smallest gap +0.1308. The frozen question here:
+does the full distribution of 200 nulls confirm SOLID?
+The precedents named in both directions forbid
+presenting the verdict at 10 nulls as consolidated: a SOLID at
+10 nulls can become FRAGILE at 200 nulls (§8.99 → §8.101,
+94.0% under the floor) and a FRAGILE at 10 nulls can become
+SOLID (§8.102 → §8.105, 96.5%).
+
+### The lot — 190 fresh nulls, seeds 12001–12190
+
+190 fresh nulls, built with the frozen builder
+`build_null_894.py` (SHA-256
+`298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683`,
+`--control step`, unchanged method: whole-row
+permutation, `step` column unchanged; s9711 byte-for-byte
+non-regression passed in phase A, before the lot — null s9711
+rebuilt with 894 is identical to the §8.109 file). Seeds
+12001–12190, disjoint from all earlier seeds
+(9711–9720, 10001–11200 and reserve 11201–11400 of the stratified lot
+§8.106, 9521–9710, 9511–9520, 9311–9500, 9301–9310, 9111–9300,
+9101–9102, {42} — exact arithmetic check before
+freezing, protocol §1). Frozen split, cut into whole blocks of
+10, mostly GitHub: GitHub Actions, blocks 0–17 (seeds
+12001–12180, 180 runs); local, block 18 (seeds 12181–12190,
+10 runs, local cross-check anchor: GHA vs
+local comparison, same role as in §8.101/§8.103 B2/§8.105). Seed
+formula, identical on both sides: `FIRST = 12001 + bloc*10`,
+`LAST = FIRST + 9`.
+
+### Frozen verdict rule (§8.93 §4)
+
+Floor 0.07. `maxsep` = principal score, read in
+`master_results.json` →
+`run_pipeline/threshold_metadata/threshold_optimization/best_config/metrics/max_separation`.
+Null distribution = the 200 nulls (10 old s9711–s9720 +
+190 new s12001–s12190); s42 excluded (reference null
+§8.109: maxsep 0.1630, gap +0.2461, already counted in the classic
+A2 in §8.109).
+
+- **SOLID** if real `maxsep` > p95 of the 200 nulls AND ≥ 95% of the
+  nulls under the floor (real − null > 0.07 for ≥ 95% of the nulls).
+- **FRAGILE** if real > null median but ≤ p95, or 50–95%
+  of the nulls under the floor.
+- **NO** if real ≤ null median or < 50% of the nulls under the
+  floor.
+- Reported: d vs median, d vs p95, rank of the real out of
+  201, % of nulls under the floor, null p95 and median,
+  smallest gap and seeds of the nulls above the floor.
+- Companion scores extracted for each run (analysis only,
+  never a condition of the verdict): pipeline MC
+  (0.3·s_norm + 0.3·stability + 0.2·robustness + 0.2·sharpness),
+  Delta (holographic tension), L7a (coherence), L7b
+  (robustness), falsification, F1/F2, cascade T_-2..T_+2.
+
+### Applying Zackary's correction of 21 November 2026
+
+Wording as analysis only, never prediction: the
+verdict says what the data show for this pair against
+this null distribution, not what the pair "would predict".
+No threshold is discarded for non-monotonicity; no flux used as a
+control axis is an analysed flux (the `step` control is excluded
+from the fluxes by pipeline construction). What is IN the
+pipeline: the flux CSV (12 v4 genes, ascending KRAS order,
+`step` column), nothing else. Brought in afterwards, with no return into
+any parameter: the translation onto the KRAS axis, the nulls, the
+direct tests, the verdict under the frozen rule. The pipeline
+never sees the physical control variable (T) nor the ground
+truth; the KRAS order is an analysis axis, not a time.
+
+## 8.110.2 — The lot: execution
+
+**Local track (10 runs, seeds 12181–12190).** Same command per run
+as in §8.109: `python3 universal_v6.2.0_cohen.py --input
+<null csv> --mode fast --output
+results_fast_v62_8110_gse310252_nul_s<seed>`. Launcher
+`run_lot_parallel2.sh` (as is, unmodified), 2 workers in
+parallel, task file `tasks_8110.txt`, logs `logs_8110/`,
+launched via `systemd-run` (unit `v62-lot-8110`), surveillance
+hook `watch_8110.sh` (unit `v62-lot-8110-watch`, 15-min
+tour, relaunches until the 10 local `master_results.json` are
+present). Construction of the 10 null CSVs:
+`build_nulls_8110.sh` (SHA `cf84d202…`), SHAs in
+`nulls_8110_local_sha256.json` (SHA `966579b3…`, 10/10 built,
+distinct SHAs), after the s9711 byte-for-byte non-regression
+(phase A).
+
+Run log (`watch_8110.log`, UTC times): 4 December
+23:31:05 V6 SHA verified before the lot
+(`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`);
+23:31:13 0/10 (tour 1); 23:46:40 2/10 (tour 2); 5 December
+00:02:09 6/10 (tour 3); **00:17:22 DONE: 10/10
+`master_results.json`; v6.2 SHA verified after the lot** (marker
+`LOT_8110_DONE`, 2026-12-05T00:17:22Z, i.e. 4 December 19:17:22 EST).
+10/10 runs exit 0, 0 failures (`logs_8110/summary_20261204T233105Z.log`),
+~46 min of clock time (n = 118, ~9 min/run in parallel x2).
+
+**GitHub track (180 runs, seeds 12001–12180).** Workflow
+`pipeline-nulls-lot-8110-consolidation.yml` (SHA-256
+`32af1390bab73d6f72f0d4386684db837e06dd9cb37c9c84bd51956f2fcec16c`),
+matrix `pair: [gse310252]` × `block: [0..17]` (18 jobs),
+manual trigger (`workflow_dispatch`) by the parent,
+regeneration of the nulls on the runner with the frozen builder
+`scripts/build_null_894.py` (`--control step`), SHA check
+of v6.2 + real CSV + builder before running, artifacts
+`nulls-8110-gse310252-s12001-s12010` … `s12171-s12180` (one per
+job, `master_results.json.gz` only, 7-day retention).
+Run ID **47453560189**: **18/18 jobs `success`** (4 December in the evening
+EST, around 19:19–20:15 according to the parent; the exact times of the
+GitHub run are not recorded in the files held here,
+cautious wording). Artifacts downloaded by the parent
+(18/18), extracted into
+`results_fast_gha_8110_gse310252_nul_s<seed>/` — **180/180
+`master_results.json` present**; integrity: `unzip -t` 18/18
+OK, `gzip -t` 180/180 OK, 0 corrupted.
+
+**Local cross-check anchor (block 18 vs GitHub).** The 10
+local nulls (s12181–s12190): min 0.1414, median 0.2180, max
+0.2965, **10/10 under the floor**, all within the range of the 180
+GitHub nulls (min 0.1293, median 0.2054, p95 0.3099, max 0.5497;
+175/180 under the floor). Ranked each among the 180 GitHub
+nulls plus itself (181 values), each local null falls between
+rank 5 and rank 168: no local null is out of range, none
+is extreme. Local median 0.2180 against GitHub median
+0.2054 — a median gap over 10 draws only. No visible
+platform effect (descriptive comparison, 10 local nulls
+only, not a test), as in §8.105.
+
+**Extraction and aggregation.** Guard: `extract_8110.py`
+(SHA-256
+`67c56d270507d37fe00ca9989f79f8c49809f21eb1d49a174eb33820da4a910d`,
+adapted from `extract_8105.py` and from `extract_8109.py` for the
+KRAS reading) refuses to aggregate an incomplete lot (exit 2) — it
+was only run after the 201 `master_results.json` (1 real +
+10 old + 10 local + 180 GitHub), verified present and valid
+JSON (0 invalid). Output: `extraction_8110.json` (SHA-256
+`1a8e5865a2ada6348cbda32a19c8fad0f3ea4fd002c4c78940b480a3d9dd8cfa`)
++ printed table. **Independent cross-check**
+(`verify_8110_independent.py`, SHA-256
+`c2720df9cbcb51884896e25468f05c29867deb2fa3f4eb5f67b0242410636c6c`,
+second route, direct read path, without the code of
+`extract_8110.py`): the 201 `maxsep` values re-read one by one —
+**201/201, max gap 0.0**; it produces the table
+`nulls_8110_gse310252_table.csv` (SHA-256
+`bf22c84ec22eb11c43642b2ba5d2c2f984651c10857c5220405bb4fcbf69bc95`,
+202 lines: header + real + 200 nulls; tracks: 10 `ancien`,
+180 `github`, 10 `local`). p95 by linear interpolation
+(numpy default method), standard median. Pipeline MC =
+0.3·s_norm + 0.3·stability + 0.2·robustness + 0.2·sharpness
+(§8.93 replica formula).
+
+## 8.110.3 — Full table — real vs 200 pipeline nulls
+
+Ascending rank /201, real included: rank 201 = real above the
+200 nulls; rank 200 = 1 null above the real. Frozen floor
+0.07: % of nulls whose real−null gap exceeds 0.07, i.e. of the
+nulls under 0.3390 (0.4090 − 0.07). d vs median = real maxsep −
+null median. The full table (200 lines) is
+`nulls_8110_gse310252_table.csv`; the table below gives the
+summary and the 5 nulls that are not under the floor.
+
+| Measure | 10 nulls (§8.109) | 200 nulls (§8.110) |
+|---|---|---|
+| Real `maxsep` | 0.4090 | **0.4090 (unchanged)** |
+| Null median | 0.2147 | **0.2058** |
+| Null p95 | 0.2614 | **0.3050** |
+| Null min–max | 0.1644–0.2783 | **0.1293–0.5497** |
+| % under the 0.07 floor | 100.0% (10/10) | **97.5% (195/200)** |
+| d vs median | +0.1943 | **+0.2033** |
+| d vs p95 | +0.1477 | **+0.1040** |
+| Rank of the real | 11/11 | **200/201** |
+| Nulls above the real | 0/10 | **1/200 (s12151)** |
+| **Verdict** | **SOLID** | **SOLID** |
+
+The 5 nulls whose real−null gap is ≤ 0.07 (sorted by decreasing
+maxsep, full values re-read in `extraction_8110.json`):
+
+| Null | Track | maxsep | real−null gap |
+|---|---|---|---|
+| s12151 | GitHub | 0.5496801275942244 | −0.14064062477974065 |
+| s12025 | GitHub | 0.3575864011903666 | +0.05145310162411709 |
+| s12150 | GitHub | 0.3548266857808206 | +0.0542128170336631 |
+| s12156 | GitHub | 0.3512738512892131 | +0.05776565152527058 |
+| s12043 | GitHub | 0.343920728416478 | +0.06511877439800567 |
+
+The other 195 nulls are all more than 0.07 from the real; the 6th
+null (s12159, GitHub, 0.33614147513879095) is at
++0.07289802767569276, i.e. 0.0029 above the floor. The
+5 nulls above split 0 old / 5 GitHub / 0 local:
+the upper tail comes neither from the old ones nor from the local anchor, and
+the local anchor (10 nulls, 0 above the floor) is consistent
+with the overall rate (5/200 = 2.5% — 0.25 expected over 10
+draws). The highest null of the 10 old ones (s9716, 0.2783)
+is far under the floor at 200 nulls: the 10 old ones remain
+100% under the floor, median 0.2147, p95 0.2614, rank of the
+real 11/11 against them alone.
+
+## 8.110.4 — Reading — SOLID verdict, honest margin
+
+The frozen rule §8.93 §4 is applied as is, with no
+adjustment. Branch 1 — real > p95 of the nulls: 0.4090 > 0.3050,
+**passes** (gap +0.1040). Branch 2 — ≥ 95% of the nulls under the
+floor: 195/200 = 97.5%, **passes** — 190/200 were required.
+**Verdict: SOLID.** Both branches pass, with no ambiguity
+about the rule itself, and the SOLID at 10 nulls in §8.109 holds.
+
+Three reading precisions, all measured:
+
+1. **One null exceeds the real, and by a lot.** s12151 gives
+   0.5497, i.e. 0.1406 above the real — it is not a null
+   "almost equal" to the real like s9667 in §8.105 (+0.0110),
+   it is a permutation whose `maxsep` separation exceeds
+   that of the real KRAS order. Rank 200/201 says it as it is.
+   The frozen rule does not require rank 201/201: it requires
+   real > p95 and ≥ 95% under the floor, and both pass.
+   But the upper tail of this distribution is real: 5
+   nulls above the floor, one of them far above the real,
+   and the 6th 0.0029 from the floor. SOLID does not mean
+   "the real dominates all permutations".
+2. **The margin is five nulls on the second branch.**
+   195/200 against 190/200 required — a wider margin than in
+   §8.105 (3 nulls), narrower than a 100% at 10 nulls
+   suggested. The consolidation shifted the distribution
+   in the expected direction when going from 10 to 200 draws:
+   p95 +0.0436 (0.2614 → 0.3050), null max 0.2783 →
+   0.5497, % under the floor 100.0% → 97.5%, while the
+   median fell slightly (0.2147 → 0.2058, −0.0090) and
+   d vs median rose (+0.1943 → +0.2033). The
+   verdict did not flip, neither in one direction (§8.101) nor in
+   the other (§8.105): confirmation.
+3. **The real did not move.** 0.4090 in §8.109 as here, threshold
+   13.3333, same components (s_norm 0.2017, stability 0.9832,
+   robustness 1.45×10⁻³⁵, sharpness 0.0282). What changed
+   is the measured distribution: at 10 nulls, no null
+   approached the floor (smallest gap +0.1308); at 200
+   nulls, the upper tail exists and is named. The consolidation
+   did not invent the solidity, it measured it over 200
+   draws — with its tail.
+
+## 8.110.5 — Direct tests in support (they do not decide)
+
+The real is the same as in §8.109 (same CSV, SHA `32e87453…a19ed`):
+the Spearman of each flux vs KRAS is therefore unchanged, re-read
+in `extraction_8110.json` and identical bit for bit to
+`extraction_8109.json` (KRAS re-read from the deposited matrix
+`GSE310252_matrix2log_20251117.txt.gz`, ENSG00000133703, sorted
+ascending = order of the real CSV; same method as in §8.109):
+
+| Flux | ρ vs KRAS |
+|---|---|
+| PGC | +0.0339 |
+| REG4 | **+0.3131** |
+| CLDN18 | **+0.3285** |
+| MUC17 | +0.1873 |
+| MUCL3 (ex-DPCR1) | +0.0775 |
+| CR2 | +0.0111 |
+| KRT20 | +0.1868 |
+| MUC2 | +0.0328 |
+| GSTM1 | **−0.2854** |
+| CEACAM5 | **+0.3485** |
+| CLCA1 | +0.0154 |
+| MUC16 | −0.0428 |
+
+**Median Δρ +0.0557 (0.05571247997887821); positive fluxes
+10/12.** The data show the same direct order as in
+§8.109, weakly convergent: CEACAM5 (+0.3485), CLDN18
+(+0.3285) and REG4 (+0.3131) are the most ordered with KRAS,
+MUC17 (+0.1873) and KRT20 (+0.1868) follow, the others are
+close to zero; GSTM1 rises against KRAS (−0.2854) and MUC16
+is slightly negative (−0.0428). The direct tests do not
+decide the verdict: they describe the order per flux, nothing
+more. The consolidation to 200 nulls changes nothing to this
+finding: it was already written in §8.109.5, it is confirmed as
+it is.
+
+## 8.110.6 — Companion scores
+
+The companion scores are reported for analysis only,
+never a condition of the verdict. MC never alone.
+
+- **MC (secondary, does not decide).** Real MC 0.3611
+  (0.3611128100818186; 0.3·s_norm + 0.3·stability +
+  0.2·robustness + 0.2·sharpness). MC of the 200 nulls: median
+  0.3331, p95 0.4488, min 0.3198, max 0.5403. **25/200 nulls
+  have an MC greater than or equal to the real**: the MC does not separate
+  the real from the null on this pair, consistent with the finding
+  §8.35 (the MC does not separate real and null on the main
+  pairs) — here `maxsep` separates under the frozen rule
+  while the MC does not separate, the two scores diverge,
+  and `maxsep` is the principal score, the MC secondary.
+- **Delta (holographic tension).** Real Delta 1.952884.
+  Falsification Δ vs null: 0.177498, **not significant**
+  (`is_significant_nonlinearity: false`). Delta remains
+  unexplained (§8.103); this lot does not touch it — the falsification
+  is reported as extracted, with no interpretation as a
+  verdict.
+- **L7a (coherence).** Direction **up**, overall confidence
+  0.3358 (0.3358394341523926). **L7b (robustness).** Verdict
+  **FRAGILE** (mode `light`) — the real's L7b is FRAGILE
+  while `maxsep` is SOLID: the two readings do not
+  bear on the same object (L7b judges the robustness of the
+  detection, `maxsep` the separation against the null), and the
+  verdict of this section is that of the frozen rule §8.93
+  §4, not that of L7b.
+- **F1/F2 and cascade.** F1 max speed 0.6561
+  (0.6561346746431012); F2 max curvature 0.2443
+  (0.24428482649061625). Cascade T_-2..T_+2: [4.1459;
+  29.0120; 60.7646; 64.3129; 100.0] (in % of the axis). The
+  `best_config` threshold is 13.3333 (13.333333333333334;
+  11.3% of the axis, 118 tumors).
+
+## 8.110.7 — What this changes and does not change
+
+**What this changes.** The verdict of GSE310252 goes from SOLID
+at 10 nulls (§8.109, outside the 200-null registry) to **SOLID at 200
+nulls**: it is the eighteenth pair judged at 200 nulls, the
+seventh PDAC pair SOLID at 200 nulls, the eighth counting
+HP35. Before this lot: 17 pairs judged at 200 nulls, 7 SOLID
+(6 PDAC + HP35). After: 18 pairs judged, 8 SOLID (7 PDAC +
+HP35).
+
+**Registry — the two conventions, named explicitly.**
+Two denominator conventions coexist in the project; both
+readings are recorded here so that neither is read
+alone, and the parent decides at fusion (the registry belongs
+to the coordinator/parent, §8.99.4 — it is not updated in
+this task).
+
+- **Frozen protocol §5 convention** (PDAC denominator =
+  number of PDAC pairs judged at 200 nulls; PDAC readings
+  alone and with HP35; LOO = removing one SOLID pair):
+  A2-distrib **7/17 PDAC, 8/18 with HP35**; LOO **6/16 PDAC,
+  7/17 with HP35**. This is the reading published by
+  `extraction_8110.json` (`a2_lecture`).
+- **§8.101.7 convention as applied in §8.105**
+  (denominator = total number of pairs judged at 200 nulls;
+  in §8.105: 6/17 PDAC, 7/17 with HP35): A2-distrib **7/18
+  PDAC, 8/18 with HP35**; LOO **6/16 PDAC, 7/17 with HP35**.
+
+The two conventions differ only by the denominator of the
+PDAC reading (17 PDAC pairs judged against 18 pairs judged in
+total); the numerator (7 SOLID PDAC, 8 with HP35), the reading
+with HP35 (8/18) and the LOO (6/16 PDAC, 7/17 with HP35) are
+identical in both. The decision between 7/17 and 7/18
+belongs to the parent at fusion.
+
+**What does not change.** Classic A2: this lot does not touch
+it — the seed-42 null of GSE310252 was already run in §8.109
+(maxsep 0.1630, real−s42 gap +0.2461 > 0.07, already counted);
+**classic A2 remains 13/18, unchanged**. C3 remains lifted (§8.71)
+— this lot does not re-test it, it does not touch it. The three
+co-expression blocks (stomach/mucus, immune, DNA
+repair), the PRMT5 effect that follows MTAP and not CDKN2A, and the
+clinical results reported elsewhere (daraxonrasib,
+vopimetostat + daraxonrasib) are unchanged. §8.109 remains
+published as is: its SOLID verdict at 10 nulls was correct
+against 10 nulls, and it is confirmed — not superseded — by the
+consolidation to 200 nulls.
+
+## 8.110.8 — Limits and debts
+
+- **One null above the real.** s12151 (0.5497) exceeds the real
+  by 0.1406; rank 200/201. The frozen rule passes, but the upper
+  tail of the permutation distribution contains
+  separations greater than that of the real order — named as
+  it is, not smoothed over.
+- **SOLID by five nulls on the second branch.** 195/200
+  against 190/200 required; the 6th null (s12159) is 0.0029
+  above the floor. The verdict describes the position of the real
+  in this precise distribution of 200 nulls, not in an
+  ideal distribution. A lot of 200 other nulls would give a
+  neighbouring %, not an identical one — sampling limit of the p95 and
+  of the % at 200 draws, named in §8.53 and in §8.98.7.
+- **MC: 25/200 nulls above or at the level of the real.** Real MC
+  0.3611, null median 0.3331, p95 0.4488: the MC does not
+  separate on this pair (§8.35). It is not the verdict
+  score, but its divergence from `maxsep` is part of the
+  finding.
+- **L7b FRAGILE and non-significant falsification while
+  `maxsep` is SOLID.** L7b FRAGILE (mode `light`),
+  falsification Δ vs null 0.177498, significant `false`. These
+  readings do not bear on the same object as the frozen rule
+  §8.93 §4; they are reported, not resolved here.
+- **Stratified consolidation not done for this pair.** The
+  200 nulls are whole-row permutations without
+  stratification; the stratified null of §8.106 has not been
+  applied to GSE310252. What is missing is named: the question
+  "does the signal survive the stratified null" remains open for
+  this pair as for the others.
+- **Cohort limits of §8.109, unchanged.** log2 values of
+  RIN-corrected TPM (`removeBatchEffect`, limma), Ensembl
+  GRCh37 v75 reference, taken as deposited without
+  re-transformation: part of the signal or of its absence
+  could stem from this nature — not tested here. Neoadjuvant
+  treatment and immediate surgery mixed, with no
+  per-sample NAT characteristic in the deposit: no
+  subgroup was built. Independence to the project standard
+  (centre, biobank, dates, absence of declaration),
+  not proven patient by patient; possible overlap with
+  E-MTAB-6830 (Amsterdam, cohort not held) named in §8.109.
+  One flux out of twelve bears the name MUCL3 (ex-DPCR1) via HGNC
+  symbol → ENSG mapping, verified live — named everywhere,
+  never hidden.
+- **GitHub nulls: CSVs not held locally.** The 180 nulls
+  of seeds 12001–12180 were built on the GitHub
+  runner with the frozen builder (same seed → same file, the
+  builder is deterministic) and their `master_results.json`
+  are held locally (180/180, 0 corrupted); the null CSVs
+  themselves are not on the local disk. Their
+  identity rests on the frozen builder + the seed formula
+  + the workflow SHA checks (v6.2, real CSV,
+  builder), not on a local bit-for-bit comparison — unlike
+  the 10 local nulls, whose SHAs are in
+  `nulls_8110_local_sha256.json`. Same limit as in §8.98,
+  §8.101 and §8.105.
+- **GitHub run times.** Run 47453560189 (18/18 jobs
+  `success`) is dated 4 December in the evening EST, around
+  19:19–20:15 according to the parent; the exact times are not
+  recorded in the files held here.
+- **A2-distrib denominator.** See §8.110.7: 7/17 (protocol
+  §5) against 7/18 (§8.101.7 convention applied in §8.105).
+  Decision left to the parent at fusion.
+- **§8.109 remains published as is.** Its SOLID verdict at 10
+  nulls is not rewritten: it was correct against 10 nulls, and
+  the consolidation to 200 nulls confirms it.
+
+## 8.110.9 — Provenance
+
+- Data source (taken from §8.109): NCBI GEO **GSE310252**,
+  "Transcriptome-based classification of resected pancreatic
+  ductal adenocarcinoma enhances prognostic modelling accuracy
+  of overall survival following adjuvant treatment",
+  Lansbergen MF, Lanting VR, Manoukian P et al., *Int J
+  Cancer* 2026, PMID 42041032
+  (https://pubmed.ncbi.nlm.nih.gov/42041032/); Dutch
+  Pancreas Parel / Amsterdam UMC cohort, 118 resected primary
+  PDAC fresh-frozen tumors, cellularity > 30%, 461 collected →
+  118 sequenced, platform GPL24676 (Illumina NovaSeq 6000).
+  Series: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310252
+  Deposited matrix `GSE310252_matrix2log_20251117.txt.gz`
+  (19711328 bytes, SHA-256
+  `d902a680aa7b6e2e26d0f477e6c457263e11797421cc5ac6c700afb75f80159c`,
+  33129 ENSG × 118 samples, 0 NaN):
+  https://ftp.ncbi.nlm.nih.gov/geo/series/GSE310nnn/GSE310252/suppl/GSE310252_matrix2log_20251117.txt.gz
+  Nature of the values: isofox TPM (Hartwig), RIN-corrected by
+  `removeBatchEffect` (limma), log2, Ensembl GRCh37 v75 —
+  deposited instrumental measurements, no transformation
+  added by this project (see `PROVENANCE_8109.md`, SHA-256
+  `17bf209c541e894290606658a5d6489ad2402267423290e22fdbeb4cf7832b3a`,
+  and `section_8.109_gse310252.md`, SHA-256
+  `c97ee076347a4312b04a03fac3ec770a32a659968cde76aad1f0ccf2c4d8acec`).
+- Frozen protocol: `PROTOCOL_8110_gse310252_200nulls.md`
+  (16052 bytes, SHA-256
+  `46bdc2b37e8de88d768e842f40ffde6a3b81edf99b6057dcc37de7c175dfd46a`),
+  frozen 4 December 2026 18:30 EST before any construction and any
+  run; Zackary's go "Launch both lots, publish everything
+  together" (4 December 18:29 EST).
+- Pipeline: `universal_v6.2.0_cohen.py`, SHA-256
+  `f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+  verified before (23:31:05Z) and after the local lot, never
+  modified.
+- Real CSV: `pdac_8109_gse310252_fluxes.csv`, SHA-256
+  `32e874537fc6de7ff3120d5882e24bed1c1e30c47bf664014ebbdc8a0e2a19ed`,
+  118 lines × 13 columns (`step` column 0..117, human rank
+  of ascending KRAS order, then 12 v4 fluxes: PGC, REG4, CLDN18,
+  MUC17, MUCL3, CR2, KRT20, MUC2, GSTM1, CEACAM5, CLCA1,
+  MUC16). The real was not re-run here: the run
+  `results_fast_v62_8109_gse310252` is the same as in §8.109.
+- Builder: `nulls_lot_next/scripts/build_null_894.py`, SHA-256
+  `298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683`
+  (`--control step`); s9711 byte-for-byte non-regression
+  passed in phase A. Local construction:
+  `build_nulls_8110.sh` (SHA
+  `cf84d2029150133a5f5e14cf3fc55513134093f84a3757f8d833fc49183a379d`),
+  SHAs of the 10 local CSVs in `nulls_8110_local_sha256.json`
+  (SHA `966579b3178e3ed4cb6f83097711daa9950930bc70d165c52e646618a8c62cf5`).
+- Local track: `run_lot_parallel2.sh` (unmodified),
+  `tasks_8110.txt` (SHA `4751b665…`), `logs_8110/` (10 logs +
+  summary `summary_20261204T233105Z.log`), systemd unit
+  `v62-lot-8110`, hook `watch_8110.sh` / `watch_8110.log`
+  (23:31:13Z 0/10; 23:46:40Z 2/10; 00:02:09Z 6/10;
+  00:17:22Z 10/10 DONE), marker `LOT_8110_DONE` (10/10,
+  2026-12-05T00:17:22Z, V6_SHA_OK).
+- GitHub track: workflow
+  `pipeline-nulls-lot-8110-consolidation.yml` (SHA-256
+  `32af1390bab73d6f72f0d4386684db837e06dd9cb37c9c84bd51956f2fcec16c`),
+  matrix `pair: [gse310252]` × `block: [0..17]`; run ID
+  **47453560189**, 4 December 2026 in the evening EST (around 19:19–20:15
+  according to the parent, exact times not recorded here),
+  **18/18 jobs `success`**; artifacts
+  `nulls-8110-gse310252-s12001-s12010` … `s12171-s12180` (18,
+  `master_results.json.gz` only, 7-day retention);
+  18 artifacts downloaded by the parent (`unzip -t` 18/18 OK,
+  `gzip -t` 180/180 OK, 0 corrupted); extracted into
+  `results_fast_gha_8110_gse310252_nul_s<seed>/` (180/180
+  `master_results.json`).
+- Old §8.109 nulls: folders
+  `results_fast_v62_8109_gse310252_nul_s9711` … `s9720`
+  (10/10); real: `results_fast_v62_8109_gse310252` (same run
+  as in §8.109, not re-run).
+- Aggregation: `extract_8110.py` (12344 bytes, SHA-256
+  `67c56d270507d37fe00ca9989f79f8c49809f21eb1d49a174eb33820da4a910d`);
+  output `extraction_8110.json` (16951 bytes, SHA-256
+  `1a8e5865a2ada6348cbda32a19c8fad0f3ea4fd002c4c78940b480a3d9dd8cfa`);
+  independent cross-check
+  `verify_8110_independent.py` (5180 bytes, SHA-256
+  `c2720df9cbcb51884896e25468f05c29867deb2fa3f4eb5f67b0242410636c6c`):
+  201/201 `maxsep`, max gap 0.0; table
+  `nulls_8110_gse310252_table.csv` (20824 bytes, SHA-256
+  `bf22c84ec22eb11c43642b2ba5d2c2f984651c10857c5220405bb4fcbf69bc95`,
+  202 lines).
+- Direct tests: KRAS log2 values re-read from the deposited
+  matrix `GSE310252_matrix2log_20251117.txt.gz`
+  (ENSG00000133703), `pandas` Spearman, 118 values, ascending
+  order = CSV order; ρ identical bit for bit to
+  `extraction_8109.json` (SHA-256
+  `d5dd6b72f577cc8f9263157778dcbf4c7e573aab18d1e03959a94b89576c36f1`).
+- Nature of the rows: each row of the real CSV is a resected
+  primary PDAC tumor (1 RNA-seq measurement per deposited
+  sample); each flux column is an instrumental expression
+  measurement (RIN-corrected log2 TPM, deposited);
+  `step` is a human rank (0..117, ascending KRAS order),
+  not a measurement; the nulls are whole-row permutations
+  of the same CSV (same values as a multiset, order
+  destroyed, `step` unchanged) — permutation nulls, not
+  independent replications: the verdict measures the position
+  of the real in this precise distribution of 200 permutations.
+  No value invented, imputed or rescaled.
+- What is missing: stratified consolidation (§8.106) not done
+  for this pair; CSVs of the 180 GitHub nulls not held
+  locally; per-sample NAT characteristic (absent from the
+  deposit); raw RNA-seq files (not deposited by the
+  authors); A2-distrib denominator decision left to the parent;
+  registry update (parent/coordinator).
+- This section: `section_8.110_consolidation_gse310252_200nuls.md`
+  (SHA to be noted in the task report); provenance:
+  `PROVENANCE_8110.md` (SHA to be noted in the task
+  report). No GitHub push, no workflow trigger,
+  no fusion into the white book, no PDF,
+  no Release in this task — fusion, PDF, push and
+  Release by the parent after this report. Repositories
+  `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle
+  never touched.
+
+— End of §8.110. —
+
 ### 8.5 Synthesis of the 4 versions — what moves, what does not move
 
 | | v1 (raw) | v2 (excluding purity) | v3 (+ correction) | v4 (+ excluding sex) |
@@ -28757,5 +30540,9 @@ direction.
 - **28 Nov. 2026, 12:36 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `eb110283`, §8.104 (figures + evidence matrix + English translation), RELEASE v6.2-8.104 TO BE CREATED BY THE PARENT.** Zackary's go (standing rule "Always github and pdf!!!"). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `1caf28b3` → new head `eb110283` (5 commits, verified by direct reading: `8d65c42b` (1a — FR white book, README, PROVENANCE_8104.md, §8.104 sections + insertion_figures.md, fuse_8104.py, fuse_8104_en.py, translate_captions_9b.py, build_pdf_en.py, 9 files); `e020015a` (1b — EN white book alone, 2,178,688 bytes); `20800c2` (figures — `.gitkeep` placeholder, figures/ folder created); `49b464f` (figures — 38 files: MANIFESTE.md + 37 PNGs, 33 MB); `122dc41` (figures — placeholder removed); `eb110283` (MANIFEST_SHA256.txt); snapshot 4,822,866 bytes + figures 33 MB). Content: FR white book §8.1–§8.104 (29,295 lines, SHA `0fdaddc9…`, verified by raw bit-for-bit), EN white book (28,220 lines, SHA `c7f1060d…`, verified by raw bit-for-bit), FR PDF 1618 pages (47,227,495 bytes, SHA `d5e29cba…`), EN PDF 594 pages (34,995,421 bytes, SHA `04146171…`), MANIFEST 1,780 entries (bit-for-bit identical remotely, SHA `bad271dd…`), figures/ 38 files (37 PNGs verified by raw download + SHA-256, 0 mismatches; MANIFESTE.md SHA `3c8752ca…`). No suite push: `tlogNext-cancer-pdac-suite` has been archived since 27 Nov. (read-only). Release `v6.2-8.104`: FR PDF + EN PDF + TCGA tarball to be created by the parent (not by the finisher). This entry closes the mention "GitHub push to come" in the §8.104 merge entry above.
 
 - **28 Nov. 2026: CONSOLIDATION OF GSE313117 AT 200 NULLS — SOLID (§8.105), FRENCH PDF 1650 PAGES, ENGLISH PDF 603 PAGES.** Zackary's go « Yes, launch it mostly on GitHub » (28 Nov. 13:21, after the §8.101 measurement: 90 GitHub runs in 29 minutes against ~12 h locally). Protocol frozen BEFORE any run (`PROTOCOL_8105_gse313117_200nulls.md`, 248 lines, SHA `958462c7…`, frozen 28 Nov. 13:25): 190 fresh nulls, seeds 9521–9710 (disjoint from 9511–9520, 9311–9500, 9301–9310, 9111–9300, {42}), builder `build_null_894.py` (SHA `298a7791…`, --control step mandatory, method unchanged: whole-row permutation, control column unchanged), split GitHub blocks 0–17 (seeds 9521–9700, 180 runs) / local block 18 (seeds 9701–9710, 10 runs, cross-check anchor). Incident in phase A: the flux CSV `data_flux/pdac_8102_gse313117_fluxes.csv` was ABSENT from the repository (never pushed in the §8.103 publication) — the coordinator stopped correctly at step 1; CSV pushed by the parent (commit `85c4cdda`, SHA verified `6b83243f…`), YAML pushed via browser (commit `f7cdddf1`). Blocking non-regression PASSED: null s9511 rebuilt with 894 is bit-identical to the §8.102 file (SHA `d254d0c9…`). Batch complete: GitHub run `46178766261`, 18/18 jobs success, ~29 min (180 runs); local 10/10 exit 0; artifacts downloaded 18/18 zips, 180/180 `master_results.json.gz` valid; extraction 201/201 `master_results.json` (10 old §8.102 + 180 GitHub + 10 local), 0 invalid JSON, independent second route 201/201 at 0.0 exact. **Verdict SOLID** (frozen rule §8.93 §4): real maxsep 0.4261 > null p95 0.3470 (+0.0791) AND 193/200 nulls below the 0.07 floor (96.5%, 190/200 required); rank 201/201, 0 nulls above; highest null s9667 at 0.0110 from the real; second branch passed by only 3 nulls — narrow margin, named as such. The FRAGILE at 10 nulls in §8.102 does not survive — in the opposite direction from §8.101 (SOLID → FRAGILE). Companions (analysis only): real MC 0.3637 (null median 0.3363, p95 0.3965, 20/200 above — does not separate), Delta 1.3785, falsification 1.0426 significant, L7a up (0.3479), L7b FRAGILE (light), F1 50.1368, F2 20.5942; direct tests unchanged (median Δρ +0.3070, 11/12 positive). **Registry:** A2-distrib 6/17 PDAC pairs (7/17 counting HP35), LOO 6/16 (5/15 PDAC pairs) — §8.101.7 convention (denominator = pairs judged at 200 nulls, now 17); the six SOLID PDAC pairs at 200 nulls are TCGA v4, IMMUNE_TCGA, PARP_TCGA, GSE57495, ICGC, GSE313117 (+ HP35); classic A2 unchanged 12/17, LOO 11/16; C3 stays lifted. Section `section_8.105_consolidation_gse313117_200nuls.md` (555 lines, SHA `1e017e85…38ebc`, 9 sub-sections), provenance `PROVENANCE_8105.md` (267 lines, SHA `20e82f97…dbdb1`), table `nulls_8105_gse313117_table.csv` (202 lines, SHA `f91b76f7…baa`), extraction `extraction_8105.json` (SHA `5f543dc6…e000`). Merges by the parent: FR `fuse_8105.py` (SHA `de1bb7c7…522`, 199 lines) — §8.105 before « ### 8.5 », §7 row 111, executive summary updated (7 SOLID pairs, A2-distrib 6/17 / 7/17, §6 row 7/17, completion line, header 29,855 lines §8.105 version), 0 doubled title, backup `livre-blanc-pdac-v6.md.bak-8105`; merged white book 29,855 lines, SHA `85825319…`. **English translation (wave 10):** section `vague_10a_en.md` (534 lines, SHA `e330f0d3…52af5`, 1,348 numbers = 1,348, 15 full SHAs = 15, 0 difference) and blocks `vague_10b_en.md` (19 lines, SHA `fdefce5f…b3e9d`, 105 numbers = 105, 0 difference), verified with `verify_wave_10.py` (SHA `7ebf7897…6c7b93`, variant of `verify_wave.py` taking the source file as argument, §8.105 not yet in the French white book at verification time); EN `fuse_8105_en.py` (SHA `049c3205…226d`, 200 lines) — same anchors, 28,759 lines, SHA `85038493…`. Global FR ↔ EN check after insertion: 434 full SHAs on each side, 0 difference; 103 §8.x titles on each side; « 8.105 » 26 = 26; images 37 = 37. **French PDF** regenerated with the `.src/` chain (`build_appendix.py` then `build_pdf.py`, WeasyPrint 70.0, systemd unit `pdf-build-8105`, END 21:32:50 Montreal time, 28 Nov., EXIT 0 — machine restarted overnight, PDF already written to disk at 02:32:50 UTC, nothing lost): **1650 A4 pages, 47393916 bytes, SHA-256 `464f02f1815be1ae3117910dca6b1747bed10a92c55c14e6973c353140962ae0`** (old 1618 pages, SHA `d5e29cba…`); cover §8.1–§8.105, additions §8.101–§8.105 (SOLID sentence + matrix 7/5/5 over 17 pairs). Verified by reading the PDF: full warning on page 1; cover §8.1–§8.105; §8.105 additions page 5; §8.105 page 582; « 0,4261 » ×32, « 6/17 » ×18, « 193/200 » ×13; end markers §8.90–§8.105 present (extra occurrences = the `fuse_8105.py` / `fuse_8105_en.py` scripts reproduced in appendix D, by construction). **English PDF** (`.src/build_pdf_en.py` chain, no appendix in v1, same CSS fix; unit `pdf-build-en-8105`, END 06:42:02 Montreal time, 29 Nov., EXIT 0): **603 A4 pages, 35055326 bytes, SHA-256 `cf4e532428f899f78a74dadea910cc0fc655ff8b35d139758ebee83e65f47b7d`**; cover §8.1–§8.105, §8.105 page 564, « 0.4261 » ×30, « 6/17 » ×7, « 193/200 » ×11, end marker ×1. Codes v6/v6.1/v6.2 re-verified unchanged (`bb8bbdba…` / `2af5e5ce…` / `f07567c4…`); `tlogNext-pdac-phase2` (other AI) and Kaggle never touched. Verdicts: §8.105 SOLID — seventh SOLID pair at 200 nulls (sixth PDAC); no remedy. GitHub push to come (MANIFEST 1,780 entries + debts `data_flux/pdac_8102_gse313117_fluxes.csv` and the 8105 YAML, pushed outside the MANIFEST on 28 Nov.); the GitHub commit hash does not exist yet; Release `v6.2-8.105` to be created by the parent. Note: this entry was added AFTER the PDF regeneration, as in previous publications — the PDFs do not contain it yet, it will be in the PDF of the next publication.
+
+- **29 Nov. 2026, 06:57 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `c5ba5712`, §8.105 (consolidation of GSE313117 at 200 nulls — SOLID), RELEASE v6.2-8.105 TO BE CREATED BY THE PARENT.** Zackary's go (standing rule « Always github and pdf !!! »). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `f7cdddf1` → new head `c5ba5712` (3 commits, verified by direct reading: `5dfae150` (1a — French white book, README, PROVENANCE_8105.md, §8.105 section, fuse_8105.py, fuse_8105_en.py, extract_8105.py, build_nulls_8105.sh, watch_8105.sh, nulls_8105_gse313117_table.csv, extraction_8105.json, 11 files); `3ece4572` (1b — English white book alone, 2,214,336 bytes); `c5ba5712` (MANIFEST_SHA256.txt); snapshot 4,883,913 bytes). Contents: French white book §8.1–§8.105 (29,857 lines, SHA `86790e4c…`, verified by raw bit for bit), English white book (28,761 lines, SHA `c85d4ab4…`, verified by raw bit for bit), French PDF 1650 pages (47,393,916 bytes, SHA `464f02f1…`), English PDF 603 pages (35,055,326 bytes, SHA `cf4e5324…`), MANIFEST 1,791 entries (identical bit for bit remotely, SHA `6336362c…`), all 11 §8.105 paths present in the remote MANIFEST — including the 2 debts settled by this publication: `data_flux/pdac_8102_gse313117_fluxes.csv` (SHA `6b83243f…`, pushed 28 Nov. commit `85c4cdda`) and `.github/workflows/pipeline-nulls-lot-8105-consolidation.yml` (SHA `66c42d25…`, pushed 28 Nov. commit `f7cdddf1`). No suite push: `tlogNext-cancer-pdac-suite` is archived since 27 Nov. (read-only). Release `v6.2-8.105`: French PDF + English PDF + TCGA tarball to be created by the parent (not by the finisher). This entry closes the « GitHub push to come » note of the §8.105 merge entry above.
+
+- **5 Dec. 2026: STRATIFIED NULLS 5/6 SOLID-STRATIFIED, ICGC FRAGILE-STRATIFIED (§8.106); VOPIMETOSTAT UNCHANGED (§8.107); HISTOGRAMS 17 PAIRS (§8.108); GSE310252 18th PAIR SOLID AT 200 NULLS (§8.109–§8.110) — FRENCH PDF 1752 PAGES, ENGLISH PDF 652 PAGES.** Verdicts as analysis, never as prediction. (§8.106, protocol frozen 4 Dec. 17:46, builder `build_null_895_stratifie.py` SHA `d93eb2f6…`, permutation within strata, control and stratum preserved; 6 testable pairs × 200 stratified nulls = 1,200 runs, GitHub run 47447394432 114/114 jobs success + local anchor 60/60; GSE313117 unusable as held, never forced): **5 SOLID-stratified out of 6** — TCGA v4, IMMUNE_TCGA, GSE57495, HP35 at 200/200 nulls under the floor, rank 201/201; PARP_TCGA SOLID-stratified at the exact limit (190/200, zero-null margin); **ICGC falls FRAGILE-stratified** (177/200 = 88.5% under the floor, 4 nulls above the real) — its ordinary SOLID is re-read as carried by the Bailey subtype structure, executive summary corrected at this merge; MC does not separate on the PDAC pairs (13 to 83 MC nulls ≥ real), only HP35 also separates in MC (0/200). (§8.107) **UNCHANGED for the combination** vopimetostat + daraxonrasib (no new data since ESMO 2026, phase 3 still without an NCT number at 4 Dec. 2026); changed for European access to daraxonrasib alone (Italy 3 Dec., Germany and Austria 4 Dec. 2026 — access facts, not efficacy); named limit: ClinicalTrials.gov unreachable by direct reading on 4 Dec. (reCAPTCHA). (§8.108) real-vs-null histograms of the 17 pairs, the figure named missing in §8.104: no run, no recomputation, automated verification 98 numbers + 17 verdicts against the held tables, difference 0, 17 PNGs (2.92 MB). (§8.109) 18th pair GSE310252 (118 resected primary PDAC tumours, Dutch Pancreas Parel / Amsterdam UMC; 12/12 genes + KRAS, 118/118 complete cases, 0 NaN): real maxsep 0.4090, SOLID at 10 nulls (10/10 gaps > 0.07, rank 11/11), classic A2 13/18, median Δρ +0.0557 (10/12 positive), MC and Delta do not separate. (§8.110, protocol frozen 4 Dec. 18:30; 190 fresh nulls seeds 12001–12190, GitHub run 47453560189 18/18 jobs success + 10 local): **SOLID** — real 0.4090 > p95 of the 200 nulls 0.3050 (+0.1040) and 195/200 nulls under the floor (97.5%, margin 5 nulls); rank 200/201, one null above the real (s12151, 0.5497), named; MC does not separate (25/200 MC nulls ≥ real); register: 8 SOLID out of 18 pairs judged at 200 nulls (7 PDAC + HP35), A2-distrib 7/17 PDAC pairs / 8/18 with HP35, classic A2 unchanged 13/18. Sections: `section_8.106_nulls_stratifies.md` (396 lines, SHA `50309410…`), `section_8.107_vopimetostat_verification.md` (111 lines, SHA `c7c31312…`), `section_8.108_histogrammes.md` (135 lines, SHA `67db7bcd…`), `section_8.109_gse310252.md` (497 lines, SHA `c97ee076…`), `section_8.110_consolidation_gse310252_200nuls.md` (626 lines, SHA `45716402…`); provenances `PROVENANCE_8106.md` to `PROVENANCE_8110.md` (287/105/40/174/394 lines). Merges: FR `fuse_8110.py` (345 lines, SHA `ba21358c…`) — white book 31,640 lines, SHA `3ce22973…`; EN `fuse_8110_en.py` (323 lines, SHA `227c4383…`) — 30,546 lines, SHA `eb5ef50c…`; global FR ↔ EN check passed (459 full SHAs on each side, 0 difference, 108 headings, 54 images). **French PDF** (`.src/` chain, WeasyPrint 70.0, systemd unit `pdf-build-8110`, END 10:19:23 Montreal time, 5 Dec.): **1752 A4 pages, 50579929 bytes, SHA-256 `c87a58804d7fefd4672cae1a772c9fb5f3fd061c85ff706540b4652658ceda1a`**; cover §8.1–§8.110, full warning on page 1, §8.106 and §8.110 present, « 0,4090 » ×26, « 177/200 » ×8 (verified by reading the PDF on 5 Dec. 2026). **English PDF** (`.src/build_pdf_en.py` chain, without appendix, unit `pdf-build-en-8110`, END 10:57:48 Montreal time, 5 Dec., EXIT 0): **652 A4 pages, 37996719 bytes, SHA-256 `c5e89954169138121dc6cba8503c6484eb39d2b21196f8c8e0399243a5b6de71`**; cover §8.1–§8.110, warning on page 1, « 0.4090 » ×20, « 177/200 » ×5. Repositories `tlogNext-pdac-phase2` (another AI), `universal-log-research` and Kaggle never touched; the superseded §8.104 PDFs are not published. No remedy. GitHub push to come (remote head `ddb5fab9`; MANIFEST debts: `scripts/build_null_895_stratifie.py`, 6 `data_flux/strates_8106_*.csv`, `data_flux/pdac_8109_gse310252_fluxes.csv`, 2 YAML workflows §8.106/§8.110, pushed outside the MANIFEST on 4–5 Dec.); Release `v6.2-8.110` (FR PDF + EN PDF + TCGA tarball) to be created. Note: this entry was added AFTER the PDFs were regenerated, as in previous publications — the PDFs do not contain it yet, it will be in the next publication's PDF.
 
 *End of the initial version of the white book — 15 November 2026. The rest is measured.*
