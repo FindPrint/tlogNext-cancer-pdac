@@ -1,0 +1,4191 @@
+{
+  "reel": {
+    "dossier": "results_fast_v62_8109_gse310252",
+    "master_results_sha256": "cc60d9511c8baf5d4d47588bb629ec4e61eb1a7163e897c5578a2b0c837ce88c",
+    "version": "v6.2.0-L7aL7b-CohenD-short",
+    "maxsep": 0.4090395028144837,
+    "s_norm": 0.2017150945904846,
+    "stabilite": 0.9831649644518748,
+    "robustesse": 1.4452120129541047e-35,
+    "sharpness": 0.02824396184555417,
+    "mc": 0.3611128100818186,
+    "seuil": 13.333333333333334,
+    "delta": 1.952884,
+    "dominant_regime": "criticality",
+    "falsification": {
+      "status": "ok",
+      "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+      "null_role": "measurement_frame_spectral_counterweight",
+      "is_significant_nonlinearity": false,
+      "delta_vs_null": 0.177498,
+      "threshold": 0.5,
+      "reason": null,
+      "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+    },
+    "d_vector": {
+      "d_sat": 1.563783,
+      "d_crit": 2.665301,
+      "d_div": 3.516667,
+      "d_null": 2.487803
+    },
+    "l7a": {
+      "status": "ok",
+      "consensus_direction": "up",
+      "probabilities": {
+        "up": 0.7708061370041437,
+        "down": 0.0,
+        "flat": 0.22919386299199113
+      },
+      "global_confidence": 0.3358394341523926,
+      "contradiction_penalty": 0.0,
+      "physical_saliency_sigma": 1,
+      "semantic_split": {
+        "target_direction": "up",
+        "target_relative_change": 5.067970534673364,
+        "target_confidence": 0.596875,
+        "regime_state": "post",
+        "regime_structural_direction": "up",
+        "regime_crossing_prob": 0.9,
+        "disagreement": false,
+        "interpretation": "Cible et régime alignés ou non-informés (pas de désaccord directionnel).",
+        "l1_horizon_stability": 0.8333333333333334,
+        "l3_horizon_stability": 1.0,
+        "l5_horizon_stability": 1.0
+      },
+      "l1_horizon_stability": 0.8333333333333334,
+      "l1_horizon_sensitivity": "stable",
+      "l1_horizons_tested": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "l3_horizon_stability": 1.0,
+      "l3_horizons_tested": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "l5_horizon_stability": 1.0,
+      "l5_horizons_tested": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.83), stabilite=0.83, sensibilite=stable, flips=1. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+      "regime_weighted_consensus": {
+        "applied": true,
+        "regime": "criticality",
+        "regime_evidence": [
+          "delta_in_[1.2,3.0]"
+        ],
+        "multipliers": {
+          "L1_direction": 0.9,
+          "L2_magnitude": 1.0,
+          "L3_regime": 1.2,
+          "L4_risk": 1.35,
+          "L5_complexity": 1.15,
+          "L6_next_threshold": 1.4,
+          "L7_coherence": 1.0
+        },
+        "base_weights": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "adjusted_weights": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        },
+        "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+      },
+      "domain_weights_base": {
+        "L1_direction": 0.16,
+        "L2_magnitude": 0.14,
+        "L3_regime": 0.16,
+        "L4_risk": 0.16,
+        "L5_complexity": 0.16,
+        "L6_next_threshold": 0.08,
+        "L7_coherence": 0.14
+      },
+      "domain_weights_used": {
+        "L1_direction": 0.14400000000000002,
+        "L2_magnitude": 0.14,
+        "L3_regime": 0.192,
+        "L4_risk": 0.21600000000000003,
+        "L5_complexity": 0.184,
+        "L6_next_threshold": 0.11199999999999999,
+        "L7_coherence": 0.14
+      }
+    },
+    "l7b": {
+      "version": "L7b-ROBUSTESSE",
+      "mode": "light",
+      "status": "ok",
+      "verdict": "FRAGILE",
+      "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+      "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+      "checks": {
+        "stabilite_horizon": {
+          "statut": "PASS",
+          "min_stabilite_horizon": 0.833,
+          "stabilites": {
+            "L1": 0.8333333333333334,
+            "L3": 1.0,
+            "L5": 1.0
+          },
+          "detail": "Stabilite horizon >= 0.80 sur L1/L3/L5."
+        },
+        "stabilite_walkforward": {
+          "statut": "FAIL",
+          "t0_std": 17.679,
+          "detail": "T0 moyennement variable en walk-forward (10 < t0_std <= 20)."
+        },
+        "coherence_interne": {
+          "statut": "PASS",
+          "disagreement": false,
+          "contradiction_penalty": 0.0,
+          "detail": "Cible et regime alignes ou non-informes, pas de desaccord directionnel."
+        },
+        "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+      }
+    },
+    "cascade": {
+      "status": "ok",
+      "T_-2_F2_pre_onset": 4.1459203190126015,
+      "T_-1_F1_pre_inflection": 29.01200276499808,
+      "T_0_Monte_Carlo_Central": 60.764622866081154,
+      "T_+1_F1_post_deceleration": 64.31290943433055,
+      "T_+2_F2_post_attractor": 100.0,
+      "zones": [
+        4.1459203190126015,
+        29.01200276499808,
+        60.764622866081154,
+        64.31290943433055,
+        100.0
+      ],
+      "max_F1_velocity": 0.6561346746431012,
+      "max_F2_curvature": 0.24428482649061625
+    },
+    "q_scores_cles": [
+      "Q1_Calme_vs_Chaos",
+      "Q2_Tension_Seuil",
+      "Q3_Agressivite",
+      "Q4_Persistence",
+      "Q5_Actif_Receptif",
+      "Q5_Active_Reactive",
+      "Q6_Actif_Receptif_Echelle",
+      "Q6_Active_Reactive_Scaled"
+    ],
+    "q_top_signatures": {
+      "Q1_Calme_vs_Chaos": [
+        {
+          "feature": "CR2_PersistentHomology",
+          "score": 14.122
+        },
+        {
+          "feature": "CLDN18_PersistentHomology",
+          "score": 13.324
+        },
+        {
+          "feature": "MUCL3_PersistentHomology",
+          "score": 6.318
+        }
+      ],
+      "Q2_Tension_Seuil": [
+        {
+          "feature": "CEACAM5_PermutationEntropy",
+          "score": 7.948
+        },
+        {
+          "feature": "MUC17_PCAIntrinsic",
+          "score": 7.92
+        },
+        {
+          "feature": "CLCA1_PermutationEntropy",
+          "score": 5.982
+        }
+      ],
+      "Q3_Agressivite": [
+        {
+          "feature": "CR2_PersistentHomology",
+          "score": 14.122
+        },
+        {
+          "feature": "CLDN18_PersistentHomology",
+          "score": 13.324
+        },
+        {
+          "feature": "MUCL3_PersistentHomology",
+          "score": 6.318
+        }
+      ],
+      "Q4_Persistence": [
+        {
+          "feature": "CR2_Higuchi",
+          "score": 0.499
+        },
+        {
+          "feature": "CR2_DFA",
+          "score": 0.499
+        },
+        {
+          "feature": "CR2_Katz",
+          "score": 0.499
+        }
+      ],
+      "Q5_Actif_Receptif": [
+        {
+          "feature": "MUC16_KolmogorovLZ",
+          "score": 14.279
+        },
+        {
+          "feature": "CLDN18_KolmogorovLZ",
+          "score": 13.408
+        },
+        {
+          "feature": "KRT20_KolmogorovLZ",
+          "score": 12.565
+        }
+      ],
+      "Q6_Actif_Receptif_Echelle": [
+        {
+          "feature": "PGC_Petrosian",
+          "score": 80.47
+        },
+        {
+          "feature": "PGC_SpectralBeta",
+          "score": 17.656
+        },
+        {
+          "feature": "PGC_Lyapunov",
+          "score": null
+        }
+      ]
+    },
+    "estimateurs_29": [
+      "BoxCounting",
+      "CorrelationD2",
+      "DANCo",
+      "DFA",
+      "Fisher",
+      "GraphDimension",
+      "GrassbergerProcaccia",
+      "Higuchi",
+      "Hurst",
+      "Hurst2mH",
+      "InformationD1",
+      "Katz",
+      "KolmogorovLZ",
+      "LevinaBickel",
+      "LocalPCA",
+      "Lyapunov",
+      "MFA",
+      "MultifractalDeltaAlpha",
+      "PCAIntrinsic",
+      "PermutationEntropy",
+      "PersistentHomology",
+      "Petrosian",
+      "SampleEn",
+      "Sevcik",
+      "SingularityFmax",
+      "SpectralBeta",
+      "SpectralDimension",
+      "TwoNN",
+      "VisibilityGraph"
+    ],
+    "n_estimateurs": 29,
+    "bruit_4_tests": {
+      "status": "completed",
+      "method": "four_original_noise_tests_on_29_estimator_trajectories",
+      "n_estimators_requested": 29,
+      "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+      "avg_variance_proxy_score": 0.5810833333333333,
+      "n_complete_scores": 12
+    },
+    "csd_consensus": {
+      "status": "completed",
+      "n_estimators_computed": 325,
+      "n_estimator_signatures": 134
+    }
+  },
+  "nuls": {
+    "s9711": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9711",
+      "master_results_sha256": "ebd83e3b3d38bc24071019b4aa015031b4ccae5bc9e2471750e9695dc4f39e77",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.24072459481101957,
+      "s_norm": 0.11978441306828062,
+      "stabilite": 0.9927672926446306,
+      "robustesse": 1.9287498479638767e-22,
+      "sharpness": 0.0128757960694153,
+      "mc": 0.33634067092775644,
+      "seuil": 31.666666666666668,
+      "delta": 1.961101,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.114183,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.582233,
+        "d_crit": 2.61956,
+        "d_div": 3.543333,
+        "d_null": 2.505376
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "up",
+        "probabilities": {
+          "up": 0.7301456419094777,
+          "down": 0.0,
+          "flat": 0.2698543580861611
+        },
+        "global_confidence": 0.32041109060181244,
+        "contradiction_penalty": 0.0,
+        "physical_saliency_sigma": 1,
+        "semantic_split": {
+          "target_direction": "up",
+          "target_relative_change": 0.25368176285386246,
+          "target_confidence": 0.596875,
+          "regime_state": "post",
+          "regime_structural_direction": "up",
+          "regime_crossing_prob": 0.7844383903241829,
+          "disagreement": false,
+          "interpretation": "Cible et régime alignés ou non-informés (pas de désaccord directionnel).",
+          "l1_horizon_stability": 0.6666666666666666,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.6666666666666666,
+        "l1_horizon_sensitivity": "modere",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.67), stabilite=0.67, sensibilite=modere, flips=3. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "FAIL",
+            "min_stabilite_horizon": 0.667,
+            "stabilites": {
+              "L1": 0.6666666666666666,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 22.91,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "PASS",
+            "disagreement": false,
+            "contradiction_penalty": 0.0,
+            "detail": "Cible et regime alignes ou non-informes, pas de desaccord directionnel."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 4.1459203190126015,
+        "T_-1_F1_pre_inflection": 83.45140774182238,
+        "T_0_Monte_Carlo_Central": 86.60352055290383,
+        "T_+1_F1_post_deceleration": 89.75563336398528,
+        "T_+2_F2_post_attractor": 90.54366156675565,
+        "zones": [
+          4.1459203190126015,
+          83.45140774182238,
+          86.60352055290383,
+          89.75563336398528,
+          90.54366156675565
+        ],
+        "max_F1_velocity": 0.6998376472927075,
+        "max_F2_curvature": 0.36146658107485635
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "KRT20_PersistentHomology",
+            "score": 35.476
+          },
+          {
+            "feature": "MUC16_PersistentHomology",
+            "score": 13.879
+          },
+          {
+            "feature": "MUC2_PersistentHomology",
+            "score": 10.985
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "REG4_Petrosian",
+            "score": 6.669
+          },
+          {
+            "feature": "CLDN18_Katz",
+            "score": 5.956
+          },
+          {
+            "feature": "CLDN18_DFA",
+            "score": 5.459
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "KRT20_PersistentHomology",
+            "score": 35.476
+          },
+          {
+            "feature": "MUC16_PersistentHomology",
+            "score": 13.879
+          },
+          {
+            "feature": "MUC2_PersistentHomology",
+            "score": 10.985
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "KRT20_Higuchi",
+            "score": 0.359
+          },
+          {
+            "feature": "KRT20_DFA",
+            "score": 0.359
+          },
+          {
+            "feature": "KRT20_Katz",
+            "score": 0.359
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "MUC17_KolmogorovLZ",
+            "score": 14.308
+          },
+          {
+            "feature": "CLCA1_KolmogorovLZ",
+            "score": 14.129
+          },
+          {
+            "feature": "CEACAM5_KolmogorovLZ",
+            "score": 13.947
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "REG4_Petrosian",
+            "score": 65.445
+          },
+          {
+            "feature": "PGC_Petrosian",
+            "score": 59.195
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.4019166666666667,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 324,
+        "n_estimator_signatures": 149
+      }
+    },
+    "s9712": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9712",
+      "master_results_sha256": "c64ca74f5338ea3ff78ae1bca176f70eb0579985e5cd1c6675b13966744f9c2f",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.203762662612602,
+      "s_norm": 0.10153028594061934,
+      "stabilite": 0.988677673109352,
+      "robustesse": 1.4452120129541047e-35,
+      "sharpness": 0.02051954030586727,
+      "mc": 0.33116629577616485,
+      "seuil": 86.66666666666667,
+      "delta": 1.97933,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.119538,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.56567,
+        "d_crit": 2.660451,
+        "d_div": 3.545,
+        "d_null": 2.540913
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "up",
+        "probabilities": {
+          "up": 0.7111542926020159,
+          "down": 0.0,
+          "flat": 0.28884570739304605
+        },
+        "global_confidence": 0.2953967301298108,
+        "contradiction_penalty": 0.0,
+        "physical_saliency_sigma": 1,
+        "semantic_split": {
+          "target_direction": "up",
+          "target_relative_change": 0.05175312416540272,
+          "target_confidence": 0.53125,
+          "regime_state": "post",
+          "regime_structural_direction": "up",
+          "regime_crossing_prob": 0.7430669096787389,
+          "disagreement": false,
+          "interpretation": "Cible et régime alignés ou non-informés (pas de désaccord directionnel).",
+          "l1_horizon_stability": 0.5833333333333334,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.5833333333333334,
+        "l1_horizon_sensitivity": "instable / dependant de l horizon",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.58), stabilite=0.58, sensibilite=instable / dependant de l horizon, flips=5. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "FAIL",
+            "min_stabilite_horizon": 0.583,
+            "stabilites": {
+              "L1": 0.5833333333333334,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 38.531,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "PASS",
+            "disagreement": false,
+            "contradiction_penalty": 0.0,
+            "detail": "Cible et regime alignes ou non-informes, pas de desaccord directionnel."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 1.6583681276050408,
+        "T_-1_F1_pre_inflection": 85.81549235013345,
+        "T_0_Monte_Carlo_Central": 88.96760516121492,
+        "T_+1_F1_post_deceleration": 92.11971797229637,
+        "T_+2_F2_post_attractor": 98.42394359445927,
+        "zones": [
+          1.6583681276050408,
+          85.81549235013345,
+          88.96760516121492,
+          92.11971797229637,
+          98.42394359445927
+        ],
+        "max_F1_velocity": 0.6276458148478417,
+        "max_F2_curvature": 0.319947955931261
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "MUC17_PersistentHomology",
+            "score": 50.775
+          },
+          {
+            "feature": "CR2_PersistentHomology",
+            "score": 39.995
+          },
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 34.531
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "KRT20_PCAIntrinsic",
+            "score": 9.86
+          },
+          {
+            "feature": "REG4_DANCo",
+            "score": 7.371
+          },
+          {
+            "feature": "MUC2_MFA",
+            "score": 7.077
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "MUC17_PersistentHomology",
+            "score": 50.775
+          },
+          {
+            "feature": "CR2_PersistentHomology",
+            "score": 39.995
+          },
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 34.531
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "GSTM1_Higuchi",
+            "score": 0.451
+          },
+          {
+            "feature": "GSTM1_DFA",
+            "score": 0.451
+          },
+          {
+            "feature": "GSTM1_Katz",
+            "score": 0.451
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "PGC_KolmogorovLZ",
+            "score": 14.73
+          },
+          {
+            "feature": "MUCL3_KolmogorovLZ",
+            "score": 13.961
+          },
+          {
+            "feature": "GSTM1_KolmogorovLZ",
+            "score": 13.766
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Petrosian",
+            "score": 57.884
+          },
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "REG4_Petrosian",
+            "score": 48.032
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.5295833333333333,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 325,
+        "n_estimator_signatures": 137
+      }
+    },
+    "s9713": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9713",
+      "master_results_sha256": "8b99a14860535cb96e440e8278cce15f032b83ef5b52c60474ed1479ef6f5b97",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.19856520275808964,
+      "s_norm": 0.09895767176582698,
+      "stabilite": 0.9940508514361582,
+      "robustesse": 1.4452120129541047e-35,
+      "sharpness": 0.009907580148443824,
+      "mc": 0.3298840729902843,
+      "seuil": 21.666666666666668,
+      "delta": 1.984654,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.158305,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.569235,
+        "d_crit": 2.654952,
+        "d_div": 3.553889,
+        "d_null": 2.496647
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "up",
+        "probabilities": {
+          "up": 0.41890075419606715,
+          "down": 0.3428573751810065,
+          "flat": 0.2382418706189404
+        },
+        "global_confidence": 0.16073798379649248,
+        "contradiction_penalty": 0.12,
+        "physical_saliency_sigma": -1,
+        "semantic_split": {
+          "target_direction": "up",
+          "target_relative_change": 1.376423554270556,
+          "target_confidence": 0.553125,
+          "regime_state": "post",
+          "regime_structural_direction": "down",
+          "regime_crossing_prob": 0.9,
+          "disagreement": true,
+          "interpretation": "La cible (L1) et le régime (L3/L6) ne disent pas la même chose : reporter les deux, ne pas forcer un seul sens.",
+          "l1_horizon_stability": 0.8333333333333334,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.8333333333333334,
+        "l1_horizon_sensitivity": "stable",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.83), stabilite=0.83, sensibilite=stable, flips=1. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "PASS",
+            "min_stabilite_horizon": 0.833,
+            "stabilites": {
+              "L1": 0.8333333333333334,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon >= 0.80 sur L1/L3/L5."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 38.75,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "FAIL",
+            "disagreement": true,
+            "contradiction_penalty": 0.12,
+            "target_direction": "up",
+            "regime_structural_direction": "down",
+            "detail": "Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 0.0,
+        "T_-1_F1_pre_inflection": 21.645452435430045,
+        "T_0_Monte_Carlo_Central": 47.57077310418973,
+        "T_+1_F1_post_deceleration": 74.7872134694944,
+        "T_+2_F2_post_attractor": 74.7872134694944,
+        "zones": [
+          0.0,
+          21.645452435430045,
+          47.57077310418973,
+          74.7872134694944,
+          74.7872134694944
+        ],
+        "max_F1_velocity": 0.41962944463789276,
+        "max_F2_curvature": 0.1994113057719768
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "MUC2_PersistentHomology",
+            "score": 47.636
+          },
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 25.104
+          },
+          {
+            "feature": "CLCA1_PersistentHomology",
+            "score": 16.284
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "MUC17_SampleEn",
+            "score": 3.854
+          },
+          {
+            "feature": "CEACAM5_DFA",
+            "score": 3.337
+          },
+          {
+            "feature": "MUC16_DFA",
+            "score": 3.253
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "MUC2_PersistentHomology",
+            "score": 47.636
+          },
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 25.104
+          },
+          {
+            "feature": "CLCA1_PersistentHomology",
+            "score": 16.284
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "CR2_Higuchi",
+            "score": 0.436
+          },
+          {
+            "feature": "CR2_DFA",
+            "score": 0.436
+          },
+          {
+            "feature": "CR2_Katz",
+            "score": 0.436
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "CLCA1_KolmogorovLZ",
+            "score": 13.819
+          },
+          {
+            "feature": "MUC16_KolmogorovLZ",
+            "score": 13.764
+          },
+          {
+            "feature": "CEACAM5_KolmogorovLZ",
+            "score": 13.452
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "PGC_SingularityFmax",
+            "score": 537.336
+          },
+          {
+            "feature": "PGC_Petrosian",
+            "score": 59.408
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.555,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 325,
+        "n_estimator_signatures": 137
+      }
+    },
+    "s9714": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9714",
+      "master_results_sha256": "a4b2c507d31a31283fba51917d4a524b7cf50a7b1f2a7ad001ae0cf39ec8acf8",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.23215038465618656,
+      "s_norm": 0.11555667552244134,
+      "stabilite": 0.9930867146623262,
+      "robustesse": 1.4452120129541047e-35,
+      "sharpness": 0.012999823070480787,
+      "mc": 0.33519298166952644,
+      "seuil": 85.0,
+      "delta": 1.966469,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.176075,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.558787,
+        "d_crit": 2.684679,
+        "d_div": 3.525256,
+        "d_null": 2.508604
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "down",
+        "probabilities": {
+          "up": 0.3392902782954059,
+          "down": 0.38162004024658563,
+          "flat": 0.27908968145357177
+        },
+        "global_confidence": 0.13711298290948318,
+        "contradiction_penalty": 0.2,
+        "physical_saliency_sigma": -1,
+        "semantic_split": {
+          "target_direction": "up",
+          "target_relative_change": 0.07400433566127558,
+          "target_confidence": 0.575,
+          "regime_state": "post",
+          "regime_structural_direction": "down",
+          "regime_crossing_prob": 0.9,
+          "disagreement": true,
+          "interpretation": "La cible (L1) et le régime (L3/L6) ne disent pas la même chose : reporter les deux, ne pas forcer un seul sens.",
+          "l1_horizon_stability": 0.5833333333333334,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.5833333333333334,
+        "l1_horizon_sensitivity": "instable / dependant de l horizon",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.58), stabilite=0.58, sensibilite=instable / dependant de l horizon, flips=5. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "FAIL",
+            "min_stabilite_horizon": 0.583,
+            "stabilites": {
+              "L1": 0.5833333333333334,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 26.268,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "FAIL",
+            "disagreement": true,
+            "contradiction_penalty": 0.2,
+            "target_direction": "up",
+            "regime_structural_direction": "down",
+            "detail": "Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 0.0,
+        "T_-1_F1_pre_inflection": 1.1459203190126015,
+        "T_0_Monte_Carlo_Central": 4.1459203190126015,
+        "T_+1_F1_post_deceleration": 61.48107917481547,
+        "T_+2_F2_post_attractor": 61.48107917481547,
+        "zones": [
+          0.0,
+          1.1459203190126015,
+          4.1459203190126015,
+          61.48107917481547,
+          61.48107917481547
+        ],
+        "max_F1_velocity": 0.5974957104467098,
+        "max_F2_curvature": 0.27931572136801286
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 31.581
+          },
+          {
+            "feature": "MUC16_PersistentHomology",
+            "score": 13.727
+          },
+          {
+            "feature": "MUC17_PersistentHomology",
+            "score": 5.689
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "KRT20_PCAIntrinsic",
+            "score": 5.825
+          },
+          {
+            "feature": "MUC2_PermutationEntropy",
+            "score": 5.476
+          },
+          {
+            "feature": "PGC_Fisher",
+            "score": 4.987
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 31.581
+          },
+          {
+            "feature": "MUC16_PersistentHomology",
+            "score": 13.727
+          },
+          {
+            "feature": "MUC17_PersistentHomology",
+            "score": 5.689
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "CLCA1_Higuchi",
+            "score": 0.534
+          },
+          {
+            "feature": "CLCA1_DFA",
+            "score": 0.534
+          },
+          {
+            "feature": "CLCA1_Katz",
+            "score": 0.534
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "CLDN18_KolmogorovLZ",
+            "score": 15.075
+          },
+          {
+            "feature": "MUC16_KolmogorovLZ",
+            "score": 14.772
+          },
+          {
+            "feature": "MUC17_KolmogorovLZ",
+            "score": 13.232
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Petrosian",
+            "score": 127.14
+          },
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "REG4_Petrosian",
+            "score": 76.131
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.4671666666666667,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 325,
+        "n_estimator_signatures": 117
+      }
+    },
+    "s9715": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9715",
+      "master_results_sha256": "0393c9bd020b15e22152ed944584622a420942f7968ebc2456a7f86be883171f",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.22573537076489436,
+      "s_norm": 0.11239083696688565,
+      "stabilite": 0.9951115569283385,
+      "robustesse": 1.0645371411076024e-07,
+      "sharpness": 0.007852284266325896,
+      "mc": 0.33382119631257523,
+      "seuil": 20.0,
+      "delta": 2.030983,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.161623,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.535568,
+        "d_crit": 2.676966,
+        "d_div": 3.56655,
+        "d_null": 2.515343
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "up",
+        "probabilities": {
+          "up": 0.4738468817247029,
+          "down": 0.2795995544192727,
+          "flat": 0.246553563851687
+        },
+        "global_confidence": 0.17486916763121735,
+        "contradiction_penalty": 0.12,
+        "physical_saliency_sigma": -1,
+        "semantic_split": {
+          "target_direction": "up",
+          "target_relative_change": 12.32485601323779,
+          "target_confidence": 0.575,
+          "regime_state": "post",
+          "regime_structural_direction": "down",
+          "regime_crossing_prob": 0.6327429612908881,
+          "disagreement": true,
+          "interpretation": "La cible (L1) et le régime (L3/L6) ne disent pas la même chose : reporter les deux, ne pas forcer un seul sens.",
+          "l1_horizon_stability": 0.8333333333333334,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.8333333333333334,
+        "l1_horizon_sensitivity": "stable",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.83), stabilite=0.83, sensibilite=stable, flips=1. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "PASS",
+            "min_stabilite_horizon": 0.833,
+            "stabilites": {
+              "L1": 0.8333333333333334,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon >= 0.80 sur L1/L3/L5."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 34.265,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "FAIL",
+            "disagreement": true,
+            "contradiction_penalty": 0.12,
+            "target_direction": "up",
+            "regime_structural_direction": "down",
+            "detail": "Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 4.1459203190126015,
+        "T_-1_F1_pre_inflection": 92.11971797229637,
+        "T_0_Monte_Carlo_Central": 95.27183078337782,
+        "T_+1_F1_post_deceleration": 98.27183078337782,
+        "T_+2_F2_post_attractor": 100.0,
+        "zones": [
+          4.1459203190126015,
+          92.11971797229637,
+          95.27183078337782,
+          98.27183078337782,
+          100.0
+        ],
+        "max_F1_velocity": 0.6217336054195128,
+        "max_F2_curvature": 0.3355842992593697
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "MUCL3_PersistentHomology",
+            "score": 672.262
+          },
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 8.755
+          },
+          {
+            "feature": "CR2_PersistentHomology",
+            "score": 6.571
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "CLDN18_PermutationEntropy",
+            "score": 7.991
+          },
+          {
+            "feature": "PGC_PCAIntrinsic",
+            "score": 4.921
+          },
+          {
+            "feature": "MUC17_SampleEn",
+            "score": 4.811
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "MUCL3_PersistentHomology",
+            "score": 672.262
+          },
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 8.755
+          },
+          {
+            "feature": "CR2_PersistentHomology",
+            "score": 6.571
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "REG4_Higuchi",
+            "score": 0.44
+          },
+          {
+            "feature": "REG4_DFA",
+            "score": 0.44
+          },
+          {
+            "feature": "REG4_Katz",
+            "score": 0.44
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "CR2_KolmogorovLZ",
+            "score": 14.489
+          },
+          {
+            "feature": "KRT20_PCAIntrinsic",
+            "score": 14.465
+          },
+          {
+            "feature": "MUCL3_KolmogorovLZ",
+            "score": 14.41
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "PGC_SingularityFmax",
+            "score": 298.318
+          },
+          {
+            "feature": "REG4_Petrosian",
+            "score": 81.711
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.4929166666666666,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 325,
+        "n_estimator_signatures": 122
+      }
+    },
+    "s9716": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9716",
+      "master_results_sha256": "7663de7b278b74faa887a9940c52817942006d575435b3f91fe3c011c8a453ea",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.27827532064554483,
+      "s_norm": 0.1382466904013904,
+      "stabilite": 0.9986950967860888,
+      "robustesse": 8.364834722972767e-05,
+      "sharpness": 0.020699213071045483,
+      "mc": 0.34523910843989875,
+      "seuil": 13.333333333333334,
+      "delta": 1.999869,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.131609,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.560901,
+        "d_crit": 2.642423,
+        "d_div": 3.560769,
+        "d_null": 2.510814
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "up",
+        "probabilities": {
+          "up": 0.38029451329707903,
+          "down": 0.3742724583039079,
+          "flat": 0.24543302839466186
+        },
+        "global_confidence": 0.14579919609469066,
+        "contradiction_penalty": 0.12,
+        "physical_saliency_sigma": -1,
+        "semantic_split": {
+          "target_direction": "up",
+          "target_relative_change": 0.9370386564917639,
+          "target_confidence": 0.575,
+          "regime_state": "post",
+          "regime_structural_direction": "down",
+          "regime_crossing_prob": 0.9,
+          "disagreement": true,
+          "interpretation": "La cible (L1) et le régime (L3/L6) ne disent pas la même chose : reporter les deux, ne pas forcer un seul sens.",
+          "l1_horizon_stability": 0.6666666666666666,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.6666666666666666,
+        "l1_horizon_sensitivity": "modere",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.67), stabilite=0.67, sensibilite=modere, flips=3. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "FAIL",
+            "min_stabilite_horizon": 0.667,
+            "stabilites": {
+              "L1": 0.6666666666666666,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 33.33,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "FAIL",
+            "disagreement": true,
+            "contradiction_penalty": 0.12,
+            "target_direction": "up",
+            "regime_structural_direction": "down",
+            "detail": "Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 0.0,
+        "T_-1_F1_pre_inflection": 9.121024701827723,
+        "T_0_Monte_Carlo_Central": 42.14886858888589,
+        "T_+1_F1_post_deceleration": 45.57749223285225,
+        "T_+2_F2_post_attractor": 65.18552671272586,
+        "zones": [
+          0.0,
+          9.121024701827723,
+          42.14886858888589,
+          45.57749223285225,
+          65.18552671272586
+        ],
+        "max_F1_velocity": 0.7731559022321679,
+        "max_F2_curvature": 0.3933691771431769
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 48.408
+          },
+          {
+            "feature": "CLCA1_PersistentHomology",
+            "score": 14.049
+          },
+          {
+            "feature": "CR2_PersistentHomology",
+            "score": 10.127
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "KRT20_Sevcik",
+            "score": 7.791
+          },
+          {
+            "feature": "MUCL3_CorrelationD2",
+            "score": 7.357
+          },
+          {
+            "feature": "MUCL3_GrassbergerProcaccia",
+            "score": 7.335
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "GSTM1_PersistentHomology",
+            "score": 48.408
+          },
+          {
+            "feature": "CLCA1_PersistentHomology",
+            "score": 14.049
+          },
+          {
+            "feature": "CR2_PersistentHomology",
+            "score": 10.127
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "MUCL3_Higuchi",
+            "score": 0.461
+          },
+          {
+            "feature": "MUCL3_DFA",
+            "score": 0.461
+          },
+          {
+            "feature": "MUCL3_Katz",
+            "score": 0.461
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "GSTM1_KolmogorovLZ",
+            "score": 15.334
+          },
+          {
+            "feature": "CR2_KolmogorovLZ",
+            "score": 14.213
+          },
+          {
+            "feature": "CLDN18_KolmogorovLZ",
+            "score": 13.031
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "PGC_SingularityFmax",
+            "score": 178.04
+          },
+          {
+            "feature": "REG4_Petrosian",
+            "score": 63.434
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Proxy de variance modéré - Plusieurs flux agissent comme proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.7016666666666667,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 323,
+        "n_estimator_signatures": 149
+      }
+    },
+    "s9717": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9717",
+      "master_results_sha256": "a7954d7fe54b67c1a77de434b06f979b666b53e8167e19bff3fb8e60ef1e60b6",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.17003753633371424,
+      "s_norm": 0.08481451473637333,
+      "stabilite": 0.993624148994402,
+      "robustesse": 1.4452120129541047e-35,
+      "sharpness": 0.013127566543300469,
+      "mc": 0.3261571124278927,
+      "seuil": 41.66666666666667,
+      "delta": 2.020656,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.222831,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.542678,
+        "d_crit": 2.6948,
+        "d_div": 3.563333,
+        "d_null": 2.471969
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "up",
+        "probabilities": {
+          "up": 0.38459627986392125,
+          "down": 0.34975579855314415,
+          "flat": 0.2656479215788685
+        },
+        "global_confidence": 0.1506426925793127,
+        "contradiction_penalty": 0.12,
+        "physical_saliency_sigma": -1,
+        "semantic_split": {
+          "target_direction": "up",
+          "target_relative_change": 1.277147675254214,
+          "target_confidence": 0.553125,
+          "regime_state": "post",
+          "regime_structural_direction": "down",
+          "regime_crossing_prob": 0.9,
+          "disagreement": true,
+          "interpretation": "La cible (L1) et le régime (L3/L6) ne disent pas la même chose : reporter les deux, ne pas forcer un seul sens.",
+          "l1_horizon_stability": 0.75,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.75,
+        "l1_horizon_sensitivity": "modere",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.75), stabilite=0.75, sensibilite=modere, flips=3. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "FAIL",
+            "min_stabilite_horizon": 0.75,
+            "stabilites": {
+              "L1": 0.75,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 33.313,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "FAIL",
+            "disagreement": true,
+            "contradiction_penalty": 0.12,
+            "target_direction": "up",
+            "regime_structural_direction": "down",
+            "detail": "Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 0.0,
+        "T_-1_F1_pre_inflection": 31.768409823487342,
+        "T_0_Monte_Carlo_Central": 41.43979247667967,
+        "T_+1_F1_post_deceleration": 84.23943594459273,
+        "T_+2_F2_post_attractor": 84.23943594459273,
+        "zones": [
+          0.0,
+          31.768409823487342,
+          41.43979247667967,
+          84.23943594459273,
+          84.23943594459273
+        ],
+        "max_F1_velocity": 0.6115920786552684,
+        "max_F2_curvature": 0.2591879114791241
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "CR2_PersistentHomology",
+            "score": 484.337
+          },
+          {
+            "feature": "PGC_PersistentHomology",
+            "score": 4.323
+          },
+          {
+            "feature": "CLCA1_DFA",
+            "score": 3.204
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "CLCA1_Higuchi",
+            "score": 5.395
+          },
+          {
+            "feature": "CEACAM5_Hurst2mH",
+            "score": 5.21
+          },
+          {
+            "feature": "CEACAM5_Hurst",
+            "score": 5.21
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "CR2_PersistentHomology",
+            "score": 484.337
+          },
+          {
+            "feature": "PGC_PersistentHomology",
+            "score": 4.323
+          },
+          {
+            "feature": "CLCA1_DFA",
+            "score": 3.204
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "REG4_Higuchi",
+            "score": 0.427
+          },
+          {
+            "feature": "REG4_DFA",
+            "score": 0.427
+          },
+          {
+            "feature": "REG4_Katz",
+            "score": 0.427
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "PGC_KolmogorovLZ",
+            "score": 15.005
+          },
+          {
+            "feature": "REG4_KolmogorovLZ",
+            "score": 12.48
+          },
+          {
+            "feature": "CR2_KolmogorovLZ",
+            "score": 12.433
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Petrosian",
+            "score": 22.22
+          },
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "PGC_SingularityFmax",
+            "score": 22.169
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.40599999999999997,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 324,
+        "n_estimator_signatures": 145
+      }
+    },
+    "s9718": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9718",
+      "master_results_sha256": "331a41f398dbb2e09c4b1725eb0f6fc9e55e2442fddc9912d00ff4d0845c0715",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.16435126447882545,
+      "s_norm": 0.08199115769807061,
+      "stabilite": 0.9910275638922509,
+      "robustesse": 0.13533528323661267,
+      "sharpness": 0.027987725977724354,
+      "mc": 0.35457021831996394,
+      "seuil": 85.0,
+      "delta": 2.028765,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.211399,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.524172,
+        "d_crit": 2.667989,
+        "d_div": 3.552937,
+        "d_null": 2.45659
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "down",
+        "probabilities": {
+          "up": 0.0,
+          "down": 0.7505590197065478,
+          "flat": 0.24944098028938053
+        },
+        "global_confidence": 0.33199161178903747,
+        "contradiction_penalty": 0.0,
+        "physical_saliency_sigma": -1,
+        "semantic_split": {
+          "target_direction": "down",
+          "target_relative_change": -0.22887999223792801,
+          "target_confidence": 0.575,
+          "regime_state": "post",
+          "regime_structural_direction": "down",
+          "regime_crossing_prob": 0.9,
+          "disagreement": false,
+          "interpretation": "Cible et régime alignés ou non-informés (pas de désaccord directionnel).",
+          "l1_horizon_stability": 0.75,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.75,
+        "l1_horizon_sensitivity": "modere",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=down (prob=0.75), stabilite=0.75, sensibilite=modere, flips=4. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "FAIL",
+            "min_stabilite_horizon": 0.75,
+            "stabilites": {
+              "L1": 0.75,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon entre 0.50 et 0.80 : fragile, ne pas trancher."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 36.686,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "PASS",
+            "disagreement": false,
+            "contradiction_penalty": 0.0,
+            "detail": "Cible et regime alignes ou non-informes, pas de desaccord directionnel."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 5.804288446617642,
+        "T_-1_F1_pre_inflection": 17.412865339852928,
+        "T_0_Monte_Carlo_Central": 76.61843418884575,
+        "T_+1_F1_post_deceleration": 80.31617207302419,
+        "T_+2_F2_post_attractor": 83.45140774182238,
+        "zones": [
+          5.804288446617642,
+          17.412865339852928,
+          76.61843418884575,
+          80.31617207302419,
+          83.45140774182238
+        ],
+        "max_F1_velocity": 0.679529767440179,
+        "max_F2_curvature": 0.3958366139102799
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "CEACAM5_PersistentHomology",
+            "score": 47.936
+          },
+          {
+            "feature": "CLCA1_PersistentHomology",
+            "score": 14.906
+          },
+          {
+            "feature": "PGC_PersistentHomology",
+            "score": 10.289
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "CR2_PCAIntrinsic",
+            "score": 6.935
+          },
+          {
+            "feature": "CR2_BoxCounting",
+            "score": 5.584
+          },
+          {
+            "feature": "KRT20_SpectralDimension",
+            "score": 5.396
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "CEACAM5_PersistentHomology",
+            "score": 47.936
+          },
+          {
+            "feature": "CLCA1_PersistentHomology",
+            "score": 14.906
+          },
+          {
+            "feature": "PGC_PersistentHomology",
+            "score": 10.289
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "CLDN18_Higuchi",
+            "score": 0.434
+          },
+          {
+            "feature": "CLDN18_DFA",
+            "score": 0.434
+          },
+          {
+            "feature": "CLDN18_Katz",
+            "score": 0.434
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "CLCA1_KolmogorovLZ",
+            "score": 14.213
+          },
+          {
+            "feature": "PGC_KolmogorovLZ",
+            "score": 12.895
+          },
+          {
+            "feature": "MUC2_KolmogorovLZ",
+            "score": 12.564
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "PGC_SingularityFmax",
+            "score": 67.229
+          },
+          {
+            "feature": "REG4_Petrosian",
+            "score": 47.295
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.4901666666666667,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 325,
+        "n_estimator_signatures": 144
+      }
+    },
+    "s9719": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9719",
+      "master_results_sha256": "bccde12d451d216951b6611915e8f33b412e8641f89b31ef482b32c28b46f1d0",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.18631242901380393,
+      "s_norm": 0.09288767426389569,
+      "stabilite": 0.9766790804547753,
+      "robustesse": 0.31050658409755444,
+      "sharpness": 0.01897513548079507,
+      "mc": 0.3867663703312712,
+      "seuil": 17.647058823529413,
+      "delta": 1.844268,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.042606,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.582931,
+        "d_crit": 2.583335,
+        "d_div": 3.427198,
+        "d_null": 2.540729
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "up",
+        "probabilities": {
+          "up": 0.5418957601783658,
+          "down": 0.291243337837566,
+          "flat": 0.1668609019817336
+        },
+        "global_confidence": 0.20906782290302994,
+        "contradiction_penalty": 0.2,
+        "physical_saliency_sigma": 1,
+        "semantic_split": {
+          "target_direction": "down",
+          "target_relative_change": -0.44994208305401107,
+          "target_confidence": 0.596875,
+          "regime_state": "post",
+          "regime_structural_direction": "up",
+          "regime_crossing_prob": 0.6051619741939255,
+          "disagreement": true,
+          "interpretation": "La cible (L1) et le régime (L3/L6) ne disent pas la même chose : reporter les deux, ne pas forcer un seul sens.",
+          "l1_horizon_stability": 0.9166666666666666,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 0.9166666666666666
+        },
+        "l1_horizon_stability": 0.9166666666666666,
+        "l1_horizon_sensitivity": "stable",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 0.9166666666666666,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=down (prob=0.92), stabilite=0.92, sensibilite=stable, flips=1. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "PASS",
+            "min_stabilite_horizon": 0.917,
+            "stabilites": {
+              "L1": 0.9166666666666666,
+              "L3": 1.0,
+              "L5": 0.9166666666666666
+            },
+            "detail": "Stabilite horizon >= 0.80 sur L1/L3/L5."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 32.831,
+            "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+          },
+          "coherence_interne": {
+            "statut": "FAIL",
+            "disagreement": true,
+            "contradiction_penalty": 0.2,
+            "target_direction": "down",
+            "regime_structural_direction": "up",
+            "detail": "Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 0.0,
+        "T_-1_F1_pre_inflection": 68.63521452409086,
+        "T_0_Monte_Carlo_Central": 96.84788718891855,
+        "T_+1_F1_post_deceleration": 99.84788718891855,
+        "T_+2_F2_post_attractor": 100.0,
+        "zones": [
+          0.0,
+          68.63521452409086,
+          96.84788718891855,
+          99.84788718891855,
+          100.0
+        ],
+        "max_F1_velocity": 0.5789065723649318,
+        "max_F2_curvature": 0.22328494424096162
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "REG4_SampleEn",
+            "score": 2.826
+          },
+          {
+            "feature": "GSTM1_SampleEn",
+            "score": 2.398
+          },
+          {
+            "feature": "MUC17_PCAIntrinsic",
+            "score": 2.322
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "MUCL3_PermutationEntropy",
+            "score": 6.636
+          },
+          {
+            "feature": "CR2_PermutationEntropy",
+            "score": 6.245
+          },
+          {
+            "feature": "CLCA1_Katz",
+            "score": 6.144
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "REG4_SampleEn",
+            "score": 2.826
+          },
+          {
+            "feature": "GSTM1_SampleEn",
+            "score": 2.398
+          },
+          {
+            "feature": "MUC17_PCAIntrinsic",
+            "score": 2.322
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "GSTM1_Higuchi",
+            "score": 0.489
+          },
+          {
+            "feature": "GSTM1_DFA",
+            "score": 0.489
+          },
+          {
+            "feature": "GSTM1_Katz",
+            "score": 0.489
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "REG4_MultifractalDeltaAlpha",
+            "score": 14.318
+          },
+          {
+            "feature": "REG4_KolmogorovLZ",
+            "score": 14.184
+          },
+          {
+            "feature": "CLDN18_MultifractalDeltaAlpha",
+            "score": 14.158
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_TwoNN",
+            "score": null
+          },
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "PGC_SingularityFmax",
+            "score": 42.657
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Proxy de variance modéré - Plusieurs flux agissent comme proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.6920833333333333,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 312,
+        "n_estimator_signatures": 130
+      }
+    },
+    "s9720": {
+      "dossier": "results_fast_v62_8109_gse310252_nul_s9720",
+      "master_results_sha256": "7a910b7535fb8a8567d2147d2d1d81a9c56031f8e8b5708e1cc9ea10b7ab33eb",
+      "version": "v6.2.0-L7aL7b-CohenD-short",
+      "maxsep": 0.232235083377164,
+      "s_norm": 0.11559845917279424,
+      "stabilite": 0.9915101103487556,
+      "robustesse": 1.4452120129541047e-35,
+      "sharpness": 0.01213718450528501,
+      "mc": 0.334560007757522,
+      "seuil": 43.333333333333336,
+      "delta": 2.00365,
+      "dominant_regime": "criticality",
+      "falsification": {
+        "status": "ok",
+        "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+        "null_role": "measurement_frame_spectral_counterweight",
+        "is_significant_nonlinearity": false,
+        "delta_vs_null": 0.122134,
+        "threshold": 0.5,
+        "reason": null,
+        "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+      },
+      "d_vector": {
+        "d_sat": 1.52635,
+        "d_crit": 2.628327,
+        "d_div": 3.53,
+        "d_null": 2.506192
+      },
+      "l7a": {
+        "status": "ok",
+        "consensus_direction": "up",
+        "probabilities": {
+          "up": 0.4149851398854485,
+          "down": 0.3292023108912461,
+          "flat": 0.25581254921935687
+        },
+        "global_confidence": 0.16206207899080596,
+        "contradiction_penalty": 0.12,
+        "physical_saliency_sigma": -1,
+        "semantic_split": {
+          "target_direction": "up",
+          "target_relative_change": 8.961552067609098,
+          "target_confidence": 0.553125,
+          "regime_state": "post",
+          "regime_structural_direction": "down",
+          "regime_crossing_prob": 0.867181351615071,
+          "disagreement": true,
+          "interpretation": "La cible (L1) et le régime (L3/L6) ne disent pas la même chose : reporter les deux, ne pas forcer un seul sens.",
+          "l1_horizon_stability": 0.8333333333333334,
+          "l3_horizon_stability": 1.0,
+          "l5_horizon_stability": 1.0
+        },
+        "l1_horizon_stability": 0.8333333333333334,
+        "l1_horizon_sensitivity": "stable",
+        "l1_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l3_horizon_stability": 1.0,
+        "l3_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l5_horizon_stability": 1.0,
+        "l5_horizons_tested": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.83), stabilite=0.83, sensibilite=stable, flips=1. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+        "regime_weighted_consensus": {
+          "applied": true,
+          "regime": "criticality",
+          "regime_evidence": [
+            "delta_in_[1.2,3.0]"
+          ],
+          "multipliers": {
+            "L1_direction": 0.9,
+            "L2_magnitude": 1.0,
+            "L3_regime": 1.2,
+            "L4_risk": 1.35,
+            "L5_complexity": 1.15,
+            "L6_next_threshold": 1.4,
+            "L7_coherence": 1.0
+          },
+          "base_weights": {
+            "L1_direction": 0.16,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.16,
+            "L4_risk": 0.16,
+            "L5_complexity": 0.16,
+            "L6_next_threshold": 0.08,
+            "L7_coherence": 0.14
+          },
+          "adjusted_weights": {
+            "L1_direction": 0.14400000000000002,
+            "L2_magnitude": 0.14,
+            "L3_regime": 0.192,
+            "L4_risk": 0.21600000000000003,
+            "L5_complexity": 0.184,
+            "L6_next_threshold": 0.11199999999999999,
+            "L7_coherence": 0.14
+          },
+          "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+        },
+        "domain_weights_base": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "domain_weights_used": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        }
+      },
+      "l7b": {
+        "version": "L7b-ROBUSTESSE",
+        "mode": "light",
+        "status": "ok",
+        "verdict": "FRAGILE",
+        "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+        "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+        "checks": {
+          "stabilite_horizon": {
+            "statut": "PASS",
+            "min_stabilite_horizon": 0.833,
+            "stabilites": {
+              "L1": 0.8333333333333334,
+              "L3": 1.0,
+              "L5": 1.0
+            },
+            "detail": "Stabilite horizon >= 0.80 sur L1/L3/L5."
+          },
+          "stabilite_walkforward": {
+            "statut": "FAIL",
+            "t0_std": 17.343,
+            "detail": "T0 moyennement variable en walk-forward (10 < t0_std <= 20)."
+          },
+          "coherence_interne": {
+            "statut": "FAIL",
+            "disagreement": true,
+            "contradiction_penalty": 0.12,
+            "target_direction": "up",
+            "regime_structural_direction": "down",
+            "detail": "Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens."
+          },
+          "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+        }
+      },
+      "cascade": {
+        "status": "ok",
+        "T_-2_F2_pre_onset": 0.0,
+        "T_-1_F1_pre_inflection": 78.55599737762529,
+        "T_0_Monte_Carlo_Central": 81.87535133628165,
+        "T_+1_F1_post_deceleration": 96.05985898614819,
+        "T_+2_F2_post_attractor": 96.05985898614819,
+        "zones": [
+          0.0,
+          78.55599737762529,
+          81.87535133628165,
+          96.05985898614819,
+          96.05985898614819
+        ],
+        "max_F1_velocity": 0.74925300072164,
+        "max_F2_curvature": 0.2918971123230945
+      },
+      "q_scores_cles": [
+        "Q1_Calme_vs_Chaos",
+        "Q2_Tension_Seuil",
+        "Q3_Agressivite",
+        "Q4_Persistence",
+        "Q5_Actif_Receptif",
+        "Q5_Active_Reactive",
+        "Q6_Actif_Receptif_Echelle",
+        "Q6_Active_Reactive_Scaled"
+      ],
+      "q_top_signatures": {
+        "Q1_Calme_vs_Chaos": [
+          {
+            "feature": "KRT20_PersistentHomology",
+            "score": 39.761
+          },
+          {
+            "feature": "MUC2_PersistentHomology",
+            "score": 22.859
+          },
+          {
+            "feature": "CLCA1_PersistentHomology",
+            "score": 19.401
+          }
+        ],
+        "Q2_Tension_Seuil": [
+          {
+            "feature": "CEACAM5_SampleEn",
+            "score": 11.122
+          },
+          {
+            "feature": "PGC_SampleEn",
+            "score": 7.513
+          },
+          {
+            "feature": "CEACAM5_Sevcik",
+            "score": 6.81
+          }
+        ],
+        "Q3_Agressivite": [
+          {
+            "feature": "KRT20_PersistentHomology",
+            "score": 39.761
+          },
+          {
+            "feature": "MUC2_PersistentHomology",
+            "score": 22.859
+          },
+          {
+            "feature": "CLCA1_PersistentHomology",
+            "score": 19.401
+          }
+        ],
+        "Q4_Persistence": [
+          {
+            "feature": "CEACAM5_Higuchi",
+            "score": 0.587
+          },
+          {
+            "feature": "CEACAM5_DFA",
+            "score": 0.587
+          },
+          {
+            "feature": "CEACAM5_Katz",
+            "score": 0.587
+          }
+        ],
+        "Q5_Actif_Receptif": [
+          {
+            "feature": "GSTM1_KolmogorovLZ",
+            "score": 13.252
+          },
+          {
+            "feature": "KRT20_PCAIntrinsic",
+            "score": 13.243
+          },
+          {
+            "feature": "CR2_KolmogorovLZ",
+            "score": 13.209
+          }
+        ],
+        "Q6_Actif_Receptif_Echelle": [
+          {
+            "feature": "PGC_Lyapunov",
+            "score": null
+          },
+          {
+            "feature": "REG4_Petrosian",
+            "score": 53.406
+          },
+          {
+            "feature": "PGC_SingularityFmax",
+            "score": 48.502
+          }
+        ]
+      },
+      "estimateurs_29": [
+        "BoxCounting",
+        "CorrelationD2",
+        "DANCo",
+        "DFA",
+        "Fisher",
+        "GraphDimension",
+        "GrassbergerProcaccia",
+        "Higuchi",
+        "Hurst",
+        "Hurst2mH",
+        "InformationD1",
+        "Katz",
+        "KolmogorovLZ",
+        "LevinaBickel",
+        "LocalPCA",
+        "Lyapunov",
+        "MFA",
+        "MultifractalDeltaAlpha",
+        "PCAIntrinsic",
+        "PermutationEntropy",
+        "PersistentHomology",
+        "Petrosian",
+        "SampleEn",
+        "Sevcik",
+        "SingularityFmax",
+        "SpectralBeta",
+        "SpectralDimension",
+        "TwoNN",
+        "VisibilityGraph"
+      ],
+      "n_estimateurs": 29,
+      "bruit_4_tests": {
+        "status": "completed",
+        "method": "four_original_noise_tests_on_29_estimator_trajectories",
+        "n_estimators_requested": 29,
+        "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+        "avg_variance_proxy_score": 0.40616666666666673,
+        "n_complete_scores": 12
+      },
+      "csd_consensus": {
+        "status": "completed",
+        "n_estimators_computed": 325,
+        "n_estimator_signatures": 141
+      }
+    }
+  },
+  "nul_s42": {
+    "dossier": "results_fast_v62_8109_gse310252_nul_s42",
+    "master_results_sha256": "6003589be0a607b6883e8df1eab16772757e0df67a608386be5be856c346fdcd",
+    "version": "v6.2.0-L7aL7b-CohenD-short",
+    "maxsep": 0.16297880677445387,
+    "s_norm": 0.08130950380756326,
+    "stabilite": 0.997740628851657,
+    "robustesse": 1.4452120129541047e-35,
+    "sharpness": 0.006342327802779967,
+    "mc": 0.32498350535832204,
+    "seuil": 53.333333333333336,
+    "delta": 2.03812,
+    "dominant_regime": "criticality",
+    "falsification": {
+      "status": "ok",
+      "compared": "d_crit geometrique vs SpectralDimension (cadre null)",
+      "null_role": "measurement_frame_spectral_counterweight",
+      "is_significant_nonlinearity": false,
+      "delta_vs_null": 0.207201,
+      "threshold": 0.5,
+      "reason": null,
+      "note": "Null = cadre de mesure / residu d'instrumentation, pas un d interchangeable pour T_log."
+    },
+    "d_vector": {
+      "d_sat": 1.529828,
+      "d_crit": 2.727924,
+      "d_div": 3.567949,
+      "d_null": 2.520723
+    },
+    "l7a": {
+      "status": "ok",
+      "consensus_direction": "up",
+      "probabilities": {
+        "up": 0.4459003630738649,
+        "down": 0.31510811300774577,
+        "flat": 0.23899152391472614
+      },
+      "global_confidence": 0.1836851787835857,
+      "contradiction_penalty": 0.12,
+      "physical_saliency_sigma": -1,
+      "semantic_split": {
+        "target_direction": "up",
+        "target_relative_change": 0.49934041446684685,
+        "target_confidence": 0.640625,
+        "regime_state": "post",
+        "regime_structural_direction": "down",
+        "regime_crossing_prob": 0.9,
+        "disagreement": true,
+        "interpretation": "La cible (L1) et le régime (L3/L6) ne disent pas la même chose : reporter les deux, ne pas forcer un seul sens.",
+        "l1_horizon_stability": 0.8333333333333334,
+        "l3_horizon_stability": 1.0,
+        "l5_horizon_stability": 1.0
+      },
+      "l1_horizon_stability": 0.8333333333333334,
+      "l1_horizon_sensitivity": "stable",
+      "l1_horizons_tested": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "l3_horizon_stability": 1.0,
+      "l3_horizons_tested": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "l5_horizon_stability": 1.0,
+      "l5_horizons_tested": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "l1_horizon_note": "L1 sur 12 horizon(s) : consensus=up (prob=0.83), stabilite=0.83, sensibilite=stable, flips=1. Si stabilite < 0.60, la direction depend de l horizon : ne pas rapporter un seul horizon comme vérité.",
+      "regime_weighted_consensus": {
+        "applied": true,
+        "regime": "criticality",
+        "regime_evidence": [
+          "delta_in_[1.2,3.0]"
+        ],
+        "multipliers": {
+          "L1_direction": 0.9,
+          "L2_magnitude": 1.0,
+          "L3_regime": 1.2,
+          "L4_risk": 1.35,
+          "L5_complexity": 1.15,
+          "L6_next_threshold": 1.4,
+          "L7_coherence": 1.0
+        },
+        "base_weights": {
+          "L1_direction": 0.16,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.16,
+          "L4_risk": 0.16,
+          "L5_complexity": 0.16,
+          "L6_next_threshold": 0.08,
+          "L7_coherence": 0.14
+        },
+        "adjusted_weights": {
+          "L1_direction": 0.14400000000000002,
+          "L2_magnitude": 0.14,
+          "L3_regime": 0.192,
+          "L4_risk": 0.21600000000000003,
+          "L5_complexity": 0.184,
+          "L6_next_threshold": 0.11199999999999999,
+          "L7_coherence": 0.14
+        },
+        "note": "Poids de domaine conserves comme base. Multiplicateurs holographiques appliques avant le vote L7. Q1-Q6, T_log et le score de seuil ne sont pas lus."
+      },
+      "domain_weights_base": {
+        "L1_direction": 0.16,
+        "L2_magnitude": 0.14,
+        "L3_regime": 0.16,
+        "L4_risk": 0.16,
+        "L5_complexity": 0.16,
+        "L6_next_threshold": 0.08,
+        "L7_coherence": 0.14
+      },
+      "domain_weights_used": {
+        "L1_direction": 0.14400000000000002,
+        "L2_magnitude": 0.14,
+        "L3_regime": 0.192,
+        "L4_risk": 0.21600000000000003,
+        "L5_complexity": 0.184,
+        "L6_next_threshold": 0.11199999999999999,
+        "L7_coherence": 0.14
+      }
+    },
+    "l7b": {
+      "version": "L7b-ROBUSTESSE",
+      "mode": "light",
+      "status": "ok",
+      "verdict": "FRAGILE",
+      "lecture": "Au moins un check light FAIL. Ne pas utiliser L7a seul pour decider. Passer en --l7b-full pour confirmer.",
+      "ne_pas_confondre": "L7a-COHERENCE = vote interne UP/DOWN/FLAT. L7b-ROBUSTESSE = audit ROBUSTE/FRAGILE/INDETERMINE. Ne jamais moyenner les deux.",
+      "checks": {
+        "stabilite_horizon": {
+          "statut": "PASS",
+          "min_stabilite_horizon": 0.833,
+          "stabilites": {
+            "L1": 0.8333333333333334,
+            "L3": 1.0,
+            "L5": 1.0
+          },
+          "detail": "Stabilite horizon >= 0.80 sur L1/L3/L5."
+        },
+        "stabilite_walkforward": {
+          "statut": "FAIL",
+          "t0_std": 34.682,
+          "detail": "T0 tres variable en walk-forward (t0_std > 20)."
+        },
+        "coherence_interne": {
+          "statut": "FAIL",
+          "disagreement": true,
+          "contradiction_penalty": 0.12,
+          "target_direction": "up",
+          "regime_structural_direction": "down",
+          "detail": "Cible (L1) et regime (L3/L6) ne disent pas la meme chose. Reporter les deux, ne pas forcer un seul sens."
+        },
+        "note_graine_fenetre_melange": "Non testes en mode light. Utiliser --l7b-full pour graine / fenetre / melange / echelle."
+      }
+    },
+    "cascade": {
+      "status": "ok",
+      "T_-2_F2_pre_onset": 0.0,
+      "T_-1_F1_pre_inflection": 1.1459203190126015,
+      "T_0_Monte_Carlo_Central": 4.1459203190126015,
+      "T_+1_F1_post_deceleration": 7.4626565742226845,
+      "T_+2_F2_post_attractor": 8.291840638025203,
+      "zones": [
+        0.0,
+        1.1459203190126015,
+        4.1459203190126015,
+        7.4626565742226845,
+        8.291840638025203
+      ],
+      "max_F1_velocity": 1.2218470371353183,
+      "max_F2_curvature": 0.36833822383776327
+    },
+    "q_scores_cles": [
+      "Q1_Calme_vs_Chaos",
+      "Q2_Tension_Seuil",
+      "Q3_Agressivite",
+      "Q4_Persistence",
+      "Q5_Actif_Receptif",
+      "Q5_Active_Reactive",
+      "Q6_Actif_Receptif_Echelle",
+      "Q6_Active_Reactive_Scaled"
+    ],
+    "q_top_signatures": {
+      "Q1_Calme_vs_Chaos": [
+        {
+          "feature": "MUC2_PersistentHomology",
+          "score": 11.23
+        },
+        {
+          "feature": "KRT20_PersistentHomology",
+          "score": 7.648
+        },
+        {
+          "feature": "PGC_PersistentHomology",
+          "score": 7.587
+        }
+      ],
+      "Q2_Tension_Seuil": [
+        {
+          "feature": "MUC2_SampleEn",
+          "score": 6.349
+        },
+        {
+          "feature": "MUC16_PermutationEntropy",
+          "score": 4.809
+        },
+        {
+          "feature": "REG4_DFA",
+          "score": 4.521
+        }
+      ],
+      "Q3_Agressivite": [
+        {
+          "feature": "MUC2_PersistentHomology",
+          "score": 11.23
+        },
+        {
+          "feature": "KRT20_PersistentHomology",
+          "score": 7.648
+        },
+        {
+          "feature": "PGC_PersistentHomology",
+          "score": 7.587
+        }
+      ],
+      "Q4_Persistence": [
+        {
+          "feature": "CR2_Higuchi",
+          "score": 0.452
+        },
+        {
+          "feature": "CR2_DFA",
+          "score": 0.452
+        },
+        {
+          "feature": "CR2_Katz",
+          "score": 0.452
+        }
+      ],
+      "Q5_Actif_Receptif": [
+        {
+          "feature": "KRT20_KolmogorovLZ",
+          "score": 13.271
+        },
+        {
+          "feature": "MUCL3_KolmogorovLZ",
+          "score": 12.896
+        },
+        {
+          "feature": "MUC17_KolmogorovLZ",
+          "score": 12.854
+        }
+      ],
+      "Q6_Actif_Receptif_Echelle": [
+        {
+          "feature": "PGC_Lyapunov",
+          "score": null
+        },
+        {
+          "feature": "REG4_Petrosian",
+          "score": 120.529
+        },
+        {
+          "feature": "PGC_Petrosian",
+          "score": 113.393
+        }
+      ]
+    },
+    "estimateurs_29": [
+      "BoxCounting",
+      "CorrelationD2",
+      "DANCo",
+      "DFA",
+      "Fisher",
+      "GraphDimension",
+      "GrassbergerProcaccia",
+      "Higuchi",
+      "Hurst",
+      "Hurst2mH",
+      "InformationD1",
+      "Katz",
+      "KolmogorovLZ",
+      "LevinaBickel",
+      "LocalPCA",
+      "Lyapunov",
+      "MFA",
+      "MultifractalDeltaAlpha",
+      "PCAIntrinsic",
+      "PermutationEntropy",
+      "PersistentHomology",
+      "Petrosian",
+      "SampleEn",
+      "Sevcik",
+      "SingularityFmax",
+      "SpectralBeta",
+      "SpectralDimension",
+      "TwoNN",
+      "VisibilityGraph"
+    ],
+    "n_estimateurs": 29,
+    "bruit_4_tests": {
+      "status": "completed",
+      "method": "four_original_noise_tests_on_29_estimator_trajectories",
+      "n_estimators_requested": 29,
+      "diagnostic_label": "Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle",
+      "avg_variance_proxy_score": 0.41550000000000004,
+      "n_complete_scores": 12
+    },
+    "csd_consensus": {
+      "status": "completed",
+      "n_estimators_computed": 323,
+      "n_estimator_signatures": 130
+    }
+  },
+  "mediane_nuls": 0.21474901668874818,
+  "p95_nuls": 0.2613774940200084,
+  "min_nuls": 0.16435126447882545,
+  "max_nuls": 0.27827532064554483,
+  "pct_sous_plancher": 100.0,
+  "n_sous_plancher": 10,
+  "d_contre_mediane": 0.19429048612573552,
+  "d_contre_p95": 0.14766200879447527,
+  "d_min": 0.13076418216893887,
+  "rang_sur_11": 11,
+  "verdict": "SOLIDE",
+  "d_s42": 0.24606069604002984,
+  "mc_reel": 0.3611128100818186,
+  "mediane_mc_nuls": 0.3348764947135242,
+  "p95_mc_nuls": 0.3722781019261829,
+  "spearman_vs_kras": {
+    "PGC": 0.03388833905124518,
+    "REG4": 0.3130782841924175,
+    "CLDN18": 0.3285053265113086,
+    "MUC17": 0.1873357716884926,
+    "MUCL3": 0.07753662090651124,
+    "CR2": 0.011051479228519581,
+    "KRT20": 0.18682297953921884,
+    "MUC2": 0.03278449045632405,
+    "GSTM1": -0.28538194938992545,
+    "CEACAM5": 0.3484528100679646,
+    "CLCA1": 0.015373152410313548,
+    "MUC16": -0.04279104079702285
+  },
+  "delta_rho_median": 0.05571247997887821,
+  "n_flux_positifs": 10
+}
