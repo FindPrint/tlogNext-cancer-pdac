@@ -1,0 +1,731 @@
+{
+  "GSE205154": {
+    "n_samples_series": 289,
+    "n_primary_by_tumor_type": 218,
+    "n_met": 71,
+    "primary_titles_in_matrix": 218,
+    "crosstab_tumor_type_x_tissue": {
+      "tumor type: Met | tissue: Duodenum": 3,
+      "tumor type: Met | tissue: Falciform Ligament": 2,
+      "tumor type: Met | tissue: Gallbladder": 1,
+      "tumor type: Met | tissue: Jejunum": 1,
+      "tumor type: Met | tissue: Liver": 30,
+      "tumor type: Met | tissue: Lung": 7,
+      "tumor type: Met | tissue: Lymph Node": 1,
+      "tumor type: Met | tissue: LymphNode": 1,
+      "tumor type: Met | tissue: Mesocolon": 1,
+      "tumor type: Met | tissue: NA": 1,
+      "tumor type: Met | tissue: Omentum": 3,
+      "tumor type: Met | tissue: Ovary": 1,
+      "tumor type: Met | tissue: Pancreas": 1,
+      "tumor type: Met | tissue: Perigastric Nodule": 1,
+      "tumor type: Met | tissue: Peritoneum": 15,
+      "tumor type: Met | tissue: Retroperitoneum": 2,
+      "tumor type: Primary | tissue: Pancreas": 218
+    },
+    "matrix_rows": 60554,
+    "matrix_sample_cols": 289,
+    "genes": {
+      "PGC": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "REG4": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLDN18": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC17": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUCL3": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CR2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRT20": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "GSTM1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CEACAM5": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLCA1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC16": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRAS": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "DPCR1": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "_complete_cases_12genes_plus_KRAS": {
+        "n_subset": 218,
+        "complete_at_least_one_row_per_gene": 218,
+        "complete_all_rows": 218
+      },
+      "_genes_present_12": 12,
+      "_kras_present": true
+    }
+  },
+  "GSE181273": {
+    "n_samples_series": 61,
+    "matrix_sample_cols": 61,
+    "cols_match_titles": true,
+    "matrix_rows": 58721,
+    "genes": {
+      "PGC": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "REG4": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLDN18": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC17": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUCL3": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CR2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRT20": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "GSTM1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CEACAM5": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLCA1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC16": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRAS": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "DPCR1": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "_complete_cases_12genes_plus_KRAS": {
+        "n_subset": 61,
+        "complete_at_least_one_row_per_gene": 61,
+        "complete_all_rows": 61
+      },
+      "_genes_present_12": 12,
+      "_kras_present": true
+    }
+  },
+  "GSE293744": {
+    "n_samples_series": 48,
+    "condition_counts": {
+      "condition: Normal": 8,
+      "condition: Tumor": 40
+    },
+    "files": {
+      "GSE293744_Matrix-File1.txt.gz": {
+        "n_libs": 12,
+        "n_tumor": 9,
+        "n_normal": 3,
+        "libs_all_mapped": true,
+        "matrix_rows": 31325
+      },
+      "GSE293744_Matrix-File2.txt.gz": {
+        "n_libs": 36,
+        "n_tumor": 31,
+        "n_normal": 5,
+        "libs_all_mapped": true,
+        "matrix_rows": 37011
+      }
+    },
+    "n_tumor_libs_total": 40,
+    "gene_rows_per_file": {
+      "PGC": 2,
+      "REG4": 2,
+      "CLDN18": 2,
+      "MUC17": 2,
+      "MUCL3": 2,
+      "CR2": 2,
+      "KRT20": 2,
+      "MUC2": 2,
+      "GSTM1": 2,
+      "CEACAM5": 2,
+      "CLCA1": 2,
+      "MUC16": 2,
+      "KRAS": 2
+    },
+    "genes": {
+      "PGC": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "REG4": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLDN18": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC17": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUCL3": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CR2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRT20": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "GSTM1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CEACAM5": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLCA1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC16": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRAS": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "DPCR1": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "_complete_cases_12genes_plus_KRAS": {
+        "n_subset": 40,
+        "complete_at_least_one_row_per_gene": 40,
+        "complete_all_rows": 40
+      },
+      "_genes_present_12": 12,
+      "_kras_present": true
+    }
+  },
+  "GSE102238": {
+    "n_samples_series": 100,
+    "n_tumor_titles": 50,
+    "n_normal_titles": 50,
+    "table_cols": 100,
+    "table_rows_probes": 25526,
+    "platform_probes_mapped": 71884,
+    "annotation_sonde_gene_deposee": false,
+    "genes_verifiables": false,
+    "genes": {
+      "PGC": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "REG4": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "CLDN18": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "MUC17": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "MUCL3": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "CR2": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "KRT20": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "MUC2": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "GSTM1": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "CEACAM5": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "CLCA1": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "MUC16": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "KRAS": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "DPCR1": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "_complete_cases_12genes_plus_KRAS": {
+        "n_subset": 50,
+        "complete_at_least_one_row_per_gene": 0,
+        "complete_all_rows": 0
+      },
+      "_genes_present_12": 0,
+      "_kras_present": false
+    }
+  },
+  "GSE36924": {
+    "n_samples_series": 91,
+    "table_cols": 91,
+    "table_rows_probes": 47323,
+    "genes": {
+      "PGC": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "REG4": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLDN18": {
+        "n_rows": 4,
+        "missing_per_row": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "MUC17": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUCL3": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "CR2": {
+        "n_rows": 3,
+        "missing_per_row": [
+          0,
+          0,
+          0
+        ]
+      },
+      "KRT20": {
+        "n_rows": 2,
+        "missing_per_row": [
+          0,
+          0
+        ]
+      },
+      "MUC2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "GSTM1": {
+        "n_rows": 3,
+        "missing_per_row": [
+          0,
+          0,
+          0
+        ]
+      },
+      "CEACAM5": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLCA1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC16": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRAS": {
+        "n_rows": 2,
+        "missing_per_row": [
+          0,
+          0
+        ]
+      },
+      "DPCR1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "_complete_cases_12genes_plus_KRAS": {
+        "n_subset": 91,
+        "complete_at_least_one_row_per_gene": 0,
+        "complete_all_rows": 0
+      },
+      "_genes_present_12": 11,
+      "_kras_present": true
+    }
+  },
+  "GSE310957": {
+    "matrix_sample_cols": 129,
+    "matrix_rows": 42889,
+    "genes": {
+      "PGC": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "REG4": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLDN18": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC17": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUCL3": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CR2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRT20": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "GSTM1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CEACAM5": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLCA1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC16": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRAS": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "DPCR1": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "_complete_cases_12genes_plus_KRAS": {
+        "n_subset": 129,
+        "complete_at_least_one_row_per_gene": 129,
+        "complete_all_rows": 129
+      },
+      "_genes_present_12": 12,
+      "_kras_present": true
+    }
+  },
+  "GSE224564": {
+    "matrix_sample_cols": 175,
+    "matrix_rows": 20080,
+    "genes": {
+      "PGC": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "REG4": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLDN18": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUC17": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "MUCL3": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "CR2": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRT20": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "MUC2": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "GSTM1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CEACAM5": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "CLCA1": {
+        "n_rows": 0,
+        "missing_per_row": []
+      },
+      "MUC16": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "KRAS": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "DPCR1": {
+        "n_rows": 1,
+        "missing_per_row": [
+          0
+        ]
+      },
+      "_complete_cases_12genes_plus_KRAS": {
+        "n_subset": 175,
+        "complete_at_least_one_row_per_gene": 0,
+        "complete_all_rows": 0
+      },
+      "_genes_present_12": 8,
+      "_kras_present": true
+    }
+  },
+  "_sha256": {
+    "GPL10558.annot.gz": "c914fdbe1130906ce3b9c97f5a75280591c89c617c168fb687c641f683e76b45",
+    "GPL19072_052909_D_GEO_20130704.txt.gz": "b1fe35bf11bafd589e86f0275e6ab8c6bc4969c3d677a360f45e4e6084a624a0",
+    "GSE102238_series_matrix.txt.gz": "4317eeec448ea4baac1c40b9eec1ed61a16ca807d9bb05c6289a9b4516e17a79",
+    "GSE181273_PDAC.TPM.rawdata.txt.gz": "c0d9bd67f9a76620f05ef140a89833f88b29fd70e4508735c599c8bf8e330894",
+    "GSE181273_series_matrix.txt.gz": "ded5eaa32eb603f0a1d3908299009878b5b221e00f138e6aa6daaecb312a3b45",
+    "GSE205154_Gene_Level_TPM_Estimates.txt.gz": "686582f0c00467de844d9ee93356e192da2c03c047f804f2b9d5270c4b62f152",
+    "GSE205154_series_matrix.txt.gz": "9df141a429da8a69984a71c72a4bbbeba910c8f0f7264df05ae596165daf172b",
+    "GSE224564_RNAseq_Pancreatic_cancer_YO_Hussain_lab.txt.gz": "a13bce3d860a81f6d172df783d171db2b11bc5058c3bdb6f891b458e85147377",
+    "GSE224564_series_matrix.txt.gz": "b36a20c2f99ddb8c021a326a55ff07dc44306c5c33d69610b07804ef81f7b9e1",
+    "GSE293744_Matrix-File1.txt.gz": "99c9800520eb3c179905669360d3fb16580c35f0473b0ae0c0a2f0bd4af4a8e5",
+    "GSE293744_Matrix-File2.txt.gz": "dabdc15ffbd2c000825f94d5eee8a7f5bab4a2de67764ee0800f159fcee712be",
+    "GSE293744_series_matrix.txt.gz": "1c2b443d040b7da61fa1f21a2b0452ff3c0b353c8760eff205b7524ac4157f2a",
+    "GSE310957-GPL18573_series_matrix.txt.gz": "b9a881224e7113b15bbf4e50b84c369268a261b337e49acf64528733b6eb1e2c",
+    "GSE310957-GPL24676_series_matrix.txt.gz": "08a2355b8ba439c727803a9be51de0067c139613123e689dd98a8c343c3fdde9",
+    "GSE310957_PDAC_DeCAF_Bulk_RNAseq_expression.csv.gz": "e918b51b61682d3b817247e7ac56e0fda17c0a8b33a735d29c02d725f2278115",
+    "GSE313117-GPL18573_series_matrix.txt.gz": "e2ebb6782f945e6ec6d12644b029fd63f8f0b3c273f0777ed7290f1828c4812f",
+    "GSE313117-GPL24676_series_matrix.txt.gz": "bb5cb425cdbe8ab08fc53073a0e3b97af8d2bf315653d5ac70a7f297cfb8ebf5",
+    "GSE36924_series_matrix.txt.gz": "d8efb74f59d3a6472dac67c5b14277876b50a28decfea798c2982742f8f0e29e"
+  }
+}
