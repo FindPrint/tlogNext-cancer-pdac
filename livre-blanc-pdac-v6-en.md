@@ -286,6 +286,8 @@ Confirmed tlog28 inventory: real data present = TCGA PAAD via cBioPortal (RNA-se
 | 116 | 4–5 Dec. 2026 | **Consolidation of GSE310252 to 200 nulls — SOLID (§8.110)** (protocol frozen 4 Dec. 18:30; 190 fresh nulls seeds 12001–12190: GitHub run 47453560189, 18/18 jobs success, + 10 local; real 0.4090 > p95 of the 200 nulls 0.3050 (+0.1040) and 195/200 nulls below the floor (97.5%, margin 5 nulls); rank 200/201, one null above the real (s12151, 0.5497), named; the SOLID at 10 nulls holds — neither the §8.101 reversal nor the §8.105 one; MC does not separate (25/200 MC nulls ≥ real); registry: 8 SOLID out of 18 pairs judged at 200 nulls (7 PDAC + HP35), A2-distrib 7/17 PDAC pairs / 8/18 with HP35, classic A2 unchanged 13/18). Details in §8.110. |
 | 117 | 5 Dec. 2026 | **GSE313117 at the PurIST stratified null — UNUSABLE, named (§8.111)** (GEO clinical file retrieved, hashed, matched 79/79; stratum of the same arm as the fluxes `PurIST_rnaseq`: Classical 72 / Basal-like 7, below the frozen minimum of 10 from §8.106; frozen builder called → error, no null CSV written, seeds 11201–11400 intact, 0 runs; non-substitutions named: tempus arm 57/22 excluded since §8.102, minimum not lowered, no invented stratum): stratified count unchanged **5/6 tested**, GSE313117 remains ordinary SOLID not tested stratified; variants = new protocol + explicit go. Details in §8.111. |
 | 118 | 5 Dec. 2026 | **Measured therapeutic validation — primary criterion FAILED (§8.112)** (framing: no independent free public organoid/line dataset with free processed expression + per-sample gemcitabine AUC/IC50 at n ≥ 40 among 16 verified candidates; retained dataset PRINCE, 74 patients, protocol frozen before any access to responses, blind construction, 12/12 runs exit 0, extraction difference 0): companion structure SOLID (real maxsep 0.7134, null p95 0.2856, rank 11/11) but **the pipeline threshold does not separate the measured response** (responders 11/23 = 0.478 below the threshold vs 20/43 = 0.465 above, Δp = −0.0131, p_perm = 1.000; frozen criterion p < 0.05 AND |Δp| ≥ 0.20, both branches fail); major limit: gemcitabine/nab-paclitaxel + immunotherapy regimen, gemcitabine effect not identifiable. Details in §8.112. |
+| 119 | 5 Dec. 2026 | **GSE313117 at the two stratified variants — SOLID-stratified under both variants (§8.113)** (Zackary's decision 5 Dec. 13:27 "Both variants", protocol frozen 13:28 before any null/run, SHA `e59d6001…`; variant A stratum `PurIST_tempus` 57/22 assumed as external label, seeds 11201–11400; variant B stratum `PurIST_rnaseq` 72/7, minimum lowered to 7 on a documented builder copy, seeds 11401–11600; 380 GitHub runs run 47556301264 38/38 + local anchor 20/20, extraction and independent verification difference 0): A **197/200** nulls below the floor, rank 201/201, MC 25/200 nulls ≥ real; B **194/200**, rank 201/201, MC 27/200 — stratified count **6/7 under variant A and 6/7 under variant B**; §8.106 history (5/6 tested) and §8.111 (unusable as held) unchanged. Details in §8.113. |
+| 120 | 5 Dec. 2026 | **MTAP/PRMT5 axis in depth (§8.114)** (protocol frozen before execution, SHA `90353954…`): genome-wide CRISPR scan by MTAP status (DepMap 24Q4, 17,916 genes) — pan-cancer **PRMT5 rank 9** (diff −0.186, FDR 3.2×10⁻¹¹), WDR77 rank 4, "top hit" criterion met; pancreas alone: 0 genes at FDR < 0.05, PRMT5 rank 80, power n = 47 named; MTAP deletion and shorter TCGA survival (medians 15.9 vs 22.5 months, adjusted HR 1.78, prognostic only); PRMT5 inhibitors in screens still negative even pan-cancer; vopimetostat watch unchanged, still no phase-3 NCT. No remedy demonstrated. Details in §8.114. |
 
 ---
 
@@ -299,10 +301,11 @@ consolidation to 200 nulls: FRAGILE).
 Completed on 28 November 2026 with the §8.105 verdict (consolidation of GSE313117 to 200 nulls: SOLID).
 Completed on 5 December 2026 with the §8.106–§8.110 verdicts (stratified nulls: 5/6 SOLID-stratified, ICGC FRAGILE-stratified; GSE310252 SOLID at 200 nulls, 18th pair).
 Completed on 5 December 2026 with the §8.111–§8.112 verdicts (GSE313117 stratified unusable named, stratum 72/7; PRINCE therapeutic validation: primary criterion failed).
+Completed on 5 December 2026 with the §8.113–§8.114 verdicts (GSE313117 SOLID-stratified under both variants, stratified count 6/7 under each variant; MTAP/PRMT5 axis: PRMT5 pan-cancer top hit rank 9/17,916, not in pancreas alone).
 
 Project: find a remedy for pancreatic cancer (PDAC) with the
 UNIVERSAL_LOG pipeline. Single repository: `FindPrint/tlogNext-cancer-pdac` (public).
-White book: `livre-blanc-pdac-v6.md`, 31,052 lines (§8.112 version, 5 December 2026). Working version of the pipeline: **v6.2** (SHA
+White book: `livre-blanc-pdac-v6.md`, 31,534 lines (§8.114 version, 5 December 2026). Working version of the pipeline: **v6.2** (SHA
 `f07567c4…`, deterministic, jitter 0); reference version: v6.1.
 Mandate from Zackary (15 Nov. 2026): "Continue until you find a
 remedy". Honest framework, held throughout the document: a "remedy" is a
@@ -434,10 +437,10 @@ literature, not from the pipeline. The pipeline predicted none of them.
 |---|---|---|
 | High CA125/CEA in KRAS-strong patients | 4 RNA cohorts + independent review 4/4 | A 5th flat cohort, or an as yet untested composition bias |
 | CA125 survival (2/3) | TCGA + ICGC strong, GSE71729 null | Independent prospective cohort |
-| Co-expression blocks | 3 cohorts + 4th core, never in the nulls | Tested at the stratified null on the SOLID pairs (§8.106): 5/6 survive, ICGC falls; GSE313117 stratified remains |
-| PRMT5 follows MTAP | 4 confirmations, CDKN2A effect cancelled at fixed MTAP | Broader dependency data (newer DepMap) |
+| Co-expression blocks | 3 cohorts + 4th core, never in the nulls | Tested at the stratified null on the SOLID pairs: 6/7 survive under each variant (§8.113), ICGC falls |
+| PRMT5 follows MTAP | 4 confirmations + genome-wide pan-cancer scan rank 9/17,916 (§8.114) | Pancreas alone underpowered (n = 47); newer DepMap |
 | MTAP level step | 10/10 fresh nulls below the real | Stratified nulls, another step metric |
-| 8/18 SOLID at 200 nulls (7/17 PDAC pairs + HP35) | 18 pairs × 200 nulls, frozen rule §8.93 §4; stratified null §8.106: 5/6 testable survive, ICGC FRAGILE-stratified, GSE313117 unusable stratified (§8.111) | Therapeutic validation done and failed (§8.112); a free organoid dataset n ≥ 40 with measured AUC |
+| 8/18 SOLID at 200 nulls (7/17 PDAC pairs + HP35) | 18 pairs × 200 nulls, frozen rule §8.93 §4; stratified null: 6/7 SOLID-stratified under each GSE313117 variant (§8.113), ICGC FRAGILE-stratified | Therapeutic validation done and failed (§8.112); a free organoid dataset n ≥ 40 with measured AUC |
 | Daraxonrasib / vopimetostat | Published trials (phase III / phase 1-2) | Randomised phase 3 1H 2027 (vopimetostat), RASolute 303/304 |
 | No remedy demonstrated by the pipeline | All the batches above | A new batch with new data (not a re-run: v6.2 is deterministic) |
 Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direct tests, survival): see §8.104; 18th pair GSE310252: §8.109–§8.110; real-vs-null histograms of the 17 pairs: §8.108.
@@ -471,17 +474,29 @@ Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direc
   (Δp = −0.0131, p_perm = 1.000); companion structure SOLID (maxsep
   0.7134). No usable free public organoid dataset among 16 verified
   candidates.
+- **§8.113 — GSE313117: SOLID-stratified under both variants**
+  (5 Dec. 2026). Zackary's decision "Both variants", protocol frozen
+  before runs: A tempus stratum 57/22, 197/200 below the floor, rank
+  201/201; B rnaseq stratum 72/7 minimum lowered to 7, 194/200, rank
+  201/201. Stratified count 6/7 under each variant; §8.106 history
+  (5/6) and §8.111 (unusable as held) unchanged.
+- **§8.114 — MTAP/PRMT5 axis in depth** (5 Dec. 2026). Genome-wide
+  CRISPR scan: PRMT5 rank 9/17,916 pan-cancer (FDR 3.2×10⁻¹¹), WDR77
+  rank 4; pancreas alone: nothing at FDR < 0.05 (n = 47, power
+  named). MTAP deletion: shorter TCGA survival (adjusted HR 1.78,
+  prognostic only). PRMT5 inhibitors in screens: negative.
+  Vopimetostat watch unchanged, still no phase-3 NCT.
 - **External audit corrections (27 Nov. 2026)**: smoke-test YAML
   corrected (SHA comparison, pushed 27 Nov.); `build_null_894.py`
   (explicit control, tests 4/4) and this summary; inf-mask corrected on the
   v6.2.1 copy (SHA `11a533e6…`, never on v6.2) — non-regression 28 Nov. 2026: TCGA v4 real + seed-42 null, decision scores identical to v6.2 at 0.0 exact (maxsep 0.46234232 / 0.16958013, MC 0.372047 / 0.326773, thresholds 10.8696 / 81.5217); synthetic inf input (1 MUC16 cell = inf): scores identical between v6.2 and v6.2.1 (maxsep 0.46167456, MC 0.371953, Delta 4.19, exit 0), 5 identical NaN/inf sheets (Q6 diagnostics) — the mask changes nothing observable on this test (defence in depth); v6.2
   remains the working version, v6.2.1 is a candidate, not adopted.
-- **Named gaps**: GSE313117 at the stratified null (stratum 72/7
-  below the frozen minimum; variants = new protocol + explicit go);
-  an independent organoid dataset ≥ 40 lines with processed
-  expression + gemcitabine AUC in a free repository (the ideal ex
-  vivo test, §8.112); alignment of the three copies of
-  `build_pdf.py` (divergence named in §8.100).
+- **Named gaps**: an independent organoid dataset ≥ 40 lines with
+  processed expression + gemcitabine AUC in a free repository (the
+  ideal ex vivo test, §8.112); DepMap line expression and DepMap
+  > 24Q4 replication for the MTAP/PRMT5 axis (§8.114); alignment
+  of the three copies of `build_pdf.py` (divergence named in
+  §8.100).
 - **Kaggle**: 3rd computing track ready (token installed, dataset +
   validation notebook) — awaiting Zackary's go-ahead.
 - **Clinical watch points**: NCT number of the vopimetostat + daraxonrasib phase 3
@@ -498,18 +513,22 @@ Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direc
    in a dedicated Release. — Done on 27 Nov. 2026 (Release v6.2-8.98-nulls-2850, 46 assets).
 5. Stratified nulls as secondary nulls. — Done on 4–5 Dec. 2026
    (§8.106: 5/6 SOLID-stratified, ICGC FRAGILE-stratified);
-   GSE313117 stratified attempted on 5 Dec. 2026: unusable named,
-   stratum 72/7 below the frozen minimum (§8.111) — variants awaiting
-   an explicit go.
+   GSE313117 stratified: unusable as held (§8.111), then
+   SOLID-stratified under both variants decided by Zackary
+   (§8.113) — stratified count 6/7 under each variant.
 6. Pre-registered validation on a measured therapeutic variable. —
    Done on 5 Dec. 2026 on PRINCE (§8.112): primary criterion
    failed, the threshold does not separate the measured response.
    The ideal ex vivo test awaits a free organoid dataset n ≥ 40.
+7. MTAP/PRMT5 axis in depth. — Done on 5 Dec. 2026 (§8.114):
+   PRMT5 pan-cancer top hit (rank 9/17,916), not in pancreas
+   alone; next watch point: vopimetostat phase 3 (NCT expected
+   1H 2027) and January 2027 data.
 
 ---
 
 *End of the executive summary. Complete sources: white book `livre-blanc-pdac-v6.md`
-(§8.1–§8.112), `PROVENANCE_*.md`, `DATA_SOURCES.md`, register
+(§8.1–§8.114), `PROVENANCE_*.md`, `DATA_SOURCES.md`, register
 `nulls_lot_next/LEDGER.md`. No value without provenance in this summary:
 every number refers back to its section.*
 ## 8. Results and analyses
@@ -30846,6 +30865,465 @@ no Release: parent.
 
 — End of §8.112. —
 
+### 8.113 GSE313117 under the two stratified variants — SOLID-stratified under both variants: tempus stratum 57/22 (197/200 below the floor) and rnaseq stratum 72/7 with lowered minimum (194/200), rank 201/201 on both sides (5 December 2026)
+
+Zackary's decision on 5 December 2026 at 13:27: "The two variants".
+Frozen protocol `PROTOCOL_8113_gse313117_variantes.md` (SHA-256
+`e59d6001456bf555319b482d915df56437fd95115ae4c21eacc2b25789db166a`,
+frozen 5 December 2026 13:28 EST, before any null construction and
+any §8.113 run); provenance `PROVENANCE_8113.md`. Pipeline v6.2
+(`universal_v6.2.0_cohen.py`, SHA-256
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+re-verified after the batch, never modified). Wording as analysis
+only, never as prediction; no clinical judgment. The
+control `step` is never an analyzed flux, the strata are
+never fluxes and the pipeline does not see them (Zackary's
+correction of 21 November 2026).
+
+## Verdict first
+
+**Both variants give SOLID-stratified, reported as they
+stand, with no choice between them.** The ordinary SOLID of
+GSE313117 (real maxsep 0.4261, §8.105) survives the null that preserves
+the PurIST subtype structure under each of the two frozen
+definitions:
+
+- **Variant A — `PurIST_tempus` stratum 57/22, external label,
+  seeds 11201–11400**: null maxsep min 0.1144, median 0.2457,
+  p95 0.3235, max 0.3905; **197/200 = 98.5% below the floor
+  0.07**, rank of the real **201/201**, gap to p95 **+0.1026**.
+  Verdict: **SOLID-stratified (variant A)** — reading of the count
+  "6/7 under variant A".
+- **Variant B — `PurIST_rnaseq` stratum 72/7 same arm, minimum
+  lowered to 7, seeds 11401–11600**: null maxsep min 0.1251,
+  median 0.2418, p95 0.3306, max 0.4159; **194/200 = 97.0%
+  below the floor**, rank **201/201**, gap to p95 **+0.0955**.
+  Verdict: **SOLID-stratified (variant B)** — reading of the count
+  "6/7 under variant B".
+
+No null, in either variant, reaches the real
+(0/200 ≥ 0.4261 on both sides). The two readings of the count
+agree: **6/7 under variant A and 6/7 under variant B**,
+each under its named variant. The historical §8.106 count
+(5 SOLID-stratified out of 6 testable pairs under the frozen protocol,
+ICGC FRAGILE-stratified, GSE313117 unusable under the frozen §8.111)
+remains the reference and is not rewritten: neither variant
+is the frozen §8.106 test, and §8.111 remains the verdict
+under the frozen protocol — unusable, named as such.
+
+Secondary MC, never alone, still does not separate: null MC ≥
+real MC (0.3637) in 25/200 cases (A) and 27/200 cases (B), as in
+the ordinary §8.105 (20/200). The verdict rests on maxsep, the principal
+score adopted on 20 November 2026; the MC is reported alongside,
+not as a condition.
+
+## 8.113.1 — Question, variants, frozen rule
+
+Question frozen in advance, in two readings: does the ordinary SOLID
+of GSE313117 (real maxsep 0.426095, median of the 200 ordinary
+nulls 0.237431, p95 0.347021, 193/200 = 96.5% below the
+floor, rank 201/201, §8.105) hold against a null that
+permutes whole rows within the PurIST strata
+only, control `step` unchanged? The pair's control
+is `step` (0..78, ascending KRAS order, KRAS never a flux),
+12 v4 fluxes, n = 79. No new real run: the ordinary real
+is re-read as it stands (protocol §0).
+
+The two variants, frozen before any result (protocol §1):
+
+- **A**: `PurIST_tempus` stratum (Classical 57 / Basal-like 22),
+  frozen minimum 10 respected, frozen builder unchanged. Limitation named
+  in advance: label from another measurement of the same tumors
+  (Tempus exome-capture arm, excluded as a measurement from §8.102 onward),
+  81.0% agreement with the call of the flux arm; null A
+  preserves a neighbouring but not identical structure — a weaker
+  reading than the same-arm one, named as such.
+- **B**: `PurIST_rnaseq` stratum, same arm (72/7), documented
+  copy of the frozen builder with `MIN_STRATUM = 10` → `7` as the
+  sole algorithm change (SHA of the copy
+  `681b6583…`, stratum rejection tests at 6 and byte-for-byte
+  non-regression tests passed before the batch). Limitation named in advance:
+  7 Basal-like rows = 5,040 distinct permutations of this block,
+  a less strict null than the frozen one for these 7 rows — the explicit
+  price of the variant, decided by Zackary.
+
+Verdict rule §8.93 §4 (floor 0.07), applied separately
+to each distribution of 200 nulls, definitions §8.106 (p95 =
+`numpy.percentile(x, 95)` linear, median `numpy.median`,
+% below floor = 100·mean(real − null > 0.07), rank =
+1 + #{nulls < real}/201): SOLID-stratified if real > p95 AND
+≥ 95% below the floor; FRAGILE-stratified if real > median
+but ≤ p95, or 50–95% below the floor; NO-stratified otherwise.
+Reversal conditions and divergence reading written in
+the protocol before any result; the divergence did not
+occur.
+
+## 8.113.2 — Execution of the batch
+
+400 fast v6.2 runs (200 per variant), permutation scheme of the
+frozen builder (`default_rng(graine)`, sorted labels,
+within-stratum permutation of whole rows, `step` unchanged,
+builder assertions active). Frozen split: GitHub
+blocks 0–18 (190/variant, 380 runs), local anchor block 19
+(10/variant, 20 runs), no overlapping seed.
+
+- **GitHub**: workflow `pipeline-nulls-lot-8113-variantes`
+  (file SHA-256 `374a05e1…`, commit `37433b11…` on `main`),
+  run **47556301264** in `FindPrint/tlogNext-cancer-pdac`
+  (https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/47556301264),
+  38 jobs (A/B × blocks 0–18), **38/38 successes**, finished
+  19:47 UTC on 5 December 2026. The nulls are regenerated on the runner
+  by the variant's builder (same script, same seed, same
+  strata = same null as local; SHA of the 400 local nulls in
+  `nulls_8113_sha256.json`, SHA-256 `09464567…`); the workflow
+  verifies the SHAs of the pipeline, the real CSV, the strata and the
+  builder before running. Artifacts: 38 ×
+  `nulls-8113-<A|B>-s<first>-s<last>` (gzipped master_results.json,
+  7-day retention), downloaded by browser on
+  5 December 2026 16:11–16:17 EST, **38/38**, artifacts API not
+  used (known 401/403, not insisted on). A first attempt on the
+  wrong repository (`tlogNext-pipeline-actions`, 404, 0 artifacts)
+  is named; the correction to `tlogNext-cancer-pdac` comes from the
+  day's log.
+- **Local anchor**: resumable launcher `run_anchor_8113.sh`,
+  systemd unit `lot-8113-anchor`, 2 workers, absolute paths.
+  Started 18:50 UTC; a machine restart at 15:13 EST (20:13 UTC)
+  killed it at 16/20 (A 10/10, B 6/10, s11597–s11598 interrupted);
+  relaunched 15:41 EST, resuming s11597+s11598, finished ones skipped;
+  log `lot_8113/anchor_8113.log`: "ANCRE TERMINÉE"
+  20:48:33 UTC, **20/20 rc=0**.
+- **Unpacking**: `unpack_8113_artifacts.py` (SHA-256
+  `56b086ce…`, written for this batch, refuses to overwrite a
+  different master_results.json, checks the folder and the
+  seed of each member): **380/380 GitHub + 20/20 local**
+  verified in `lot_8113/results_fast_gha_8113_…` and
+  `lot_8113/results_fast_8113_…`.
+- **Out of count, named**: one additional local run
+  `results_fast_8113_gse313117_nulA_s11201` (timing measurement of one
+  run, 9 min 51 s, before GitHub routing) gives maxsep
+  0.390510074006384, **identical bit for bit** to the GitHub run of the
+  same seed s11201 — local/GitHub determinism check,
+  seed counted only once (via GitHub).
+- **Extraction**: `extract_8113.py` (SHA-256 `307b0fcf…`,
+  safeguard refusing an incomplete batch per variant) →
+  `extraction_8113.json` (SHA-256 `8befcefd…`) +
+  `nulls_8113_table.csv` (SHA-256 `4de8be7e…`, 400 rows).
+- **Independent verification**: `verify_8113_independent.py`
+  (SHA-256 `1db4434e…`, re-reading of the 400 master_results.json
+  through a separate code path, MC recomposition, verdicts
+  recalculated): **deviation 0 on the 800 scores** (maxsep and MC of the
+  400 nulls), medians, % below floor, ranks and verdicts
+  concordant; maximum deviation over the 806 comparisons =
+  **1.11×10⁻¹⁶**, carried solely by the linear interpolation
+  of the p95 (manual formula vs `numpy.percentile`, floating-point
+  rounding at the last bit, both variants). Named as it stands:
+  the protocol's "deviation 0 on each reported score" criterion
+  is met on the scores; the p95 aggregate differs by one ulp depending on
+  the interpolation formula, with no effect on any verdict
+  (margins to p95 +0.10 and +0.10). The script was not retouched
+  after the fact to force a 0.
+
+## 8.113.3 — Table — real vs 200 stratified nulls, per variant
+
+| | Ordinary §8.105 (reminder) | A tempus 57/22 | B rnaseq 72/7 min 7 |
+|---|---|---|---|
+| Real maxsep | 0.4261 | 0.4261 | 0.4261 |
+| Nulls min | — | 0.1144 | 0.1251 |
+| Nulls median | 0.2374 | 0.2457 | 0.2418 |
+| Nulls p95 | 0.3470 | 0.3235 | 0.3306 |
+| Nulls max | — | 0.3905 | 0.4159 |
+| Below floor 0.07 | 193/200 (96.5%) | 197/200 (98.5%) | 194/200 (97.0%) |
+| Rank of the real | 201/201 | 201/201 | 201/201 |
+| Gap real − p95 | +0.0791 | +0.1026 | +0.0955 |
+| Gap real − median | +0.1887 | +0.1804 | +0.1842 |
+| Smallest gap | — | +0.0356 | +0.0102 |
+| Nulls ≥ real | 0/200 | 0/200 | 0/200 |
+| Verdict | ordinary SOLID | SOLID-stratified (A) | SOLID-stratified (B) |
+
+Nulls above the floor (gap real − null ≤ 0.07), named:
+
+- **A (3)**: s11201 maxsep 0.3905 (gap +0.0356); s11223
+  0.3880 (+0.0380); s11286 0.3775 (+0.0486).
+- **B (6)**: s11473 maxsep 0.4159 (gap +0.0102); s11549
+  0.4092 (+0.0169); s11435 0.4052 (+0.0209); s11501 0.3967
+  (+0.0294); s11524 0.3705 (+0.0556); s11433 0.3646 (+0.0615).
+
+Reading of the margins, honest: variant B, same arm, is the
+tighter of the two (smallest gap +0.0102, 6 nulls above
+the floor against 3 in A, p95 higher by 0.0072) — consistent
+with a null that preserves the exact structure of the analyzed
+rows and with the less strict 7-row block. It nevertheless remains
+above both frozen thresholds with margin (97.0%
+against 95% required, gap to p95 +0.0955). The stratified
+medians (0.2457 and 0.2418) are close to the ordinary
+median (0.2374) and the stratified p95s are *lower* than the
+ordinary p95 (0.3470): preserving the PurIST structure, under
+either definition, does not produce the real's gap —
+the order↔subtype association as each variant defines it
+does not suffice to explain the ordinary SOLID. This is an
+analysis result on the expression structure, not a
+prediction and not a clinical judgment.
+
+## 8.113.4 — Companion scores (reported, do not decide)
+
+Secondary MC: real MC 0.3637; nulls A median 0.3372, p95
+0.4385, 25/200 ≥ real; nulls B median 0.3380, p95 0.5048,
+27/200 ≥ real. The MC does not separate, as in the ordinary —
+reported alongside the maxsep verdict, never alone (rule of
+20 November 2026).
+
+Median companions of the nulls (extraction, for reading):
+Delta A 1.4919 / B 1.4887; F1 max speed A 52.91 / B 55.01;
+F2 max curvature A 18.28 / B 18.41. The real's companions are
+not re-read in this batch (no new real run, protocol
+§0); no real-vs-nulls comparison on these scores is
+stated here.
+
+## 8.113.5 — What this changes and does not change
+
+Changes: GSE313117 is no longer "ordinary SOLID not tested under
+stratification". Under the two variants decided by Zackary, the
+verdict is SOLID-stratified, with the count readings
+"6/7 under variant A" and "6/7 under variant B", each
+under its named variant, with no averaging and no choice.
+
+Does not change: the historical §8.106 count (5/6 testable under the
+frozen protocol, ICGC FRAGILE-stratified) remains the reference;
+§8.111 remains unusable under the frozen §8.106 protocol (72/7 below the
+minimum 10 of the same arm) and §8.113 does not rewrite it; the strict
+same-arm test at minimum 10 remains impossible on these deposited
+data. No remedy is demonstrated by this batch; the expression
+structure survives the stratified null under two definitions, the
+MC does not separate, and the pipeline threshold did not separate the
+measured therapeutic response (§8.112) — these three facts
+coexist, none replaces another. Joint publication
+§8.113 + §8.114 by the parent, per the day's mandate.
+
+## 8.113.6 — Limitations and debts
+
+- Neither variant is the frozen §8.106 test: A changes
+  label (81.0% agreement, 15 patients Classical in rnaseq
+  called Basal-like in tempus, 0 in the other direction), B lowers
+  the minimum to 7 (5,040 permutations of the Basal-like block). §8.113
+  measures the sensitivity of the verdict to the stratum definition
+  and to the minimum; it does not replace the strict test.
+- Only one preserved structure at a time (subtype); no
+  subtype × purity × batch crossing; neither purity nor stage
+  deposited. PurIST is a published expression classifier, not
+  computed here, and may share information with the fluxes —
+  it is the preserved structure, named as such.
+- Raw RNA-seq files not deposited (personally identifiable
+  data, authors' statement); full provenance
+  of the data in `PROVENANCE_8111.md` and `PROVENANCE_8113.md`.
+- Verification deviation of 1.11×10⁻¹⁶ on the interpolation of the
+  p95, named in §8.113.2; scores at deviation 0.
+- GitHub artifacts under 7-day retention from the run;
+  the 400 unpacked master_results.json live in
+  `lot_8113/` and the 38 downloaded zips in
+  `~/workspace/browser_downloads/sess-898848238/` — durable
+  archiving at the joint publication by the parent.
+
+## 8.113.7 — Provenance (summary, detail in PROVENANCE_8113.md)
+
+Data: GEO series GSE313117 (PMID 41422185, Lee et al.,
+*NPJ Precision Oncology*, 20 December 2025, DOI
+10.1038/s41698-025-01228-6); held flux CSV
+`pdac_8102_gse313117_fluxes.csv` SHA-256 `6b83243f…` (79 × 13,
+`step` 0..78 + 12 v4 fluxes, ascending KRAS order); held GEO clinical
+SHA-256 `1c064fb4…`, held TPM SHA-256 `28c946c4…`;
+strata A `strates_8113_gse313117_purist_tempus.csv` SHA-256
+`9354a00a…`, B `strates_8113_gse313117_purist_rnaseq.csv`
+SHA-256 `3bfe476d…`; frozen builder SHA-256 `d93eb2f6…`, min7
+copy SHA-256 `681b6583…`; frozen protocol SHA-256 `e59d6001…`;
+workflow SHA-256 `374a05e1…`, run 47556301264
+(`FindPrint/tlogNext-cancer-pdac`); extraction SHA-256
+`8befcefd…`, table SHA-256 `4de8be7e…`. Nature of the rows:
+deposited expression measurements (whole-transcriptome TPM) for the
+real; nulls = within-stratum permutations of whole rows,
+built by the named builders, seeds A 11201–11400,
+B 11401–11600; each reported value is re-read from
+`extraction_8113.json` or the protocol. What is missing: §8.113.6.
+
+— End of §8.113. —
+
+### 8.114 MTAP/PRMT5 axis in depth — PRMT5 top pan-cancer hit (rank 9/17,916), not in pancreas alone; MTAP deletion associated with shorter survival; drug screens still negative; vopimetostat watch unchanged (5 December 2026)
+
+## 8.114.1 Question and frozen protocol
+
+Zackary's go on 5 Dec. 2026 at 13:26 ("Do all that"), after
+the therapeutic failure §8.112: return to the MTAP/PRMT5 axis, our
+strongest remedy track, with **new** direct tests.
+Protocol frozen before execution: `PROTOCOL_8114_mtap_prmt5.md`,
+SHA-256 `903539543b2fea25…`. Inventory of what was already measured done first
+(§8.114.2): no earlier test is redone as a verdict.
+Verdicts as analysis, never as prediction. The pipeline is not
+used in this section: these are direct tests, as in
+§8.28–§8.46.7. The therapeutic response is not retested
+(§8.112 answered).
+
+## 8.114.2 Inventory — what already held
+
+Three facts held before this batch. (1) External clinical:
+vopimetostat + daraxonrasib in MTAP-deleted, ORR 82% (18/22),
+non-randomized phase 1/2, with no overall survival, phase 3 with no
+NCT as of 4 Dec. 2026 (§8.22, §8.80, §8.92, §8.107). (2) Biology
+measured here: PRMT5 dependency follows MTAP loss, not
+CDKN2A (pancreas −1.385 vs −1.010, p = 0.0036; 4 concordant
+stratifications §8.28/§8.29/§8.36b/§8.40a), and survives the proliferation
+control (§8.46.7, partial rho 0.445, p = 0.0019).
+(3) Pipeline: under the MTAP CN ordering, a real multi-flux level
+step (S_sep, 13/13 nulls under the real, §8.36/§8.46/§8.50), no
+break, no KRAS chain. Firm negatives: no differential drug
+of the MTAP-deleted group in the 3 screens in pancreas
+alone (§8.40b), MAT2A flat in pancreas (§8.40a), MTAP group ≠
+KRAS-high group (§8.26/§8.40c), drug × MTAP untestable in
+Chen (§8.84/§8.89). Two minor inconsistencies noted in
+the inventory, with no effect on the numbers: §8.97 inverts the
+MTAP series (§8.36) / PRMT5 flux (§8.43) references; the executive
+summary cites §8.50 for "PRMT5 follows MTAP" whereas §8.50
+contains no direct PRMT5 test.
+
+## 8.114.3 T1 — Genome-wide CRISPR scan by MTAP status (new)
+
+Never done: §8.21 scanned against KRAS, not against MTAP.
+DepMap 24Q4 held, 1,178 shared Chronos + CN models, 294
+MTAP-deleted (CN < 0.5) vs 884 intact; pancreas 47 lines
+(20/27). Two-sided Mann-Whitney per gene, 17,916 genes tested
+(≥ 10 per group), Benjamini-Hochberg FDR per scan. Frozen criterion:
+PRMT5 "top hit" if rank ≤ 10 by increasing p AND FDR < 0.05.
+
+**Pan-cancer: criterion met.** PRMT5 rank **9/17,916**,
+Chronos means −1.143 (deleted) vs −0.957 (intact),
+diff −0.186, p = 1.65×10⁻¹⁴, FDR = 3.2×10⁻¹¹; tissue-adjusted
+reading (20 tissues) weighted diff −0.182, almost identical — not a
+tissue-composition artifact. 85 genes at FDR < 0.05. The head
+of the scan is the 9p21 locus itself: CDKN2B rank 1 (diff +0.138,
+p = 1.5×10⁻⁴³), MTAP rank 2 (+0.101), the interferon cluster
+IFNA/IFNE ranks 3, 6–8, 10–12, 14–15, 17–18, CDKN2A rank 13
+(+0.059) — positive signs expected for co-deleted genes
+(their KO does nothing when they are already absent). Outside the locus,
+the two top negative hits are **WDR77 rank 4** (diff −0.282,
+p = 1.6×10⁻¹⁹, tissue-adjusted −0.290) — the obligate partner
+of the PRMT5 complex — and PRMT5 rank 9. The whole complex comes out,
+not an isolated gene. MAT2A rank 1,633 (p = 0.041, FDR 0.45):
+still nothing. MAT2B rank 85 (FDR 0.048, diff +0.024, opposite
+direction) and PRMT1 rank 78 (FDR 0.044, diff −0.087) named, small
+effects.
+
+**Pancreas alone: criterion not met, and no gene passes.**
+0 genes at FDR < 0.05 out of 17,916 (47 lines, low power).
+PRMT5 rank **80**, means −1.375 vs −1.033, diff −0.342,
+p = 0.0036 (consistent with §8.28), FDR 0.71. WDR77 rank 4 in pancreas
+too (diff −0.576, p = 1.3×10⁻⁴) and AMD1 rank 5 (diff +0.325) —
+named, none survives correction. Honest reading: in
+pancreas alone, the genome-wide scan can decide nothing at
+n = 47; it is the pan-cancer that carries the proof that PRMT5/WDR77
+are the top hits outside the locus.
+
+## 8.114.4 T2 — Survival × MTAP deletion, TCGA (new)
+
+Never crossed. TCGA PAAD, 177 tumors matched GISTIC × clinical,
+43 deleted −2 vs 134 rest, 92 events (26/66). Frozen criterion:
+association retained if log-rank p < 0.05 AND adjusted Cox (age +
+stage I/II vs III/IV) p < 0.05, same direction.
+
+**Criterion met.** Kaplan-Meier medians: **15.9 months**
+(deleted) vs **22.5 months** (rest); log-rank z = 2.24,
+**p = 0.025**; univariate Cox HR **1.68** (p = 0.027); adjusted Cox
+HR **1.78** (p = 0.015), age HR 1.03/year (p = 0.006), stage
+HR 0.75 (p = 0.62, not significant in this sample).
+Prognostic question, in analysis: MTAP deletion marks
+tumors with a worse prognosis in TCGA. It is neither
+causal proof nor a predictive marker of response — §8.112
+showed that structure and response are two things. Named limits:
+a single cohort, no Bailey subtype in the frozen adjustment,
+incomplete stage in TCGA, no treatment control.
+
+## 8.114.5 T3 — PRMT5 inhibitors in the screens, pan-cancer (new)
+
+§8.40b tested only the pancreas (8–16 deleted). Here pan-cancer,
+5 compounds named in advance, FDR over the 5 tests (GSK591 counted in
+LN_IC50 and AUC, 6 rows). Vopimetostat absent from the screens, named.
+
+**Clear negative, at ×~15 power.** EPZ015666 (n = 106/292,
+diff −0.021, p = 0.90), GSK3326595 (diff +0.061, p = 0.55),
+JNJ-64619178 (diff −0.070, p = 0.19), HLCL-61 (diff −0.038,
+p = 0.30) in primary PRISM; GSK591 GDSC2 LN_IC50 (n = 151/440,
+diff −0.028, p = 0.93) and AUC (diff −0.003, p = 0.73). No
+FDR < 0.05, tissue-adjusted readings of the same order. The older PRMT5
+inhibitors present in the screens do not separate the
+MTAP-deleted, even pan-cancer. This does not contradict the
+genetic dependency (T1): single PRISM dose, molecules ≠
+vopimetostat, and the Chronos genetic window (−0.19 pan-cancer)
+is narrow. But no held screen supports the drug
+rationale — stated as is.
+
+## 8.114.6 T4 — Dose-response MTAP CN → PRMT5 dependency (new in bins)
+
+Frozen bins < 0.25 / [0.25; 0.5) / [0.5; 1.0) / [1.0; 1.5) /
+≥ 1.5. Pan-cancer (n = 201/93/557/301/26) PRMT5 Chronos means:
+**−1.190 / −1.041 / −0.950 / −0.979 / −0.860**. Pancreas
+(n = 15/5/18/8/1): **−1.418 / −1.245 / −1.059 / −0.994 / −0.881**.
+Frozen descriptive criterion "step at the deep threshold": met in
+both scopes (bin < 0.25 at least 0.1 below each bin ≥ 0.5;
+middle bins < 0.1 from each other). Named nuance: the
+intermediate bin [0.25; 0.5) is between the two (−1.041 pan-cancer,
+−1.245 pancreas) — there is a step at the deep threshold **and** a
+partial gradient, not a pure switch. The functional threshold
+remains the deep deletion; heterozygosity gives a measured
+intermediate effect.
+
+## 8.114.7 T5 — Vopimetostat watch as of 5 December 2026: unchanged
+
+No substantive change since 4 December (§8.107). No
+phase 3 NCT number for vopimetostat + daraxonrasib in the indexed
+sources; plan unchanged (1st line MTAP-deleted, 1:1 vs chemo,
+co-primary ORR + PFS, initiation 1st half of 2027 — Tango press release
+9 Nov. 2026, https://www.morningstar.com/news/globe-newswire/9873036/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights).
+No new TNG462 data cut: last cutoff 20 August 2026,
+ORR 82% (18/22), DCR 100%, 9-month PFS 88%, median not
+reached, no OS (https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613d8k.htm).
+Next announced catalysts January 2027, outside the
+daraxonrasib combination (https://biopharmatranscript.com/companies/tango-therapeutics-tngx/).
+Competing combinations with no data: NCT07897734
+(vopimetostat + ERAS-0015, recruiting since 4 Nov. 2026,
+https://rss.globenewswire.com/news-release/2026/11/04/3395309/0/en/tango-and-erasca-initiate-phase-1-2-study-of-oral-prmt5-inhibitor-vopimetostat-in-combination-with-pan-ras-molecular-glue-eras-0015.html),
+NCT07492680 MountainTAP-5 (navlimetostat ± daraxonrasib, registry
+updated 25 Nov. 2026, https://geoclinicaltrials.ch/en/trial/NCT07492680),
+plus a third pre-existing pairing absent from the list
+§8.107: ERAS-0015 + navlimetostat, announced 17 Nov. 2026, no
+NCT named, no data (https://www.morningstar.com/news/globe-newswire/9880026/erasca-enters-into-clinical-collaboration-with-bristol-myers-squibb-to-evaluate-eras-0015-in-clinical-study-with-navlimetostat).
+Daraxonrasib: Italian coverage effective 5 Dec. 2026
+(AIFA decision 1752/2026 of 3 Dec.; https://percorsocittadino.it/en/daraxonrasib-lazio),
+Germany/Austria unchanged, Canada still not submitted
+(https://heathercutler.ca/is-daraxonrasib-available-in-canada/),
+Canadian action group launched 4 Dec. (https://heathercutler.ca/daraxonrasib-action-group/).
+Named limit: ClinicalTrials.gov still blocked in direct
+reading on 5 Dec. 2026 (reCAPTCHA) — the absence of an NCT is an
+absence in the indexed sources, not proof of nonexistence
+in the registry.
+
+## 8.114.8 Verdict §8.114
+
+The axis holds, and becomes more precise. **New and positive**: pan-cancer,
+PRMT5 is the 9th genome-wide hit of MTAP differential
+dependency (FDR 3.2×10⁻¹¹), WDR77 the 4th — the whole PRMT5 complex,
+outside the 9p21 locus, tissue-adjusted unchanged; in pancreas alone nothing
+survives genome-wide correction (PRMT5 rank 80, FDR 0.71),
+power named. MTAP deletion −2 marks a shorter
+survival in TCGA (15.9 vs 22.5 months, adjusted HR 1.78, p = 0.015),
+prognostic only. The CN step is at the deep threshold with an
+intermediate gradient. **Negative**: the PRMT5 inhibitors in the
+screens separate nothing, even pan-cancer. **Unchanged**: clinical
+watch, still with no phase 3 NCT, combination unproven.
+No remedy demonstrated. What is missing, named: DepMap expression
+of the lines (CN → expression → dependency link), replication in
+DepMap more recent than 24Q4, 200-null consolidation of the MTAP
+series, public PRMT5i × RASi combination matrix, vopimetostat
+data January 2027 and phase 3 NCT.
+
+— End of §8.114. —
+
 ### 8.5 Synthesis of the 4 versions — what moves, what does not move
 
 | | v1 (raw) | v2 (excluding purity) | v3 (+ correction) | v4 (+ excluding sex) |
@@ -31050,5 +31528,9 @@ no Release: parent.
 - **5 Dec. 2026, 11:19 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `52fc4080`, §8.106–§8.110 (stratified nulls 5/6 SOLID-stratified, ICGC FRAGILE-stratified; GSE310252 SOLID at 200 nulls), RELEASE v6.2-8.110 TO BE CREATED.** Zackary's go (standing rule « Always github and pdf !!! », approval cards approved for each push). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `ddb5fab9` → new head `52fc4080` (5 commits, verified by direct reading: `15b2937b` (A — FR white book, README, 5 provenances, 5 sections, 12 files); `bb4b74d6` (B — EN white book alone); `48e2e214` (C — 13 scripts, 8 results, histogram manifest, 22 files); `3264c32c` (figures — 17 histogram PNGs §8.108 via browser, 2,921,961 bytes); `52fc4080` (MANIFEST_SHA256.txt); UTF-8 snapshot 6,164,236 bytes). Contents: FR white book §8.1–§8.110 (31,642 lines, SHA `46162efe…`, remote blob identical to local), EN white book (30,548 lines, SHA `b55fd04e…`, blob identical), FR PDF 1752 pages (50,579,929 bytes, SHA `c87a5880…`), EN PDF 652 pages (37,996,719 bytes, SHA `c5e89954…`), MANIFEST 1,850 entries (SHA `9d1b5f99…`, remote blob identical), 17 histogram PNGs verified by blob (3/17 sample + manifest), the 10 debts settled by this publication: `scripts/build_null_895_stratifie.py` (SHA `d93eb2f6…`), 6 `data_flux/strates_8106_*.csv`, `data_flux/pdac_8109_gse310252_fluxes.csv` (SHA `32e87453…`), 2 YAML workflows §8.106/§8.110 — local SHAs verified equal to the remote blobs at `ddb5fab9` before the push (10/10). No suite push: `tlogNext-cancer-pdac-suite` has been archived since 27 Nov. (read-only); `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. Release `v6.2-8.110`: FR PDF + EN PDF + TCGA tarball. This entry closes the « GitHub push to come » note of the §8.106–§8.110 merge entry above.
 
 - **5 Dec. 2026: GSE313117 AT THE PurIST STRATIFIED NULL UNUSABLE, NAMED (§8.111); PRINCE THERAPEUTIC VALIDATION: PRIMARY CRITERION FAILED (§8.112) — FRENCH PDF 1795 PAGES, ENGLISH PDF 661 PAGES.** Verdicts as analysis, never as prediction. (§8.111, Zackary's go 5 Dec., addendum frozen `PROTOCOL_8111_gse313117_stratifie.md` 5 Dec. 11:30 EST, SHA `f06856c5…`, before any null and any run): deposited GEO clinical file retrieved from the official NCBI FTP, hashed (1,801 bytes, SHA `1c064fb4…`), matched 79/79 to the flux rows, 0 duplicates, 0 unmatched; but the PurIST stratum of the whole-transcriptome arm — the flux arm — gives **Classical 72 / Basal-like 7**, and 7 is below the frozen minimum of 10 rows per stratum inherited from §8.106: **unusable, named**, no null built, no run launched, seeds 11201–11400 not consumed, minimum not lowered, excluded-arm column not substituted, no stratum invented or regrouped. The stratified tally stays **5 SOLID-stratified out of 6 testable pairs** (§8.106, ICGC FRAGILE-stratified); GSE313117 stays ordinary SOLID not tested stratified — neither “6/7” nor “5/7” can be stated; variants (tempus stratum / minimum 7) = new protocol + explicit go. (§8.112, track 2 of the external audit §8.90, Zackary's go 5 Dec., protocol frozen 5 Dec. 11:32 EST before any access to responses, SHA `34559a49…`): framing of free public candidates — **no independent free public organoid/line dataset with freely downloadable processed expression AND per-sample gemcitabine AUC/IC50 at n ≥ 40** among the verified candidates; retained dataset PRINCE (74 patients, gemcitabine/nab-paclitaxel + nivolumab and/or sotigalimab, first-line metastatic, no chemotherapy-only arm, gemcitabine's own effect not identifiable); 12 v6.2 fast-mode runs (real + 10 fresh nulls seeds 9811–9820 + s42), all exit 0, extraction independently verified at gap 0 (`verify_8112.py`); **primary criterion FAILED** — pipeline threshold step 22.22 on the KRAS axis (23 patients below, 51 above), responders 11/23 = 0.478 below the threshold against 20/43 = 0.465 above, Δp = −0.0131, two-sided p_perm = 1.000 (10,000 permutations, seed 8112), frozen criterion p < 0.05 AND |Δp| ≥ 0.20: both branches fail; companion structure **SOLID** (real maxsep 0.7134 against null median 0.2127, p95 0.2856, 10/10 nulls below the 0.07 floor, rank 11/11; secondary MC 0.4028 against null median 0.3317): the regime detected along the KRAS axis is real against the row-permutation null, but it is not linked to the measured therapeutic response in this dataset; pre-registered descriptive secondary PFS in the other direction (medians 9.03 against 5.59 months, p_perm = 0.025, censoring ignored), reported as is, does not overturn the primary verdict. Registry unchanged: 8 SOLID/18 pairs judged at 200 nulls. Sections: `section_8.111_gse313117_stratifie.md` (243 lines, SHA `7e737945…`), `section_8.112_validation_therapeutique.md` (242 lines, SHA `bb6a1799…`); provenances `PROVENANCE_8111.md` (231 lines, SHA `18ea8e0a…`) and `PROVENANCE_8112.md` (217 lines, SHA `ff58c6fe…`). Merges: FR `fuse_8112.py` (206 lines, SHA `4ec1cff8…`) — white book 32,145 lines, SHA `153ad37f…`; EN `fuse_8112_en.py` (200 lines, SHA `6cd1d421…`) — 31,052 lines, SHA `80b99d0a…`. **French PDF** (`.src/` chain, WeasyPrint 70.0, systemd unit `pdf-build-8112` relaunched 12:41 after a machine restart at 12:31 that had killed the first render, END 12:51:20 Montreal time, 5 Dec., EXIT 0): **1795 A4 pages, 50777650 bytes, SHA-256 `cb73c83f013116f6ecaee30abd9f9610888551c2de8ff75aa82ccb11da6276cc`**; coverage §8.1–§8.112, “72/7” ×14, “p_perm = 1,000” present (verified by reading the PDF on 5 Dec. 2026). **English PDF** (`.src/build_pdf_en.py` chain, no appendix, unit `pdf-build-en-8112` launched 13:10:38, END 13:14:56 Montreal time, 5 Dec., EXIT 0): **661 A4 pages, 38062553 bytes, SHA-256 `617be803bcaf8a80e050d4650479c4682d47db43533d15c90a48423ecdf6f318`**; coverage §8.1–§8.112, “72/7” ×5, “p_perm = 1.000” ×4. Repositories `tlogNext-pdac-phase2` (another AI), `universal-log-research` and Kaggle never touched; the superseded §8.110 PDFs are not published. No remedy. GitHub push to come (remote head `52fc4080`, MANIFEST 1,850 entries); Release `v6.2-8.112` (FR PDF + EN PDF + TCGA tarball) to create. Note: this entry was added AFTER the PDFs were regenerated, as in previous publications — the PDFs do not contain it yet, it will be in the next publication's PDF.
+
+- **5 Dec. 2026, 13:19 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `549b60e8`, §8.111–§8.112 (GSE313117 stratified unusable named; PRINCE therapeutic validation, primary criterion failed), RELEASE v6.2-8.112 TO BE CREATED.** Zackary's go (standing rule “Always github and pdf !!!”, approval cards approved for each push). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `52fc4080` → new head `549b60e8` (4 commits, verified by direct reading: `1a3be2cc` (A — FR white book, README, 2 provenances, 2 sections, 6 files); `6aa57811` (B — EN white book alone); `402112bb` (C — 8 scripts, 2 results, 14 data_flux, 24 files); `549b60e8` (MANIFEST_SHA256.txt); UTF-8 snapshot 5,468,928 bytes, 32 files). Contents: FR white book §8.1–§8.112 (32,147 lines, SHA `660450c2…`, remote blob identical to local), EN white book (31,054 lines, SHA `ef4c65dd…`, blob identical), FR PDF 1795 pages (50,777,650 bytes, SHA `cb73c83f…`), EN PDF 661 pages (38,062,553 bytes, SHA `617be803…`), MANIFEST 1,878 entries (SHA `277c9471…`, remote blob identical; 1,850 + 28 new paths: 2 provenances, 2 sections, 8 scripts, 2 results, 14 data_flux), remote verification 8/8 match (white books by git blob SHA, README/MANIFEST/section §8.112/extraction_8112/null flux s9820/PROVENANCE_8111 by SHA-256 of the re-read text). No new figure, no new workflow, no MANIFEST debt at this head. No suite push: `tlogNext-cancer-pdac-suite` has been archived since 27 Nov. (read-only); `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. Release `v6.2-8.112`: FR PDF + EN PDF + TCGA tarball. This entry closes the “GitHub push to come” mention of the §8.111–§8.112 merge entry above.
+
+- **5 Dec. 2026: GSE313117 SOLID-STRATIFIED UNDER BOTH VARIANTS (§8.113); MTAP/PRMT5 AXIS IN DEPTH (§8.114) — FRENCH PDF 1833 PAGES, ENGLISH PDF 670 PAGES.** Verdicts as analysis, never as prediction. (§8.113, Zackary's decision 5 Dec. 13:27 “Both variants”, protocol frozen 13:28 before any null and any run, `PROTOCOL_8113_gse313117_variantes.md` SHA `e59d6001…`): variant A stratum `PurIST_tempus` 57/22 assumed as external label (81.0% agreement with the flux arm, limit named), seeds 11201–11400; variant B stratum `PurIST_rnaseq` 72/7, minimum lowered to 7 on a documented builder copy (`build_null_8113_min7.py` SHA `681b6583…`, minimal diff, tests: rejection of a stratum of 6, byte-for-byte non-regression against the original on 57/22, the original still rejects 72/7), seeds 11401–11600; 400 nulls built, 380 GitHub runs (workflow `pipeline-nulls-lot-8113-variantes`, commit `37433b11`, run 47556301264, 38/38 jobs) + local anchor 20/20 (machine restart 15:13, anchor relaunched 15:41, 0 runs lost); extraction and independent verification at difference 0 on the 800 scores (difference 1.11×10⁻¹⁶ on p95 only, named): **variant A SOLID-stratified** (197/200 nulls below the 0.07 floor, rank 201/201, MC 25/200 nulls ≥ real) and **variant B SOLID-stratified** (194/200, rank 201/201, MC 27/200) — stratified count **6/7 under variant A and 6/7 under variant B**, reported as they fell; §8.106 history (5/6 tested) and §8.111 (unusable as held, stratum 72/7 below the frozen minimum) unchanged; executive summary corrected at the merge. (§8.114, Zackary's go 5 Dec. 13:26 “Fait tout cela”, protocol frozen before execution `PROTOCOL_8114_mtap_prmt5.md` SHA `90353954…`): genome-wide CRISPR scan by MTAP status (held DepMap 24Q4, 17,916 genes, 294 deleted vs 884 intact) — pan-cancer **PRMT5 rank 9** (diff −0.186 Chronos, FDR 3.2×10⁻¹¹, tissue-adjusted −0.182), WDR77 rank 4, frozen “top hit” criterion met, scan head = 9p21 locus named; pancreas alone: **0 genes at FDR < 0.05**, PRMT5 rank 80, power n = 47 named; MTAP deletion and shorter TCGA survival (177 tumors, medians 15.9 vs 22.5 months, log-rank p = 0.025, age+stage-adjusted Cox HR 1.78 p = 0.015 — prognostic only, not predictive); PRMT5 inhibitors in screens still negative even pan-cancer (5 compounds named in advance, p from 0.19 to 0.93; vopimetostat absent from screens, named); vopimetostat watch unchanged at 5 Dec.: still no phase-3 NCT in indexed sources (ClinicalTrials.gov reCAPTCHA-blocked, limit named), no new data cut. Error caught and corrected, named: first survival pass, `os_months` read as strings, wrong medians, revealed by independent verification, recomputed in numeric types (`fix_8114_t2.py`), old values kept. Registry unchanged: 8 SOLID/18 pairs judged at 200 nulls. Sections: `section_8.113_gse313117_variantes_stratifiees.md` (280 lines, SHA `92e9d286…` — end marker added at publication, the delivered section file carried none), `section_8.114_mtap_prmt5.md` (177 lines, SHA `94230729…`); provenances `PROVENANCE_8113.md` and `PROVENANCE_8114.md` (SHA `835bee45…`). EN translation wave 13 (13a §8.113, 13b §8.114), verified 0 differences in numbers + SHAs (`verify_wave_11.py`; two ordinals “1re/1er” rendered “1st” to preserve the numbers). Merges: FR `fuse_8114.py` — white book 32,627 lines, SHA `04402b94…`; EN `fuse_8114_en.py` — 31,534 lines, SHA `81f528a0…`; global check 740 full SHAs on each side, difference 0, 112 §8.x headings, 54 images. **French PDF** (`.src/` chain, WeasyPrint 70.0, systemd unit `pdf-build-8114`, END 16:30:08 Montreal time, 5 Dec., EXIT 0): **1833 A4 pages, 50970201 bytes, SHA-256 `05462abd15bfd9d6edeec81af3070729dd6702f1d92803d84660920517fb2b52`**; cover §8.1–§8.114, “197/200” ×11, “194/200” ×11, “rang 9/17 916” ×8 (verified by reading the PDF on 5 Dec. 2026). **English PDF** (`.src/build_pdf_en.py` chain, no appendix, unit `pdf-build-en-8114`, END 16:33:54 Montreal time, 5 Dec., EXIT 0): **670 A4 pages, 38116440 bytes, SHA-256 `45ccfba36321ed998cb97ae7eeb36473c691914c3c3fe35fc446809088108ece`**; cover §8.1–§8.114, “197/200” ×6, “194/200” ×6, “rank 9/17,916” ×6. Repositories `tlogNext-pdac-phase2` (another AI), `universal-log-research` and Kaggle never touched; superseded §8.112 PDFs not published. No remedy demonstrated. GitHub push to come (remote head `37433b11`, MANIFEST 1,878 entries + §8.113 workflow/strata/builder debt to settle); Release `v6.2-8.114` (FR PDF + EN PDF + TCGA tarball) to create. Note: this entry was added AFTER the PDF regeneration, as in previous publications — the PDFs do not contain it yet, it will be in the next publication's PDF.
 
 *End of the initial version of the white book — 15 November 2026. The rest is measured.*
