@@ -1,0 +1,97 @@
+# §8.116 — consolidation de la série MTAP à 200 nuls (180 runs GitHub).
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Go : Zackary 5 déc. 2026 16h46 EST, « Fait tout cela » (piste 2).
+# Voir PROTOCOL_8116_mtap_200nuls.md (protocole gelé 5 déc. 2026, avant
+# tout nul/run §8.116) dans runs/pdac-v6/.
+#
+# Périmètre : série TCGA-PAAD v4 ordonnée par CN MTAP croissant,
+# 177 tumeurs, contrôle MTAPCN, 12 flux d'expression. Pool jugé =
+# 13 nuls existants (§8.46/§8.50, relus tels quels, jamais relancés)
+# + 187 nuls frais graines 11801-11987 = 200 nuls. GitHub blocs
+# 0-17 (180 runs, graines 11801-11980), local 7 runs graines
+# 11981-11987 (ancre). Aucune graine recouvrante.
+# Score principal jugé : S_sep = max_separation x stability
+# (arbitrage d'origine §8.46/§8.50), règle §8.93 §4, plancher 0,07.
+# Hors registre des paires (même cohorte/flux que TCGA v4 KRAS).
+#
+# Matrice : block [0..17] vraie dimension de matrice (leçon du
+# 22 nov. 2026). Chaque job : 10 runs v6.2 fast séquentiels,
+# max-parallel 20, timeout 180 min.
+# Les nuls sont REGENERES sur le runner par build_null_894.py
+# (permutation conjointe des lignes de flux, --control MTAPCN) à
+# partir du CSV réel — même script, même graine, même réel = même
+# nul que le local (SHA des 187 nuls locaux dans
+# nulls_8116_sha256.json, runs/pdac-v6/ ; porte d'équivalence
+# graine 1011 vérifiée localement avant lancement, SHA e074becc...
+# reproduit octet à octet).
+# Artefacts : seuls les master_results.json, gzippés, rétention
+# 7 jours, un artefact par job.
+#
+# PREREQUIS avant le premier déclenchement (à pousser sur main par le
+# parent ; les trois entrées ci-dessous sont DEJA dans le dépôt :
+# universal_v6.2.0_cohen.py SHA f07567c4...,
+# data_flux/pdac_tcga_fluxes_v4_mtap.csv SHA 578b8d3b...,
+# scripts/build_null_894.py SHA 298a7791...) :
+#   - ce workflow dans .github/workflows/
+# Le workflow VERIFIE les SHA du pipeline, du CSV réel et du
+# constructeur avant de tourner.
+name: pipeline-nulls-lot-8116-mtap
+
+on:
+  workflow_dispatch:
+
+jobs:
+  nulls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "578b8d3b9b26099d0784ed23754d1cc9717be7f9292eb47e201d186cdbc90df6  data_flux/pdac_tcga_fluxes_v4_mtap.csv" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+
+      - name: Calculer la plage de graines du bloc
+        run: |
+          FIRST=$((11801 + ${{ matrix.block }} * 10))
+          LAST=$((FIRST + 9))
+          echo "FIRST_SEED=$FIRST" >> "$GITHUB_ENV"
+          echo "LAST_SEED=$LAST" >> "$GITHUB_ENV"
+          echo "Bloc ${{ matrix.block }}, graines $FIRST-$LAST"
+
+      - name: Construire et lancer les 10 nuls du bloc (v6.2 fast)
+        run: |
+          for i in 0 1 2 3 4 5 6 7 8 9; do
+            SEED=$((FIRST_SEED + i))
+            python3 scripts/build_null_894.py --real data_flux/pdac_tcga_fluxes_v4_mtap.csv --seed "$SEED" --control MTAPCN --out "data_flux/pdac_tcga_fluxes_v4_mtap_nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/pdac_tcga_fluxes_v4_mtap_nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8116_mtap_nul_s${SEED}"
+          done
+          ls results_fast_gha_8116_mtap_nul_s*/master_results.json | wc -l
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8116_mtap_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8116-s${{ env.FIRST_SEED }}-s${{ env.LAST_SEED }}
+          path: results_fast_gha_8116_mtap_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
