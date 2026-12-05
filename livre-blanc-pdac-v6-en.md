@@ -284,6 +284,8 @@ Confirmed tlog28 inventory: real data present = TCGA PAAD via cBioPortal (RNA-se
 | 114 | 4 Dec. 2026 | **Real-vs-null histograms, 17 pairs (§8.108)** (figure named missing in §8.104; no run, no recomputation: 200 maxsep null scores per pair, real, median, p95, floor real − 0.07, verdict; automated verification 98 numbers + 17 verdicts against the held tables, difference 0; complete extraction of the 3,400 values written; visual check 3/17; 17 PNG, 2.92 MB). Details in §8.108. |
 | 115 | 4 Dec. 2026 | **Eighteenth pair GSE310252 — SOLID at 10 nulls (§8.109)** (118 resected primary PDAC tumors, Dutch Pancreas Parel / Amsterdam UMC; frozen gates passed: 12/12 genes + KRAS, 118/118 complete cases, 0 NaN; real maxsep 0.4090 vs median of the 10 fresh nulls 0.2147 and p95 0.2614; 10/10 gaps > 0.07, smallest +0.1308, rank 11/11; s42 0.1630, gap +0.2461 → classic A2 13/18; direct tests median Δρ +0.0557, 10/12 positive; real MC 0.3611 below the MC p95 of the nulls, Delta 1.953 inside the null distribution — companions named, not deciding). Details in §8.109. |
 | 116 | 4–5 Dec. 2026 | **Consolidation of GSE310252 to 200 nulls — SOLID (§8.110)** (protocol frozen 4 Dec. 18:30; 190 fresh nulls seeds 12001–12190: GitHub run 47453560189, 18/18 jobs success, + 10 local; real 0.4090 > p95 of the 200 nulls 0.3050 (+0.1040) and 195/200 nulls below the floor (97.5%, margin 5 nulls); rank 200/201, one null above the real (s12151, 0.5497), named; the SOLID at 10 nulls holds — neither the §8.101 reversal nor the §8.105 one; MC does not separate (25/200 MC nulls ≥ real); registry: 8 SOLID out of 18 pairs judged at 200 nulls (7 PDAC + HP35), A2-distrib 7/17 PDAC pairs / 8/18 with HP35, classic A2 unchanged 13/18). Details in §8.110. |
+| 117 | 5 Dec. 2026 | **GSE313117 at the PurIST stratified null — UNUSABLE, named (§8.111)** (GEO clinical file retrieved, hashed, matched 79/79; stratum of the same arm as the fluxes `PurIST_rnaseq`: Classical 72 / Basal-like 7, below the frozen minimum of 10 from §8.106; frozen builder called → error, no null CSV written, seeds 11201–11400 intact, 0 runs; non-substitutions named: tempus arm 57/22 excluded since §8.102, minimum not lowered, no invented stratum): stratified count unchanged **5/6 tested**, GSE313117 remains ordinary SOLID not tested stratified; variants = new protocol + explicit go. Details in §8.111. |
+| 118 | 5 Dec. 2026 | **Measured therapeutic validation — primary criterion FAILED (§8.112)** (framing: no independent free public organoid/line dataset with free processed expression + per-sample gemcitabine AUC/IC50 at n ≥ 40 among 16 verified candidates; retained dataset PRINCE, 74 patients, protocol frozen before any access to responses, blind construction, 12/12 runs exit 0, extraction difference 0): companion structure SOLID (real maxsep 0.7134, null p95 0.2856, rank 11/11) but **the pipeline threshold does not separate the measured response** (responders 11/23 = 0.478 below the threshold vs 20/43 = 0.465 above, Δp = −0.0131, p_perm = 1.000; frozen criterion p < 0.05 AND |Δp| ≥ 0.20, both branches fail); major limit: gemcitabine/nab-paclitaxel + immunotherapy regimen, gemcitabine effect not identifiable. Details in §8.112. |
 
 ---
 
@@ -296,10 +298,11 @@ book, before §8.1, and completed with the §8.101 verdict (GSE184585
 consolidation to 200 nulls: FRAGILE).
 Completed on 28 November 2026 with the §8.105 verdict (consolidation of GSE313117 to 200 nulls: SOLID).
 Completed on 5 December 2026 with the §8.106–§8.110 verdicts (stratified nulls: 5/6 SOLID-stratified, ICGC FRAGILE-stratified; GSE310252 SOLID at 200 nulls, 18th pair).
+Completed on 5 December 2026 with the §8.111–§8.112 verdicts (GSE313117 stratified unusable named, stratum 72/7; PRINCE therapeutic validation: primary criterion failed).
 
 Project: find a remedy for pancreatic cancer (PDAC) with the
 UNIVERSAL_LOG pipeline. Single repository: `FindPrint/tlogNext-cancer-pdac` (public).
-White book: `livre-blanc-pdac-v6.md`, 30,546 lines (§8.110 version, 5 December 2026). Working version of the pipeline: **v6.2** (SHA
+White book: `livre-blanc-pdac-v6.md`, 31,052 lines (§8.112 version, 5 December 2026). Working version of the pipeline: **v6.2** (SHA
 `f07567c4…`, deterministic, jitter 0); reference version: v6.1.
 Mandate from Zackary (15 Nov. 2026): "Continue until you find a
 remedy". Honest framework, held throughout the document: a "remedy" is a
@@ -434,7 +437,7 @@ literature, not from the pipeline. The pipeline predicted none of them.
 | Co-expression blocks | 3 cohorts + 4th core, never in the nulls | Tested at the stratified null on the SOLID pairs (§8.106): 5/6 survive, ICGC falls; GSE313117 stratified remains |
 | PRMT5 follows MTAP | 4 confirmations, CDKN2A effect cancelled at fixed MTAP | Broader dependency data (newer DepMap) |
 | MTAP level step | 10/10 fresh nulls below the real | Stratified nulls, another step metric |
-| 8/18 SOLID at 200 nulls (7/17 PDAC pairs + HP35) | 18 pairs × 200 nulls, frozen rule §8.93 §4; stratified null §8.106: 5/6 testable survive, ICGC FRAGILE-stratified | GSE313117 at the stratified null; validation on a measured therapeutic variable |
+| 8/18 SOLID at 200 nulls (7/17 PDAC pairs + HP35) | 18 pairs × 200 nulls, frozen rule §8.93 §4; stratified null §8.106: 5/6 testable survive, ICGC FRAGILE-stratified, GSE313117 unusable stratified (§8.111) | Therapeutic validation done and failed (§8.112); a free organoid dataset n ≥ 40 with measured AUC |
 | Daraxonrasib / vopimetostat | Published trials (phase III / phase 1-2) | Randomised phase 3 1H 2027 (vopimetostat), RASolute 303/304 |
 | No remedy demonstrated by the pipeline | All the batches above | A new batch with new data (not a re-run: v6.2 is deterministic) |
 Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direct tests, survival): see §8.104; 18th pair GSE310252: §8.109–§8.110; real-vs-null histograms of the 17 pairs: §8.108.
@@ -458,17 +461,27 @@ Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direc
   (4–5 Dec. 2026). Real 0.4090, p95 of the 200 nulls 0.3050, 195/200 below
   the floor, rank 200/201 (one null above, named). Registry: 8 SOLID
   out of 18 pairs judged at 200 nulls (7 PDAC + HP35); classic A2 13/18.
+- **§8.111 — GSE313117 stratified: UNUSABLE, named** (5 Dec. 2026).
+  PurIST clinical file retrieved and matched 79/79, but same-arm
+  stratum Classical 72 / Basal-like 7, below the frozen minimum of 10:
+  0 runs, seeds intact, stratified count unchanged 5/6 tested.
+- **§8.112 — Therapeutic validation: primary criterion FAILED**
+  (5 Dec. 2026). PRINCE, 74 patients, protocol frozen before responses:
+  the pipeline threshold does not separate the measured response
+  (Δp = −0.0131, p_perm = 1.000); companion structure SOLID (maxsep
+  0.7134). No usable free public organoid dataset among 16 verified
+  candidates.
 - **External audit corrections (27 Nov. 2026)**: smoke-test YAML
   corrected (SHA comparison, pushed 27 Nov.); `build_null_894.py`
   (explicit control, tests 4/4) and this summary; inf-mask corrected on the
   v6.2.1 copy (SHA `11a533e6…`, never on v6.2) — non-regression 28 Nov. 2026: TCGA v4 real + seed-42 null, decision scores identical to v6.2 at 0.0 exact (maxsep 0.46234232 / 0.16958013, MC 0.372047 / 0.326773, thresholds 10.8696 / 81.5217); synthetic inf input (1 MUC16 cell = inf): scores identical between v6.2 and v6.2.1 (maxsep 0.46167456, MC 0.371953, Delta 4.19, exit 0), 5 identical NaN/inf sheets (Q6 diagnostics) — the mask changes nothing observable on this test (defence in depth); v6.2
   remains the working version, v6.2.1 is a candidate, not adopted.
-- **Named gaps**: GSE313117 at the stratified null (deposited PurIST
-  clinical file not held; reserve seeds 11201–11400, frozen addendum
-  required); pre-registered validation on a measured therapeutic
-  variable (e.g. gemcitabine response in independent organoids);
-  alignment of the three copies of `build_pdf.py` (divergence named
-  in §8.100).
+- **Named gaps**: GSE313117 at the stratified null (stratum 72/7
+  below the frozen minimum; variants = new protocol + explicit go);
+  an independent organoid dataset ≥ 40 lines with processed
+  expression + gemcitabine AUC in a free repository (the ideal ex
+  vivo test, §8.112); alignment of the three copies of
+  `build_pdf.py` (divergence named in §8.100).
 - **Kaggle**: 3rd computing track ready (token installed, dataset +
   validation notebook) — awaiting Zackary's go-ahead.
 - **Clinical watch points**: NCT number of the vopimetostat + daraxonrasib phase 3
@@ -484,17 +497,19 @@ Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direc
 4. Post the §8.98 batch archive (2,850 nulls, ~2.3 GB, ~46 pieces)
    in a dedicated Release. — Done on 27 Nov. 2026 (Release v6.2-8.98-nulls-2850, 46 assets).
 5. Stratified nulls as secondary nulls. — Done on 4–5 Dec. 2026
-   (§8.106: 5/6 SOLID-stratified, ICGC FRAGILE-stratified); GSE313117
-   stratified remains (clinical file to retrieve and hash, frozen
-   addendum).
-6. Launch the pre-registered validation on a measured therapeutic
-   variable (independent organoids) — the strongest step according to
-   the external audit, still open.
+   (§8.106: 5/6 SOLID-stratified, ICGC FRAGILE-stratified);
+   GSE313117 stratified attempted on 5 Dec. 2026: unusable named,
+   stratum 72/7 below the frozen minimum (§8.111) — variants awaiting
+   an explicit go.
+6. Pre-registered validation on a measured therapeutic variable. —
+   Done on 5 Dec. 2026 on PRINCE (§8.112): primary criterion
+   failed, the threshold does not separate the measured response.
+   The ideal ex vivo test awaits a free organoid dataset n ≥ 40.
 
 ---
 
 *End of the executive summary. Complete sources: white book `livre-blanc-pdac-v6.md`
-(§8.1–§8.110), `PROVENANCE_*.md`, `DATA_SOURCES.md`, register
+(§8.1–§8.112), `PROVENANCE_*.md`, `DATA_SOURCES.md`, register
 `nulls_lot_next/LEDGER.md`. No value without provenance in this summary:
 every number refers back to its section.*
 ## 8. Results and analyses
@@ -30344,6 +30359,493 @@ consolidation to 200 nulls.
 
 — End of §8.110. —
 
+### 8.111 GSE313117 under the PurIST stratified null — unusable, named as such: the Basal-like stratum of the same arm counts 7 rows, below the frozen minimum of 10 (5 December 2026)
+
+Track 1, Zackary's go on 5 December 2026; frozen addendum
+`PROTOCOL_8111_gse313117_stratifie.md` (SHA-256
+`f06856c520c286e9f9a6c3104c48eea916f27d0303b29ca9715eb59bf227cda2`,
+5 December 2026 11:30 EST, after retrieval of the clinical file and
+before any null and any §8.111 run), model
+`PROTOCOL_8106_nulls_stratifies.md`; provenance
+`PROVENANCE_8111.md`. Pipeline v6.2, SHA
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+never modified, no run launched in this track: the stratum
+gate failed before the batch. Wording as analysis only,
+never as prediction; no clinical judgment.
+
+## Verdict first
+
+**GSE313117 is unusable under the PurIST stratified null of the same arm,
+and it is named as such: no null built, no run launched,
+seeds 11201–11400 unconsumed.** The official GEO deposited
+clinical file was retrieved and hashed; the matching to the 79 rows
+of the flux CSV is perfect (79/79, 0 duplicates, 0 unmatched,
+exact reconstruction of the order with deviation 0.0); but the
+PurIST call of the whole-transcriptome arm — the flux arm — gives
+**Classical 72 / Basal-like 7**, and 7 is below the frozen minimum of
+10 rows per stratum inherited from §8.106, which the builder applies
+mechanically (rejection verified, no CSV written). The minimum was not
+lowered after reading the sizes, the excluded arm's column was not
+substituted, no stratum was invented or regrouped: that would be
+forcing the pair, forbidden by protocol §8.106 §1
+("never forced or regrouped after the fact").
+
+Honest accounting consequence: the stratified count remains
+**5 SOLID-stratified out of 6 testable pairs** (§8.106, ICGC
+FRAGILE-stratified); GSE313117, 7th ordinary SOLID pair, remains
+**ordinary SOLID not tested under stratification**. Neither "6/7" nor "5/7"
+can be stated: the 7th pair was not tested, it was
+declared unusable at the gate, with figures to back it. The ordinary
+SOLID of §8.105 is neither confirmed nor overturned by this track —
+it was not put to the test of the strict null, for lack of an
+admissible stratum in the deposited file.
+
+## 8.111.1 — Question, inherited method, frozen rule
+
+The question was that of §8.106 for the last pair: does the
+ordinary SOLID of GSE313117 (real maxsep 0.4261, median of the 200
+ordinary nulls 0.2374, p95 0.3470, 193/200 = 96.5% below the
+floor 0.07, rank 201/201, §8.105) hold against the null that
+permutes whole rows within the PurIST strata
+only, control `step` unchanged? The pair's control is
+`step` (0..78, ascending KRAS order, KRAS never a flux —
+PROTOCOL_8102_gse313117.md §1-6, build_fluxes_8102_gse313117.py),
+12 v4 fluxes including MUCL3 (formerly DPCR1), n = 79.
+
+Inherited method without modification: builder
+`build_null_895_stratifie.py` (SHA `d93eb2f6…`, `--control` and
+`--strata` mandatory, separate strata file), 200 nulls,
+reserved seeds 11201–11400, local execution planned (no
+browser in this track), model extraction `extract_8106.py`
++ independent verification with deviation 0. Verdict rule §8.93 §4
+unchanged (SOLID-stratified if real > stratified p95 AND ≥ 95% of the
+stratified nulls below the floor; FRAGILE- / NO-stratified otherwise
+depending on median and %). Reversal and failed-gate
+conditions written in the addendum before any result. Inherited stratum
+minimum: **≥ 10 rows per stratum, ≥ 2 strata** — below
+that, too few distinct permutations and too many quasi-fixed
+rows for the null to test anything (§8.106 §1).
+
+Retained stratum, frozen before any run: `PurIST_rnaseq`, the PurIST
+call of the same arm as the fluxes (whole-transcriptome). The fluxes
+have been this arm since §8.102, the Tempus exome-capture arm being
+excluded from the start (second measurement of the same tumors).
+Preserving the structure of the analyzed rows means stratifying on the call
+from the same measurement. Zackary's correction of 21 November 2026 is
+applied: the control `step` is never an analyzed flux, the
+strata are never fluxes and the pipeline does not see them;
+verdicts as analysis, never as prediction.
+
+## 8.111.2 — The retrieved clinical file and the matching
+
+Official GEO deposited file retrieved on 5 December 2026:
+`data/GSE313117_deidentified_clinical_data_final.csv.gz`, 1801
+bytes, SHA-256
+`1c064fb4edff26b7e84643bdc77764b195d6fae08c6903442e445f1b721193f4`,
+URL
+`https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313117/suppl/GSE313117_deidentified_clinical_data_final.csv.gz`
+(series GSE313117, "Cross-platform comparison of gene
+expression-based cancer molecular subtyping reveals discrepancies
+with exome capture methods", submitted 10 December 2025, public
+15 December 2025; contributors Jen Jen Yeh and Jaewon Lee, contact
+University of North Carolina at Chapel Hill; PMID 41422185, Lee
+et al., NPJ Precision Oncology, 20 December 2025, DOI
+10.1038/s41698-025-01228-6; platforms GPL18573 / GPL24676;
+PANCREAS trial NCT04683315). The FTP listing of the suppl/
+folder shows exactly 3 deposited files: the clinical file, the
+exome-capture TPM and the whole-transcriptome TPM — no other clinical
+file exists in the repository.
+
+Exact content: 79 rows × 15 columns — `subject`,
+`rnaseq_name`, `tempus_name`, `PurIST_rnaseq`,
+`PurIST.prob_rnaseq`, `PurIST_tempus`, `PurIST.prob_tempus`,
+`Time.to.os`, `Time.to.pfs`, `OS.code`, `PFS.code`, `NAT.FFX`,
+`NAT.5FU`, `NAT.GnP`, `NAT.Gem`. Nature of the rows: one PDAC
+patient per row, de-identified identifiers; the PurIST calls
+are classifications published by the authors (words produced
+by their expression classifier), not new instrumental
+measurements; OS/PFS are outcomes (never strata); the
+4 NAT.* columns are constant (`Yes` 79/79).
+
+Matching (`build_strates_8111.py`, SHA
+`6828f9b3641de62c496f853ffd05b952aebf89dbb35797824ad9047efdafde65`):
+the order of the 79 rows of the held flux CSV
+(`pdac_8102_gse313117_fluxes.csv`, SHA `6b83243f…`) is reconstructed
+from the held TPM (SHA `28c946c4…`, complete cases KRAS + 12 fluxes,
+KRAS ascending) and verified value by value: **maximum
+deviation exactly 0.0**. Each `rnaseq_<patient>` joins exactly one
+clinical row: **79/79 matched, 0 duplicates, 0 unmatched** in
+both directions. The candidate strata file
+`strates_8111_gse313117_purist_rnaseq.csv` (SHA
+`3bfe476d353b71ec9d92f8f8593d91a03c9a9a43e50ccc7bf2cb331d772bdbe8`)
+and the report `strates_8111_report.json` (SHA
+`cda7a337192bb7f510bb2b2787238cd672e3c0f3e650f44a010b8b456bd07941`)
+record the matching row by row. No unmatched case,
+so no regrouping decision had to apply; the frozen
+decision (named stop, neither regrouping nor imputation) remains
+written in the addendum §1-3.
+
+## 8.111.3 — The gate: 72 / 7, proven failure
+
+`PurIST_rnaseq` sizes in the order of the flux CSV:
+**Classical 72, Basal-like 7** (Basal-like steps: 10, 32, 43, 49,
+59, 66, 76). The Basal-like stratum counts 7 rows, below the frozen
+minimum of 10. Mechanical proof, not only arithmetic: the
+frozen builder, called with `--control step`, the candidate strata
+file and seed 11201, rejects with
+`ValueError: strates sous le minimum 10 du protocole §8.106 :
+{'Basal-like': 7} (tailles : {'Classical': 72, 'Basal-like': 7})`,
+exit code 1, **no null CSV written**. The strata script
+exits with code 2 with the same gate verdict. No seed is
+consumed by a run: the rejection takes place before any permutation.
+
+Why not work around it, point by point, as written before
+the results in the addendum §1 and §3:
+
+- **`PurIST_tempus` column (Classical 57 / Basal-like 22)**:
+  it would pass the minimum, but it is the call of the
+  exome-capture arm excluded from §8.102 onward, and the series' own
+  article shows that this arm over-calls Basal-like
+  (81% agreement between arms; here 15 patients Classical in whole-transcriptome
+  called Basal-like in Tempus, 0 in the other direction — cross-
+  tabulation 57/15/0/7, agreement 64/79 = 81.0%, consistent with the GEO abstract).
+  Stratifying the whole-transcriptome fluxes on the other platform's
+  label, chosen after seeing that 72/7 fails and
+  57/22 passes, would be a post-hoc stratum choice to pass
+  a gate — exactly what §8.106 forbids.
+- **Minimum lowered to 7**: changing the gate after reading the
+  sizes, for this pair alone, would destroy the comparability of the
+  stratified batch (6 pairs judged at the minimum of 10) and would be
+  a post-hoc substitution.
+- **Thresholded PurIST probabilities** (`PurIST.prob_rnaseq`):
+  any split into classes would be invented here; the deposited
+  calls are binary, with no intermediate class.
+- **Survival or NAT as stratum**: OS/PFS are outcomes, not
+  a structure to preserve; NAT.* are constant. No other
+  deposited column is an admissible stratum, and no other
+  clinical file is deposited (3 supplements, listed in §8.111.2).
+
+Therefore: **unusable, named as such** — the PurIST stratum of the same arm
+exists and matches perfectly, but it is too unbalanced
+for the stratified null as frozen. This is a fact about the deposited
+cohort (7 Basal-like tumors out of 79 in whole-transcriptome), not
+a matching failure or a verdict on the signal.
+
+## 8.111.4 — What remains standing: the ordinary SOLID, untested under stratification
+
+No stratified figure exists for GSE313117; nothing is
+reported in its place. Beside it, unchanged, the ordinary
+§8.105 verdict (200 ordinary nulls, table `nulls_8105_gse313117_table.csv`,
+SHA `f91b76f7687fd450fad705948e3a73b1cbd25f11844b6e5a0df225968e735baa`,
+re-derived here identically): real maxsep 0.4261, null
+median 0.2374, p95 0.3470, min 0.0888, max 0.4151, gap against
+the median +0.1887, against p95 +0.0791, **193/200 = 96.5% below the
+floor**, rank 201/201 — ordinary SOLID. Secondary MC,
+never alone: real 0.3637, ordinary null median 0.3363,
+p95 0.3965, 20/200 nulls above the real — the MC does not separate,
+as on the other PDAC pairs; no stratified MC exists.
+
+Reading: this track neither confirms nor overturns this SOLID. The
+question "does the order↔subtype association suffice to produce
+the gap?" remains open for GSE313117, and the executive summary
+must continue to carry it as **untested under stratification**,
+with the quantified reason (72/7) rather than "file not held":
+the file is now held, hashed and matched; it is the
+stratum that is too small. The project's stratified count remains
+5/6 tested (ICGC FRAGILE-stratified, PARP at the exact limit).
+
+## 8.111.5 — Possible follow-ups, parent's decisions (none taken here)
+
+Three variants could make the pair testable, each = a new
+frozen protocol with Zackary's explicit go, none
+substituted in this track: (a) `PurIST_tempus` stratum taken on
+as a label external to the analyzed arm, naming that it comes
+from the excluded platform and over-calls Basal-like; (b) stratum
+minimum lowered (e.g. 7) for the whole batch or this pair, taking on
+the loss of comparability and the null closer to the real
+for the 7 rows; (c) another deposited or held preserved structure
+(purity, batch, platform per sample — nothing of the kind
+is in the deposited clinical file). Seeds 11201–11400
+remain reserved and intact for such a follow-up.
+
+## 8.111.6 — Limitations and debts
+
+- The most subtype-unbalanced pair of the SOLID batch cannot
+  be tested under the frozen strict null: the stratified count
+  will cover 6 pairs as long as no variant is frozen.
+- PurIST is a published expression classifier applied by the
+  authors to the same measurement as the fluxes: even if feasible, the
+  stratum would share information with the fluxes — named
+  preserved structure, as in §8.106.
+- No purity, no stage, no batch per sample in the
+  deposited clinical file; raw RNA-seq files not deposited
+  (personally identifiable data, authors' statement).
+- No run, so no batch time to report; the
+  §8.105 estimate (block of 10 fast runs ≈ 26 min in local sequential)
+  remains the reference if a variant is frozen.
+
+## 8.111.7 — Provenance
+
+Frozen addendum `PROTOCOL_8111_gse313117_stratifie.md` (SHA
+`f06856c5…`, 5 December 2026 11:30 EST, before any null and any run).
+Clinical file `data/GSE313117_deidentified_clinical_data_final.csv.gz`
+(SHA `1c064fb4…`, 1801 bytes, GEO FTP URL above, retrieved
+5 December 2026). Held TPM (SHA `28c946c4…`), held flux CSV (SHA
+`6b83243f…`), stratified builder (SHA `d93eb2f6…`, mechanical rejection
+verified), pipeline v6.2 (SHA `f07567c4…`, never modified, no
+run). Script `build_strates_8111.py` (SHA `6828f9b3…`, exit
+code 2 at the gate), candidate strata (SHA `3bfe476d…`), report
+(SHA `cda7a337…`). Held ordinary §8.105 (table SHA `f91b76f7…`).
+Full detail: `PROVENANCE_8111.md`. FR+EN merge, PDF, push
+and Release by the parent after this report. Repositories
+`tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never
+touched; zero budget; no working file in /tmp.
+
+— End of §8.111. —
+
+### 8.112 Measured therapeutic validation — failure of the primary criterion on PRINCE, SOLID structure with no link to response, no independent free organoid dataset (5 December 2026)
+
+Track 2 of the external audit (§8.90), Zackary's go on 5 December
+2026. Protocol frozen on 5 December 2026 at 11:32 EST
+(16:32 UTC), before any access to the response values and before
+any flux construction (`PROTOCOL_8112_validation_therapeutique.md`,
+SHA-256 `34559a493cb9c8c1d6824aaaa162b4cb50f30f08186f7823e46efa3d2176dbbc`);
+provenance `PROVENANCE_8112.md`. Pipeline v6.2, SHA
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+never modified, 12 runs in fast mode (real + 10 fresh nulls seeds
+9811–9820 + s42), all exit 0. Extraction verified
+independently, difference 0 everywhere (`verify_8112.py`). Formulation in
+analysis only, never in clinical prediction.
+
+## 8.112.1 Verdict first
+
+**The frozen primary criterion fails, unambiguously.** On PRINCE
+(Padrón et al. 2022, gemcitabine/nab-paclitaxel + nivolumab and/or
+sotigalimab, metastatic first line), the pipeline threshold
+(step 22.22 on the KRAS expression axis, 23 patients below,
+51 above) does not separate the measured clinical response:
+responder proportion 0.478 below the threshold (11/23) against 0.465
+above (20/43), Δp = −0.0131, two-sided permutation p = 1.000
+(10000 label permutations, seed 8112). The criterion written
+in advance required p_perm < 0.05 AND |Δp| ≥ 0.20: both branches
+fail. The structure, however, is SOLID in the sense of the frozen
+companion §8.93 §4: real maxsep 0.7134 against null median 0.2127,
+p95 0.2856, 10/10 nulls under the 0.07 floor, rank 11/11,
+d against median +0.5007; secondary MC 0.4028 against null median
+0.3317. Honest reading: in this dataset, the regime detected along
+the KRAS axis on the 12 markers is real against the row-permutation
+null, but it is not linked to the measured therapeutic response.
+The structure signal and the response are two separate facts; this
+test does not link them.
+
+Two nuances from the outset. First, no independent free public
+organoid/line dataset with free processed expression and
+gemcitabine AUC/IC50 per sample at n ≥ 40 was found
+(§8.112.2): the test therefore bears on a clinical response to the
+combined regimen with immunotherapy, with no chemotherapy-only arm,
+and the own effect of gemcitabine is not identifiable in it.
+Second, a pre-registered descriptive secondary goes the other way
+for PFS (medians 9.03 months below the threshold against
+5.59 above, difference −3.44 months, p_perm = 0.025, censoring
+ignored): it does not reverse the primary verdict, it is reported
+as is as a descriptive track, not as a success.
+
+## 8.112.2 Honest framing of the free public candidates
+
+Usability criteria written before the choice (protocol §0):
+(a) processed gene expression freely downloadable per
+sample; (b) measured therapeutic response per
+sample/patient joined by identifier; (c) n ≥ 40;
+(d) project markers present; (e) named independence
+from the datasets already used (TCGA, GSE71729, GSE62452, ICGC,
+CPTAC, GSE57495, GSE60979, GSE79668, GSE131050, GSE21501,
+GSE194249, GSE184585, GSE313117, GSE310252, DepMap, Chen, GDSC,
+PRISM, Tiriac 2018). Verification by real files/pages on
+5 December 2026; before the protocol freeze, only headers,
+dimensions, drug/field names and counts were inspected,
+no response value of any candidate.
+
+**Central finding of the framing: no independent free public PDAC
+organoid/line dataset with free processed expression AND
+gemcitabine AUC/IC50 per sample at n ≥ 40 exists in what was
+examined.** The large organoid biobanks publish the AUC in a free
+supplement but keep the raw expression under controlled access, or
+the reverse; the complete free datasets are too small, already
+used, or without a PDAC drug measured per sample. The only
+independent freely downloadable dataset bringing together
+expression per sample and measured therapeutic response per patient
+at n ≥ 40 is clinical, not ex vivo: PRINCE (§8.112.3).
+
+| Candidate | Publication / repository | n | Free expression | Response per sample | Why discarded or retained |
+|---|---|---|---|---|---|
+| Li et al. 2025, PancO | *Cell Stem Cell* 32, 1369–1389.e14, DOI 10.1016/j.stem.2025.07.008; Elsevier CDN supplements; RNA-seq GSA-Human HRA007290 + NODE OEP004966 | 260 lines, AUC 183 samples × 98 drugs (Table S4, sheet "Normalized drug AUC", 99 × 184 verified) | No: no processed matrix in the 7 supplements inspected sheet by sheet; raw data in repositories not freely downloadable without a request (proteomics OMIX009187 "Controlled-access" verified on the page) | Yes, normalized AUC, gemcitabine/paclitaxel/oxaliplatin/irinotecan and combinations GEM+nab-paclitaxel etc. | Expression not free. Same Gao laboratory as Shi 2022/Chen, DAC-* identifiers: possible overlap not proven. |
+| Shi et al. 2022, PDPCO | *Nat. Commun.* 13, 2169, DOI 10.1038/s41467-022-29857-6; GEO GSE194249 | 84 PDO expression, AUC supplement MOESM11 39 PDO (66 × 40 verified, CAS-DAC-* headers) | Yes, GEO FPKM already held | Yes, normalized AUC 283 epigenetic compounds + 5 chemotherapies | Already used (§8.86/§8.88, published threshold), drug n 39 < 40. Not independent. |
+| Tiriac et al. 2018 | *Cancer Discov.* 8, 1112–1129, DOI 10.1158/2159-8290.CD-18-0349; PMC6125219; dbGaP phs001611.v1.p1 | 66 pharmacotyped PDO (5 chemotherapies, AUC Table S4A), RNA-seq 44 PDO | Raw dbGaP authorized access; open RNA-seq quantification reported on the GDC side (bucket `gdc-organoid-pancreatic-phs001611-2-open`), AACR supplements not retrieved (Europe PMC: article not open access, response archived) | Yes, AUC gemcitabine/paclitaxel/SN-38/5-FU/oxaliplatin | Already run in the project (v5.9.4, §8.78: 60 PDO, 26 AUC). Not independent. |
+| Driehuis et al. 2019 | *PNAS* 116, 26580–26590, DOI 10.1073/pnas.1911273116; EGA EGAS00001003369 | 30 PDO, 76 agents | No: WGS/RNA-seq EGA controlled access | Yes, screen of 76 compounds | n = 30 < 40 and controlled expression. |
+| Seino et al. 2018 | *Cell Stem Cell* 22, 454–467, DOI 10.1016/j.stem.2017.12.009; GEO GSE107610 | 39 PDAC (microarray) | Yes, GEO | No for a PDAC drug: Wnt/R-spondin dependence, sensitivity to porcupine inhibitors | No gemcitabine panel per PDO; n < 40. |
+| Grossman et al. 2022, HOPE | *Clin. Cancer Res.* 28, 708–718, DOI 10.1158/1078-0432.CCR-20-4116; PMC8866201 | 76 included, drug test successful in a minority (12 subjects in the AACR 2020 abstract) | No: sequencing "will be deposited" in GEO, accession and data "available from the corresponding author on request" (text verified) | IC50 in Supplementary Table S4 (PDF) | Expression not free, tested n small. |
+| Le Blanc et al. 2021 | bioRxiv DOI 10.1101/2021.08.26.457743, still a preprint at the check (Europe PMC PPR388153, not open access) | 51 resected PDO, genomics/transcriptomics + screen + clinical outcome announced | Not established: no freely downloadable matrix found | Announced, row-by-row matrix not found | Preprint with no verified usable repository. |
+| Fraunhoffer et al. 2022 | *Cancer Commun.* 42, 1028–1031, DOI 10.1002/cac2.12335; PMC9558692 | 43 PDO, 54 PDC, 18 PDX, AUC 4 drugs | Availability statement verified: ICGC PACA-AU, TCGA-PAAD, PDX E-MTAB-5039; PDO/PDC matrices not deposited | AUC gemcitabine/5-FU/oxaliplatin/irinotecan announced, matrix not deposited | Reuses ICGC/TCGA already used; PDO matrix absent. |
+| Boilève et al. 2024 | *Gastroenterology* 167, 961–976.e13, DOI 10.1053/j.gastro.2024.05.032 | 87 patients, 54 PDO, panel of 25 therapies, 34 evaluable | Not established: mutations reported (KRAS 96%), gene expression per PDO not established | Chemogram per PDO announced, free matrix not established | Expression per PDO absent/not verified. |
+| Hirt et al. 2022 | *Cell Genomics* 2, 100095, DOI 10.1016/j.xgen.2022.100095 | 31 lines, 1172 compounds | Raw not freely established | Screen, matrix per line not established | n = 31 < 40. |
+| Nicholson et al. 2024 / Feizi et al. 2025 | §8.78 of the project | 95 PDO / ~120 PDO | No | IC50 5 agents / screen, with no PDO × drug matrix in the inspected supplements (§8.78) | No linked row-by-row matrix. |
+| COMPASS / PanCuRx | Aung et al. 2018, DOI 10.1158/1078-0432.CCR-17-2994; EGA EGAS00001002543 (page verified: 18 datasets, EGAD00001006081, 195 RNA-seq, RECIST 157, mFOLFIRINOX and gemcitabine/nab-paclitaxel) | 195 patients | No: EGA restricted access, request and agreement required | Yes, clinical RECIST | The closest clinically, but controlled access: outside the zero budget without a request. |
+| Puleo et al. 2018 | *Gastroenterology* 155, 1999–2013.e3, DOI 10.1053/j.gastro.2018.08.033; ArrayExpress E-MTAB-6134 | 309 resected FFPE, microarray U219 | Free raw CEL (BioStudies verified), no processed matrix joined to a response | No: adjuvant benefit analysed in secondary articles, no drug response measured per sample in the repository | No joined measured response. |
+| GDSC/CTRP/PRISM/DepMap lines | GDSC2 and PRISM already used (project provenances); CTRP v2 via CTD² | Pancreas: GDSC2 31, PRISM 33, CTRP gemcitabine 30 lines | Yes (CCLE/DepMap) | Yes, gemcitabine IC50/AUC | n < 40 and DepMap/GDSC/PRISM overlap already used. |
+| NCI PDMR | cBioPortal `pancan_pdmr_2025` (API verified: 6272 samples) | Pan-cancer PDX/PDOrg | No in cBioPortal: 0 mRNA sample, no drug-response attribute | No in the portal | No free joined expression or response. |
+| Small datasets | Farshadi 2021 GSE169321 (10 PDO); Schuth 2022, DOI 10.1186/s13046-022-02519-7 (scRNA 3 pairs, EGA EGAS00001006661); EUS-FNA 15 PDO, DOI 10.1038/s41598-025-09395-z | 10–15 | Partial | Gemcitabine/FOLFIRINOX depending on the dataset | n far below 40. |
+| **PRINCE (retained)** | Padrón et al. 2022, *Nat. Med.* 28, 1167–1177, DOI 10.1038/s41591-022-01829-9, NCT03214250; cBioPortal iAtlas `paad_iatlas_prince_2022`, public API without account | 74 patients, 93 samples | Yes: profile `rna_seq_mrna`, log2 upper-quartile normalized counts, 93 samples | Yes: patient `RESPONDER`, sample `RESPONSE`, RECIST v1.1, gemcitabine/nab-paclitaxel + nivolumab and/or sotigalimab regimen | Independent of the datasets used; major named limit: clinical response to the combined regimen with immunotherapy, no chemotherapy-only arm, bulk metastatic biopsies. |
+
+What would be needed for the ideal ex vivo test, absent today in
+free form: an independent PDO biobank of at least 40 lines with,
+in the same freely downloadable repository and joined by
+identifier, a processed expression matrix (TPM/FPKM/log) and a
+gemcitabine AUC/IC50 matrix (and ideally nab-paclitaxel,
+FOLFIRINOX/components) per line, plus KRAS/MTAP per line.
+Li et al. 2025 has almost everything except free expression; a
+processed release of HRA007290/OEP004966, or a granted COMPASS
+access, would make the test possible without changing the
+substantive protocol.
+
+## 8.112.3 Retained dataset, blind construction and gates
+
+PRINCE, harmonized CRI iAtlas in cBioPortal
+(`paad_iatlas_prince_2022`, public API without account, exact URLs
+in `PROVENANCE_8112.md`): 74 patients, 93 samples,
+log2 expression of upper-quartile normalized counts as deposited,
+no re-normalization. One sample per patient
+(first lexicographic `sampleId`, frozen rule), fluxes = the
+12 project markers in the frozen order (PGC, REG4, CLDN18,
+MUC17, MUCL3 for the DPCR1/MUCL3 flux, CR2, KRT20, MUC2, GSTM1,
+CEACAM5, CLCA1, MUC16), control = KRAS expression, never a flux,
+rows sorted by increasing KRAS, `step` = rank 0–73. Protocol gates
+all passed: n = 74 ≥ 40, 12/12 fluxes present and with
+variance > 0, KRAS complete (10.7593–13.8351 in log2 UQ), 0 NaN.
+The response was downloaded and joined only after the runs, by the
+extraction script. Independence: PRINCE overlaps none of the
+already-used datasets listed in the protocol; it is an American
+metastatic trial cohort, distinct from TCGA/ICGC/CPTAC and from
+the project GEOs.
+
+## 8.112.4 Runs and complete battery
+
+12 v6.2 runs in fast mode, command identical to the previous lots,
+real measured 2 min 33 s, null lot in `systemd-run`
+(`v62-8112-prince`), 12/12 exit 0, no folder overwritten.
+
+| Run | maxsep | MC | Real − null difference |
+|---|---|---|---|
+| Real | 0.7134 | 0.4028 | — |
+| null s9811 | 0.1797 | 0.3259 | +0.5338 |
+| null s9812 | 0.1769 | 0.3263 | +0.5366 |
+| null s9813 | 0.3259 | 0.3484 | +0.3875 |
+| null s9814 | 0.2035 | 0.3310 | +0.5100 |
+| null s9815 | 0.2288 | 0.3327 | +0.4846 |
+| null s9816 | 0.1555 | 0.3235 | +0.5580 |
+| null s9817 | 0.2179 | 0.3326 | +0.4955 |
+| null s9818 | 0.2246 | 0.3324 | +0.4889 |
+| null s9819 | 0.2364 | 0.3324 | +0.4771 |
+| null s9820 | 0.2075 | 0.3311 | +0.5059 |
+| null s42 (outside distribution) | 0.3015 | — | +0.4120 |
+
+Fresh nulls: min 0.1555, median 0.2127, p95 0.2856, max 0.3259;
+d against median +0.5007, d against p95 +0.4279, d_min +0.3875,
+100% (10/10) under the 0.07 floor, rank 11/11: structure
+companion SOLID (rule §8.93 §4). Secondary MC: real 0.4028
+(s_norm 0.3423, stability 0.9913, robustness ~0, sharpness
+0.0135) against null median 0.3317, p95 0.3413; MC is
+never read alone and decides nothing here. Real threshold: step 22.22,
+i.e. between ranks 22 and 23, KRAS 11.8492 and 11.8740 in log2 UQ
+(post-hoc translation in the harness, no return into a
+parameter).
+
+Battery of the real run, reported complete: 29 estimators computed
+(BoxCounting, CorrelationD2, DANCo, DFA, Fisher,
+GrassbergerProcaccia, Higuchi, Hurst, Hurst2mH, InformationD1,
+Katz, KolmogorovLZ, LevinaBickel, LocalPCA, Lyapunov, MFA,
+MultifractalDeltaAlpha, PCAIntrinsic, PermutationEntropy,
+PersistentHomology, Petrosian, SampleEn, Sevcik, SingularityFmax,
+SpectralBeta, SpectralDimension, TwoNN, VisibilityGraph);
+Q1–Q6 present (keys Q1_Calme_vs_Chaos, Q2_Tension_Seuil,
+Q3_Agressivite, Q4_Persistence, Q5_Actif_Receptif,
+Q6_Actif_Receptif_Echelle, leading signatures MUC2_CorrelationD2,
+PGC_InformationD1, MUC16_Higuchi, REG4_KolmogorovLZ); 4 noise tests
+completed on the 29 trajectories (status completed,
+diagnostic "Complete proxy scores unavailable", 0 complete
+score: named limit, not a success); CSD consensus completed,
+310 estimators computed, 122 signatures; F1/F2 cascade:
+T−2 = 0.00, T−1 (pre-inflection F1) = 17.25, T0 Monte Carlo =
+25.21, T+1 (post-deceleration F1) = 30.52, T+2 (F2
+post-attractor) = 52.24 in step units, max F1 velocity 0.5055,
+max F2 curvature 0.1359; L7a coherence UP (overall confidence
+0.3467, internal vote, proves nothing); L7b robustness FRAGILE in
+light mode (walk-forward stability check FAIL, t0_std 19.92;
+horizon and coherence PASS); falsification: non-linearity not
+significant against the spectral null frame (delta_vs_null 0.2835
+under the 0.5 threshold); Delta = 1.5067, dominant regime criticality,
+D_vec = [1.4933, 2.2391, 3.0000, 2.5227]. Spearman fluxes against
+KRAS (descriptive, CSV order): CEACAM5 +0.569, KRT20 +0.559,
+MUC16 +0.553, MUC17 +0.363, MUC2 +0.359, CLDN18 +0.303,
+MUCL3 +0.269, PGC +0.202, REG4 +0.145, CLCA1 +0.072,
+GSTM1 −0.044, CR2 −0.199.
+
+## 8.112.5 Primary response test and secondaries
+
+Response gate passed: `RESPONDER` coded for 66/74 patients
+(distinct raw values "True", "False", "None";
+31 responders, 35 non-responders, 8 named missing), interpretable
+split (23 below the threshold, 51 above; coded 23 and 43).
+Primary: p_low = 11/23 = 0.478, p_high = 20/43 = 0.465,
+Δp = −0.0131, two-sided p_perm = 1.000 (10000 permutations,
+seed 8112). **Failure of the frozen criterion** (p < 0.05 and |Δp| ≥ 0.20
+required). The tiny negative sign is not interpreted.
+
+Pre-registered secondaries, descriptive, with no power to
+reverse the verdict: (1) ordinal `RESPONSE` of the retained sample
+(Partial Response / Stable Disease / Progressive Disease,
+no Complete Response, n = 66): mean difference
+−0.225, p_perm = 0.302 (seed 8113). (2) Stratified permutation
+by `ICI_RX`: Δp unchanged −0.0131, p_perm = 1.000 (seed 8114;
+strata as deposited: Nivolumab n = 44, "None Ici Rx"
+n = 22; sotigalimab does not appear in this field, named limit of
+the repository). (3) Spearman against `RESPONDER`: KRAS rho =
+−0.071, p = 0.572; fluxes: PGC rho = −0.280, p = 0.023, q_BH =
+0.274, no flux under q < 0.05 after correction (the 11 others
+|rho| ≤ 0.194, q_BH ≥ 0.387). (4) PFS medians (n = 73, censoring
+ignored): 9.03 months below the threshold against 5.59 above,
+difference −3.44 months, p_perm = 0.025 (seed 8115). This
+PFS secondary, descriptive and without censoring, does not turn
+the primary failure into a success; it only says that the split
+is not neutral on everything, and that a future protocol on
+survival should be frozen for itself, with censoring, before being read.
+
+## 8.112.6 Limits and what is missing
+
+The tested response is clinical, to the combined
+gemcitabine/nab-paclitaxel + immunotherapy regimen, with no
+chemotherapy-only arm: even a success would not have isolated
+gemcitabine, and the failure says nothing about ex vivo
+sensitivity. Bulk metastatic biopsies: stroma and immunity mixed
+into the signal, markers of gastric/intestinal origin read in a
+metastatic context, biopsy site not used (no subgroup added after
+the freeze). Exact definition of the iAtlas `RESPONDER` field not
+documented in the metadata read; frozen coding applied as is.
+n = 66 coded: a moderate effect
+(|Δp| ~ 0.20) could have fallen under the permutation threshold, but
+the observed effect is almost nil (−0.013), not an effect missed by
+a little. The ideal ex vivo test remains impossible in free form
+today (§8.112.2): it would take an independent PDO biobank of ≥ 40
+lines with processed expression and gemcitabine AUC joined by
+identifier in a free repository, or the processed opening of
+HRA007290/OEP004966 (Li et al. 2025), or a granted COMPASS access.
+No return of a result into a parameter; no other threshold,
+no other drug, no subgroup added after the fact.
+Complete provenance, exact URLs and SHA-256:
+`PROVENANCE_8112.md`. No merge, no PDF, no push,
+no Release: parent.
+
+— End of §8.112. —
+
 ### 8.5 Synthesis of the 4 versions — what moves, what does not move
 
 | | v1 (raw) | v2 (excluding purity) | v3 (+ correction) | v4 (+ excluding sex) |
@@ -30544,5 +31046,9 @@ consolidation to 200 nulls.
 - **29 Nov. 2026, 06:57 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `c5ba5712`, §8.105 (consolidation of GSE313117 at 200 nulls — SOLID), RELEASE v6.2-8.105 TO BE CREATED BY THE PARENT.** Zackary's go (standing rule « Always github and pdf !!! »). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `f7cdddf1` → new head `c5ba5712` (3 commits, verified by direct reading: `5dfae150` (1a — French white book, README, PROVENANCE_8105.md, §8.105 section, fuse_8105.py, fuse_8105_en.py, extract_8105.py, build_nulls_8105.sh, watch_8105.sh, nulls_8105_gse313117_table.csv, extraction_8105.json, 11 files); `3ece4572` (1b — English white book alone, 2,214,336 bytes); `c5ba5712` (MANIFEST_SHA256.txt); snapshot 4,883,913 bytes). Contents: French white book §8.1–§8.105 (29,857 lines, SHA `86790e4c…`, verified by raw bit for bit), English white book (28,761 lines, SHA `c85d4ab4…`, verified by raw bit for bit), French PDF 1650 pages (47,393,916 bytes, SHA `464f02f1…`), English PDF 603 pages (35,055,326 bytes, SHA `cf4e5324…`), MANIFEST 1,791 entries (identical bit for bit remotely, SHA `6336362c…`), all 11 §8.105 paths present in the remote MANIFEST — including the 2 debts settled by this publication: `data_flux/pdac_8102_gse313117_fluxes.csv` (SHA `6b83243f…`, pushed 28 Nov. commit `85c4cdda`) and `.github/workflows/pipeline-nulls-lot-8105-consolidation.yml` (SHA `66c42d25…`, pushed 28 Nov. commit `f7cdddf1`). No suite push: `tlogNext-cancer-pdac-suite` is archived since 27 Nov. (read-only). Release `v6.2-8.105`: French PDF + English PDF + TCGA tarball to be created by the parent (not by the finisher). This entry closes the « GitHub push to come » note of the §8.105 merge entry above.
 
 - **5 Dec. 2026: STRATIFIED NULLS 5/6 SOLID-STRATIFIED, ICGC FRAGILE-STRATIFIED (§8.106); VOPIMETOSTAT UNCHANGED (§8.107); HISTOGRAMS 17 PAIRS (§8.108); GSE310252 18th PAIR SOLID AT 200 NULLS (§8.109–§8.110) — FRENCH PDF 1752 PAGES, ENGLISH PDF 652 PAGES.** Verdicts as analysis, never as prediction. (§8.106, protocol frozen 4 Dec. 17:46, builder `build_null_895_stratifie.py` SHA `d93eb2f6…`, permutation within strata, control and stratum preserved; 6 testable pairs × 200 stratified nulls = 1,200 runs, GitHub run 47447394432 114/114 jobs success + local anchor 60/60; GSE313117 unusable as held, never forced): **5 SOLID-stratified out of 6** — TCGA v4, IMMUNE_TCGA, GSE57495, HP35 at 200/200 nulls under the floor, rank 201/201; PARP_TCGA SOLID-stratified at the exact limit (190/200, zero-null margin); **ICGC falls FRAGILE-stratified** (177/200 = 88.5% under the floor, 4 nulls above the real) — its ordinary SOLID is re-read as carried by the Bailey subtype structure, executive summary corrected at this merge; MC does not separate on the PDAC pairs (13 to 83 MC nulls ≥ real), only HP35 also separates in MC (0/200). (§8.107) **UNCHANGED for the combination** vopimetostat + daraxonrasib (no new data since ESMO 2026, phase 3 still without an NCT number at 4 Dec. 2026); changed for European access to daraxonrasib alone (Italy 3 Dec., Germany and Austria 4 Dec. 2026 — access facts, not efficacy); named limit: ClinicalTrials.gov unreachable by direct reading on 4 Dec. (reCAPTCHA). (§8.108) real-vs-null histograms of the 17 pairs, the figure named missing in §8.104: no run, no recomputation, automated verification 98 numbers + 17 verdicts against the held tables, difference 0, 17 PNGs (2.92 MB). (§8.109) 18th pair GSE310252 (118 resected primary PDAC tumours, Dutch Pancreas Parel / Amsterdam UMC; 12/12 genes + KRAS, 118/118 complete cases, 0 NaN): real maxsep 0.4090, SOLID at 10 nulls (10/10 gaps > 0.07, rank 11/11), classic A2 13/18, median Δρ +0.0557 (10/12 positive), MC and Delta do not separate. (§8.110, protocol frozen 4 Dec. 18:30; 190 fresh nulls seeds 12001–12190, GitHub run 47453560189 18/18 jobs success + 10 local): **SOLID** — real 0.4090 > p95 of the 200 nulls 0.3050 (+0.1040) and 195/200 nulls under the floor (97.5%, margin 5 nulls); rank 200/201, one null above the real (s12151, 0.5497), named; MC does not separate (25/200 MC nulls ≥ real); register: 8 SOLID out of 18 pairs judged at 200 nulls (7 PDAC + HP35), A2-distrib 7/17 PDAC pairs / 8/18 with HP35, classic A2 unchanged 13/18. Sections: `section_8.106_nulls_stratifies.md` (396 lines, SHA `50309410…`), `section_8.107_vopimetostat_verification.md` (111 lines, SHA `c7c31312…`), `section_8.108_histogrammes.md` (135 lines, SHA `67db7bcd…`), `section_8.109_gse310252.md` (497 lines, SHA `c97ee076…`), `section_8.110_consolidation_gse310252_200nuls.md` (626 lines, SHA `45716402…`); provenances `PROVENANCE_8106.md` to `PROVENANCE_8110.md` (287/105/40/174/394 lines). Merges: FR `fuse_8110.py` (345 lines, SHA `ba21358c…`) — white book 31,640 lines, SHA `3ce22973…`; EN `fuse_8110_en.py` (323 lines, SHA `227c4383…`) — 30,546 lines, SHA `eb5ef50c…`; global FR ↔ EN check passed (459 full SHAs on each side, 0 difference, 108 headings, 54 images). **French PDF** (`.src/` chain, WeasyPrint 70.0, systemd unit `pdf-build-8110`, END 10:19:23 Montreal time, 5 Dec.): **1752 A4 pages, 50579929 bytes, SHA-256 `c87a58804d7fefd4672cae1a772c9fb5f3fd061c85ff706540b4652658ceda1a`**; cover §8.1–§8.110, full warning on page 1, §8.106 and §8.110 present, « 0,4090 » ×26, « 177/200 » ×8 (verified by reading the PDF on 5 Dec. 2026). **English PDF** (`.src/build_pdf_en.py` chain, without appendix, unit `pdf-build-en-8110`, END 10:57:48 Montreal time, 5 Dec., EXIT 0): **652 A4 pages, 37996719 bytes, SHA-256 `c5e89954169138121dc6cba8503c6484eb39d2b21196f8c8e0399243a5b6de71`**; cover §8.1–§8.110, warning on page 1, « 0.4090 » ×20, « 177/200 » ×5. Repositories `tlogNext-pdac-phase2` (another AI), `universal-log-research` and Kaggle never touched; the superseded §8.104 PDFs are not published. No remedy. GitHub push to come (remote head `ddb5fab9`; MANIFEST debts: `scripts/build_null_895_stratifie.py`, 6 `data_flux/strates_8106_*.csv`, `data_flux/pdac_8109_gse310252_fluxes.csv`, 2 YAML workflows §8.106/§8.110, pushed outside the MANIFEST on 4–5 Dec.); Release `v6.2-8.110` (FR PDF + EN PDF + TCGA tarball) to be created. Note: this entry was added AFTER the PDFs were regenerated, as in previous publications — the PDFs do not contain it yet, it will be in the next publication's PDF.
+
+- **5 Dec. 2026, 11:19 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `52fc4080`, §8.106–§8.110 (stratified nulls 5/6 SOLID-stratified, ICGC FRAGILE-stratified; GSE310252 SOLID at 200 nulls), RELEASE v6.2-8.110 TO BE CREATED.** Zackary's go (standing rule « Always github and pdf !!! », approval cards approved for each push). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `ddb5fab9` → new head `52fc4080` (5 commits, verified by direct reading: `15b2937b` (A — FR white book, README, 5 provenances, 5 sections, 12 files); `bb4b74d6` (B — EN white book alone); `48e2e214` (C — 13 scripts, 8 results, histogram manifest, 22 files); `3264c32c` (figures — 17 histogram PNGs §8.108 via browser, 2,921,961 bytes); `52fc4080` (MANIFEST_SHA256.txt); UTF-8 snapshot 6,164,236 bytes). Contents: FR white book §8.1–§8.110 (31,642 lines, SHA `46162efe…`, remote blob identical to local), EN white book (30,548 lines, SHA `b55fd04e…`, blob identical), FR PDF 1752 pages (50,579,929 bytes, SHA `c87a5880…`), EN PDF 652 pages (37,996,719 bytes, SHA `c5e89954…`), MANIFEST 1,850 entries (SHA `9d1b5f99…`, remote blob identical), 17 histogram PNGs verified by blob (3/17 sample + manifest), the 10 debts settled by this publication: `scripts/build_null_895_stratifie.py` (SHA `d93eb2f6…`), 6 `data_flux/strates_8106_*.csv`, `data_flux/pdac_8109_gse310252_fluxes.csv` (SHA `32e87453…`), 2 YAML workflows §8.106/§8.110 — local SHAs verified equal to the remote blobs at `ddb5fab9` before the push (10/10). No suite push: `tlogNext-cancer-pdac-suite` has been archived since 27 Nov. (read-only); `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. Release `v6.2-8.110`: FR PDF + EN PDF + TCGA tarball. This entry closes the « GitHub push to come » note of the §8.106–§8.110 merge entry above.
+
+- **5 Dec. 2026: GSE313117 AT THE PurIST STRATIFIED NULL UNUSABLE, NAMED (§8.111); PRINCE THERAPEUTIC VALIDATION: PRIMARY CRITERION FAILED (§8.112) — FRENCH PDF 1795 PAGES, ENGLISH PDF 661 PAGES.** Verdicts as analysis, never as prediction. (§8.111, Zackary's go 5 Dec., addendum frozen `PROTOCOL_8111_gse313117_stratifie.md` 5 Dec. 11:30 EST, SHA `f06856c5…`, before any null and any run): deposited GEO clinical file retrieved from the official NCBI FTP, hashed (1,801 bytes, SHA `1c064fb4…`), matched 79/79 to the flux rows, 0 duplicates, 0 unmatched; but the PurIST stratum of the whole-transcriptome arm — the flux arm — gives **Classical 72 / Basal-like 7**, and 7 is below the frozen minimum of 10 rows per stratum inherited from §8.106: **unusable, named**, no null built, no run launched, seeds 11201–11400 not consumed, minimum not lowered, excluded-arm column not substituted, no stratum invented or regrouped. The stratified tally stays **5 SOLID-stratified out of 6 testable pairs** (§8.106, ICGC FRAGILE-stratified); GSE313117 stays ordinary SOLID not tested stratified — neither “6/7” nor “5/7” can be stated; variants (tempus stratum / minimum 7) = new protocol + explicit go. (§8.112, track 2 of the external audit §8.90, Zackary's go 5 Dec., protocol frozen 5 Dec. 11:32 EST before any access to responses, SHA `34559a49…`): framing of free public candidates — **no independent free public organoid/line dataset with freely downloadable processed expression AND per-sample gemcitabine AUC/IC50 at n ≥ 40** among the verified candidates; retained dataset PRINCE (74 patients, gemcitabine/nab-paclitaxel + nivolumab and/or sotigalimab, first-line metastatic, no chemotherapy-only arm, gemcitabine's own effect not identifiable); 12 v6.2 fast-mode runs (real + 10 fresh nulls seeds 9811–9820 + s42), all exit 0, extraction independently verified at gap 0 (`verify_8112.py`); **primary criterion FAILED** — pipeline threshold step 22.22 on the KRAS axis (23 patients below, 51 above), responders 11/23 = 0.478 below the threshold against 20/43 = 0.465 above, Δp = −0.0131, two-sided p_perm = 1.000 (10,000 permutations, seed 8112), frozen criterion p < 0.05 AND |Δp| ≥ 0.20: both branches fail; companion structure **SOLID** (real maxsep 0.7134 against null median 0.2127, p95 0.2856, 10/10 nulls below the 0.07 floor, rank 11/11; secondary MC 0.4028 against null median 0.3317): the regime detected along the KRAS axis is real against the row-permutation null, but it is not linked to the measured therapeutic response in this dataset; pre-registered descriptive secondary PFS in the other direction (medians 9.03 against 5.59 months, p_perm = 0.025, censoring ignored), reported as is, does not overturn the primary verdict. Registry unchanged: 8 SOLID/18 pairs judged at 200 nulls. Sections: `section_8.111_gse313117_stratifie.md` (243 lines, SHA `7e737945…`), `section_8.112_validation_therapeutique.md` (242 lines, SHA `bb6a1799…`); provenances `PROVENANCE_8111.md` (231 lines, SHA `18ea8e0a…`) and `PROVENANCE_8112.md` (217 lines, SHA `ff58c6fe…`). Merges: FR `fuse_8112.py` (206 lines, SHA `4ec1cff8…`) — white book 32,145 lines, SHA `153ad37f…`; EN `fuse_8112_en.py` (200 lines, SHA `6cd1d421…`) — 31,052 lines, SHA `80b99d0a…`. **French PDF** (`.src/` chain, WeasyPrint 70.0, systemd unit `pdf-build-8112` relaunched 12:41 after a machine restart at 12:31 that had killed the first render, END 12:51:20 Montreal time, 5 Dec., EXIT 0): **1795 A4 pages, 50777650 bytes, SHA-256 `cb73c83f013116f6ecaee30abd9f9610888551c2de8ff75aa82ccb11da6276cc`**; coverage §8.1–§8.112, “72/7” ×14, “p_perm = 1,000” present (verified by reading the PDF on 5 Dec. 2026). **English PDF** (`.src/build_pdf_en.py` chain, no appendix, unit `pdf-build-en-8112` launched 13:10:38, END 13:14:56 Montreal time, 5 Dec., EXIT 0): **661 A4 pages, 38062553 bytes, SHA-256 `617be803bcaf8a80e050d4650479c4682d47db43533d15c90a48423ecdf6f318`**; coverage §8.1–§8.112, “72/7” ×5, “p_perm = 1.000” ×4. Repositories `tlogNext-pdac-phase2` (another AI), `universal-log-research` and Kaggle never touched; the superseded §8.110 PDFs are not published. No remedy. GitHub push to come (remote head `52fc4080`, MANIFEST 1,850 entries); Release `v6.2-8.112` (FR PDF + EN PDF + TCGA tarball) to create. Note: this entry was added AFTER the PDFs were regenerated, as in previous publications — the PDFs do not contain it yet, it will be in the next publication's PDF.
 
 *End of the initial version of the white book — 15 November 2026. The rest is measured.*
