@@ -8,16 +8,16 @@ cancer du pancréas avec le pipeline universel de détection de ruptures
 
 ## État au 5 décembre 2026
 
-- Livre blanc : `livre-blanc-pdac-v6.md`, 1795 pages (PDF partagé séparément),
-  SHA-256 `cb73c83f013116f6ecaee30abd9f9610888551c2de8ff75aa82ccb11da6276cc`
-  (50777650 octets), sections §8.1–§8.112. Le fichier Markdown ici a pour SHA-256
-  `660450c24ab62a34132332cb80f2a272da52729156d39ea564e07a35b36bddf5`
-  (32147 lignes).
-- Livre blanc (anglais) : `livre-blanc-pdac-v6-en.md`, 661 pages (PDF anglais
-  partagé séparément), SHA-256 `617be803bcaf8a80e050d4650479c4682d47db43533d15c90a48423ecdf6f318`
-  (38062553 octets), traduction complète du livre blanc (nombres, SHAs,
+- Livre blanc : `livre-blanc-pdac-v6.md`, 1833 pages (PDF partagé séparément),
+  SHA-256 `05462abd15bfd9d6edeec81af3070729dd6702f1d92803d84660920517fb2b52`
+  (50970201 octets), sections §8.1–§8.114. Le fichier Markdown ici a pour SHA-256
+  `19cbed345a0808b695db02358ee8e9466dcde030a32cd3d6d4adb7c614c438c2`
+  (32629 lignes).
+- Livre blanc (anglais) : `livre-blanc-pdac-v6-en.md`, 670 pages (PDF anglais
+  partagé séparément), SHA-256 `45ccfba36321ed998cb97ae7eeb36473c691914c3c3fe35fc446809088108ece`
+  (38116440 octets), traduction complète du livre blanc (nombres, SHAs,
   noms de fichiers et code identiques). Le fichier Markdown anglais ici a pour
-  SHA-256 `ef4c65dd1cc9cc54e9e8a30e96ddc18239c50a1366943dcb6f12100ebcf6dedb` (31054 lignes).
+  SHA-256 `44500cae938434139208703ea8f9d136f844784d7af79378e378e9ed5bd8287e` (31536 lignes).
 - Pipeline : `universal_v6.2.0_cohen.py`, version de travail, SHA-256
   `f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`.
   v6.1 = référence, v6 = historique. `universal_v6.3.0_cohen.py`
@@ -44,6 +44,19 @@ cancer du pancréas avec le pipeline universel de détection de ruptures
   de gabarit, réglée le 22 nov. 2026 (§8.93–§8.97) ; le mot « universel » est exagéré tel quel (l'Ising n'a jamais tourné en
   v6/v6.1/v6.2 ici). Corrections de Zackary (21 nov. 2026) : MC n'est jamais seul — la
   batterie entière fait le verdict ; `maxsep` est le score principal AFFICHÉ, pas le verdict.
+- Les verdicts §8.113–§8.114 (5 déc. 2026) : GSE313117 **SOLIDE-stratifié
+  sous les deux variantes** décidées par Zackary (protocole gelé avant
+  runs ; variante A strate tempus 57/22 : 197/200 nuls sous le plancher,
+  rang 201/201 ; variante B strate rnaseq 72/7 minimum abaissé à 7 :
+  194/200, rang 201/201) — compte stratifié **6/7 sous chaque variante**,
+  historique §8.106 (5/6) et §8.111 (inutilisable en l'état tenu)
+  inchangés ; axe MTAP/PRMT5 en profondeur : PRMT5 **hit de tête
+  pan-cancer** au scan CRISPR génome entier (rang 9/17 916, FDR
+  3,2×10⁻¹¹), WDR77 rang 4, pancréas seul rien à FDR < 0,05 (n = 47) ;
+  délétion MTAP associée à une survie TCGA plus courte (HR ajusté 1,78,
+  pronostique seulement) ; inhibiteurs PRMT5 des écrans toujours
+  négatifs ; veille vopimetostat inchangée, toujours sans NCT de phase 3.
+  Aucun remède.
 - Les verdicts §8.111–§8.112 (5 déc. 2026) : GSE313117 au nul stratifié
   PurIST **INUTILISABLE, nommé** (fichier clinique GEO récupéré, haché,
   apparié 79/79 ; strate du bras des flux Classical 72 / Basal-like 7,
@@ -404,8 +417,8 @@ cancer du pancréas avec le pipeline universel de détection de ruptures
 
 Arbre après la fusion des dépôts du 27 nov. 2026 (voir « Fusion des dépôts » ci-dessous) ; les branches ajoutées par la fusion sont marquées « fusion ».
 
-- `livre-blanc-pdac-v6.md` — livre blanc complet (§8.1–§8.112).
-- `livre-blanc-pdac-v6-en.md` — traduction anglaise complète du livre blanc (§8.1–§8.112), PDF anglais séparé.
+- `livre-blanc-pdac-v6.md` — livre blanc complet (§8.1–§8.114).
+- `livre-blanc-pdac-v6-en.md` — traduction anglaise complète du livre blanc (§8.1–§8.114), PDF anglais séparé.
 - `universal_v6.0.0_cohen.py` — pipeline v6.0 (historique, SHA-256 `bb8bbdba…`), rapatrié de `Code` — fusion.
 - `universal_v6.1.0_cohen.py` — pipeline v6.1, version de référence (SHA-256 `2af5e5ce…`), rapatrié de la suite et de `Code` — fusion.
 - `universal_v6.2.0_cohen.py` — pipeline v6.2 (Cohen-d partout).
@@ -421,17 +434,17 @@ Arbre après la fusion des dépôts du 27 nov. 2026 (voir « Fusion des dépôts
   version corrigée §8.77 (SHA `55811136…`, 52 fichiers, EXIT:0, test à froid
   à 0,0 exact ; original `~/workspace/staging-pdac/download_data.sh`,
   SHA `4e151d59…`).
-- `provenance/` — 149 fichiers (dont `SOURCES_CANDIDATES.tsv` — fusion) : protocoles gelés (`PROTOCOL_*.md`) et
+- `provenance/` — 153 fichiers (dont `SOURCES_CANDIDATES.tsv` — fusion) : protocoles gelés (`PROTOCOL_*.md`) et
   provenances (`PROVENANCE_*.md`) de chaque lot, plus
   `PUBLICATION_tlogNext.md`.
-- `results/` — 227 tables vérifiées v6.1/v6.2/v6.3/v6.4 (validation, phase 2,
-  Delta, MC recomposé, infiltration, pureté externe, sep/maxsep, Delta séries, estomac/mucus, adoption maxsep, déconvolution, pureté méthylation, loi d'échelle Delta, mécanismes, décision maxsep, ESTIMATE publiés, quatrième cohorte GSE62165, fraction leucocytaire, xCell, confirmation indépendante GSE21501, confirmation indépendante GSE79668, confirmation indépendante GSE60979, consolidation GSE79668, déclencheur du pic étroit, douzième paire GSE131050, clôture du résidu M2, lot FNA GSE131050, réparation de la reproductibilité, treizième paire GSE57495, piste Œil (UVM), cerveau GBM, survie privilège, lot drogue Chen 2025, quatorzième paire GDC MUCL3, ré-audit GSE194249, consolidation GDC 10 nuls frais, GSE194249 à 11 flux, suppléments Chen MOESM1/2/16, distribution des nuls §8.93 (150 nuls frais), Delta §8.94, composite v6.5 §8.95, universalité LUAD/BRCA §8.96, audit §8.97, suivi §8.93 à 200 nuls §8.98 (2 850 runs, 3 000 nuls lus), seizième paire GSE184585 §8.99 (82 tumeurs, SOLIDE à 10 nuls), correction Cox §8.12, fusion des dépôts §8.100 (dépôt unique, tête 0aaf7116, smoke-test réussi), consolidation GSE184585 §8.101 (FRAGILE à 200 nuls), nouvelle paire GSE313117 §8.102 (FRAGILE à 10 nuls), Delta §8.103 (NON ÉLUCIDÉ), corrections de l'audit externe, matrice des preuves §8.104 (17 paires), 37 figures (PNG, dossier `figures/`), traduction anglaise complète du livre blanc, consolidation GSE313117 §8.105 (SOLIDE à 200 nuls), nuls stratifiés §8.106 (5/6 SOLIDE-stratifié, ICGC FRAGILE-stratifié), histogrammes §8.108 (17 paires), GSE310252 §8.109–§8.110 (SOLIDE à 200 nuls, 18e paire), GSE313117 stratifié §8.111 (inutilisable nommé, strate 72/7), validation thérapeutique PRINCE §8.112 (critère principal échoué, p_perm = 1,000).
-- `sections/` — sections §8.38–§8.112 du livre blanc, fichiers sources.
+- `results/` — 234 tables vérifiées v6.1/v6.2/v6.3/v6.4 (validation, phase 2,
+  Delta, MC recomposé, infiltration, pureté externe, sep/maxsep, Delta séries, estomac/mucus, adoption maxsep, déconvolution, pureté méthylation, loi d'échelle Delta, mécanismes, décision maxsep, ESTIMATE publiés, quatrième cohorte GSE62165, fraction leucocytaire, xCell, confirmation indépendante GSE21501, confirmation indépendante GSE79668, confirmation indépendante GSE60979, consolidation GSE79668, déclencheur du pic étroit, douzième paire GSE131050, clôture du résidu M2, lot FNA GSE131050, réparation de la reproductibilité, treizième paire GSE57495, piste Œil (UVM), cerveau GBM, survie privilège, lot drogue Chen 2025, quatorzième paire GDC MUCL3, ré-audit GSE194249, consolidation GDC 10 nuls frais, GSE194249 à 11 flux, suppléments Chen MOESM1/2/16, distribution des nuls §8.93 (150 nuls frais), Delta §8.94, composite v6.5 §8.95, universalité LUAD/BRCA §8.96, audit §8.97, suivi §8.93 à 200 nuls §8.98 (2 850 runs, 3 000 nuls lus), seizième paire GSE184585 §8.99 (82 tumeurs, SOLIDE à 10 nuls), correction Cox §8.12, fusion des dépôts §8.100 (dépôt unique, tête 0aaf7116, smoke-test réussi), consolidation GSE184585 §8.101 (FRAGILE à 200 nuls), nouvelle paire GSE313117 §8.102 (FRAGILE à 10 nuls), Delta §8.103 (NON ÉLUCIDÉ), corrections de l'audit externe, matrice des preuves §8.104 (17 paires), 37 figures (PNG, dossier `figures/`), traduction anglaise complète du livre blanc, consolidation GSE313117 §8.105 (SOLIDE à 200 nuls), nuls stratifiés §8.106 (5/6 SOLIDE-stratifié, ICGC FRAGILE-stratifié), histogrammes §8.108 (17 paires), GSE310252 §8.109–§8.110 (SOLIDE à 200 nuls, 18e paire), GSE313117 stratifié §8.111 (inutilisable nommé, strate 72/7), validation thérapeutique PRINCE §8.112 (critère principal échoué, p_perm = 1,000), GSE313117 deux variantes stratifiées §8.113 (SOLIDE-stratifié sous les deux, compte 6/7 sous chaque variante), axe MTAP/PRMT5 §8.114 (PRMT5 rang 9/17 916 pan-cancer).
+- `sections/` — sections §8.38–§8.114 du livre blanc, fichiers sources.
 - `figures/` — 37 PNG des runs réels v6.2 (cascade et carte de séparation par paire, corrélation CSD pour 3 paires) + `MANIFESTE.md` (PNG → run → SHA) ; `figures/histogrammes/` — 17 PNG réel contre nuls (§8.108) + `MANIFESTE.md`.
-- `scripts/` — 306 scripts de construction des flux, d'extraction et
+- `scripts/` — 320 scripts de construction des flux, d'extraction et
   d'analyse.
-- `data_flux/` — 1011 CSV/JSON : flux d'entrée des runs, tests directs,
-  extraits ssep / v62_delta / §8.46–§8.112.
+- `data_flux/` — 1013 CSV/JSON : flux d'entrée des runs, tests directs,
+  extraits ssep / v62_delta / §8.46–§8.114.
 - `rapports/` — rapports rapatriés de `pancreatic-cancer-open-data-reproducibility` (14 fichiers, dont PRMT5/MTAP, KRAS, MUC16/CLDN18.2) — fusion.
 - `docs/` — documentation rapatriée du même dépôt : gouvernance des données, méthodologie, protocole pilote — fusion.
 - `pdf-build/` — scripts de construction du PDF rapatriés du même dépôt, à la racine — fusion.
@@ -455,9 +468,9 @@ les flux de `data_flux/`.
 
 ## PDF
 
-Le PDF du livre blanc (1795 pages, binaire) est partagé séparément : les
+Le PDF du livre blanc (1833 pages, binaire) est partagé séparément : les
 snapshots GitHub n'acceptent que des fichiers UTF-8 de moins de 16 Mio
-au total. Son SHA-256 est rappelé ci-dessus. Le PDF anglais (661 pages) est partagé séparément aussi (Release v6.2-8.112).
+au total. Son SHA-256 est rappelé ci-dessus. Le PDF anglais (670 pages) est partagé séparément aussi (Release v6.2-8.114).
 
 ## Suite
 
