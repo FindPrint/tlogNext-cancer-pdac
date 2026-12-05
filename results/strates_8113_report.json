@@ -1,0 +1,78 @@
+{
+  "section": "8.113",
+  "paire": "gse313117",
+  "controle": "step",
+  "n": 79,
+  "decision": "Zackary 5 déc. 2026 13h27 : les deux variantes",
+  "appariement": "79/79, 0 doublon, 0 non apparié",
+  "max_diff_flux_reconstruit": 0.0,
+  "variantes": {
+    "A_tempus": {
+      "colonne": "PurIST_tempus",
+      "tailles": {
+        "Basal-like": 22,
+        "Classical": 57
+      },
+      "steps_basal_like": [
+        0,
+        2,
+        3,
+        10,
+        14,
+        16,
+        19,
+        20,
+        32,
+        35,
+        41,
+        43,
+        44,
+        45,
+        49,
+        59,
+        62,
+        66,
+        71,
+        73,
+        76,
+        78
+      ],
+      "fichier": "/home/hatch/workspace/runs/pdac-v6/strates_8113_gse313117_purist_tempus.csv",
+      "sha256": "9354a00aa6e36158eccb4932c707380ba6d9f0a0fcf1ce14f5a25ba32931ef66"
+    },
+    "B_rnaseq": {
+      "colonne": "PurIST_rnaseq",
+      "tailles": {
+        "Classical": 72,
+        "Basal-like": 7
+      },
+      "steps_basal_like": [
+        10,
+        32,
+        43,
+        49,
+        59,
+        66,
+        76
+      ],
+      "fichier": "/home/hatch/workspace/runs/pdac-v6/strates_8113_gse313117_purist_rnaseq.csv",
+      "sha256": "3bfe476d353b71ec9d92f8f8593d91a03c9a9a43e50ccc7bf2cb331d772bdbe8"
+    }
+  },
+  "croise_purist_rnaseq_tempus": {
+    "Basal-like": {
+      "Basal-like": 7,
+      "Classical": 0
+    },
+    "Classical": {
+      "Basal-like": 15,
+      "Classical": 57
+    }
+  },
+  "accord_inter_bras": "64/79 = 81,0 %",
+  "sha256_entrees": {
+    "/home/hatch/workspace/runs/pdac-v6/data/GSE313117_tpm_whole_transcriptome.csv.gz": "28c946c4bfdf3fc23cd2fc787d3eb15d45e5bf093078e49cfd0171351d1a15b6",
+    "/home/hatch/workspace/runs/pdac-v6/data/GSE313117_deidentified_clinical_data_final.csv.gz": "1c064fb4edff26b7e84643bdc77764b195d6fae08c6903442e445f1b721193f4",
+    "/home/hatch/workspace/runs/pdac-v6/pdac_8102_gse313117_fluxes.csv": "6b83243f7ddf26ec2b206373b4f0afaa3808572e336079b4f0ceb0ea999224b7"
+  }
+}
