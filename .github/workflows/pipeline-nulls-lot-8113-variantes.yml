@@ -1,0 +1,110 @@
+# §8.113 — GSE313117, les deux variantes stratifiées (380 runs GitHub).
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Décision Zackary 5 déc. 2026 13h27 : « Les deux variantes ».
+# Voir PROTOCOL_8113_gse313117_variantes.md (protocole gelé 5 déc. 2026
+# 13h28 EST, avant tout nul/run §8.113) dans runs/pdac-v6/.
+#
+# Périmètre : variante A strate PurIST_tempus 57/22, graines 11201-11400 ;
+# variante B strate PurIST_rnaseq 72/7 (minimum abaissé à 7, copie
+# documentée du builder), graines 11401-11600. 200 nuls/variante ;
+# GitHub blocs 0-18 (190/variante, 380 runs), local bloc 19
+# (10/variante, 20 runs, ancre). Aucune graine recouvrante.
+#
+# Matrice : variant [A, B] x block [0..18] = 38 jobs, max-parallel 20.
+# `variant` et `block` sont de VRAIES dimensions de matrice (leçon du
+# 22 nov. 2026). Chaque job : 10 runs v6.2 fast séquentiels,
+# timeout 180 min (run local mesuré > 8 min sur n=79).
+# Les nuls sont REGENERES sur le runner par le builder de la variante
+# (permutation intra-strate, --control step, --strata fichier
+# step,strate) à partir du CSV réel — même script, même graine, mêmes
+# strates = même nul que le local (SHA des 400 nuls locaux dans
+# nulls_8113_sha256.json, runs/pdac-v6/).
+# Artefacts : seuls les master_results.json, gzippés, rétention 7 jours,
+# un artefact par job.
+#
+# PREREQUIS avant le premier déclenchement (à pousser sur main par le
+# parent ; vérifié le 5 déc. 2026 par raw.githubusercontent.com :
+# data_flux/pdac_8102_gse313117_fluxes.csv SHA 6b83243f...,
+# scripts/build_null_895_stratifie.py SHA d93eb2f6... et
+# universal_v6.2.0_cohen.py SHA f07567c4... DEJA dans le dépôt) :
+#   - data_flux/strates_8113_gse313117_purist_tempus.csv (SHA 9354a00a... ci-dessous)
+#   - data_flux/strates_8113_gse313117_purist_rnaseq.csv (SHA 3bfe476d... ci-dessous)
+#   - scripts/build_null_8113_min7.py (SHA 681b6583... ci-dessous)
+#   - ce workflow dans .github/workflows/
+# Le workflow VERIFIE les SHA du pipeline, du CSV réel, du fichier de
+# strates et du builder de la variante avant de tourner.
+name: pipeline-nulls-lot-8113-variantes
+
+on:
+  workflow_dispatch:
+
+jobs:
+  nulls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        variant: [A, B]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+        include:
+          - variant: A
+            strata: strates_8113_gse313117_purist_tempus
+            strata_sha: 9354a00aa6e36158eccb4932c707380ba6d9f0a0fcf1ce14f5a25ba32931ef66
+            builder: scripts/build_null_895_stratifie.py
+            builder_sha: d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2
+            variant_start: 11201
+          - variant: B
+            strata: strates_8113_gse313117_purist_rnaseq
+            strata_sha: 3bfe476d353b71ec9d92f8f8593d91a03c9a9a43e50ccc7bf2cb331d772bdbe8
+            builder: scripts/build_null_8113_min7.py
+            builder_sha: 681b6583d3a3a4147df08c1e893e6645f7c1bdc3de55061aa03e204f4dd50f97
+            variant_start: 11401
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "6b83243f7ddf26ec2b206373b4f0afaa3808572e336079b4f0ceb0ea999224b7  data_flux/pdac_8102_gse313117_fluxes.csv" | sha256sum -c -
+          echo "${{ matrix.strata_sha }}  data_flux/${{ matrix.strata }}.csv" | sha256sum -c -
+          echo "${{ matrix.builder_sha }}  ${{ matrix.builder }}" | sha256sum -c -
+
+      - name: Calculer la plage de graines du bloc
+        run: |
+          FIRST=$(( ${{ matrix.variant_start }} + ${{ matrix.block }} * 10 ))
+          LAST=$((FIRST + 9))
+          echo "FIRST_SEED=$FIRST" >> "$GITHUB_ENV"
+          echo "LAST_SEED=$LAST" >> "$GITHUB_ENV"
+          echo "Variante ${{ matrix.variant }}, bloc ${{ matrix.block }}, graines $FIRST-$LAST"
+
+      - name: Construire et lancer les 10 nuls stratifiés du bloc (v6.2 fast)
+        run: |
+          for i in 0 1 2 3 4 5 6 7 8 9; do
+            SEED=$((FIRST_SEED + i))
+            python3 "${{ matrix.builder }}" --real "data_flux/pdac_8102_gse313117_fluxes.csv" --seed "$SEED" --control step --strata "data_flux/${{ matrix.strata }}.csv" --out "data_flux/pdac_8113_gse313117_fluxes_nul${{ matrix.variant }}_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/pdac_8113_gse313117_fluxes_nul${{ matrix.variant }}_s${SEED}.csv" --mode fast --output "results_fast_gha_8113_gse313117_nul${{ matrix.variant }}_s${SEED}"
+          done
+          ls results_fast_gha_8113_gse313117_nul${{ matrix.variant }}_s*/master_results.json | wc -l
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8113_gse313117_nul${{ matrix.variant }}_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8113-${{ matrix.variant }}-s${{ env.FIRST_SEED }}-s${{ env.LAST_SEED }}
+          path: results_fast_gha_8113_gse313117_nul${{ matrix.variant }}_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
