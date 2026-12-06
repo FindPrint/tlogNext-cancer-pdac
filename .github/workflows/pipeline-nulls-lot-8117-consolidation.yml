@@ -1,0 +1,97 @@
+# §8.117 — Consolidation GSE205154 à 200 nuls, surtout GitHub (180 runs).
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Ne jamais déclencher sans le go de Zackary. Voir PROTOCOL_8117_gse205154.md
+# (protocole gelé 5 déc. 2026, avant tout build/run) dans runs/pdac-v6/.
+#
+# Périmètre : 180 nuls frais, graines 12011–11790 (blocs 0–17, 10 graines par bloc),
+# pour passer de 10 à 200 nuls par paire (10 anciens s12001–s11610 + 10 locaux
+# s12191–s11800 + 180 GitHub s12011–s11790). Formule : FIRST = 12011 + bloc*10.
+# Coupure par blocs ENTIERS : aucune graine recouvrante entre les pistes locale et GitHub.
+#
+# Matrice : pair [gse205154] x block [0..17] = 18 jobs, max-parallel 18.
+# CORRECTION 22 nov. 2026 (run #1 du lot §8.93 : seules les 19 tâches depmap ont existé) :
+# `pair` DOIT être une dimension de la matrice. Avec les paires uniquement dans
+# `include:` sans `block`, chaque entrée s'appliquait aux 19 blocs et la dernière
+# (depmap) écrasait les 7 autres. Avec `pair` en dimension, chaque entrée `include:`
+# ne s'applique qu'aux combinaisons de sa paire.
+# Chaque job : 10 runs v6.2 fast séquentiels (n=61 ; mesuré §8.101/§8.105 : jobs de
+# 13 à 29 min pour n≈80), timeout 120 min (limite GitHub par job : 6 h ; marge x4).
+# Les nuls sont REGENERES sur le runner par scripts/build_null_894.py (règle gelée :
+# default_rng(graine), permutation des lignes, colonne de contrôle inchangée, --control
+# explicite) à partir du CSV réel — même script, même graine, même réel = même nul que
+# le local, octet à octet (builder gelé, même méthode que lots précédents).
+# Artefacts : seuls les master_results.json, gzippés, rétention 7 jours, un artefact par job.
+#
+# PREREQUIS avant le premier déclenchement (à pousser sur main) :
+#   - data_flux/pdac_8117_gse205154_fluxes.csv (SHA-256 847b3e847a6f030c90191e2876331b433a4ff24e940b0d1b01ed87d949cfdf9f)
+#     à pousser par le parent avant déclenchement.
+#   - universal_v6.2.0_cohen.py à la racine (SHA-256 f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf)
+#   - scripts/build_null_894.py (même fichier que le local, SHA-256 298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683)
+# Le workflow VERIFIE les SHA du pipeline, du CSV réel et du builder avant de tourner.
+name: pipeline-nulls-lot-8117-consolidation
+
+on:
+  workflow_dispatch:
+
+jobs:
+  nulls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        pair: [gse205154]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+        include:
+          - pair: gse205154
+            base: pdac_8117_gse205154_fluxes
+            real_sha: 847b3e847a6f030c90191e2876331b433a4ff24e940b0d1b01ed87d949cfdf9f
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "v6.2 attendu : f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf"
+          echo "${{ matrix.base }} attendu : ${{ matrix.real_sha }}"
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "${{ matrix.real_sha }}  data_flux/${{ matrix.base }}.csv" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+
+      - name: Calculer la plage de graines du bloc
+        run: |
+          FIRST=$((12011 + ${{ matrix.block }} * 10))
+          LAST=$((FIRST + 9))
+          echo "FIRST_SEED=$FIRST" >> "$GITHUB_ENV"
+          echo "LAST_SEED=$LAST" >> "$GITHUB_ENV"
+          echo "Paire ${{ matrix.pair }}, bloc ${{ matrix.block }}, graines $FIRST-$LAST"
+
+      - name: Construire et lancer les 10 nuls du bloc (v6.2 fast)
+        run: |
+          for i in 0 1 2 3 4 5 6 7 8 9; do
+            SEED=$((FIRST_SEED + i))
+            python3 scripts/build_null_894.py --real "data_flux/${{ matrix.base }}.csv" --seed "$SEED" --control step --out "data_flux/${{ matrix.base }}_nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/${{ matrix.base }}_nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8117_${{ matrix.pair }}_nul_s${SEED}"
+          done
+          ls results_fast_gha_8117_${{ matrix.pair }}_nul_s*/master_results.json | wc -l
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8117_${{ matrix.pair }}_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8117-gse205154-s${{ env.FIRST_SEED }}-s${{ env.LAST_SEED }}
+          path: results_fast_gha_8117_${{ matrix.pair }}_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
