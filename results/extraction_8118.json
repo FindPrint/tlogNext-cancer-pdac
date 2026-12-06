@@ -1,0 +1,794 @@
+{
+ "protocole_sha256": "2e897890a671a76c4027ab5ebeb40870cdfe5751b3d7ef019ffc09e7b9bc48e5",
+ "table_sha256": "d05b29af12de5a08a6dac1303ac1aa4df1eff6468bf2f94a4748bf95f843559d",
+ "graine": 8118,
+ "n_permutations": 10000,
+ "registre": {
+  "NON": 5,
+  "FRAGILE": 6,
+  "SOLIDE": 8
+ },
+ "lectures": {
+  "A_19_avec_HP35": {
+   "n_paires": 19,
+   "descriptifs_par_verdict": {
+    "n": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 148.0,
+      "min": 63.0,
+      "max": 1000.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 50.0,
+      "min": 42.0,
+      "max": 82.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 84.0,
+      "min": 44.0,
+      "max": 145.0
+     }
+    },
+    "reel": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 0.4442,
+      "min": 0.368,
+      "max": 1.7718
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.4018,
+      "min": 0.322,
+      "max": 0.4436
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.2542,
+      "min": 0.2121,
+      "max": 0.31
+     }
+    },
+    "ecart": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 0.24020000000000002,
+      "min": 0.1708,
+      "max": 1.6662
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.14055,
+      "min": 0.111,
+      "max": 0.1659
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.0463,
+      "min": 0.0062,
+      "max": 0.0685
+     }
+    },
+    "mc_reel": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 0.36785,
+      "min": 0.3555,
+      "max": 0.6035
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.3586,
+      "min": 0.3549,
+      "max": 0.3985
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.3393,
+      "min": 0.3337,
+      "max": 0.388
+     }
+    },
+    "mc_nuls_ge": {
+     "SOLIDE": {
+      "n": 2,
+      "mediane": 22.5,
+      "min": 20.0,
+      "max": 25.0
+     },
+     "FRAGILE": {
+      "n": 2,
+      "mediane": 7.5,
+      "min": 6.0,
+      "max": 9.0
+     },
+     "NON": {
+      "n": 0
+     }
+    },
+    "delta_rho": {
+     "SOLIDE": {
+      "n": 3,
+      "mediane": 0.307,
+      "min": 0.0557,
+      "max": 0.337
+     },
+     "FRAGILE": {
+      "n": 5,
+      "mediane": 0.18,
+      "min": -0.0098,
+      "max": 0.386
+     },
+     "NON": {
+      "n": 2,
+      "mediane": 0.1395,
+      "min": 0.088,
+      "max": 0.191
+     }
+    },
+    "med_nuls": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 0.1955,
+      "min": 0.1056,
+      "max": 0.2712
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.26765,
+      "min": 0.211,
+      "max": 0.2842
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.2079,
+      "min": 0.1916,
+      "max": 0.2415
+     }
+    },
+    "p95_nuls": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 0.30485,
+      "min": 0.1787,
+      "max": 0.4177
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.355,
+      "min": 0.29,
+      "max": 0.4087
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.282,
+      "min": 0.2722,
+      "max": 0.3539
+     }
+    },
+    "pct_plancher": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 98.75,
+      "min": 95.5,
+      "max": 100.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 90.75,
+      "min": 78.0,
+      "max": 94.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 24.0,
+      "min": 0.5,
+      "max": 48.5
+     }
+    },
+    "rang": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 201.0,
+      "min": 200.0,
+      "max": 201.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 200.0,
+      "min": 198.0,
+      "max": 201.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 171.0,
+      "min": 111.0,
+      "max": 183.0
+     }
+    }
+   },
+   "tests": {
+    "n": {
+     "n_paires_avec_valeur": 19,
+     "n_solide": 8,
+     "n_reste": 11,
+     "spearman_rho": 0.3704169839009317,
+     "p_perm_spearman": 0.11848815118488151,
+     "mannwhitney_U_solide": 73.0,
+     "U_max": 88,
+     "p_perm_mannwhitney": 0.0131986801319868,
+     "mediane_solide": 148.0,
+     "mediane_reste": 61.0
+    },
+    "reel": {
+     "n_paires_avec_valeur": 19,
+     "n_solide": 8,
+     "n_reste": 11,
+     "spearman_rho": 0.7666805352049841,
+     "p_perm_spearman": 0.00029997000299970003,
+     "mannwhitney_U_solide": 75.0,
+     "U_max": 88,
+     "p_perm_mannwhitney": 0.0091990800919908,
+     "mediane_solide": 0.4442,
+     "mediane_reste": 0.322
+    },
+    "ecart": {
+     "n_paires_avec_valeur": 19,
+     "n_solide": 8,
+     "n_reste": 11,
+     "spearman_rho": 0.9370539874727584,
+     "p_perm_spearman": 9.999000099990002e-05,
+     "mannwhitney_U_solide": 88.0,
+     "U_max": 88,
+     "p_perm_mannwhitney": 9.999000099990002e-05,
+     "mediane_solide": 0.24020000000000002,
+     "mediane_reste": 0.111
+    },
+    "mc_reel": {
+     "n_paires_avec_valeur": 19,
+     "n_solide": 8,
+     "n_reste": 11,
+     "spearman_rho": 0.5747763719363372,
+     "p_perm_spearman": 0.0103989601039896,
+     "mannwhitney_U_solide": 69.0,
+     "U_max": 88,
+     "p_perm_mannwhitney": 0.0357964203579642,
+     "mediane_solide": 0.36785,
+     "mediane_reste": 0.3552
+    },
+    "mc_nuls_ge": {
+     "n_paires_avec_valeur": 4,
+     "n_solide": 2,
+     "n_reste": 2,
+     "spearman_rho": 0.8944271909999159,
+     "p_perm_spearman": 0.32786721327867213,
+     "mannwhitney_U_solide": 4.0,
+     "U_max": 4,
+     "p_perm_mannwhitney": 0.33156684331566844,
+     "mediane_solide": 22.5,
+     "mediane_reste": 7.5
+    },
+    "delta_rho": {
+     "n_paires_avec_valeur": 10,
+     "n_solide": 3,
+     "n_reste": 7,
+     "spearman_rho": 0.1315903389919538,
+     "p_perm_spearman": 0.7233276672332767,
+     "mannwhitney_U_solide": 13.0,
+     "U_max": 21,
+     "p_perm_mannwhitney": 0.6678332166783322,
+     "mediane_solide": 0.307,
+     "mediane_reste": 0.18
+    }
+   },
+   "circulaires_descriptif_seulement": {
+    "med_nuls": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 0.1955,
+      "min": 0.1056,
+      "max": 0.2712
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.26765,
+      "min": 0.211,
+      "max": 0.2842
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.2079,
+      "min": 0.1916,
+      "max": 0.2415
+     }
+    },
+    "p95_nuls": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 0.30485,
+      "min": 0.1787,
+      "max": 0.4177
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.355,
+      "min": 0.29,
+      "max": 0.4087
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.282,
+      "min": 0.2722,
+      "max": 0.3539
+     }
+    },
+    "pct_plancher": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 98.75,
+      "min": 95.5,
+      "max": 100.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 90.75,
+      "min": 78.0,
+      "max": 94.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 24.0,
+      "min": 0.5,
+      "max": 48.5
+     }
+    },
+    "rang": {
+     "SOLIDE": {
+      "n": 8,
+      "mediane": 201.0,
+      "min": 200.0,
+      "max": 201.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 200.0,
+      "min": 198.0,
+      "max": 201.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 171.0,
+      "min": 111.0,
+      "max": 183.0
+     }
+    }
+   },
+   "contingence_nature_x_verdict": {
+    "autre": {
+     "NON": 0,
+     "FRAGILE": 1,
+     "SOLIDE": 1
+    },
+    "whole-transcriptome RNA-seq": {
+     "NON": 2,
+     "FRAGILE": 3,
+     "SOLIDE": 6
+    },
+    "microarray": {
+     "NON": 3,
+     "FRAGILE": 2,
+     "SOLIDE": 1
+    }
+   }
+  },
+  "B_18_PDAC_sans_HP35": {
+   "n_paires": 18,
+   "descriptifs_par_verdict": {
+    "n": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 118.0,
+      "min": 63.0,
+      "max": 178.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 50.0,
+      "min": 42.0,
+      "max": 82.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 84.0,
+      "min": 44.0,
+      "max": 145.0
+     }
+    },
+    "reel": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 0.4261,
+      "min": 0.368,
+      "max": 0.6381
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.4018,
+      "min": 0.322,
+      "max": 0.4436
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.2542,
+      "min": 0.2121,
+      "max": 0.31
+     }
+    },
+    "ecart": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 0.2033,
+      "min": 0.1708,
+      "max": 0.3669
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.14055,
+      "min": 0.111,
+      "max": 0.1659
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.0463,
+      "min": 0.0062,
+      "max": 0.0685
+     }
+    },
+    "mc_reel": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 0.3637,
+      "min": 0.3555,
+      "max": 0.392
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.3586,
+      "min": 0.3549,
+      "max": 0.3985
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.3393,
+      "min": 0.3337,
+      "max": 0.388
+     }
+    },
+    "mc_nuls_ge": {
+     "SOLIDE": {
+      "n": 2,
+      "mediane": 22.5,
+      "min": 20.0,
+      "max": 25.0
+     },
+     "FRAGILE": {
+      "n": 2,
+      "mediane": 7.5,
+      "min": 6.0,
+      "max": 9.0
+     },
+     "NON": {
+      "n": 0
+     }
+    },
+    "delta_rho": {
+     "SOLIDE": {
+      "n": 3,
+      "mediane": 0.307,
+      "min": 0.0557,
+      "max": 0.337
+     },
+     "FRAGILE": {
+      "n": 5,
+      "mediane": 0.18,
+      "min": -0.0098,
+      "max": 0.386
+     },
+     "NON": {
+      "n": 2,
+      "mediane": 0.1395,
+      "min": 0.088,
+      "max": 0.191
+     }
+    },
+    "med_nuls": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 0.2058,
+      "min": 0.1763,
+      "max": 0.2712
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.26765,
+      "min": 0.211,
+      "max": 0.2842
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.2079,
+      "min": 0.1916,
+      "max": 0.2415
+     }
+    },
+    "p95_nuls": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 0.305,
+      "min": 0.2716,
+      "max": 0.4177
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.355,
+      "min": 0.29,
+      "max": 0.4087
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.282,
+      "min": 0.2722,
+      "max": 0.3539
+     }
+    },
+    "pct_plancher": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 97.5,
+      "min": 95.5,
+      "max": 100.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 90.75,
+      "min": 78.0,
+      "max": 94.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 24.0,
+      "min": 0.5,
+      "max": 48.5
+     }
+    },
+    "rang": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 201.0,
+      "min": 200.0,
+      "max": 201.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 200.0,
+      "min": 198.0,
+      "max": 201.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 171.0,
+      "min": 111.0,
+      "max": 183.0
+     }
+    }
+   },
+   "tests": {
+    "n": {
+     "n_paires_avec_valeur": 18,
+     "n_solide": 7,
+     "n_reste": 11,
+     "spearman_rho": 0.29342962646337867,
+     "p_perm_spearman": 0.23577642235776422,
+     "mannwhitney_U_solide": 62.0,
+     "U_max": 77,
+     "p_perm_mannwhitney": 0.0321967803219678,
+     "mediane_solide": 118.0,
+     "mediane_reste": 61.0
+    },
+    "reel": {
+     "n_paires_avec_valeur": 18,
+     "n_solide": 7,
+     "n_reste": 11,
+     "spearman_rho": 0.7556378252846446,
+     "p_perm_spearman": 0.0006999300069993001,
+     "mannwhitney_U_solide": 64.0,
+     "U_max": 77,
+     "p_perm_mannwhitney": 0.017798220177982202,
+     "mediane_solide": 0.4261,
+     "mediane_reste": 0.322
+    },
+    "ecart": {
+     "n_paires_avec_valeur": 18,
+     "n_solide": 7,
+     "n_reste": 11,
+     "spearman_rho": 0.9409829522412555,
+     "p_perm_spearman": 9.999000099990002e-05,
+     "mannwhitney_U_solide": 77.0,
+     "U_max": 77,
+     "p_perm_mannwhitney": 0.00019998000199980003,
+     "mediane_solide": 0.2033,
+     "mediane_reste": 0.111
+    },
+    "mc_reel": {
+     "n_paires_avec_valeur": 18,
+     "n_solide": 7,
+     "n_reste": 11,
+     "spearman_rho": 0.5373911965014163,
+     "p_perm_spearman": 0.0211978802119788,
+     "mannwhitney_U_solide": 58.0,
+     "U_max": 77,
+     "p_perm_mannwhitney": 0.08159184081591841,
+     "mediane_solide": 0.3637,
+     "mediane_reste": 0.3552
+    },
+    "mc_nuls_ge": {
+     "n_paires_avec_valeur": 4,
+     "n_solide": 2,
+     "n_reste": 2,
+     "spearman_rho": 0.8944271909999159,
+     "p_perm_spearman": 0.3354664533546645,
+     "mannwhitney_U_solide": 4.0,
+     "U_max": 4,
+     "p_perm_mannwhitney": 0.32896710328967105,
+     "mediane_solide": 22.5,
+     "mediane_reste": 7.5
+    },
+    "delta_rho": {
+     "n_paires_avec_valeur": 10,
+     "n_solide": 3,
+     "n_reste": 7,
+     "spearman_rho": 0.1315903389919538,
+     "p_perm_spearman": 0.7162283771622838,
+     "mannwhitney_U_solide": 13.0,
+     "U_max": 21,
+     "p_perm_mannwhitney": 0.6613338666133387,
+     "mediane_solide": 0.307,
+     "mediane_reste": 0.18
+    }
+   },
+   "circulaires_descriptif_seulement": {
+    "med_nuls": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 0.2058,
+      "min": 0.1763,
+      "max": 0.2712
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.26765,
+      "min": 0.211,
+      "max": 0.2842
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.2079,
+      "min": 0.1916,
+      "max": 0.2415
+     }
+    },
+    "p95_nuls": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 0.305,
+      "min": 0.2716,
+      "max": 0.4177
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 0.355,
+      "min": 0.29,
+      "max": 0.4087
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 0.282,
+      "min": 0.2722,
+      "max": 0.3539
+     }
+    },
+    "pct_plancher": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 97.5,
+      "min": 95.5,
+      "max": 100.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 90.75,
+      "min": 78.0,
+      "max": 94.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 24.0,
+      "min": 0.5,
+      "max": 48.5
+     }
+    },
+    "rang": {
+     "SOLIDE": {
+      "n": 7,
+      "mediane": 201.0,
+      "min": 200.0,
+      "max": 201.0
+     },
+     "FRAGILE": {
+      "n": 6,
+      "mediane": 200.0,
+      "min": 198.0,
+      "max": 201.0
+     },
+     "NON": {
+      "n": 5,
+      "mediane": 171.0,
+      "min": 111.0,
+      "max": 183.0
+     }
+    }
+   },
+   "contingence_nature_x_verdict": {
+    "whole-transcriptome RNA-seq": {
+     "NON": 2,
+     "FRAGILE": 3,
+     "SOLIDE": 6
+    },
+    "microarray": {
+     "NON": 3,
+     "FRAGILE": 2,
+     "SOLIDE": 1
+    },
+    "autre": {
+     "NON": 0,
+     "FRAGILE": 1,
+     "SOLIDE": 0
+    }
+   }
+  }
+ },
+ "manquants": {
+  "mc_nuls_ge_NA": [
+   "HP35",
+   "TCGA_v4",
+   "GSE71729",
+   "GSE62452",
+   "ICGC",
+   "IMMUNE_TCGA",
+   "PARP_TCGA",
+   "DEPMAP",
+   "GSE21501",
+   "GSE79668",
+   "GSE60979",
+   "GSE131050_YehFF",
+   "GSE57495",
+   "GDC_ORGANOID",
+   "GSE194249"
+  ],
+  "delta_rho_NA": [
+   "HP35",
+   "TCGA_v4",
+   "GSE71729",
+   "GSE62452",
+   "ICGC",
+   "IMMUNE_TCGA",
+   "PARP_TCGA",
+   "DEPMAP",
+   "GSE21501"
+  ],
+  "capture_exome": "aucune paire du registre (bras capture de GSE313117 exclu §8.102)"
+ }
+}
