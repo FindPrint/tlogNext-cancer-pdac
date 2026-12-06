@@ -1,0 +1,43 @@
+name: UNIVERSAL_LOG v8.11.3 phase B
+
+on:
+  workflow_dispatch:
+    inputs:
+      variant:
+        description: "Variante MaxT (lancer les deux séparément)"
+        required: true
+        type: choice
+        options:
+          - agents28
+          - katz27
+
+jobs:
+  phaseB:
+    name: "phaseB ${{ inputs.variant }} ${{ matrix.system }}"
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [white_noise, ar1_085, ar2_osc, arma11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install "numpy==1.26.4" "pandas==2.1.4" "scipy==1.11.4" "pyarrow==14.0.2"
+      - name: Run phase B variant
+        run: |
+          python universal-log-v8113/run_campaign_v8113.py \
+            --variant "${{ inputs.variant }}" \
+            --systems "${{ matrix.system }}" \
+            --n-seeds 200 --n-surrogates 199 --workers 4 \
+            --out "results/${{ inputs.variant }}/${{ matrix.system }}"
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: "phaseB-${{ inputs.variant }}-${{ matrix.system }}"
+          path: "results/${{ inputs.variant }}/${{ matrix.system }}"
+          retention-days: 90
