@@ -290,6 +290,8 @@ Inventaire tlog28 confirmé : données réelles présentes = TCGA PAAD via cBioP
 | 120 | 5 déc. 2026 | **Axe MTAP/PRMT5 en profondeur (§8.114)** (protocole gelé avant exécution, SHA `90353954…`) : scan CRISPR génome entier par statut MTAP (DepMap 24Q4, 17 916 gènes) — pan-cancer **PRMT5 rang 9** (diff −0,186, FDR 3,2×10⁻¹¹), WDR77 rang 4, critère « hit de tête » atteint ; pancréas seul : 0 gène à FDR < 0,05, PRMT5 rang 80, puissance n = 47 nommée ; délétion MTAP et survie TCGA plus courte (médianes 15,9 contre 22,5 mois, HR ajusté 1,78, pronostique seulement) ; inhibiteurs PRMT5 des écrans toujours négatifs même pan-cancer ; veille vopimetostat inchangée, toujours sans NCT de phase 3. Aucun remède démontré. Détail au §8.114. |
 | 121 | 5 déc. 2026 | **19e paire GSE181273 — FRAGILE à 200 nuls (§8.115)** (61 tumeurs FFPE stade I/II, Fudan ; choix avant tout run, protocole gelé SHA `1e51ff27…`, consolidation inconditionnelle ; porte FRAGILE à 10 nuls puis 180 runs GitHub + ancre locale) : réel maxsep 0,3932 > p95 des 200 nuls 0,3434, rang 201/201, mais **183/200 = 91,5 %** sous le plancher 0,07, sous les 95 % exigés — FRAGILE ; MC 6/200 nuls ≥ réel, rapporté, ne décide pas. Registre : **8 SOLIDES / 19 paires jugées à 200 nuls** (7 PDAC + HP35). Détail au §8.115. |
 | 122 | 5 déc. 2026 | **Consolidation de la série MTAP à 200 nuls — SOLIDE sur S_sep (§8.116)** (protocole gelé SHA `5c99cfff…` ; pool 13 nuls existants §8.46/§8.50 + 187 frais graines 11801–11987 ; lecture registre gelée : pas une paire indépendante, hors registre) : réel S_sep 0,3378 > p95 0,2663, **191/200 = 95,5 %** sous le plancher, rang 201/201 ; maxsep secondaire SOLIDE aussi au seuil exact 190/200 ; MC 55/200 ne sépare pas. Registre inchangé par cette piste. Détail au §8.116. |
+| 123 | 5 déc. 2026 | **20e paire GSE205154 — NON à 200 nuls (§8.117)** (218 tumeurs primaires FFPE, capture d'exome xGEN, OHSU/Tempus ; repli nommé §8.115, protocole gelé SHA `5d8ac6b3…`, consolidation inconditionnelle ; porte NON à 10 nuls puis 180 runs GitHub + ancre locale) : réel maxsep 0,2123, médiane des nuls 0,1656, p95 0,2187, rang 189/201, **39/200 = 19,5 %** sous le plancher 0,07 — NON ; MC 34/200 nuls ≥ réel, rapporté, ne décide pas. Registre : **8 SOLIDES / 20 paires jugées à 200 nuls** (7 PDAC + HP35). Détail au §8.117. |
+| 124 | 5 déc. 2026 | **Synthèse des 19 paires (§8.118)** (protocole gelé SHA `2e897890…` avant toute association, aucun run nouveau, 24 tests de permutation) : hors l'écart réel−médiane des nuls, qui sépare parfaitement mais est presque tautologique (ρ = +0,941), **aucun motif non circulaire fort** ne distingue SOLIDE / FRAGILE / NON ; effectif faiblement (p = 0,032, non monotone), Δρ pas du tout sur les 10 paires mesurées ; H0 non rejeté. Détail au §8.118. |
 
 ---
 
@@ -305,10 +307,11 @@ Complété le 5 déc. 2026 avec les verdicts §8.106–§8.110 (nuls stratifiés
 Complété le 5 déc. 2026 avec les verdicts §8.111–§8.112 (GSE313117 stratifié inutilisable nommé, strate 72/7 ; validation thérapeutique PRINCE : critère principal échoué).
 Complété le 5 déc. 2026 avec les verdicts §8.113–§8.114 (GSE313117 SOLIDE-stratifié sous les deux variantes, compte stratifié 6/7 sous chaque variante ; axe MTAP/PRMT5 : PRMT5 hit de tête pan-cancer rang 9/17 916, pas en pancréas seul).
 Complété le 5 déc. 2026 avec les verdicts §8.115–§8.116 (19e paire GSE181273 FRAGILE à 200 nuls, registre 8 SOLIDES / 19 paires jugées ; consolidation MTAP SOLIDE sur S_sep à 200 nuls, hors registre).
+Complété le 5 déc. 2026 avec les verdicts §8.117–§8.118 (20e paire GSE205154 NON à 200 nuls, registre 8 SOLIDES / 20 paires jugées ; synthèse des 19 paires : aucun motif non circulaire fort, H0 non rejeté).
 
 Projet : trouver un remède pour le cancer du pancréas (PDAC) avec le pipeline
 UNIVERSAL_LOG. Dépôt unique : `FindPrint/tlogNext-cancer-pdac` (public).
-Livre blanc : `livre-blanc-pdac-v6.md`, 33 854 lignes (version §8.116, 5 déc. 2026). Version de travail du pipeline : **v6.2** (SHA
+Livre blanc : `livre-blanc-pdac-v6.md`, 34 717 lignes (version §8.118, 5 déc. 2026). Version de travail du pipeline : **v6.2** (SHA
 `f07567c4…`, déterministe, gigue 0) ; version de référence : v6.1.
 Mandat de Zackary (15 nov. 2026) : « Continue jusqu'à ce que tu trouves un
 remède ». Cadre honnête, tenu dans tout le document : un « remède » est un
@@ -402,7 +405,7 @@ le réel dépasse le p95 des nuls ET si ≥ 95 % des écarts réel − nul dépa
 - **Survie hors KRAS** : TGFB2, HLA-G et le score combiné à 7 gènes
   prédisent la survie comme CA125 (3/8 testés), mais aucun ne monte avec
   KRAS dans ≥ 2/3 cohortes.
-- **Niveaux de preuve** : A2-distrib 7/18 paires PDAC (8/19 en comptant HP35 ; lecture §8.101.7, dénominateur = 19 paires jugées : 7/19 et 8/19 ; 19e paire GSE181273 FRAGILE à 200 nuls, §8.115) contre A2 classique 13/19 — les deux lectures coexistent ; la distribution à 200 nuls est la plus exigeante ; le nul stratifié (§8.106, §8.113) est le test le plus dur à ce jour : 6/7 SOLIDES testables y survivent sous chaque variante, ICGC non.
+- **Niveaux de preuve** : A2-distrib 7/19 paires PDAC (8/20 en comptant HP35 ; lecture §8.101.7, dénominateur = 20 paires jugées : 7/20 et 8/20 ; 20e paire GSE205154 NON à 200 nuls, §8.117) contre A2 classique 13/20 — les deux lectures coexistent ; la distribution à 200 nuls est la plus exigeante ; le nul stratifié (§8.106, §8.113) est le test le plus dur à ce jour : 6/7 SOLIDES testables y survivent sous chaque variante, ICGC non ; synthèse des 19 paires (§8.118) : aucun motif non circulaire fort, H0 non rejeté.
 
 ## 5. Positives cliniques — trouvées dans la littérature, jamais prédites par le pipeline
 
@@ -443,10 +446,10 @@ clinique, pas du pipeline. Le pipeline n'a prédit aucun d'entre eux.
 | Blocs de co-expression | 3 cohortes + 4e cœur, jamais dans les nuls | Testés au nul stratifié sur les paires SOLIDES : 6/7 survivent sous chaque variante (§8.113), ICGC tombe |
 | PRMT5 suit MTAP | 4 confirmations + scan génome entier pan-cancer rang 9/17 916 (§8.114) | Pancréas seul sous-puissant (n = 47) ; DepMap plus récent |
 | Pas de niveau MTAP | Consolidé à 200 nuls : SOLIDE sur S_sep, 191/200 sous le plancher (§8.116, hors registre) | Nuls stratifiés, autre métrique de pas |
-| 8/19 SOLIDES à 200 nuls (7/18 paires PDAC + HP35) | 19 paires × 200 nuls, règle gelée §8.93 §4 ; 19e paire GSE181273 FRAGILE (§8.115) ; nul stratifié : 6/7 SOLIDE-stratifié sous chaque variante (§8.113), ICGC FRAGILE-stratifié | Validation thérapeutique faite et échouée (§8.112) ; un jeu organoïde libre n ≥ 40 avec AUC mesurée |
+| 8/20 SOLIDES à 200 nuls (7/19 paires PDAC + HP35) | 20 paires × 200 nuls, règle gelée §8.93 §4 ; 20e paire GSE205154 NON (§8.117) ; nul stratifié : 6/7 SOLIDE-stratifié sous chaque variante (§8.113), ICGC FRAGILE-stratifié ; synthèse §8.118 : aucun motif non circulaire fort | Validation thérapeutique faite et échouée (§8.112) ; un jeu organoïde libre n ≥ 40 avec AUC mesurée |
 | Daraxonrasib / vopimetostat | Essais publiés (phase III / phase 1-2) | Phase 3 randomisée 1H 2027 (vopimetostat), RASolute 303/304 |
 | Aucun remède démontré par le pipeline | Tous les lots ci-dessus | Un nouveau lot avec des données nouvelles (pas un re-run : v6.2 est déterministe) |
-Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests directs, survie) : voir §8.104 ; 18e paire GSE310252 : §8.109–§8.110 ; 19e paire GSE181273 FRAGILE : §8.115 ; histogrammes réel contre nuls des 17 paires : §8.108.
+Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests directs, survie) : voir §8.104 ; 18e paire GSE310252 : §8.109–§8.110 ; 19e paire GSE181273 FRAGILE : §8.115 ; 20e paire GSE205154 NON : §8.117 ; synthèse des 19 paires : §8.118 ; histogrammes réel contre nuls des 17 paires : §8.108.
 
 ## 7. Ce qui est en cours et ce qui manque
 
@@ -498,6 +501,16 @@ Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests di
   plancher, rang 201/201 ; maxsep secondaire au seuil exact 190/200 ;
   MC 55/200 ne sépare pas. Hors registre (même cohorte/flux que
   TCGA v4), lecture gelée avant runs.
+- **§8.117 — 20e paire GSE205154 : NON à 200 nuls** (5 déc. 2026).
+  218 tumeurs primaires FFPE, capture d'exome xGEN (OHSU/Tempus),
+  repli nommé §8.115, protocole gelé avant tout run : réel maxsep
+  0,2123, rang 189/201, p95 des nuls 0,2187, 39/200 = 19,5 % sous
+  le plancher. Registre : 8 SOLIDES / 20 paires jugées à 200 nuls
+  (7 PDAC + HP35).
+- **§8.118 — Synthèse des 19 paires** (5 déc. 2026). Protocole gelé
+  avant toute association, aucun run nouveau : hors l'écart
+  réel−médiane, presque tautologique, aucun motif non circulaire
+  fort ne distingue SOLIDE / FRAGILE / NON ; H0 non rejeté.
 - **Corrections de l'audit externe (27 nov. 2026)** : smoke-test YAML
   corrigé (comparaison SHA, poussé 27 nov.) ; `build_null_894.py`
   (contrôle explicite, tests 4/4) et ce résumé ; inf-mask corrigé sur la
@@ -540,14 +553,16 @@ Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests di
    de veille : phase 3 vopimetostat (NCT attendu 1H 2027) et
    données de janvier 2027.
 8. 19e paire, nouvelle cohorte. — Faite le 5 déc. 2026 (§8.115) :
-   GSE181273 FRAGILE à 200 nuls ; registre 8 SOLIDES / 19 paires
-   jugées. Une 20e paire exigerait une cohorte libre nouvelle,
-   critères gelés avant tout run.
+   GSE181273 FRAGILE à 200 nuls ; 20e paire faite le même jour
+   (§8.117) : GSE205154 NON à 200 nuls ; registre 8 SOLIDES / 20
+   paires jugées ; synthèse des 19 paires (§8.118) : aucun motif
+   non circulaire fort, H0 non rejeté. Une 21e paire exigerait
+   une cohorte libre nouvelle, critères gelés avant tout run.
 
 ---
 
 *Fin du résumé exécutif. Sources complètes : livre blanc `livre-blanc-pdac-v6.md`
-(§8.1–§8.116), `PROVENANCE_*.md`, `DATA_SOURCES.md`, registre
+(§8.1–§8.118), `PROVENANCE_*.md`, `DATA_SOURCES.md`, registre
 `nulls_lot_next/LEDGER.md`. Aucune valeur sans provenance dans ce résumé :
 chaque nombre renvoie à sa section.*
 
@@ -33618,6 +33633,850 @@ poussée dans ce chantier.
 
 — Fin de la §8.116. —
 
+### 8.117 Vingtième paire : GSE205154 (218 tumeurs primaires FFPE, capture d'exome xGEN, OHSU/Tempus) — NON à 200 nuls : réel maxsep 0,2123 au rang 189/201, 39/200 = 19,5 % sous le plancher 0,07 (5 décembre 2026)
+
+Go de Zackary le 5 déc. 2026 18h57 : « Fait tout cela » (20e paire
++ synthèse §8.118). Protocole gelé
+`PROTOCOL_8117_gse205154.md` (SHA-256
+`5d8ac6b3a401150f31548560c78a13c992df251e93f711d50c017e0124b27232`,
+gelé 5 déc. 2026 ~19h00 EST, avant toute construction de CSV de
+flux et tout run §8.117) ; provenance `PROVENANCE_8117.md`.
+Pipeline v6.2 (`universal_v6.2.0_cohen.py`, SHA-256
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+gelé au protocole, jamais modifié). Formulation en analyse
+uniquement (« les données montrent »), jamais en prédiction ;
+aucun jugement clinique. Le contrôle `step` (ordre KRAS
+croissant, KRAS jamais colonne) n'est jamais un flux analysé
+(correction de Zackary du 21 nov. 2026) ; le pipeline est
+aveugle à T/Tc.
+
+## Verdict d'abord
+
+**NON à 200 nuls, rapporté tel quel.** Les données montrent un
+réel au-dessus de la médiane des nuls, mais à l'intérieur de
+leur distribution, loin du critère du plancher :
+
+- Réel maxsep **0,2123**, seuil **14,04 %**, MC secondaire
+  **0,3328** (jamais seul).
+- 200 nuls maxsep : min **0,0509** (s12010), médiane
+  **0,1656**, p95 **0,2187**, max
+  **0,2540** (s12195). Écart réel − p95
+  **-0,0063**, réel − médiane **+0,0468**.
+  **12/200 nuls atteignent ou dépassent le réel** : rang
+  **189/201**.
+- **39/200 = 19,5 %** des nuls sont sous le
+  plancher 0,07 (écart réel − nul > 0,07), sous les 50 % qui
+  séparent FRAGILE de NON dans la règle gelée §8.93 §4, et
+  très loin des ≥ 95 % exigés pour SOLIDE. 161/200 nuls
+  restent à ≤ 0,07 du réel. Verdict : **NON**.
+- Porte 10 nuls, rapportée telle quelle avant consolidation :
+  **NON** aussi (médiane 0,1581, p95
+  0,2030, max 0,2218,
+  1/10 = 10,0 % sous le plancher, rang
+  10/11). La consolidation inconditionnelle gelée
+  d'avance n'a pas renversé la porte ; elle l'a confirmée à
+  200 nuls.
+- Nul classique s42 (hors distribution, ne décide pas) :
+  maxsep **0,2184**, écart **-0,0061** — le nul
+  classique dépasse légèrement le réel.
+- MC secondaire, jamais seul : médiane des nuls
+  **0,3265**, p95 **0,4729**,
+  **34/200 nuls ≥ réel MC (0,3328)**. Le MC ne
+  sépare pas ici non plus ; il ne change pas le verdict, qui
+  repose sur maxsep, score principal adopté le 20 nov. 2026.
+
+**Conséquence registre : la 20e paire jugée à 200 nuls est
+NON ; le registre devient 8 SOLIDES / 20 paires jugées à
+200 nuls.** Aucun remède n'est démontré par ce lot.
+
+## 8.117.1 — Question, cohorte, règle gelée
+
+Question gelée (§0.1 du protocole, écrite avant runs) : la
+nature capture d'exome change-t-elle le verdict par rapport
+aux paires whole-transcriptome ? Hypothèse nommée d'avance :
+si la capture dégrade le signal de structure, le verdict sera
+plus faible que la médiane des paires whole-transcriptome à
+effectif comparable ; si le signal est robuste à la nature de
+mesure, GSE205154 (n = 218, plus gros effectif jamais testé)
+peut atteindre SOLIDE. GSE205154 était le repli nommé du
+criblage §8.115, écartée alors par la hiérarchie gelée
+(whole-transcriptome > effectif) au profit de GSE181273 ;
+aucune corrélation, aucun ρ, aucun maxsep lu pour GSE205154
+avant le gel §8.117, seuls métadonnées, présence des gènes et
+comptages de manquantes (criblage §8.115, re-vérifiés avant
+le gel).
+
+Cohorte : NCBI GEO **GSE205154**, « Bulk RNA-Seq gene
+expression data for 289 primary and metastatic pancreatic
+ductal adenocarcinoma (PDAC) tumor samples from FFPE
+blocks », OHSU Portland (contact Rosalie C. Sears), soumise
+31 mai 2022, publique 30 sept. 2024, PMID 39789181,
+plateforme GPL20301, sous-série de GSE281129, URL
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205154.
+289 échantillons ; `tumor type: Primary` ET `tissue:
+Pancreas` = **218** retenus (71 métastatiques exclues, dont
+1 Met/Pancreas ; croisement vérifié au protocole). Matrice
+déposée `GSE205154_Gene_Level_TPM_Estimates.txt.gz` (SHA-256
+`686582f0c00467de844d9ee93356e192da2c03c047f804f2b9d5270c4b62f152`,
+60 554 lignes × 289 échantillons + 5 colonnes d'annotation) :
+12/12 symboles HGNC v4 (PGC, REG4, CLDN18, MUC17, MUCL3
+ex-DPCR1 remappage HGNC:21666 vérifié §8.109, CR2, KRT20,
+MUC2, GSTM1, CEACAM5, CLCA1, MUC16), 1 ligne chacun,
+0 manquante sur les 218, cas complets 218/218, KRAS présent
+(axe, jamais colonne). Nature des valeurs : TPM estimé
+(kallisto/tximport), FFPE, **capture d'exome xGEN**
+(extraction/séquençage Tempus, revue pathologique OHSU +
+Tempus), prises telles que déposées, sans re-transformation,
+sans mise à l'échelle, sans imputation. Limites nommées
+d'avance : primaires sélectionnées sur devenir métastatique
+(foie vs poumon) — cohorte enrichie, pas populationnelle ;
+unicité patient non démontrable (titres ST- uniques, pas
+d'ID patient), indépendance au standard du projet
+(OHSU ≠ centres des cohortes tenues).
+
+CSV construit par `build_fluxes_8117_gse205154.py` (SHA-256
+`48d2190964107b88d9608d55b3bf5aafc7aa80159a223af5b15de4d0df8aa318`) :
+`pdac_8117_gse205154_fluxes.csv` (SHA-256
+`847b3e847a6f030c90191e2876331b433a4ff24e940b0d1b01ed87d949cfdf9f`,
+218 lignes + en-tête, `step` 0..217 + 12 flux ordre v4,
+tumeurs ordonnées par KRAS croissant, tri stable) ; rapport
+de construction `build_fluxes_8117_report.json` (SHA-256
+`522fb20ec47afd1a012fc2d56f37a253304d59453d8278c6e679e86da4cef7a8`).
+
+Règle de verdict gelée §8.93 §4 (plancher 0,07, percentile
+linéaire numpy) : SOLIDE si réel > p95 des nuls ET ≥ 95 %
+sous le plancher ; FRAGILE si réel > médiane mais ≤ p95, ou
+50–95 % sous le plancher ; NON si réel ≤ médiane ou < 50 %.
+Appliquée à 10 nuls (porte, rang /11) puis à 200 (registre,
+rang /201). Consolidation inconditionnelle gelée d'avance,
+même justification qu'en §8.115 : verdict à 10 nuls instable
+dans les deux sens (§8.101, §8.105), registre jugé à 200,
+aucun arrêt conditionnel, aucun biais de sélection.
+
+## 8.117.2 — Exécution du lot
+
+202 runs fast v6.2 au total comptés : réel + porte 10 nuls
+(graines 12001–12010) + nul s42 + consolidation 190 nuls
+(12011–12200). Nuls construits par le builder gelé
+`build_null_894.py` (SHA-256
+`298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683`,
+`--control step`, permutation de lignes entières, contrôle
+inchangé, même multiset de lignes, 0 NaN). Graines sans
+recouvrement (dernières utilisées 11801–11987 en §8.116 ;
+§8.118 sans graines).
+
+- **Porte locale** : lanceur reprenable `run_lot_8117.sh`
+  (SHA-256 `8ffc6b5bc66b16b7f4a579e56976249f05ed72d5d058ce1b4f4c2245c9ac876b`), journal
+  `lot_8117.log`, « PORTE TERMINEE » 6 déc. 2026
+  00h46:36 UTC (5 déc. 19h46 EST), réel + 10 nuls + s42
+  rc=0. Verdict de porte NON, rapporté tel quel ;
+  consolidation lancée quand même, comme gelé.
+- **GitHub Actions** : workflow
+  `pipeline-nulls-lot-8117-consolidation.yml` (SHA-256
+  `64b4e380f48f471f89488d295c0b941caaed5182d2bcd53ebf4fd00072dbb8d3`),
+  dépôt FindPrint/tlogNext-cancer-pdac, run **47589756373**,
+  déclenché manuellement (`workflow_dispatch`) le 5 déc. 2026
+  19h48 EST (heure affichée sur la page du run), commit
+  `1fa450f`, durée affichée 37 min 40 s, **18/18 jobs
+  succès** (`nulls (gse205154, 0)` à `(gse205154, 17)`,
+  durées 27 min 19 s à 36 min 54 s), 180 runs graines
+  12011–12190. Seules annotations : 18 avertissements
+  Node.js 20 déprécié (actions forcées sur Node.js 24),
+  sans effet sur le succès. Artefacts
+  `nulls-8117-gse205154-s<first>-s<last>` (18 zip,
+  ~10,6 MB chacun) téléchargés par navigateur le 5 déc. 2026
+  20h42–20h45 EST dans
+  `~/workspace/browser_downloads/sess-1961581506/` et
+  décompressés (chaque zip : 10 `master_results.json.gz`,
+  intégrité zip vérifiée, JSON relu) dans
+  `results_fast_gha_8117_gse205154_nul_s<graine>/` :
+  **180/180 `master_results.json`** vérifiés, graines
+  12011–12190 sans trou ni doublon ; manifeste avec SHA-256
+  de chaque fichier décompressé :
+  `manifest_8117_gha_180.json` (SHA-256
+  `93abafd80c3904a02310299006c1102a09e264236336ea114575f0dc579ada33`).
+- **Ancre locale** : graines 12191–12200, même journal
+  `lot_8117.log`, « ANCRE TERMINEE » 6 déc. 2026
+  01h26:17 UTC (5 déc. 20h26 EST), **10/10 rc=0**, dossiers
+  `results_fast_v62_8117_gse205154_nul_s<graine>/`,
+  `master_results.json` présents 10/10 au contrôle du
+  5 déc. 20h40 EST (unité `lot-8117-porte` inactive, lot
+  terminé, aucune relance nécessaire).
+- **Extraction** : `extract_8117.py` (SHA-256
+  `9e5bef9146ad1ca91799d069825c112d53e4d98ed8cc1d25b8c59b875bdcecbf`, rc=0) →
+  `extraction_8117.json` (SHA-256
+  `e9d747e359315b688541df8e7eec25aab9834286bd530e66a1819463c805bbae`) ; porte :
+  `extraction_8117_porte.json` (SHA-256
+  `7e867c1d5b488a1bcb3705850977e25b114bc1e246d30eaf8db29c666cb4b9b0`). Table CSV des
+  200 nuls : `table_8117_200nuls.csv` (SHA-256
+  `0f551ae3abaf5a6c4e630b283894695c0d061aa390cb081489fe223332054b03`), générée depuis
+  `extraction_8117.json` par `generate_section_8117.py`
+  (SHA-256 `68147a6fc5ad83072cea8f6bb0ba28fee11cac2aa51ebf741ddd1b0a210dd3d6`), qui
+  génère aussi cette section et `PROVENANCE_8117.md` sans
+  nombre de résultat saisi à la main.
+- **Vérification indépendante** :
+  `verify_8117_independent.py` (SHA-256
+  `ff16d83be9c6b91b4fb5fed63a375c92a25316511259996022e2e406b86b6da3`) : **202 runs
+  relus** (réel + 200 nuls + s42), **écart max des scores
+  0**, p95/médiane/% sous plancher concordants
+  (« VERIFICATION INDEPENDANTE OK ecart 0 »).
+
+## 8.117.3 — Tables de verdict : porte 10, puis 200 nuls
+
+| | Porte 10 nuls | Consolidation 200 nuls (registre) |
+|---|---|---|
+| Réel maxsep | 0,2123 | 0,2123 |
+| Seuil réel | 14,04 % | 14,04 % |
+| MC réel (secondaire) | 0,3328 | 0,3328 |
+| Nuls min | 0,0509 | 0,0509 (s12010) |
+| Nuls médiane | 0,1581 | 0,1656 |
+| Nuls p95 | 0,2030 | 0,2187 |
+| Nuls max | 0,2218 | 0,2540 (s12195) |
+| Sous plancher 0,07 | 1/10 (10,0 %) | 39/200 (19,5 %) |
+| Rang du réel | 10/11 | 189/201 |
+| Écart réel − p95 | +0,0093 | -0,0063 |
+| Écart réel − médiane | +0,0542 | +0,0468 |
+| Nuls ≥ réel | 1/10 | 12/200 |
+| MC nuls médiane / p95 | 0,3253 / 0,4030 | 0,3265 / 0,4729 |
+| MC nuls ≥ réel | 2/10 | 34/200 |
+| Verdict (règle §8.93 §4) | **NON** | **NON** |
+
+Les 12 nuls qui atteignent ou dépassent le réel, du plus haut
+au plus bas : s12195 0,2540 (écart -0,0416) ; s12197 0,2413 (écart -0,0289) ; s12047 0,2406 (écart -0,0282) ; s12155 0,2385 (écart -0,0261) ; s12149 0,2355 (écart -0,0232) ; s12036 0,2305 (écart -0,0181) ; s12084 0,2249 (écart -0,0126) ; s12043 0,2220 (écart -0,0096) ; s12008 0,2218 (écart -0,0094) ; s12019 0,2215 (écart -0,0091) ; s12048 0,2185 (écart -0,0062) ; s12191 0,2131 (écart -0,0008).
+
+Lecture honnête des marges : le réel dépasse la médiane des
+nuls de +0,0468, mais il est sous le p95
+(-0,0063), 12 nuls le dépassent, et seuls
+19,5 % des nuls sont à plus de 0,07 sous lui —
+c'est le profil NON de la règle gelée, sans ambiguïté de
+seuil : ni le rang, ni le plancher, ni le MC ne séparent.
+C'est un résultat d'analyse sur la structure d'expression de
+cette cohorte FFPE en capture d'exome, pas une prédiction et
+pas un jugement clinique. Par rapport à l'hypothèse gelée
+§0.1 : le verdict est du côté « plus faible » — mais ce lot
+seul ne permet pas d'attribuer le NON à la capture d'exome :
+cohorte enrichie sur devenir métastatique, FFPE, centre et
+sélection diffèrent aussi des paires whole-transcriptome ;
+la comparaison reste descriptive, et §8.118 (synthèse des
+19 paires, terminée avant ce verdict) n'est pas réécrite ici.
+
+Table de la porte (10 nuls, graines 12001–12010) :
+
+| Graine | maxsep nul | MC nul | Écart réel − nul |
+|---|---|---|---|
+| s12001 | 0,149244 | 0,323719 | +0,063076 |
+| s12002 | 0,150752 | 0,324457 | +0,061567 |
+| s12003 | 0,180126 | 0,327352 | +0,032193 |
+| s12004 | 0,176799 | 0,325489 | +0,035520 |
+| s12005 | 0,158866 | 0,328883 | +0,053453 |
+| s12006 | 0,157342 | 0,322745 | +0,054977 |
+| s12007 | 0,165387 | 0,325201 | +0,046932 |
+| s12008 | 0,221761 | 0,334304 | -0,009442 |
+| s12009 | 0,155604 | 0,324613 | +0,056716 |
+| s12010 | 0,050949 | 0,459183 | +0,161370 |
+
+## 8.117.4 — Table complète des 200 nuls
+
+| Graine | Source | maxsep nul | MC nul | Écart réel − nul |
+|---|---|---|---|---|
+| s12001 | porte locale | 0,149244 | 0,323719 | +0,063076 |
+| s12002 | porte locale | 0,150752 | 0,324457 | +0,061567 |
+| s12003 | porte locale | 0,180126 | 0,327352 | +0,032193 |
+| s12004 | porte locale | 0,176799 | 0,325489 | +0,035520 |
+| s12005 | porte locale | 0,158866 | 0,328883 | +0,053453 |
+| s12006 | porte locale | 0,157342 | 0,322745 | +0,054977 |
+| s12007 | porte locale | 0,165387 | 0,325201 | +0,046932 |
+| s12008 | porte locale | 0,221761 | 0,334304 | -0,009442 |
+| s12009 | porte locale | 0,155604 | 0,324613 | +0,056716 |
+| s12010 | porte locale | 0,050949 | 0,459183 | +0,161370 |
+| s12011 | GitHub | 0,201617 | 0,330306 | +0,010702 |
+| s12012 | GitHub | 0,129708 | 0,320409 | +0,082611 |
+| s12013 | GitHub | 0,154481 | 0,323740 | +0,057838 |
+| s12014 | GitHub | 0,194393 | 0,329512 | +0,017926 |
+| s12015 | GitHub | 0,158605 | 0,325627 | +0,053714 |
+| s12016 | GitHub | 0,164124 | 0,325024 | +0,048196 |
+| s12017 | GitHub | 0,192220 | 0,329173 | +0,020099 |
+| s12018 | GitHub | 0,144636 | 0,324934 | +0,067683 |
+| s12019 | GitHub | 0,221467 | 0,332463 | -0,009148 |
+| s12020 | GitHub | 0,172118 | 0,326111 | +0,040201 |
+| s12021 | GitHub | 0,135087 | 0,321359 | +0,077232 |
+| s12022 | GitHub | 0,151748 | 0,523032 | +0,060571 |
+| s12023 | GitHub | 0,176902 | 0,330002 | +0,035418 |
+| s12024 | GitHub | 0,134378 | 0,522282 | +0,077941 |
+| s12025 | GitHub | 0,178816 | 0,325563 | +0,033503 |
+| s12026 | GitHub | 0,165938 | 0,326112 | +0,046381 |
+| s12027 | GitHub | 0,161962 | 0,325737 | +0,050357 |
+| s12028 | GitHub | 0,165998 | 0,324826 | +0,046321 |
+| s12029 | GitHub | 0,148255 | 0,323556 | +0,064064 |
+| s12030 | GitHub | 0,209384 | 0,329985 | +0,002935 |
+| s12031 | GitHub | 0,159207 | 0,324864 | +0,053112 |
+| s12032 | GitHub | 0,191379 | 0,330493 | +0,020940 |
+| s12033 | GitHub | 0,142600 | 0,323051 | +0,069719 |
+| s12034 | GitHub | 0,208959 | 0,332362 | +0,003360 |
+| s12035 | GitHub | 0,115249 | 0,319449 | +0,097070 |
+| s12036 | GitHub | 0,230450 | 0,335740 | -0,018131 |
+| s12037 | GitHub | 0,180609 | 0,327549 | +0,031710 |
+| s12038 | GitHub | 0,172278 | 0,332722 | +0,040041 |
+| s12039 | GitHub | 0,117299 | 0,331531 | +0,095020 |
+| s12040 | GitHub | 0,184295 | 0,327966 | +0,028024 |
+| s12041 | GitHub | 0,166675 | 0,326422 | +0,045644 |
+| s12042 | GitHub | 0,146988 | 0,324372 | +0,065331 |
+| s12043 | GitHub | 0,221955 | 0,334344 | -0,009635 |
+| s12044 | GitHub | 0,161733 | 0,326048 | +0,050587 |
+| s12045 | GitHub | 0,136820 | 0,320834 | +0,075499 |
+| s12046 | GitHub | 0,169452 | 0,325208 | +0,042867 |
+| s12047 | GitHub | 0,240566 | 0,440941 | -0,028247 |
+| s12048 | GitHub | 0,218506 | 0,333998 | -0,006187 |
+| s12049 | GitHub | 0,107183 | 0,316965 | +0,105136 |
+| s12050 | GitHub | 0,193997 | 0,329738 | +0,018322 |
+| s12051 | GitHub | 0,189128 | 0,327684 | +0,023191 |
+| s12052 | GitHub | 0,154004 | 0,323705 | +0,058315 |
+| s12053 | GitHub | 0,164281 | 0,325995 | +0,048038 |
+| s12054 | GitHub | 0,142092 | 0,321909 | +0,070227 |
+| s12055 | GitHub | 0,209568 | 0,330963 | +0,002751 |
+| s12056 | GitHub | 0,162357 | 0,325032 | +0,049962 |
+| s12057 | GitHub | 0,185622 | 0,328809 | +0,026698 |
+| s12058 | GitHub | 0,171952 | 0,325366 | +0,040367 |
+| s12059 | GitHub | 0,189588 | 0,330466 | +0,022731 |
+| s12060 | GitHub | 0,167685 | 0,325701 | +0,044634 |
+| s12061 | GitHub | 0,171411 | 0,327753 | +0,040908 |
+| s12062 | GitHub | 0,140621 | 0,322744 | +0,071698 |
+| s12063 | GitHub | 0,124933 | 0,319641 | +0,087386 |
+| s12064 | GitHub | 0,154684 | 0,325246 | +0,057635 |
+| s12065 | GitHub | 0,143521 | 0,322674 | +0,068799 |
+| s12066 | GitHub | 0,174101 | 0,327187 | +0,038218 |
+| s12067 | GitHub | 0,136155 | 0,321085 | +0,076164 |
+| s12068 | GitHub | 0,170345 | 0,327673 | +0,041974 |
+| s12069 | GitHub | 0,183655 | 0,330290 | +0,028664 |
+| s12070 | GitHub | 0,153865 | 0,323678 | +0,058454 |
+| s12071 | GitHub | 0,174173 | 0,327661 | +0,038146 |
+| s12072 | GitHub | 0,161074 | 0,324794 | +0,051245 |
+| s12073 | GitHub | 0,198879 | 0,329824 | +0,013440 |
+| s12074 | GitHub | 0,178423 | 0,327843 | +0,033896 |
+| s12075 | GitHub | 0,194858 | 0,330564 | +0,017461 |
+| s12076 | GitHub | 0,147979 | 0,323410 | +0,064340 |
+| s12077 | GitHub | 0,145608 | 0,322793 | +0,066712 |
+| s12078 | GitHub | 0,165201 | 0,326205 | +0,047118 |
+| s12079 | GitHub | 0,192889 | 0,329383 | +0,019430 |
+| s12080 | GitHub | 0,124037 | 0,320074 | +0,088282 |
+| s12081 | GitHub | 0,111874 | 0,366637 | +0,100445 |
+| s12082 | GitHub | 0,205135 | 0,332400 | +0,007184 |
+| s12083 | GitHub | 0,168919 | 0,518151 | +0,043401 |
+| s12084 | GitHub | 0,224919 | 0,337479 | -0,012599 |
+| s12085 | GitHub | 0,123132 | 0,319627 | +0,089187 |
+| s12086 | GitHub | 0,197630 | 0,328078 | +0,014689 |
+| s12087 | GitHub | 0,192832 | 0,329964 | +0,019487 |
+| s12088 | GitHub | 0,143297 | 0,322360 | +0,069022 |
+| s12089 | GitHub | 0,184660 | 0,326618 | +0,027659 |
+| s12090 | GitHub | 0,155460 | 0,323213 | +0,056860 |
+| s12091 | GitHub | 0,167727 | 0,326219 | +0,044592 |
+| s12092 | GitHub | 0,167397 | 0,326540 | +0,044922 |
+| s12093 | GitHub | 0,134128 | 0,361687 | +0,078191 |
+| s12094 | GitHub | 0,171122 | 0,326394 | +0,041197 |
+| s12095 | GitHub | 0,147016 | 0,322598 | +0,065303 |
+| s12096 | GitHub | 0,195174 | 0,330454 | +0,017145 |
+| s12097 | GitHub | 0,177656 | 0,328133 | +0,034663 |
+| s12098 | GitHub | 0,169513 | 0,323547 | +0,042806 |
+| s12099 | GitHub | 0,152450 | 0,387868 | +0,059869 |
+| s12100 | GitHub | 0,173879 | 0,326847 | +0,038440 |
+| s12101 | GitHub | 0,132129 | 0,319846 | +0,080190 |
+| s12102 | GitHub | 0,175106 | 0,324441 | +0,037213 |
+| s12103 | GitHub | 0,126956 | 0,319952 | +0,085363 |
+| s12104 | GitHub | 0,170305 | 0,326510 | +0,042014 |
+| s12105 | GitHub | 0,139309 | 0,321549 | +0,073010 |
+| s12106 | GitHub | 0,211644 | 0,436607 | +0,000675 |
+| s12107 | GitHub | 0,175384 | 0,332073 | +0,036935 |
+| s12108 | GitHub | 0,170712 | 0,326519 | +0,041607 |
+| s12109 | GitHub | 0,163740 | 0,325473 | +0,048579 |
+| s12110 | GitHub | 0,119954 | 0,437274 | +0,092365 |
+| s12111 | GitHub | 0,153054 | 0,325131 | +0,059265 |
+| s12112 | GitHub | 0,148806 | 0,323847 | +0,063513 |
+| s12113 | GitHub | 0,160969 | 0,325508 | +0,051350 |
+| s12114 | GitHub | 0,148759 | 0,323779 | +0,063560 |
+| s12115 | GitHub | 0,205008 | 0,331405 | +0,007311 |
+| s12116 | GitHub | 0,166991 | 0,366748 | +0,045328 |
+| s12117 | GitHub | 0,165751 | 0,327608 | +0,046568 |
+| s12118 | GitHub | 0,147450 | 0,525989 | +0,064869 |
+| s12119 | GitHub | 0,138734 | 0,322419 | +0,073585 |
+| s12120 | GitHub | 0,168036 | 0,326019 | +0,044284 |
+| s12121 | GitHub | 0,170378 | 0,326965 | +0,041941 |
+| s12122 | GitHub | 0,175392 | 0,327472 | +0,036927 |
+| s12123 | GitHub | 0,163659 | 0,325138 | +0,048660 |
+| s12124 | GitHub | 0,164348 | 0,521142 | +0,047972 |
+| s12125 | GitHub | 0,127720 | 0,320541 | +0,084599 |
+| s12126 | GitHub | 0,137061 | 0,321871 | +0,075258 |
+| s12127 | GitHub | 0,175173 | 0,326588 | +0,037147 |
+| s12128 | GitHub | 0,164117 | 0,325171 | +0,048202 |
+| s12129 | GitHub | 0,151066 | 0,323252 | +0,061253 |
+| s12130 | GitHub | 0,163575 | 0,325606 | +0,048744 |
+| s12131 | GitHub | 0,118964 | 0,318536 | +0,093355 |
+| s12132 | GitHub | 0,182934 | 0,498543 | +0,029385 |
+| s12133 | GitHub | 0,172041 | 0,326598 | +0,040278 |
+| s12134 | GitHub | 0,148448 | 0,324201 | +0,063871 |
+| s12135 | GitHub | 0,151758 | 0,323062 | +0,060561 |
+| s12136 | GitHub | 0,132655 | 0,320904 | +0,079665 |
+| s12137 | GitHub | 0,179320 | 0,327719 | +0,032999 |
+| s12138 | GitHub | 0,177804 | 0,326139 | +0,034515 |
+| s12139 | GitHub | 0,181053 | 0,327919 | +0,031266 |
+| s12140 | GitHub | 0,153785 | 0,324940 | +0,058534 |
+| s12141 | GitHub | 0,129644 | 0,494614 | +0,082675 |
+| s12142 | GitHub | 0,179816 | 0,328131 | +0,032503 |
+| s12143 | GitHub | 0,166191 | 0,325082 | +0,046128 |
+| s12144 | GitHub | 0,120993 | 0,318083 | +0,091326 |
+| s12145 | GitHub | 0,183880 | 0,327059 | +0,028439 |
+| s12146 | GitHub | 0,130564 | 0,329459 | +0,081755 |
+| s12147 | GitHub | 0,172889 | 0,326626 | +0,039430 |
+| s12148 | GitHub | 0,201918 | 0,331467 | +0,010401 |
+| s12149 | GitHub | 0,235488 | 0,342340 | -0,023168 |
+| s12150 | GitHub | 0,199089 | 0,331284 | +0,013230 |
+| s12151 | GitHub | 0,155965 | 0,324306 | +0,056354 |
+| s12152 | GitHub | 0,112381 | 0,516382 | +0,099938 |
+| s12153 | GitHub | 0,152261 | 0,472574 | +0,060058 |
+| s12154 | GitHub | 0,158035 | 0,324904 | +0,054284 |
+| s12155 | GitHub | 0,238466 | 0,337273 | -0,026147 |
+| s12156 | GitHub | 0,164331 | 0,323531 | +0,047988 |
+| s12157 | GitHub | 0,149815 | 0,323227 | +0,062504 |
+| s12158 | GitHub | 0,143184 | 0,322460 | +0,069135 |
+| s12159 | GitHub | 0,137631 | 0,323018 | +0,074688 |
+| s12160 | GitHub | 0,201853 | 0,332062 | +0,010466 |
+| s12161 | GitHub | 0,142109 | 0,323158 | +0,070210 |
+| s12162 | GitHub | 0,166197 | 0,326025 | +0,046122 |
+| s12163 | GitHub | 0,198555 | 0,332361 | +0,013765 |
+| s12164 | GitHub | 0,104677 | 0,510759 | +0,107642 |
+| s12165 | GitHub | 0,174231 | 0,327030 | +0,038088 |
+| s12166 | GitHub | 0,195523 | 0,330056 | +0,016796 |
+| s12167 | GitHub | 0,135400 | 0,384920 | +0,076919 |
+| s12168 | GitHub | 0,158352 | 0,326926 | +0,053967 |
+| s12169 | GitHub | 0,154808 | 0,323831 | +0,057511 |
+| s12170 | GitHub | 0,168253 | 0,326068 | +0,044067 |
+| s12171 | GitHub | 0,150645 | 0,323177 | +0,061674 |
+| s12172 | GitHub | 0,128014 | 0,319832 | +0,084306 |
+| s12173 | GitHub | 0,172412 | 0,326557 | +0,039907 |
+| s12174 | GitHub | 0,172655 | 0,326327 | +0,039664 |
+| s12175 | GitHub | 0,169195 | 0,428771 | +0,043124 |
+| s12176 | GitHub | 0,088827 | 0,479976 | +0,123492 |
+| s12177 | GitHub | 0,197377 | 0,330519 | +0,014942 |
+| s12178 | GitHub | 0,145801 | 0,323861 | +0,066518 |
+| s12179 | GitHub | 0,174069 | 0,327723 | +0,038250 |
+| s12180 | GitHub | 0,178464 | 0,328439 | +0,033856 |
+| s12181 | GitHub | 0,153122 | 0,324284 | +0,059198 |
+| s12182 | GitHub | 0,185618 | 0,327474 | +0,026701 |
+| s12183 | GitHub | 0,169734 | 0,327228 | +0,042585 |
+| s12184 | GitHub | 0,143708 | 0,327864 | +0,068611 |
+| s12185 | GitHub | 0,155635 | 0,325493 | +0,056684 |
+| s12186 | GitHub | 0,087293 | 0,365973 | +0,125026 |
+| s12187 | GitHub | 0,169269 | 0,326727 | +0,043050 |
+| s12188 | GitHub | 0,156389 | 0,323494 | +0,055930 |
+| s12189 | GitHub | 0,170861 | 0,326130 | +0,041458 |
+| s12190 | GitHub | 0,144849 | 0,324138 | +0,067470 |
+| s12191 | ancre locale | 0,213070 | 0,351305 | -0,000750 |
+| s12192 | ancre locale | 0,197857 | 0,331660 | +0,014462 |
+| s12193 | ancre locale | 0,138550 | 0,322769 | +0,073769 |
+| s12194 | ancre locale | 0,101294 | 0,383979 | +0,111025 |
+| s12195 | ancre locale | 0,253955 | 0,342395 | -0,041636 |
+| s12196 | ancre locale | 0,136780 | 0,466573 | +0,075539 |
+| s12197 | ancre locale | 0,241255 | 0,342525 | -0,028936 |
+| s12198 | ancre locale | 0,184121 | 0,329067 | +0,028198 |
+| s12199 | ancre locale | 0,206447 | 0,332236 | +0,005872 |
+| s12200 | ancre locale | 0,153943 | 0,323460 | +0,058376 |
+
+## 8.117.5 — Compagnons du réel (rapportés, ne décident pas)
+
+Relus depuis `extraction_8117.json` (réel et s42) et, pour la
+batterie Q/estimateurs/bruit que l'extracteur ne consigne
+pas, depuis
+`results_fast_v62_8117_gse205154/master_results.json` —
+source nommée, valeurs lues telles quelles, non extractible
+= nommé.
+
+- **Scores** : maxsep 0,2123 ; s_norm 0,1058 ;
+  stabilité 0,9982 ; robustesse
+  4.49e-43 ; sharpness 0,0082 ;
+  MC = 0,3·s_norm + 0,3·stabilité + 0,2·robustesse +
+  0,2·sharpness = 0,3328 ; seuil 14,04 %.
+- **Delta** : 3,3856 (régime dominant
+  « divergence »). Falsification vs nul :
+  delta_vs_null 0,6238, seuil 0,5,
+  significative = oui (cadre de mesure spectral,
+  nommé tel quel dans le master ; ne décide pas du verdict
+  maxsep, et ne le renverse pas).
+- **L7a** : direction « up », confiance globale
+  0,4180. **L7b** (mode light) : verdict
+  **FRAGILE** — stabilité d'horizon
+  FAIL (min
+  0,750 ; L1
+  0,750, L3
+  1,000, L5
+  0,917), walk-forward
+  FAIL
+  (t0_std 15,904), cohérence
+  interne PASS. Graine/fenêtre/
+  mélange/échelle non testés en mode light, nommé.
+- **Cascade F1/F2** (5 seuils, % de progression, valeur brute
+  du contrôle `step` entre parenthèses) : T−2 F2 pré-onset 16,34 % (step 35,0) ; T−1 F1 pré-inflexion 73,66 % (step 159,0) ; T0 Monte Carlo central 78,12 % (step 168,0) ; T+1 F1 post-décélération 85,39 % (step 184,0) ; T+2 F2 post-attracteur 85,39 % (step 184,0).
+  F1 vitesse max 486,0675 ; F2 courbure max
+  525,9426. À titre de lecture : le seuil du
+  best_config (14,04 %) se situe avant T−2 de la
+  cascade — les deux lectures sont rapportées, aucune ne
+  remplace l'autre, et aucune ne décide du verdict NON.
+- **s42 compagnons** : seuil 9,38 %, MC 0,3316,
+  Delta 0,8467, falsification
+  0,8350
+  significative, L7a up
+  confiance 0,4523, L7b FRAGILE
+  (light), F1 539,1629,
+  F2 455,3807, cascade
+  9,32 / 26,50 / 30,95 / 78,12 / 78,12 %.
+- **Tests directs Spearman flux vs KRAS** (ne décident pas ;
+  KRAS axe, jamais flux) : Δρ médian +0,1119,
+  11/12 flux positifs.
+
+| Flux | ρ vs KRAS |
+|---|---|
+| PGC | -0,089 |
+| REG4 | +0,126 |
+| CLDN18 | +0,148 |
+| MUC17 | +0,126 |
+| MUCL3 | +0,136 |
+| CR2 | +0,098 |
+| KRT20 | +0,061 |
+| MUC2 | +0,059 |
+| GSTM1 | +0,017 |
+| CEACAM5 | +0,259 |
+| CLCA1 | +0,045 |
+| MUC16 | +0,209 |
+
+  Lecture descriptive seulement, et discordance nommée : les
+  ρ directs sont majoritairement positifs (CEACAM5 et MUC16
+  les plus forts, PGC seul négatif), alors que le maxsep du
+  pipeline ne sépare pas le réel des nuls permutés. Les deux
+  lectures coexistent ; le test direct ne décide pas et ne
+  transforme pas le NON en FRAGILE ou SOLIDE.
+- **Q1–Q6, top signatures du réel** (listes relues du master,
+  scores tels quels ; Q1/Q3 dominées par des scores Lyapunov
+  extrêmes, rapportés sans interprétation) :
+- Q1_Calme_vs_Chaos : MUCL3_Lyapunov (6641331983416289,000), CLDN18_Lyapunov (4410789235774598,500), KRT20_Lyapunov (4228989066058308,000).
+- Q2_Tension_Seuil : MUCL3_Higuchi (6,149), KRT20_SampleEn (5,807), KRT20_BoxCounting (5,218).
+- Q3_Agressivite : MUCL3_Lyapunov (6641331983416289,000), CLDN18_Lyapunov (4410789235774598,500), KRT20_Lyapunov (4228989066058308,000).
+- Q4_Persistence : PGC_Higuchi (0,401), PGC_DFA (0,401), PGC_Katz (0,401).
+- Q5_Actif_Receptif : REG4_SpectralBeta (12,637), MUC2_SpectralBeta (12,224), REG4_Lyapunov (11,822).
+- Q6_Actif_Receptif_Echelle : CLDN18_Petrosian (94,388), CLDN18_Katz (60,960), CLDN18_PermutationEntropy (59,432).
+- **29 estimateurs du réel** (médianes brutes ; 29/29
+  disponibles) :
+
+| Estimateur | Médiane brute | Classe | cross-z |
+|---|---|---|---|
+| Higuchi | 2,0046 | saturation | -0,1850 |
+| DFA | 1,6109 | saturation | -0,2778 |
+| Katz | 1,0703 | saturation | -0,4053 |
+| Hurst | 0,4051 | null_reference | -0,5622 |
+| SampleEn | 0,7195 | null_reference | -0,4881 |
+| Petrosian | 1,0414 | saturation | -0,4121 |
+| Sevcik | 1,6265 | saturation | -0,2741 |
+| BoxCounting | 1,3459 | saturation | -0,3403 |
+| PermutationEntropy | 0,9791 | saturation | -0,4268 |
+| CorrelationD2 | 1,5929 | criticality | -0,2821 |
+| GrassbergerProcaccia | 1,6162 | criticality | -0,2766 |
+| InformationD1 | 0,8340 | criticality | -0,4610 |
+| VisibilityGraph | 1,9600 | criticality | -0,1955 |
+| TwoNN | 1,8854 | criticality | -0,2131 |
+| DANCo | 2,6693 | criticality | -0,0282 |
+| Fisher | 5,0046 | criticality | 0,5225 |
+| LevinaBickel | 6,5241 | divergence | 0,8808 |
+| PCAIntrinsic | 7,1490 | divergence | 1,0282 |
+| LocalPCA | 3,9611 | divergence | 0,2764 |
+| GraphDimension | 1,3091 | divergence | -0,3490 |
+| PersistentHomology | 0,5807 | divergence | -0,5208 |
+| MFA | 6,0000 | divergence | 0,7572 |
+| KolmogorovLZ | 23,0000 | divergence | 4,7663 |
+| SpectralBeta | -0,0186 | null_reference | -0,6621 |
+| SpectralDimension | 2,5093 | null_reference | -0,0660 |
+| Hurst2mH | 1,5949 | saturation | -0,2816 |
+| Lyapunov | 0,3850 | null_reference | -0,5669 |
+| MultifractalDeltaAlpha | 0,5209 | null_reference | -0,5349 |
+| SingularityFmax | 1,0000 | null_reference | -0,4219 |
+
+- **4 tests de bruit** (`estimator_four_tests`, statut
+  completed) ; diagnostic bruit global : étiquette
+  « Mixte - Coexistence de bruit blanc et de proxies de variance résiduelle », niveau MEDIUM,
+  score proxy moyen 0,509,
+  12/12 scores complets,
+  0 diagnostics partiels, colonne de bruit
+  désignée PGC — rapporté tel quel. Le détail par
+  flux × estimateur vit dans le master_results.json du réel.
+
+## 8.117.6 — Ce que cela change et ne change pas
+
+Change : le registre passe de 8 SOLIDES / 19 paires jugées à
+200 nuls à **8 SOLIDES / 20 paires jugées à 200 nuls** ; la
+20e paire (GSE205154, 218 primaires FFPE capture d'exome
+OHSU/Tempus, plus gros effectif testé) est **NON**. Le compte
+stratifié (6/7 sous chaque variante §8.113) n'est pas
+touché : cette paire n'a pas été testée en stratifié, et
+aucune strate n'est déposée ici. §8.118 (synthèse des
+19 paires) reste telle quelle ; l'intégrer ou la prolonger
+à 20 paires serait un nouveau travail, pas une réécriture
+silencieuse.
+
+Ne change pas : les 8 SOLIDES restent SOLIDES, aucun verdict
+antérieur n'est réécrit ; le MC ne sépare toujours pas
+(ici 34/200 ≥ réel, rapporté à côté) ; le seuil du
+pipeline n'a pas séparé la réponse thérapeutique mesurée
+(§8.112) ; aucun remède n'est démontré. Un NON sur la plus
+grosse cohorte, en capture d'exome, est une information sur
+cette paire et cette nature de mesure — pas une réfutation
+des paires SOLIDES whole-transcriptome, et pas une preuve
+que la capture seule explique l'écart (confondants nommés
+§8.117.3).
+
+## 8.117.7 — Limites et dettes
+
+- Cohorte enrichie : primaires sélectionnées sur devenir
+  métastatique (foie vs poumon), FFPE, capture d'exome xGEN ;
+  pas populationnelle, généralisation non mesurée ici.
+- Unicité patient non démontrable (pas d'ID patient) ;
+  indépendance au standard du projet, absence de
+  recouvrement non prouvable patient par patient.
+- Nul = permutation conjointe des lignes entières, contrôle
+  `step` intact : il ne teste que l'ordre KRAS, pas la
+  structure marginale, la composition, ni un sous-type
+  (aucune strate déposée ; pas de test stratifié).
+- Le plancher 0,07 et les seuils 50 %/95 % sont des critères
+  hérités de la règle gelée §8.93 §4, pas des lois
+  physiques ; ici le NON tient loin des bornes (19,5 %
+  contre 50 %, rang 189/201, 12 nuls ≥ réel) — les nombres
+  sont rapportés ensemble.
+- L7b en mode light seulement ; scores Lyapunov Q1/Q3
+  extrêmes rapportés tels quels, non interprétés.
+- Artefacts GitHub en rétention limitée (7 jours au YAML) ;
+  les 180 master_results.json déballés vivent dans
+  `results_fast_gha_8117_gse205154_nul_s<graine>/` et les
+  18 zip dans `~/workspace/browser_downloads/sess-1961581506/`
+  — archivage durable à la publication conjointe
+  §8.117 + §8.118 par le parent.
+
+## 8.117.8 — Provenance (résumé, détail dans PROVENANCE_8117.md)
+
+Données : GEO GSE205154 (OHSU Portland, contact Rosalie C.
+Sears, PMID 39789181), matrice TPM capture d'exome SHA-256
+`686582f0…` ; CSV de flux SHA-256
+`847b3e84…`
+(218 × 13, ordre KRAS croissant) ; protocole gelé SHA-256
+`5d8ac6b3…` ; builder de nuls SHA-256
+`298a7791…` ; workflow SHA-256
+`64b4e380…`, run GitHub 47589756373
+(18/18) ; extraction SHA-256
+`e9d747e3…`, porte SHA-256
+`7e867c1d…` ; vérification indépendante
+écart 0 sur 202 runs. Nature des lignes : 218 tumeurs
+primaires FFPE mesurées instrumentalement par les auteurs
+(TPM déposés, capture d'exome), pas des échantillons
+hypothétiques ; nuls = permutations des lignes réelles
+entières, graines 12001–12200 + s42. Ce qui manque :
+§8.117.7. Publication conjointe §8.117 + §8.118 par le
+parent, selon le mandat du jour ; aucune fusion livre
+blanc, aucun PDF, aucune poussée dans ce chantier.
+
+— Fin de la §8.117. —
+
+### 8.118 Synthèse des 19 paires : qu'est-ce qui distingue SOLIDE / FRAGILE / NON ? — l'écart réel−médiane sépare parfaitement (presque tautologique), l'effectif et le MC réel faiblement, Δρ pas du tout sur les 10 paires mesurées (5 décembre 2026)
+
+## 8.118.1 — Question, protocole gelé, lectures
+
+Protocole gelé avant toute reconstruction de table et tout calcul :
+`PROTOCOL_8118_synthese_19paires.md`, SHA-256
+`2e897890a671a76c4027ab5ebeb40870cdfe5751b3d7ef019ffc09e7b9bc48e5`
+(go de Zackary le 5 déc. 2026, « Fait tout cela », piste 2).
+Population : les 19 paires du registre jugées à 200 nuls (8 SOLIDES
+dont HP35, 6 FRAGILES, 5 NON). Deux lectures rapportées toutes deux :
+(A) 19 paires avec HP35 ; (B) 18 paires PDAC sans HP35. Aucun run
+pipeline nouveau, aucun re-jugement, aucun modèle multivarié (n = 19,
+surajustement certain). Verdicts en analyse, jamais en prédiction ;
+corrélations ≠ causes.
+
+Tests gelés : descriptifs par verdict (médianes [min–max]) ; pour
+`n`, `reel`, `ecart`, `mc_reel`, `mc_nuls_ge`, `delta_rho` : Spearman
+contre le verdict ordonné (NON = 0, FRAGILE = 1, SOLIDE = 2) et
+Mann-Whitney SOLIDE contre reste, p par permutation (10 000,
+graine 8118), lectures A et B — soit 24 tests, sans correction de
+multiplicité revendiquée : les p sont descriptifs. `nature` × verdict :
+contingence descriptive seulement (cases < 5 attendues).
+`pct_plancher`, `rang` et `p95_nuls` font partie de la règle de verdict
+(§8.93 §4, plancher 0,07) : toute association les concernant est
+**circulaire**, rapportée en descriptif seulement, et ne compte pas
+comme motif explicatif. Puissance nommée d'avance : à n = 18–19, seuls
+des effets très grands (|ρ| ≳ 0,6) peuvent ressortir ; l'absence de
+motif ne prouve pas l'absence d'effet.
+
+## 8.118.2 — Table reconstruite des 19 paires
+
+Valeurs reprises des sources primaires (provenance par groupe de
+valeurs dans `table_8118_19paires.csv`, SHA-256
+`d05b29af12de5a08a6dac1303ac1aa4df1eff6468bf2f94a4748bf95f843559d`) :
+15 paires §8.98.3, GSE184585 §8.101 (`extraction_8101.json`),
+GSE313117 §8.105 (`extraction_8105.json`), GSE310252 §8.110
+(`extraction_8110.json`), GSE181273 §8.115 (`extraction_8115.json`) ;
+MC réel des 15 premières depuis `nulls_dist_893_fresh_summary.json`
+(`reel.mc`) ; Δρ médian §8.104.2 et sections d'origine ; stratifié
+§8.106/§8.113. `ecart` = réel − médiane des nuls. NA = non publié /
+non mesuré, nommé, jamais inventé.
+
+| Paire | Verdict | n | Nature | Réel | Méd. nuls | p95 nuls | Écart | % plancher | Rang /201 | MC réel | Nuls MC ≥ réel | Δρ médian | Stratifié |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| HP35 | SOLIDE | 1000 | autre | 1,7718 | 0,1056 | 0,1787 | 1,6662 | 100,0 | 201 | 0,6035 | NA | NA | SOLIDE-stratifié 200/200 |
+| TCGA_v4 | SOLIDE | 178 | whole-transcriptome RNA-seq | 0,4623 | 0,1852 | 0,2716 | 0,2771 | 100,0 | 201 | 0,3720 | NA | NA | SOLIDE-stratifié 200/200 |
+| GSE71729 | NON | 145 | microarray | 0,2593 | 0,1916 | 0,2722 | 0,0677 | 45,5 | 183 | 0,3393 | NA | NA | non testé |
+| GSE62452 | NON | 69 | microarray | 0,3100 | 0,2415 | 0,3539 | 0,0685 | 48,5 | 176 | 0,3454 | NA | NA | non testé |
+| ICGC | SOLIDE | 70 | whole-transcriptome RNA-seq | 0,4080 | 0,2372 | 0,3365 | 0,1708 | 95,5 | 201 | 0,3600 | NA | NA | FRAGILE-stratifié 177/200 |
+| IMMUNE_TCGA | SOLIDE | 178 | whole-transcriptome RNA-seq | 0,5309 | 0,1802 | 0,3047 | 0,3507 | 100,0 | 201 | 0,3785 | NA | NA | SOLIDE-stratifié 200/200 |
+| PARP_TCGA | SOLIDE | 178 | whole-transcriptome RNA-seq | 0,3680 | 0,1763 | 0,2804 | 0,1917 | 97,0 | 201 | 0,3555 | NA | NA | SOLIDE-stratifié 190/200 |
+| DEPMAP | FRAGILE | 45 | autre | 0,4436 | 0,2777 | 0,4087 | 0,1659 | 87,0 | 200 | 0,3615 | NA | NA | non testé |
+| GSE21501 | NON | 132 | microarray | 0,2121 | 0,2016 | 0,2820 | 0,0105 | 3,0 | 124 | 0,3337 | NA | NA | non testé |
+| GSE79668 | FRAGILE | 51 | whole-transcriptome RNA-seq | 0,4104 | 0,2811 | 0,3666 | 0,1293 | 90,0 | 200 | 0,3566 | NA | +0,186 | non testé |
+| GSE60979 | FRAGILE | 49 | microarray | 0,4418 | 0,2842 | 0,3879 | 0,1576 | 92,0 | 199 | 0,3606 | NA | +0,180 | non testé |
+| GSE131050_YehFF | FRAGILE | 42 | whole-transcriptome RNA-seq | 0,3220 | 0,2110 | 0,2900 | 0,1110 | 78,0 | 198 | 0,3985 | NA | +0,386 | non testé |
+| GSE57495 | SOLIDE | 63 | microarray | 0,6381 | 0,2712 | 0,4177 | 0,3669 | 100,0 | 201 | 0,3920 | NA | +0,337 | SOLIDE-stratifié 200/200 |
+| GDC_ORGANOID | NON | 44 | whole-transcriptome RNA-seq | 0,2542 | 0,2079 | 0,2778 | 0,0463 | 24,0 | 171 | 0,3880 | NA | +0,088 | non testé |
+| GSE194249 | NON | 84 | whole-transcriptome RNA-seq | 0,2306 | 0,2244 | 0,2825 | 0,0062 | 0,5 | 111 | 0,3350 | NA | +0,191 | non testé |
+| GSE184585 | FRAGILE | 82 | microarray | 0,3712 | 0,2257 | 0,3014 | 0,1455 | 94,0 | 200 | 0,3552 | 9 | −0,0098 | non testé |
+| GSE313117 | SOLIDE | 79 | whole-transcriptome RNA-seq | 0,4261 | 0,2374 | 0,3470 | 0,1887 | 96,5 | 201 | 0,3637 | 20 | +0,3070 | SOLIDE-stratifié A 197/200 et B 194/200 |
+| GSE310252 | SOLIDE | 118 | whole-transcriptome RNA-seq | 0,4090 | 0,2058 | 0,3050 | 0,2033 | 97,5 | 200 | 0,3611 | 25 | +0,0557 | non testé |
+| GSE181273 | FRAGILE | 61 | whole-transcriptome RNA-seq | 0,3932 | 0,2576 | 0,3434 | 0,1356 | 91,5 | 201 | 0,3549 | 6 | +0,0719 | non testé |
+
+Manquants nommés : `mc_nuls_ge` NA pour les 15 paires §8.98 (nombre de
+nuls MC ≥ réel à 200 nuls non publié ; les 4 valeurs présentes sont
+comptées depuis les listes `nuls_mc` des extractions primaires) ;
+`delta_rho` NA pour 9 paires (HP35, TCGA_v4, GSE71729, GSE62452, ICGC,
+IMMUNE_TCGA, PARP_TCGA, DEPMAP, GSE21501 — non mesuré ou non publié,
+§8.104.4) ; aucune paire « capture exome » au registre (le bras capture
+de GSE313117 a été exclu au §8.102) ; stratifié testé pour les seules
+SOLIDES du §8.106/§8.113, GSE310252 jamais stratifié.
+
+## 8.118.3 — Descriptifs par verdict (médiane [min–max])
+
+Lecture B (18 PDAC) ; lecture A entre parenthèses quand HP35 change la
+médiane SOLIDE.
+
+| Variable | SOLIDE (7 ; A : 8) | FRAGILE (6) | NON (5) |
+|---|---|---|---|
+| n | 118 [63–178] (A : 148 [63–1000]) | 50 [42–82] | 84 [44–145] |
+| reel | 0,4261 [0,3680–0,6381] (A : 0,4442) | 0,4018 [0,3220–0,4436] | 0,2542 [0,2121–0,3100] |
+| ecart | 0,2033 [0,1708–0,3669] (A : 0,2402) | 0,1406 [0,1110–0,1659] | 0,0463 [0,0062–0,0685] |
+| mc_reel | 0,3637 [0,3555–0,3920] (A : 0,3679) | 0,3586 [0,3549–0,3985] | 0,3393 [0,3337–0,3880] |
+| mc_nuls_ge | 22,5 [20–25] (n = 2) | 7,5 [6–9] (n = 2) | NA (n = 0) |
+| delta_rho | +0,307 [0,0557–0,337] (n = 3) | +0,180 [−0,0098–0,386] (n = 5) | +0,1395 [0,088–0,191] (n = 2) |
+| med_nuls (circulaire, descriptif) | 0,2058 [0,1763–0,2712] | 0,2676 [0,2110–0,2842] | 0,2079 [0,1916–0,2415] |
+| p95_nuls (circulaire) | 0,3050 [0,2716–0,4177] | 0,3550 [0,2900–0,4087] | 0,2820 [0,2722–0,3539] |
+| pct_plancher (circulaire) | 97,5 [95,5–100] | 90,75 [78–94] | 24,0 [0,5–48,5] |
+| rang (circulaire) | 201 [200–201] | 200 [198–201] | 171 [111–183] |
+
+## 8.118.4 — Tests gelés (permutation 10 000, graine 8118)
+
+| Variable | Lecture | n paires | Spearman ρ vs verdict ordonné | p perm. | Mann-Whitney U SOLIDE / max | p perm. | Médiane SOLIDE / reste |
+|---|---|---|---|---|---|---|---|
+| n | A | 19 | +0,370 | 0,119 | 73/88 | 0,013 | 148 / 61 |
+| n | B | 18 | +0,293 | 0,236 | 62/77 | 0,032 | 118 / 61 |
+| reel | A | 19 | +0,767 | 0,0003 | 75/88 | 0,009 | 0,4442 / 0,3220 |
+| reel | B | 18 | +0,756 | 0,0007 | 64/77 | 0,018 | 0,4261 / 0,3220 |
+| ecart | A | 19 | +0,937 | 0,0001 | 88/88 | 0,0001 | 0,2402 / 0,1110 |
+| ecart | B | 18 | +0,941 | 0,0001 | 77/77 | 0,0002 | 0,2033 / 0,1110 |
+| mc_reel | A | 19 | +0,575 | 0,010 | 69/88 | 0,036 | 0,3679 / 0,3552 |
+| mc_reel | B | 18 | +0,537 | 0,021 | 58/77 | 0,082 | 0,3637 / 0,3552 |
+| mc_nuls_ge | A = B | 4 | +0,894 | 0,33 | 4/4 | 0,33 | 22,5 / 7,5 |
+| delta_rho | A = B | 10 | +0,132 | 0,72 | 13/21 | 0,67 | +0,307 / +0,180 |
+
+Contingence nature × verdict (descriptive, aucun test, cases < 5) :
+lecture B — whole-transcriptome RNA-seq (11) : 6 SOLIDES, 3 FRAGILES,
+2 NON ; microarray (6) : 1 SOLIDE (GSE57495), 2 FRAGILES, 3 NON ;
+autre (1, DEPMAP CRISPR) : 1 FRAGILE. Lecture A ajoute HP35 (autre,
+SOLIDE). Capture exome : 0 paire.
+
+## 8.118.5 — Verdict par hypothèse (selon les tests gelés)
+
+- **H1 (effectif) — partiellement soutenue, non monotone.** Les
+  SOLIDES ont un n médian plus grand que le reste (B : 118 contre 61,
+  Mann-Whitney p = 0,032 ; A : 148 contre 61, p = 0,013, gonflé par
+  HP35 n = 1000), mais le Spearman ordonné ne ressort pas (B :
+  ρ = +0,293, p = 0,236) parce que les NON (médiane 84) sont plus
+  grands que les FRAGILES (médiane 50). Contre-exemples nommés d'avance
+  et confirmés : GSE313117 (n = 79) et GSE310252 (n = 118) SOLIDES,
+  GSE71729 (n = 145) et GSE21501 (n = 132) NON, GSE57495 (n = 63)
+  SOLIDE. L'effectif seul ne distingue pas les verdicts.
+- **H2 (nature) — non tranchée, déséquilibre descriptif nommé.**
+  SOLIDES et non-SOLIDES existent en RNA-seq (6/11 SOLIDES) comme en
+  microarray (1/6) et en « autre » (HP35 SOLIDE, DEPMAP FRAGILE), ce
+  qui va dans le sens de H2 ; mais la proportion de SOLIDES est
+  descriptivement plus faible en microarray, les cases sont < 5,
+  aucun test n'était gelé, et la nature est confondue avec l'effectif
+  et l'époque des cohortes. H2 n'est ni confirmée ni réfutée.
+- **H3 (écart) — confirmée, et presque tautologique comme annoncé.**
+  `ecart` sépare mieux que `reel` seul (B : ρ = +0,941 contre +0,756 ;
+  Mann-Whitney U maximal 77/77, séparation parfaite SOLIDE contre
+  reste, contre 64/77 pour `reel`). Mais `ecart` alimente directement
+  `pct_plancher` (part des nuls à plus de 0,07 sous le réel), qui fait
+  partie de la règle de verdict : c'est une relecture de la règle, pas
+  un motif explicatif indépendant. Le niveau des nuls varie bien par
+  cohorte (médiane des nuls FRAGILES 0,2676 contre SOLIDES 0,2058,
+  descriptif circulaire) — c'est pour cela qu'un réel élevé
+  (DEPMAP 0,4436, GSE60979 0,4418) peut rester FRAGILE.
+- **H4 (MC) — contredite en descriptif pour `mc_reel`, non testable
+  pour `mc_nuls_ge`.** Le MC réel est associé au verdict ordonné
+  (B : ρ = +0,537, p = 0,021 ; A : ρ = +0,575, p = 0,010), mais le
+  Mann-Whitney SOLIDE contre reste en lecture B ne ressort pas
+  (p = 0,082) et les intervalles se recouvrent largement
+  (SOLIDES [0,3555–0,3920], FRAGILES [0,3549–0,3985]). Cela ne
+  contredit pas « MC ne sépare pas » mesuré paire par paire (réel
+  contre ses propres nuls MC) : c'est une association entre cohortes,
+  possiblement confondue (effectif, nature), sur 24 tests sans
+  correction. `mc_nuls_ge` n'existe que pour 4 paires (2 SOLIDES :
+  20, 25 ; 2 FRAGILES : 6, 9 — sens inverse, p = 0,33) : aucun verdict
+  possible.
+- **H5 (Δρ) — non soutenue sur les paires mesurées.** Sur les
+  10 paires avec Δρ publié (dont seulement 3 SOLIDES), ρ = +0,132,
+  p = 0,72 ; Mann-Whitney 13/21, p = 0,67. Médianes dans le sens
+  attendu (+0,307 SOLIDES, +0,180 FRAGILES, +0,1395 NON) mais
+  intervalles entièrement recouvrants (GSE131050 FRAGILE +0,386,
+  GSE310252 SOLIDE +0,0557). Les 9 NA — dont 5 SOLIDES — interdisent
+  toute conclusion générale.
+- **H0 global — largement compatible, hors tautologie.** Une fois
+  `ecart` reconnu comme relecture de la règle de verdict, aucun motif
+  non circulaire fort ne ressort : effectif faible et non monotone,
+  MC réel faible et confondu possible, nature non testable, Δρ absent
+  ou nul. Les verdicts reflètent surtout la force du signal propre à
+  chaque cohorte, non mesurée ici — H0 n'est pas rejeté.
+
+## 8.118.6 — Limites
+
+n = 18–19 paires : puissance faible, seuls |ρ| ≳ 0,6 ressortent ;
+24 tests sans correction de multiplicité, p descriptifs ; variables
+manquantes structurées (Δρ absent surtout chez les SOLIDES anciennes,
+`mc_nuls_ge` absent pour 15/19) ; paires non indépendantes
+(TCGA_v4, IMMUNE_TCGA, PARP_TCGA partagent la même cohorte TCGA-PAAD —
+3 des 7 SOLIDES PDAC) ; circularité de `pct_plancher`/`rang`/`p95`
+et quasi-circularité de `ecart` ; aucun modèle multivarié par
+construction gelée, donc aucun ajustement des confusions
+(effectif × nature × époque). Aucune lecture causale, aucune
+prédiction du verdict d'une future paire. Aucune variable exploratoire
+ajoutée : rien d'autre n'a été regardé en confirmatif.
+
+## 8.118.7 — Provenance et vérification
+
+Script `run_8118.py` (SHA-256
+`f2a8b6b74b7739ee127ad7e5d8785bea14636fc67bf91905cc33d2fd144f9888`),
+sortie `extraction_8118.json` (SHA-256
+`6733affa372021e2095fe92e9474dd054e862426ccb7643a410764ecfebeec71`),
+table `table_8118_19paires.csv` (SHA ci-dessus), provenance complète
+`PROVENANCE_8118.md`. Vérification indépendante : second passage
+programmatique contre `nulls_dist_893_fresh_summary.json` (MC réel et
+n des 15 paires) et les 4 extractions primaires (réel, médiane, p95,
+% plancher) — écart 0 ; cohérence `ecart = reel − med_nuls` vérifiée
+ligne par ligne (< 2×10⁻⁴, arrondis publiés). Nature des lignes :
+résultats déjà mesurés, aucun run nouveau, aucune valeur inventée ;
+les NA sont nommés au §8.118.2. `tlogNext-pdac-phase2`,
+`universal-log-research` et Kaggle jamais touchés.
+
+— Fin de la §8.118. —
+
 ### 8.5 Synthèse des 4 versions — ce qui bouge, ce qui ne bouge pas
 
 | | v1 (brute) | v2 (hors pureté) | v3 (+ correction) | v4 (+ hors sexe) |
@@ -33852,5 +34711,9 @@ poussée dans ce chantier.
 - **5 déc. 2026, 16h43 (heure de Montréal) : POUSSÉE GITHUB tlogNext-cancer-pdac — tête `af212eae`, §8.113–§8.114 (GSE313117 SOLIDE-stratifié sous les deux variantes, compte 6/7 sous chaque variante ; axe MTAP/PRMT5, PRMT5 rang 9/17 916 pan-cancer), RELEASE v6.2-8.114 À CRÉER.** Go de Zackary (règle permanente « Toujours github et pdf !!! », cartes d'approbation approuvées pour chaque poussée). Dépôt https://github.com/FindPrint/tlogNext-cancer-pdac, branche `main`, ancienne tête `37433b11` → nouvelle tête `af212eae` (6 commits, vérifiés en lecture directe : `7e56333b` (A — livre blanc FR, README, 4 provenance, 2 sections, 8 fichiers) ; `61cb55d0` (B — livre blanc EN seul) ; `7af86377` (C — 13 scripts, 5 résultats, 18 fichiers) ; `e02075ff` (D — scan CRISPR pancréas §8.114) ; `32bae79f` (E — scan CRISPR pan-cancer §8.114) ; `af212eae` (MANIFEST_SHA256.txt) ; snapshot UTF-8 9 794 296 octets, 30 fichiers). Contenu : livre blanc FR §8.1–§8.114 (32 629 lignes, SHA `19cbed34…`, texte distant identique au local), livre blanc EN (31 536 lignes, SHA `44500cae…`, identique), PDF FR 1833 pages (50 970 201 octets, SHA `05462abd…`), PDF EN 670 pages (38 116 440 octets, SHA `45ccfba3…`), MANIFEST 1 908 entrées (SHA `c0750cec…`, texte distant identique ; 1 878 + 26 nouveaux chemins : 4 provenance dont les 2 protocoles gelés, 2 sections, 13 scripts, 7 résultats ; + 4 entrées de dette régularisées sans repoussée : workflow §8.113, 2 strates data_flux, builder min7 — déjà dans le dépôt, SHA revérifiés bit à bit), vérification distante 11/11 match par SHA-256 du texte relu (livres blancs, README, MANIFEST, 2 sections, PROVENANCE_8113, PROTOCOL_8114, extraction_8113, scan pan-cancer, fuse_8114). Aucune figure nouvelle ; le workflow §8.113 était déjà dans le dépôt (commit `37433b11`, navigateur). Pas de poussée suite : `tlogNext-cancer-pdac-suite` est archivé depuis le 27 nov. (lecture seule) ; `tlogNext-pdac-phase2`, `universal-log-research` et Kaggle jamais touchés. Release `v6.2-8.114` : PDF FR + PDF EN + tarball TCGA. Cette entrée clôt la mention « Poussée GitHub à venir » de l'entrée de fusion §8.113–§8.114 ci-dessus.
 
 - **5 déc. 2026 : 19e PAIRE GSE181273 FRAGILE À 200 NULS (§8.115) ; CONSOLIDATION MTAP SOLIDE SUR S_sep À 200 NULS (§8.116) — PDF FRANÇAIS 1883 PAGES, PDF ANGLAIS 694 PAGES.** Verdicts en analyse, jamais en prédiction. (§8.115, go de Zackary 5 déc. 16h46 « Fait tout cela », choix de cohorte et protocole gelés avant tout run, `PROTOCOL_8115_gse181273.md` SHA `1e51ff27…`, consolidation inconditionnelle) : 61 tumeurs FFPE stade I/II (Fudan), porte FRAGILE à 10 nuls puis 180 runs GitHub (run 47577715456, 18/18 jobs) + ancre locale 10/10, extraction et vérification indépendante à écart 0 : **FRAGILE** — réel maxsep 0,3932 > p95 des 200 nuls 0,3434, rang 201/201, mais 183/200 = 91,5 % sous le plancher 0,07, sous les 95 % exigés ; MC 6/200 nuls ≥ réel, rapporté, ne décide pas. Registre : **8 SOLIDES / 19 paires jugées à 200 nuls** (7 PDAC + HP35), résumé exécutif corrigé à la fusion. (§8.116, même go, protocole gelé `PROTOCOL_8116_mtap_200nuls.md` SHA `5c99cfff…`) : pool 13 nuls existants §8.46/§8.50 + 187 frais graines 11801–11987 (180 GitHub run 47573928254, 18/18 jobs, + ancre locale 7/7), lecture registre gelée hors registre : **SOLIDE sur S_sep** — réel 0,3378 > p95 0,2663, 191/200 = 95,5 % sous le plancher, rang 201/201 ; maxsep secondaire SOLIDE aussi au seuil exact 190/200 ; MC 55/200 ne sépare pas. Sections : `section_8.115_gse181273.md` (608 lignes, SHA `7515c6f0…`), `section_8.116_mtap_200nuls.md` (594 lignes, SHA `3f5ccd4c…`) ; provenances `PROVENANCE_8115.md` (SHA `670867a0…`) et `PROVENANCE_8116.md` (SHA `0120c447…`). Traduction EN vague 14 (14a §8.115, 14b §8.116), vérifiée 0 différence nombres + SHA (`verify_wave_11.py`). Fusions : FR `fuse_8116.py` — livre blanc 33 854 lignes, SHA `06f15e82…` ; EN `fuse_8116_en.py` — 32 761 lignes, SHA `9feb14d1…` ; contrôle global 767 SHA complets de chaque côté, écart 0, 114 titres §8.x, 54 images. **PDF français** (chaîne `.src/`, WeasyPrint 70.0, unité systemd `pdf-build-8116`, FIN 18h37:39 heure de Montréal, 5 déc., EXIT 0) : **1883 pages A4, 51249067 octets, SHA-256 `27f437662273193e8098363199340db701a040ef344b5433510d957297653008`** ; couverture §8.1–§8.116, « 183/200 » ×11, « 191/200 » ×19 (vérifiés par lecture du PDF le 5 déc. 2026). **PDF anglais** (chaîne `.src/build_pdf_en.py`, sans annexe, unité `pdf-build-en-8116`, FIN 18h40:55 heure de Montréal, 5 déc., EXIT 0) : **694 pages A4, 38276811 octets, SHA-256 `d794bfea64e4da344368f6adac47279d818be19376b18e9787152124c49509a8`** ; couverture §8.1–§8.116, « 183/200 » ×6, « 191/200 » ×12. Dépôts `tlogNext-pdac-phase2` (autre IA), `universal-log-research` et Kaggle jamais touchés ; les PDF supersédés §8.114 ne sont pas publiés. Aucun remède démontré. Poussée GitHub à venir (tête distante `693eb3b4`, MANIFEST 1 908 entrées + dette 2 workflows et flux §8.115 à régulariser) ; Release `v6.2-8.116` (PDF FR + PDF EN + tarball TCGA) à créer. Note : cette entrée a été ajoutée APRÈS la régénération des PDF, comme aux publications précédentes — les PDF ne la contiennent pas encore, elle sera dans le PDF de la prochaine publication.
+
+- **5 déc. 2026, 18h49 (heure de Montréal) : POUSSÉE GITHUB tlogNext-cancer-pdac — tête `446783ef`, §8.115–§8.116 (19e paire GSE181273 FRAGILE à 200 nuls, registre 8 SOLIDES / 19 paires ; consolidation MTAP SOLIDE sur S_sep à 200 nuls, hors registre), RELEASE v6.2-8.116 À CRÉER.** Go de Zackary (règle permanente « Toujours github et pdf !!! », cartes d'approbation approuvées pour chaque poussée). Dépôt https://github.com/FindPrint/tlogNext-cancer-pdac, branche `main`, ancienne tête `693eb3b4` → nouvelle tête `446783ef` (5 commits : `44256297` (A — livre blanc FR, README, 4 provenance, 2 sections) ; `2c6bcf30` (B — livre blanc EN) ; `5a1af3ce` (C — 9 scripts, 7 résultats) ; `f16f1172` (D — extraction MTAP §8.116) ; `446783ef` (MANIFEST_SHA256.txt) ; snapshot UTF-8 9 670 306 octets, 27 fichiers). Contenu : livre blanc FR §8.1–§8.116 (33 856 lignes, SHA `50aeac89…`), livre blanc EN (32 763 lignes, SHA `dc8bb3cf…`), PDF FR 1883 pages (51 249 067 octets, SHA `27f43766…`), PDF EN 694 pages (38 276 811 octets, SHA `d794bfea…`), MANIFEST 1 934 entrées (SHA `493e1dbe…` ; 1 908 + 23 nouveaux chemins + 3 entrées de dette régularisées sans repoussée : 2 workflows §8.115/§8.116 et flux GSE181273, déjà dans le dépôt), vérification distante 13/13 match bit à bit. `tlogNext-pdac-phase2`, `universal-log-research` et Kaggle jamais touchés. Release `v6.2-8.116` : PDF FR + PDF EN + tarball TCGA. Cette entrée clôt la mention « Poussée GitHub à venir » de l'entrée de fusion §8.115–§8.116 ci-dessus.
+
+- **5 déc. 2026 : 20e PAIRE GSE205154 NON À 200 NULS (§8.117) ; SYNTHÈSE DES 19 PAIRES, AUCUN MOTIF NON CIRCULAIRE FORT, H0 NON REJETÉ (§8.118) — PDF FRANÇAIS 1927 PAGES, PDF ANGLAIS 710 PAGES.** Verdicts en analyse, jamais en prédiction. (§8.117, go de Zackary 5 déc. 18h57 « Fait tout cela », repli nommé §8.115, protocole gelé `PROTOCOL_8117_gse205154.md` SHA `5d8ac6b3…`, consolidation inconditionnelle) : 218 tumeurs primaires FFPE, capture d'exome xGEN (OHSU/Tempus), porte NON à 10 nuls puis 180 runs GitHub (run 47589756373, 18/18 jobs) + ancre locale 10/10, extraction et vérification indépendante à écart 0 : **NON** — réel maxsep 0,2123, médiane des nuls 0,1656, p95 0,2187, rang 189/201, 39/200 = 19,5 % sous le plancher 0,07 ; MC 34/200 nuls ≥ réel, rapporté, ne décide pas. Registre : **8 SOLIDES / 20 paires jugées à 200 nuls** (7 PDAC + HP35), résumé exécutif corrigé à la fusion. (§8.118, même go, protocole gelé `PROTOCOL_8118_synthese_19paires.md` SHA `2e897890…` avant toute association, aucun run nouveau, 24 tests de permutation) : hors l'écart réel−médiane des nuls, qui sépare parfaitement mais est presque tautologique (ρ = +0,941), aucun motif non circulaire fort ne distingue SOLIDE / FRAGILE / NON ; effectif faiblement (p = 0,032, non monotone), Δρ pas du tout sur les 10 paires mesurées ; H0 non rejeté. Sections : `section_8.117_gse205154.md` (645 lignes, SHA `5961dae5…`), `section_8.118_synthese_19paires.md` (197 lignes, SHA `c0aeeda9…`) ; provenances `PROVENANCE_8117.md` (SHA `2bc3baca…`) et `PROVENANCE_8118.md` (SHA `4f52f62a…`). Traduction EN vague 15 (15a §8.117 : 1807 nombres, 16 SHA complets, 7 tronqués ; 15b §8.118 : 650 nombres, 4 SHA complets), vérifiée 0 différence (`verify_wave_11.py`). Fusions : FR `fuse_8118.py` — livre blanc 34 717 lignes, SHA `e749dbc5…` ; EN `fuse_8118_en.py` — 33 624 lignes, SHA `3f4d9c61…` ; contrôle global 789 SHA complets de chaque côté, écart 0, 116 titres §8.x, 54 images. **PDF français** (chaîne `.src/`, WeasyPrint, unité systemd `pdf-build-8118`, FIN 20h59 heure de Montréal, 5 déc., EXIT 0) : **1927 pages A4, 51467997 octets, SHA-256 `367dedded0d24b17e6f152c8544fc30af771ec7d6dac9c9b10ce9f2d3406f07f`** ; couverture §8.1–§8.118, « 39/200 » ×12, « 8 SOLIDES / 20 » ×17 (vérifiés par lecture du PDF le 5 déc. 2026). **PDF anglais** (chaîne `.src/build_pdf_en.py`, sans annexe, unité `pdf-build-en-8118`, FIN 21h02 heure de Montréal, 5 déc., EXIT 0) : **710 pages A4, 38388621 octets, SHA-256 `bd74445dc594bbf2d90c27840e65c4844bbbc49dbf3a707665f5652b4b6b55c6`** ; couverture §8.1–§8.118, « 39/200 » ×6, « 8 SOLID / 20 » ×7. Dépôts `tlogNext-pdac-phase2` (autre IA), `universal-log-research` et Kaggle jamais touchés ; les PDF supersédés §8.116 ne sont pas publiés. Aucun remède démontré. Poussée GitHub à venir (tête distante `1fa450f9`, MANIFEST 1 934 entrées + dette flux et workflow §8.117 à régulariser) ; Release `v6.2-8.118` (PDF FR + PDF EN + tarball TCGA) à créer. Note : cette entrée a été ajoutée APRÈS la régénération des PDF, comme aux publications précédentes — les PDF ne la contiennent pas encore, elle sera dans le PDF de la prochaine publication.
 
 *Fin de la version initiale du livre blanc — 15 novembre 2026. Le reste se mesure.*
