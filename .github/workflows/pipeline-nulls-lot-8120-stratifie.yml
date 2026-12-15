@@ -1,0 +1,109 @@
+# §8.120 — Nuls stratifiés GSE205154 (devenir métastatique), surtout GitHub (180 runs).
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Ne jamais déclencher sans le go de Zackary. Voir PROTOCOL_8120_gse205154_stratifie.md
+# (protocole gelé 14 déc. 2026 19h03 EST, avant tout run) dans runs/pdac-v6/.
+#
+# Périmètre : 180 nuls stratifiés frais, graines 12411–12590 (blocs 0–17,
+# 10 graines par bloc). Distribution finale §8.120 = 200 nuls stratifiés :
+# 10 locaux porte s12401–s12410 + 180 GitHub s12411–s12590 + 10 locaux
+# ancre s12591–s12600. Formule : FIRST = 12411 + bloc*10.
+# Coupure par blocs ENTIERS : aucune graine recouvrante entre local et GitHub.
+#
+# Matrice : pair [gse205154] x block [0..17] = 18 jobs, max-parallel 18.
+# `pair` DOIT être une dimension de la matrice (correction 22 nov. 2026,
+# run #1 du lot §8.93 : avec les paires uniquement dans `include:` sans
+# `block`, chaque entrée s'appliquait aux 19 blocs et la dernière écrasait
+# les autres ; avec `pair` en dimension, chaque `include:` ne s'applique
+# qu'aux combinaisons de sa paire).
+# Chaque job : 10 runs v6.2 fast séquentiels (n=218 ; §8.117 mesuré
+# ~5–8 min/run en local), timeout 180 min (limite GitHub par job : 6 h).
+# Les nuls stratifiés sont REGENERES sur le runner par
+# scripts/build_null_895_stratifie.py (règle gelée : default_rng(graine),
+# permutation de lignes entières à l'intérieur des strates, contrôle
+# `step` inchangé, minimum de strate 10) à partir du CSV réel §8.117 et
+# du fichier de strates — mêmes scripts, même graine, mêmes entrées =
+# même nul que le local, octet à octet.
+# Artefacts : seuls les master_results.json, gzippés, rétention 7 jours,
+# un artefact par job.
+#
+# PREREQUIS avant le premier déclenchement (à pousser sur main) :
+#   - data_flux/pdac_8117_gse205154_fluxes.csv (SHA-256 847b3e847a6f030c90191e2876331b433a4ff24e940b0d1b01ed87d949cfdf9f)
+#     déjà dans le dépôt (commit 776cc95a, à revérifier par le parent).
+#   - data_flux/strates_8120_gse205154.csv (SHA-256 fbb81a8189dbadd2923896a769563e6765ba0001703d7ee121f448b95e7fb385)
+#     à pousser par le parent (connecteur) avant déclenchement.
+#   - scripts/build_null_895_stratifie.py (SHA-256 d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2)
+#     à pousser par le parent si absent du dépôt.
+#   - universal_v6.2.0_cohen.py à la racine (SHA-256 f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf)
+# Le workflow VERIFIE les SHA du pipeline, du CSV réel, des strates et du
+# builder avant de tourner.
+name: pipeline-nulls-lot-8120-stratifie
+
+on:
+  workflow_dispatch:
+
+jobs:
+  nulls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        pair: [gse205154]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+        include:
+          - pair: gse205154
+            base: pdac_8117_gse205154_fluxes
+            real_sha: 847b3e847a6f030c90191e2876331b433a4ff24e940b0d1b01ed87d949cfdf9f
+            strates: strates_8120_gse205154
+            strates_sha: fbb81a8189dbadd2923896a769563e6765ba0001703d7ee121f448b95e7fb385
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "v6.2 attendu : f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf"
+          echo "${{ matrix.base }} attendu : ${{ matrix.real_sha }}"
+          echo "${{ matrix.strates }} attendu : ${{ matrix.strates_sha }}"
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "${{ matrix.real_sha }}  data_flux/${{ matrix.base }}.csv" | sha256sum -c -
+          echo "${{ matrix.strates_sha }}  data_flux/${{ matrix.strates }}.csv" | sha256sum -c -
+          echo "d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2  scripts/build_null_895_stratifie.py" | sha256sum -c -
+
+      - name: Calculer la plage de graines du bloc
+        run: |
+          FIRST=$((12411 + ${{ matrix.block }} * 10))
+          LAST=$((FIRST + 9))
+          echo "FIRST_SEED=$FIRST" >> "$GITHUB_ENV"
+          echo "LAST_SEED=$LAST" >> "$GITHUB_ENV"
+          echo "Paire ${{ matrix.pair }}, bloc ${{ matrix.block }}, graines $FIRST-$LAST"
+
+      - name: Construire et lancer les 10 nuls stratifiés du bloc (v6.2 fast)
+        run: |
+          for i in 0 1 2 3 4 5 6 7 8 9; do
+            SEED=$((FIRST_SEED + i))
+            python3 scripts/build_null_895_stratifie.py --real "data_flux/${{ matrix.base }}.csv" --seed "$SEED" --control step --strata "data_flux/${{ matrix.strates }}.csv" --out "data_flux/pdac_8120_gse205154_fluxes_strat_nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/pdac_8120_gse205154_fluxes_strat_nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8120_${{ matrix.pair }}_strat_nul_s${SEED}"
+          done
+          ls results_fast_gha_8120_${{ matrix.pair }}_strat_nul_s*/master_results.json | wc -l
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8120_${{ matrix.pair }}_strat_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8120-gse205154-strat-s${{ env.FIRST_SEED }}-s${{ env.LAST_SEED }}
+          path: results_fast_gha_8120_${{ matrix.pair }}_strat_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
