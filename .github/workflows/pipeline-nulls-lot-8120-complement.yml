@@ -1,0 +1,71 @@
+# §8.120 — Complément GitHub : 16 graines locales restantes (12405–12410, 12591–12600).
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Déviation documentée (14 déc. 2026 ~22h05 EST) : le lot local a été tué 4 fois
+# par des redémarrages machine (19h31, 20h54, ~21h28, ~21h58) avant de finir
+# s12405/s12406. Les 16 graines restantes passent sur GitHub : mêmes graines,
+# mêmes entrées, même builder gelé — nuls identiques octet à octet (porte
+# d'équivalence §8.120). Le pool final reste 200 nuls stratifiés, graines
+# 12401–12600. Voir PROTOCOL_8120_gse205154_stratifie.md (gelé 14 déc. 19h03).
+# Matrice : block [0,1] ; bloc 0 = graines 12405–12410 (6), bloc 1 = 12591–12600 (10).
+# Artefacts : master_results.json gzippés, rétention 7 jours, un par job.
+name: pipeline-nulls-lot-8120-complement
+
+on:
+  workflow_dispatch:
+
+jobs:
+  nulls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        block: [0, 1]
+        include:
+          - block: 0
+            seeds: "12405 12406 12407 12408 12409 12410"
+            first: 12405
+            last: 12410
+          - block: 1
+            seeds: "12591 12592 12593 12594 12595 12596 12597 12598 12599 12600"
+            first: 12591
+            last: 12600
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "847b3e847a6f030c90191e2876331b433a4ff24e940b0d1b01ed87d949cfdf9f  data_flux/pdac_8117_gse205154_fluxes.csv" | sha256sum -c -
+          echo "fbb81a8189dbadd2923896a769563e6765ba0001703d7ee121f448b95e7fb385  data_flux/strates_8120_gse205154.csv" | sha256sum -c -
+          echo "d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2  scripts/build_null_895_stratifie.py" | sha256sum -c -
+
+      - name: Construire et lancer les nuls stratifiés du bloc (v6.2 fast)
+        run: |
+          for SEED in ${{ matrix.seeds }}; do
+            python3 scripts/build_null_895_stratifie.py --real "data_flux/pdac_8117_gse205154_fluxes.csv" --seed "$SEED" --control step --strata "data_flux/strates_8120_gse205154.csv" --out "data_flux/pdac_8120_gse205154_fluxes_strat_nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/pdac_8120_gse205154_fluxes_strat_nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8120_gse205154_strat_nul_s${SEED}"
+          done
+          ls results_fast_gha_8120_gse205154_strat_nul_s*/master_results.json | wc -l
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8120_gse205154_strat_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8120-complement-s${{ matrix.first }}-s${{ matrix.last }}
+          path: results_fast_gha_8120_gse205154_strat_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
