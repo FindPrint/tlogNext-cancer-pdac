@@ -1,0 +1,115 @@
+{
+  "section_8114_sha256": "94230729b81b7450a62cf818a37f1ff90db95d107fedf98e40965bbdd7c24ff3",
+  "section_8121_sha256": "e3e4e4c5dc0ab8a82d315482e615a3aff1aa09cb2385616c86298d1ce75e503a",
+  "checks": [
+    {
+      "check": "ORR_pct",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "ORR_num_den",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "DCR",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "PFS_9mois",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "coupure",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "phase3_1H2027",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "mountaintap_maj",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "italie_decision",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "italie_effective",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "canada_non_soumis",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "NCT07897734",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "NCT07492680",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    },
+    {
+      "check": "aucun_remede",
+      "in_8114": true,
+      "in_8121": true,
+      "ok": true
+    }
+  ],
+  "arithmetique": [
+    {
+      "num": 18,
+      "den": 22,
+      "pct_cite": 82,
+      "pct_calcule": 81.8,
+      "ok": true
+    },
+    {
+      "num": 49,
+      "den": 500,
+      "pct_cite": 9.8,
+      "pct_calcule": 9.8,
+      "ok": true
+    },
+    {
+      "num": 62,
+      "den": 500,
+      "pct_cite": 12.4,
+      "pct_calcule": 12.4,
+      "ok": true
+    },
+    {
+      "num": 28,
+      "den": 500,
+      "pct_cite": 5.6,
+      "pct_calcule": 5.6,
+      "ok": true
+    }
+  ],
+  "ecart_0": true
+}

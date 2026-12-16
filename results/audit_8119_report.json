@@ -1,0 +1,717 @@
+{
+  "inventaire": [
+    {
+      "path": "GSE310252_matrix2log_20251117.txt.gz",
+      "bytes": 19711328
+    },
+    {
+      "path": "LOT_8110_DONE",
+      "bytes": 51
+    },
+    {
+      "path": "PROTOCOL_8109_gse310252.md",
+      "bytes": 18200
+    },
+    {
+      "path": "PROTOCOL_8110_gse310252_200nulls.md",
+      "bytes": 16052
+    },
+    {
+      "path": "PROVENANCE_8109.md",
+      "bytes": 10748
+    },
+    {
+      "path": "PROVENANCE_8110.md",
+      "bytes": 21450
+    },
+    {
+      "path": "__pycache__/extract_8110.cpython-312.pyc",
+      "bytes": 16803
+    },
+    {
+      "path": "add_journal_8110.py",
+      "bytes": 7752
+    },
+    {
+      "path": "add_journal_8110_en.py",
+      "bytes": 7045
+    },
+    {
+      "path": "add_journal_8110_push.py",
+      "bytes": 3546
+    },
+    {
+      "path": "add_journal_8110_push_en.py",
+      "bytes": 3206
+    },
+    {
+      "path": "build_fluxes_8109_gse310252.py",
+      "bytes": 5560
+    },
+    {
+      "path": "build_nulls_8110.sh",
+      "bytes": 1544
+    },
+    {
+      "path": "criblage_8109/GSE310252_series_matrix.txt.gz",
+      "bytes": 5736
+    },
+    {
+      "path": "criblage_8109/hgnc_mapping_8109.json",
+      "bytes": 388
+    },
+    {
+      "path": "criblage_8115/check_8109_lists.json",
+      "bytes": 29782
+    },
+    {
+      "path": "criblage_8115/check_8109_lists.log",
+      "bytes": 15642
+    },
+    {
+      "path": "criblage_8115/check_8109_lists.py",
+      "bytes": 2775
+    },
+    {
+      "path": "criblage_8115/check_ambiguous_8109.log",
+      "bytes": 22957
+    },
+    {
+      "path": "criblage_8115/check_ambiguous_8109.py",
+      "bytes": 1405
+    },
+    {
+      "path": "criblage_8115/classify_8109_unknown.json",
+      "bytes": 1396
+    },
+    {
+      "path": "criblage_8115/classify_8109_unknown.py",
+      "bytes": 3188
+    },
+    {
+      "path": "extract_8109.py",
+      "bytes": 8345
+    },
+    {
+      "path": "extract_8110.py",
+      "bytes": 12344
+    },
+    {
+      "path": "extraction_8109.json",
+      "bytes": 124593
+    },
+    {
+      "path": "extraction_8110.json",
+      "bytes": 16951
+    },
+    {
+      "path": "fuse_8110.py",
+      "bytes": 20038
+    },
+    {
+      "path": "fuse_8110_en.py",
+      "bytes": 18134
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12181.log",
+      "bytes": 4496
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12182.log",
+      "bytes": 4507
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12183.log",
+      "bytes": 4515
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12184.log",
+      "bytes": 4885
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12185.log",
+      "bytes": 4520
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12186.log",
+      "bytes": 4545
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12187.log",
+      "bytes": 4518
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12188.log",
+      "bytes": 4516
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12189.log",
+      "bytes": 4495
+    },
+    {
+      "path": "logs_8110/gse310252_nul_s12190.log",
+      "bytes": 4503
+    },
+    {
+      "path": "nulls_8110_gse310252_table.csv",
+      "bytes": 20824
+    },
+    {
+      "path": "nulls_8110_local_sha256.json",
+      "bytes": 1588
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12181.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12182.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12183.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12184.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12185.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12186.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12187.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12188.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12189.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s12190.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s42.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9711.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9712.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9713.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9714.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9715.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9716.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9717.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9718.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9719.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pdac_8109_gse310252_fluxes_nul_s9720.csv",
+      "bytes": 17445
+    },
+    {
+      "path": "pipeline-nulls-lot-8110-consolidation.yml",
+      "bytes": 5300
+    },
+    {
+      "path": "run_8109.sh",
+      "bytes": 1441
+    },
+    {
+      "path": "runs_8109.log",
+      "bytes": 53831
+    },
+    {
+      "path": "section_8.109_gse310252.md",
+      "bytes": 25777
+    },
+    {
+      "path": "section_8.110_consolidation_gse310252_200nuls.md",
+      "bytes": 33232
+    },
+    {
+      "path": "section_8.119_gse310252_stratifie.md",
+      "bytes": 14662
+    },
+    {
+      "path": "tasks_8110.txt",
+      "bytes": 1060
+    },
+    {
+      "path": "verify_8110_independent.py",
+      "bytes": 5180
+    },
+    {
+      "path": "watch_8110.log",
+      "bytes": 332
+    },
+    {
+      "path": "watch_8110.sh",
+      "bytes": 2004
+    }
+  ],
+  "series_supplementary_files": [
+    "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE310nnn/GSE310252/suppl/GSE310252_matrix2log_20251117.txt.gz"
+  ],
+  "sample_rows": {
+    "!Sample_channel_count": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "1",
+          118
+        ]
+      ]
+    },
+    "!Sample_characteristics_ch1": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "tissue: Pancreatic ductal adenocarcinoma",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_address": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "van der Boechorststraat 6a",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_city": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Amsterdam",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_country": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Netherlands",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_department": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Laboratory of Experimental Oncology and Radiobiology",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_email": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "r.volckmann@amsterdamumc.nl",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_institute": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "msterdam UMC and University of Amsterdam",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_laboratory": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Cancer Center Amsterdam",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_name": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Richard,,Volckmann",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_state": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Noord-Holland",
+          118
+        ]
+      ]
+    },
+    "!Sample_contact_zip/postal_code": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "1081BT",
+          118
+        ]
+      ]
+    },
+    "!Sample_data_processing": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Supplementary files format and content: reference genome: ensh37 , version 75, log2 transformed",
+          118
+        ]
+      ]
+    },
+    "!Sample_data_row_count": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "0",
+          118
+        ]
+      ]
+    },
+    "!Sample_description": {
+      "n_values": 118,
+      "n_distinct": 118,
+      "top": [
+        [
+          "Library name: fr23588343",
+          1
+        ],
+        [
+          "Library name: fr23588344",
+          1
+        ],
+        [
+          "Library name: fr23588345",
+          1
+        ],
+        [
+          "Library name: fr23588346",
+          1
+        ],
+        [
+          "Library name: fr23588347",
+          1
+        ]
+      ]
+    },
+    "!Sample_extract_protocol_ch1": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Library preparation was performed with KAPA RNA HyperPrep Kit with RiboErase (Human/Mouse/Rat) (Roche).",
+          118
+        ]
+      ]
+    },
+    "!Sample_geo_accession": {
+      "n_values": 118,
+      "n_distinct": 118,
+      "top": [
+        [
+          "GSM9292492",
+          1
+        ],
+        [
+          "GSM9292493",
+          1
+        ],
+        [
+          "GSM9292494",
+          1
+        ],
+        [
+          "GSM9292495",
+          1
+        ],
+        [
+          "GSM9292496",
+          1
+        ]
+      ]
+    },
+    "!Sample_instrument_model": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Illumina NovaSeq 6000",
+          118
+        ]
+      ]
+    },
+    "!Sample_last_update_date": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Apr 14 2026",
+          118
+        ]
+      ]
+    },
+    "!Sample_library_selection": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "cDNA",
+          118
+        ]
+      ]
+    },
+    "!Sample_library_source": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "transcriptomic",
+          118
+        ]
+      ]
+    },
+    "!Sample_library_strategy": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "RNA-Seq",
+          118
+        ]
+      ]
+    },
+    "!Sample_molecule_ch1": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "total RNA",
+          118
+        ]
+      ]
+    },
+    "!Sample_organism_ch1": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Homo sapiens",
+          118
+        ]
+      ]
+    },
+    "!Sample_platform_id": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "GPL24676",
+          118
+        ]
+      ]
+    },
+    "!Sample_source_name_ch1": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Pancreatic ductal adenocarcinoma",
+          118
+        ]
+      ]
+    },
+    "!Sample_status": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Public on Apr 14 2026",
+          118
+        ]
+      ]
+    },
+    "!Sample_submission_date": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "Nov 18 2025",
+          118
+        ]
+      ]
+    },
+    "!Sample_supplementary_file_1": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "NONE",
+          118
+        ]
+      ]
+    },
+    "!Sample_taxid_ch1": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "9606",
+          118
+        ]
+      ]
+    },
+    "!Sample_title": {
+      "n_values": 118,
+      "n_distinct": 118,
+      "top": [
+        [
+          "fr23588343",
+          1
+        ],
+        [
+          "fr23588344",
+          1
+        ],
+        [
+          "fr23588345",
+          1
+        ],
+        [
+          "fr23588346",
+          1
+        ],
+        [
+          "fr23588347",
+          1
+        ]
+      ]
+    },
+    "!Sample_type": {
+      "n_values": 118,
+      "n_distinct": 1,
+      "top": [
+        [
+          "SRA",
+          118
+        ]
+      ]
+    }
+  },
+  "n_titles": 118,
+  "matrix_header_first": [
+    "reporter",
+    "fr23588343",
+    "fr23588344"
+  ],
+  "matrix_n_columns": 118,
+  "matrix_columns_equal_titles": true,
+  "genes_found": [
+    "CEACAM5",
+    "CLCA1",
+    "CLDN18",
+    "CR2",
+    "GSTM1",
+    "KRAS",
+    "KRT20",
+    "MUC16",
+    "MUC17",
+    "MUC2",
+    "MUCL3",
+    "PGC",
+    "REG4"
+  ],
+  "flux_shape": [
+    118,
+    13
+  ],
+  "flux_columns": [
+    "step",
+    "PGC",
+    "REG4",
+    "CLDN18",
+    "MUC17",
+    "MUCL3",
+    "CR2",
+    "KRT20",
+    "MUC2",
+    "GSTM1",
+    "CEACAM5",
+    "CLCA1",
+    "MUC16"
+  ],
+  "ordre_kras_maxdiff": 0.0,
+  "kras_sorted": true,
+  "step_is_0_117": true,
+  "sha256": {
+    "matrice": "d902a680aa7b6e2e26d0f477e6c457263e11797421cc5ac6c700afb75f80159c",
+    "series_matrix": "aef313ecfa3b823ab2efa94f33e079e6637f4682dd7702eabc4e081f004cac25",
+    "flux_csv": "32e874537fc6de7ff3120d5882e24bed1c1e30c47bf664014ebbdc8a0e2a19ed",
+    "pipeline_v62": "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf",
+    "builder_895": "d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2"
+  }
+}
