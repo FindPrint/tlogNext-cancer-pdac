@@ -1,0 +1,232 @@
+# §8.122 — Rotation des contrôles sur les paires FRAGILES (GSE181273, GSE184585).
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Protocole gelé : PROTOCOL_8122_rotation_fragiles.md, SHA-256
+# 89115c2dff971a21565277168a63f851440e61ee8e022540603dff58c7bf02a9.
+# 24 rotations (12 flux de contrôle × 2 paires), 195 graines GitHub par
+# rotation (les 5 premières graines de chaque bloc de 200 sont l'ancre locale).
+# Graines rotation r : 13001+r*200 .. 13200+r*200 ; GitHub : 13006+r*200 .. 13200+r*200.
+# Porte d'équivalence : le job « porte » construit le nul r0 s13001 sur le runner
+# et compare son SHA-256 au SHA local gelé ci-dessous ; la matrice ne démarre
+# que si la porte passe (needs). Artefacts master_results.json.gz, rétention 7 j.
+name: pipeline-nulls-lot-8122-rotations
+
+on:
+  workflow_dispatch:
+
+jobs:
+  porte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "0f35d64568a5a81ff54723b47c130fa9b898243c7c0bf14ec2506e567cb7f66f  data_flux/pdac_8122_gse181273_rot_pgc.csv" | sha256sum -c -
+      - name: Porte d'équivalence — nul r0 s13001 identique octet à octet au local
+        run: |
+          python3 scripts/build_null_894.py --real data_flux/pdac_8122_gse181273_rot_pgc.csv --seed 13001 --control PGC --out /tmp/nul_r0_s13001.csv
+          echo "116af75477a1107604ee5a1607a623e57dafb38bcb3ca769c39fff271ec1cf48  /tmp/nul_r0_s13001.csv" | sha256sum -c -
+
+  nulls:
+    needs: porte
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        rotation: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+        include:
+          - rotation: 0
+            paire: gse181273
+            controle: PGC
+            controle_bas: pgc
+            premier_github: 13006
+            sha_csv: 0f35d64568a5a81ff54723b47c130fa9b898243c7c0bf14ec2506e567cb7f66f
+          - rotation: 1
+            paire: gse181273
+            controle: REG4
+            controle_bas: reg4
+            premier_github: 13206
+            sha_csv: 9b9d268f51360439f32620e7d41704c17d8537593e5f277f3b158f69cf8b596a
+          - rotation: 2
+            paire: gse181273
+            controle: CLDN18
+            controle_bas: cldn18
+            premier_github: 13406
+            sha_csv: 008657a2255d40667078efe3ca2662b0bb48ea071fc8666f7f920564d7e53010
+          - rotation: 3
+            paire: gse181273
+            controle: MUC17
+            controle_bas: muc17
+            premier_github: 13606
+            sha_csv: 71c1745536f2027f440415b261015d04225cf7ab8594808a0c5b8fb6b08c96ae
+          - rotation: 4
+            paire: gse181273
+            controle: MUCL3
+            controle_bas: mucl3
+            premier_github: 13806
+            sha_csv: b0191c5dc9f00275a2ea9040db5f3577c4f160b05ba24999d5b0a6d407a87850
+          - rotation: 5
+            paire: gse181273
+            controle: CR2
+            controle_bas: cr2
+            premier_github: 14006
+            sha_csv: af7da919276815b9e77a9657450be6362b45f80138ea2a7de95e067b110d94b8
+          - rotation: 6
+            paire: gse181273
+            controle: KRT20
+            controle_bas: krt20
+            premier_github: 14206
+            sha_csv: 999dc7f42a46f799272c4d3a25800e9707472034e36400653623edfa55e08a7e
+          - rotation: 7
+            paire: gse181273
+            controle: MUC2
+            controle_bas: muc2
+            premier_github: 14406
+            sha_csv: abb01eae240ecb0724006ee6138b91d200bdf13480025fa54eba9c2d87497783
+          - rotation: 8
+            paire: gse181273
+            controle: GSTM1
+            controle_bas: gstm1
+            premier_github: 14606
+            sha_csv: 5549ac1b07ef3dd7c1071aa04dce30a91001827050f422e8624395d748854c4d
+          - rotation: 9
+            paire: gse181273
+            controle: CEACAM5
+            controle_bas: ceacam5
+            premier_github: 14806
+            sha_csv: 4fb67c3587ac55e23782534ac510f333048e982e4dc963fd56488ad9d010d7c5
+          - rotation: 10
+            paire: gse181273
+            controle: CLCA1
+            controle_bas: clca1
+            premier_github: 15006
+            sha_csv: 9bd77462f3638a8e2201db682b66378c894780bb217e67268b957785df2a7290
+          - rotation: 11
+            paire: gse181273
+            controle: MUC16
+            controle_bas: muc16
+            premier_github: 15206
+            sha_csv: a20a685bd7266cb5e255eb7f85a80e5fb1e4c88a385b72408cb410ffad015cc6
+          - rotation: 12
+            paire: gse184585
+            controle: PGC
+            controle_bas: pgc
+            premier_github: 15406
+            sha_csv: 3e2ae0bd542f94283386a638c99489d0f345b7158ea2dce5b7b39b91eeca392e
+          - rotation: 13
+            paire: gse184585
+            controle: REG4
+            controle_bas: reg4
+            premier_github: 15606
+            sha_csv: 7060e9963668aaf2e5ffcdfc6fdd88235cd2256396bc4707849bcfe776c7d143
+          - rotation: 14
+            paire: gse184585
+            controle: CLDN18
+            controle_bas: cldn18
+            premier_github: 15806
+            sha_csv: a44eb5edcfba403229462debc7870f566038ad85cab595135168c5355b4541b7
+          - rotation: 15
+            paire: gse184585
+            controle: MUC17
+            controle_bas: muc17
+            premier_github: 16006
+            sha_csv: b5a564b4fcd109567935063dd7765f05350d2086bb20c3c25bca3b86b397e526
+          - rotation: 16
+            paire: gse184585
+            controle: MUCL3
+            controle_bas: mucl3
+            premier_github: 16206
+            sha_csv: 9bc49ce9eea3162072caa6d5eb5b9406e11cde7114930b26648a365005465e80
+          - rotation: 17
+            paire: gse184585
+            controle: CR2
+            controle_bas: cr2
+            premier_github: 16406
+            sha_csv: 968e416489a5dc891fbb49f3b35a1fe714701199610a0f62f171c3c1c1d23220
+          - rotation: 18
+            paire: gse184585
+            controle: KRT20
+            controle_bas: krt20
+            premier_github: 16606
+            sha_csv: 924bfc36e455a53a6b6356c15b2b0d0116492af02c57d02ca2afa102d2048e95
+          - rotation: 19
+            paire: gse184585
+            controle: MUC2
+            controle_bas: muc2
+            premier_github: 16806
+            sha_csv: 00872e4142828d41618ecfb8e3b33db62a1064c542e12f9f18fc6b473716dfd1
+          - rotation: 20
+            paire: gse184585
+            controle: GSTM1
+            controle_bas: gstm1
+            premier_github: 17006
+            sha_csv: 0784b6e7110399c7cd43807aca1f5bd58e9b6002675414da0a697b956c400687
+          - rotation: 21
+            paire: gse184585
+            controle: CEACAM5
+            controle_bas: ceacam5
+            premier_github: 17206
+            sha_csv: 358ea344fc65e3d3a5f6bcce47b60ab0050557a05e4e053b89fbcf1ea53ff7d9
+          - rotation: 22
+            paire: gse184585
+            controle: CLCA1
+            controle_bas: clca1
+            premier_github: 17406
+            sha_csv: dbbcdf84a06d65fd406b6fe23dbd8411153462949389dceffaf91cc102026322
+          - rotation: 23
+            paire: gse184585
+            controle: MUC16
+            controle_bas: muc16
+            premier_github: 17606
+            sha_csv: 60dd596e2a7b3d1f92d04dfe25adcaa68789c04d3ed0e7b09d22bd9f8718459a
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "${{ matrix.sha_csv }}  data_flux/pdac_8122_${{ matrix.paire }}_rot_${{ matrix.controle_bas }}.csv" | sha256sum -c -
+
+      - name: Construire et lancer les nuls du bloc (v6.2 fast)
+        run: |
+          FIRST=$(( ${{ matrix.premier_github }} + ${{ matrix.block }} * 15 ))
+          LAST=$(( FIRST + 14 ))
+          for SEED in $(seq $FIRST $LAST); do
+            python3 scripts/build_null_894.py --real "data_flux/pdac_8122_${{ matrix.paire }}_rot_${{ matrix.controle_bas }}.csv" --seed "$SEED" --control "${{ matrix.controle }}" --out "data_flux/pdac_8122_${{ matrix.paire }}_rot_${{ matrix.controle_bas }}_nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/pdac_8122_${{ matrix.paire }}_rot_${{ matrix.controle_bas }}_nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8122_${{ matrix.paire }}_rot_${{ matrix.controle_bas }}_nul_s${SEED}"
+          done
+          ls results_fast_gha_8122_${{ matrix.paire }}_rot_${{ matrix.controle_bas }}_nul_s*/master_results.json | wc -l
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8122_${{ matrix.paire }}_rot_${{ matrix.controle_bas }}_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8122-r${{ matrix.rotation }}-b${{ matrix.block }}
+          path: results_fast_gha_8122_${{ matrix.paire }}_rot_${{ matrix.controle_bas }}_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
