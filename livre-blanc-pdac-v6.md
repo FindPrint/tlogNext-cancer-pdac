@@ -292,6 +292,9 @@ Inventaire tlog28 confirmé : données réelles présentes = TCGA PAAD via cBioP
 | 122 | 5 déc. 2026 | **Consolidation de la série MTAP à 200 nuls — SOLIDE sur S_sep (§8.116)** (protocole gelé SHA `5c99cfff…` ; pool 13 nuls existants §8.46/§8.50 + 187 frais graines 11801–11987 ; lecture registre gelée : pas une paire indépendante, hors registre) : réel S_sep 0,3378 > p95 0,2663, **191/200 = 95,5 %** sous le plancher, rang 201/201 ; maxsep secondaire SOLIDE aussi au seuil exact 190/200 ; MC 55/200 ne sépare pas. Registre inchangé par cette piste. Détail au §8.116. |
 | 123 | 5 déc. 2026 | **20e paire GSE205154 — NON à 200 nuls (§8.117)** (218 tumeurs primaires FFPE, capture d'exome xGEN, OHSU/Tempus ; repli nommé §8.115, protocole gelé SHA `5d8ac6b3…`, consolidation inconditionnelle ; porte NON à 10 nuls puis 180 runs GitHub + ancre locale) : réel maxsep 0,2123, médiane des nuls 0,1656, p95 0,2187, rang 189/201, **39/200 = 19,5 %** sous le plancher 0,07 — NON ; MC 34/200 nuls ≥ réel, rapporté, ne décide pas. Registre : **8 SOLIDES / 20 paires jugées à 200 nuls** (7 PDAC + HP35). Détail au §8.117. |
 | 124 | 5 déc. 2026 | **Synthèse des 19 paires (§8.118)** (protocole gelé SHA `2e897890…` avant toute association, aucun run nouveau, 24 tests de permutation) : hors l'écart réel−médiane des nuls, qui sépare parfaitement mais est presque tautologique (ρ = +0,941), **aucun motif non circulaire fort** ne distingue SOLIDE / FRAGILE / NON ; effectif faiblement (p = 0,032, non monotone), Δρ pas du tout sur les 10 paires mesurées ; H0 non rejeté. Détail au §8.118. |
+| 125 | 14 déc. 2026 | **GSE310252 au nul stratifié — INUTILISABLE, nommé (§8.119)** (audit machine avant tout gel : aucune étiquette par échantillon dans les données tenues ni dans le dépôt GEO — `!Sample_characteristics_ch1` = 1 valeur distincte sur 118, aucun fichier clinique déposé ; article source : PurIST agrégé seulement, variables cliniques en accès restreint Hartwig, hors budget zéro ; jointure démontrée exacte, max|diff| = 0,0) : 0 run, graines 12201–12400 intactes ; non-substitutions nommées (PurIST/Moffitt calculés par nous écartés, signatures contenant des flux analysés). Compte stratifié inchangé : **6 SOLIDE-stratifié / 7 paires testées**, 8e paire nommée inutilisable ; registre ordinaire **8 SOLIDES / 20 paires**. Détail au §8.119. |
+| 126 | 14 déc. 2026 | **Discrimination GSE205154 : nul stratifié sur le devenir métastatique — NON-stratifié à 200 nuls (§8.120)** (variable de devenir tenue : foie 58/218, poumon sans foie 18/218, ni l'un ni l'autre documenté 142/218 ; protocole gelé SHA `a97fe3e3…` avant tout run, lecture gelée ; déviation venue documentée : 16 graines sur GitHub après 4 redémarrages locaux, nuls identiques octet à octet) : réel maxsep 0,2123, rang 190/201, **30/200 = 15,0 %** sous le plancher 0,07 — NON-stratifié ; la sélection mesurée n'explique pas seule le NON ordinaire §8.117 ; capture vs cohorte non tranché. Registre ordinaire inchangé : **8 SOLIDES / 20 paires**. Détail au §8.120. |
+| 127 | 14 déc. 2026 | **Veille vopimetostat/daraxonrasib (§8.121)** (comparée à §8.114 du 5 déc., sources primaires) : **rien de clinique n'a bougé en 9 jours** — toujours aucun NCT de phase 3, aucune nouvelle donnée TNG462-C102 (dernier chiffre ORR 82 % = 18/22, coupure 20 août 2026), Canada toujours non soumis ; Europe : procédures nationales en cours (Norvège 7 déc., Pologne 10 déc., France droit commun HAS après refus de l'accès précoce par le laboratoire), aucun nouveau pays de disponibilité. Résultats trouvés dans la littérature, jamais prédits par le pipeline. Détail au §8.121. |
 
 ---
 
@@ -308,10 +311,11 @@ Complété le 5 déc. 2026 avec les verdicts §8.111–§8.112 (GSE313117 strati
 Complété le 5 déc. 2026 avec les verdicts §8.113–§8.114 (GSE313117 SOLIDE-stratifié sous les deux variantes, compte stratifié 6/7 sous chaque variante ; axe MTAP/PRMT5 : PRMT5 hit de tête pan-cancer rang 9/17 916, pas en pancréas seul).
 Complété le 5 déc. 2026 avec les verdicts §8.115–§8.116 (19e paire GSE181273 FRAGILE à 200 nuls, registre 8 SOLIDES / 19 paires jugées ; consolidation MTAP SOLIDE sur S_sep à 200 nuls, hors registre).
 Complété le 5 déc. 2026 avec les verdicts §8.117–§8.118 (20e paire GSE205154 NON à 200 nuls, registre 8 SOLIDES / 20 paires jugées ; synthèse des 19 paires : aucun motif non circulaire fort, H0 non rejeté).
+Complété le 14 déc. 2026 avec les verdicts §8.119–§8.121 (GSE310252 inutilisable au nul stratifié, nommé — compte stratifié 6/7 testées ; GSE205154 NON-stratifié à 200 nuls, la sélection mesurée n'explique pas seule le NON ordinaire ; veille vopimetostat : rien de clinique n'a bougé en 9 jours).
 
 Projet : trouver un remède pour le cancer du pancréas (PDAC) avec le pipeline
 UNIVERSAL_LOG. Dépôt unique : `FindPrint/tlogNext-cancer-pdac` (public).
-Livre blanc : `livre-blanc-pdac-v6.md`, 34 717 lignes (version §8.118, 5 déc. 2026). Version de travail du pipeline : **v6.2** (SHA
+Livre blanc : `livre-blanc-pdac-v6.md`, 36 094 lignes (version §8.121, 14 déc. 2026). Version de travail du pipeline : **v6.2** (SHA
 `f07567c4…`, déterministe, gigue 0) ; version de référence : v6.1.
 Mandat de Zackary (15 nov. 2026) : « Continue jusqu'à ce que tu trouves un
 remède ». Cadre honnête, tenu dans tout le document : un « remède » est un
@@ -405,7 +409,7 @@ le réel dépasse le p95 des nuls ET si ≥ 95 % des écarts réel − nul dépa
 - **Survie hors KRAS** : TGFB2, HLA-G et le score combiné à 7 gènes
   prédisent la survie comme CA125 (3/8 testés), mais aucun ne monte avec
   KRAS dans ≥ 2/3 cohortes.
-- **Niveaux de preuve** : A2-distrib 7/19 paires PDAC (8/20 en comptant HP35 ; lecture §8.101.7, dénominateur = 20 paires jugées : 7/20 et 8/20 ; 20e paire GSE205154 NON à 200 nuls, §8.117) contre A2 classique 13/20 — les deux lectures coexistent ; la distribution à 200 nuls est la plus exigeante ; le nul stratifié (§8.106, §8.113) est le test le plus dur à ce jour : 6/7 SOLIDES testables y survivent sous chaque variante, ICGC non ; synthèse des 19 paires (§8.118) : aucun motif non circulaire fort, H0 non rejeté.
+- **Niveaux de preuve** : A2-distrib 7/19 paires PDAC (8/20 en comptant HP35 ; lecture §8.101.7, dénominateur = 20 paires jugées : 7/20 et 8/20 ; 20e paire GSE205154 NON à 200 nuls, §8.117) contre A2 classique 13/20 — les deux lectures coexistent ; la distribution à 200 nuls est la plus exigeante ; le nul stratifié (§8.106, §8.113) est le test le plus dur à ce jour : 6/7 SOLIDES testables y survivent sous chaque variante, ICGC non ; la 8e SOLIDE, GSE310252, est inutilisable au nul stratifié faute d'étiquette par échantillon libre (§8.119) ; GSE205154 reste NON-stratifié sur le devenir métastatique (30/200 sous le plancher, §8.120) — la sélection mesurée n'explique pas seule son NON ordinaire ; synthèse des 19 paires (§8.118) : aucun motif non circulaire fort, H0 non rejeté.
 
 ## 5. Positives cliniques — trouvées dans la littérature, jamais prédites par le pipeline
 
@@ -446,10 +450,10 @@ clinique, pas du pipeline. Le pipeline n'a prédit aucun d'entre eux.
 | Blocs de co-expression | 3 cohortes + 4e cœur, jamais dans les nuls | Testés au nul stratifié sur les paires SOLIDES : 6/7 survivent sous chaque variante (§8.113), ICGC tombe |
 | PRMT5 suit MTAP | 4 confirmations + scan génome entier pan-cancer rang 9/17 916 (§8.114) | Pancréas seul sous-puissant (n = 47) ; DepMap plus récent |
 | Pas de niveau MTAP | Consolidé à 200 nuls : SOLIDE sur S_sep, 191/200 sous le plancher (§8.116, hors registre) | Nuls stratifiés, autre métrique de pas |
-| 8/20 SOLIDES à 200 nuls (7/19 paires PDAC + HP35) | 20 paires × 200 nuls, règle gelée §8.93 §4 ; 20e paire GSE205154 NON (§8.117) ; nul stratifié : 6/7 SOLIDE-stratifié sous chaque variante (§8.113), ICGC FRAGILE-stratifié ; synthèse §8.118 : aucun motif non circulaire fort | Validation thérapeutique faite et échouée (§8.112) ; un jeu organoïde libre n ≥ 40 avec AUC mesurée |
+| 8/20 SOLIDES à 200 nuls (7/19 paires PDAC + HP35) | 20 paires × 200 nuls, règle gelée §8.93 §4 ; 20e paire GSE205154 NON (§8.117) et NON-stratifié sur le devenir (30/200, §8.120) ; nul stratifié : 6/7 SOLIDE-stratifié sous chaque variante (§8.113), ICGC FRAGILE-stratifié, GSE310252 inutilisable faute d'étiquettes libres (§8.119) ; synthèse §8.118 : aucun motif non circulaire fort | Validation thérapeutique faite et échouée (§8.112) ; un jeu organoïde libre n ≥ 40 avec AUC mesurée |
 | Daraxonrasib / vopimetostat | Essais publiés (phase III / phase 1-2) | Phase 3 randomisée 1H 2027 (vopimetostat), RASolute 303/304 |
 | Aucun remède démontré par le pipeline | Tous les lots ci-dessus | Un nouveau lot avec des données nouvelles (pas un re-run : v6.2 est déterministe) |
-Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests directs, survie) : voir §8.104 ; 18e paire GSE310252 : §8.109–§8.110 ; 19e paire GSE181273 FRAGILE : §8.115 ; 20e paire GSE205154 NON : §8.117 ; synthèse des 19 paires : §8.118 ; histogrammes réel contre nuls des 17 paires : §8.108.
+Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests directs, survie) : voir §8.104 ; 18e paire GSE310252 : §8.109–§8.110, stratifié inutilisable §8.119 ; 19e paire GSE181273 FRAGILE : §8.115 ; 20e paire GSE205154 NON : §8.117, NON-stratifié §8.120 ; synthèse des 19 paires : §8.118 ; veille vopimetostat/daraxonrasib : §8.121 ; histogrammes réel contre nuls des 17 paires : §8.108.
 
 ## 7. Ce qui est en cours et ce qui manque
 
@@ -511,6 +515,21 @@ Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests di
   avant toute association, aucun run nouveau : hors l'écart
   réel−médiane, presque tautologique, aucun motif non circulaire
   fort ne distingue SOLIDE / FRAGILE / NON ; H0 non rejeté.
+- **§8.119 — GSE310252 au nul stratifié : INUTILISABLE, nommé**
+  (14 déc. 2026). Aucune étiquette par échantillon dans les
+  données libres (1 valeur distincte sur 118, aucun fichier
+  clinique déposé) ; 0 run, graines intactes. Compte stratifié :
+  6 SOLIDE-stratifié / 7 paires testées, 8e nommée inutilisable.
+- **§8.120 — Discrimination GSE205154 : NON-stratifié à 200 nuls**
+  (14 déc. 2026). Nul stratifié sur le devenir métastatique
+  (foie 58, poumon sans foie 18, ni l'un ni l'autre 142) : réel
+  0,2123, rang 190/201, 30/200 = 15,0 % sous le plancher. La
+  sélection mesurée n'explique pas seule le NON ordinaire
+  §8.117 ; capture vs cohorte non tranché.
+- **§8.121 — Veille vopimetostat/daraxonrasib** (14 déc. 2026).
+  Rien de clinique n'a bougé en 9 jours : aucun NCT de phase 3,
+  aucune nouvelle donnée, Canada non soumis ; Europe en
+  procédures. Trouvé dans la littérature, jamais prédit.
 - **Corrections de l'audit externe (27 nov. 2026)** : smoke-test YAML
   corrigé (comparaison SHA, poussé 27 nov.) ; `build_null_894.py`
   (contrôle explicite, tests 4/4) et ce résumé ; inf-mask corrigé sur la
@@ -556,13 +575,17 @@ Matrice complète des 17 paires (verdicts classique, à 10 et 200 nuls, tests di
    GSE181273 FRAGILE à 200 nuls ; 20e paire faite le même jour
    (§8.117) : GSE205154 NON à 200 nuls ; registre 8 SOLIDES / 20
    paires jugées ; synthèse des 19 paires (§8.118) : aucun motif
-   non circulaire fort, H0 non rejeté. Une 21e paire exigerait
-   une cohorte libre nouvelle, critères gelés avant tout run.
+   non circulaire fort, H0 non rejeté. Suite faite le 14 déc.
+   2026 : GSE310252 inutilisable au nul stratifié, nommé
+   (§8.119) ; GSE205154 NON-stratifié sur le devenir
+   métastatique (§8.120) ; veille vopimetostat sans changement
+   clinique (§8.121). Une 21e paire exigerait une cohorte libre
+   nouvelle, critères gelés avant tout run.
 
 ---
 
 *Fin du résumé exécutif. Sources complètes : livre blanc `livre-blanc-pdac-v6.md`
-(§8.1–§8.118), `PROVENANCE_*.md`, `DATA_SOURCES.md`, registre
+(§8.1–§8.121), `PROVENANCE_*.md`, `DATA_SOURCES.md`, registre
 `nulls_lot_next/LEDGER.md`. Aucune valeur sans provenance dans ce résumé :
 chaque nombre renvoie à sa section.*
 
@@ -34477,6 +34500,1356 @@ les NA sont nommés au §8.118.2. `tlogNext-pdac-phase2`,
 
 — Fin de la §8.118. —
 
+### 8.119 GSE310252 au nul stratifié — inutilisable, nommé : aucune étiquette par échantillon n'existe dans les données tenues ni dans le dépôt GEO (14 décembre 2026)
+
+Piste 1 du lot §8.119–§8.121, go de Zackary le 14 déc. 2026
+18h51 (« Fait tout cela ») ; protocole gelé
+`PROTOCOL_8119_gse310252_stratifie.md` (SHA-256
+`fb2223d6610bdbb8211a589a71d4107450478196fdf56bf298b5408d36db609e`,
+14 déc. 2026 ~18h55 EST, avant tout nul et tout run), audit
+`audit_8119_strates.md` (SHA `3973f726…`) et rapport machine
+`audit_8119_report.json` (SHA `070a1b2b…`) ; provenance
+`PROVENANCE_8119.md`. Pipeline v6.2, SHA
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+jamais modifié, aucun run lancé dans cette piste : la porte des
+strates a échoué avant le lot. Formulation en analyse uniquement,
+jamais en prédiction ; aucun jugement clinique.
+
+## Verdict d'abord
+
+**GSE310252 est inutilisable au nul stratifié en l'état tenu, et
+c'est nommé tel quel : aucun nul construit, aucun run lancé,
+graines 12201–12400 non consommées.** En langage simple : pour
+tester si le signal de cette cohorte survit quand on mélange les
+tumeurs seulement à l'intérieur de groupes connus (par exemple
+sous-type classical contre basal-like), il faut une étiquette de
+groupe pour chacune des 118 tumeurs. Cette étiquette n'existe
+nulle part dans les données libres : le dépôt GEO ne contient que
+la matrice d'expression, la seule caractéristique déposée par
+échantillon est « tissu : adénocarcinome ductal pancréatique »,
+identique pour 118 tumeurs sur 118. Sans étiquettes, il n'y a
+rien à préserver dans le mélange — le test ne peut pas être fait,
+et nous ne l'avons pas forcé.
+
+Conséquence comptable, honnête : le compte stratifié reste
+**6 SOLIDE-stratifié sur 7 paires testées** (§8.106 + §8.113,
+chaque variante) ; GSE310252, 8e paire SOLIDE ordinaire, reste
+**SOLIDE ordinaire non testée en stratifié**. Ni « 7/8 » ni
+« 6/8 » ne peut être énoncé comme résultat de test : la 8e paire
+n'a pas été testée, elle a été déclarée inutilisable à la porte,
+chiffres à l'appui. Le registre ordinaire reste **8 SOLIDES / 20
+paires** (§8.118), inchangé. Le SOLIDE ordinaire §8.110 n'est ni
+confirmé ni renversé par cette piste — il n'a pas été mis à
+l'épreuve du nul strict, faute d'étiquettes déposées.
+
+## Guide de lecture et termes
+
+- **Nul stratifié** : un mélange de contrôle plus strict que le
+  nul ordinaire. Au lieu de permuter les 118 lignes de tumeurs
+  librement, on permute seulement à l'intérieur de chaque groupe
+  (strate) connu — par exemple à l'intérieur des tumeurs
+  classical et à l'intérieur des basal-like séparément. La
+  structure de groupe est ainsi préservée ; si le signal réel
+  dépasse encore ces mélanges, il ne s'explique pas par la seule
+  composition en groupes.
+- **Strate** : un groupe d'échantillons défini par une étiquette
+  extérieure aux mesures analysées (sous-type publié, stade…).
+  Règle gelée depuis §8.106 : chaque strate compte au moins 10
+  lignes, au moins 2 strates, étiquettes déposées ou publiées —
+  jamais calculées par nous à partir des flux analysés.
+- **Porte** : le contrôle fait avant tout calcul. Si les
+  étiquettes recevables n'existent pas, la piste s'arrête là,
+  verdict INUTILISABLE nommé, graines intactes. C'est ce qui
+  s'est produit ici, comme au §8.111 pour GSE313117 (là, une
+  strate comptait 7 lignes ; ici, il n'y a aucune étiquette).
+- **SOLIDE / FRAGILE / NON** : verdicts du registre ordinaire
+  (§8.93 §4, plancher 0,07). Cette piste ne re-juge pas le
+  verdict ordinaire ; elle teste seulement la survie au nul
+  strict, quand le test est possible.
+
+## 8.119.1 — Question, méthode héritée, règle gelée
+
+La question était celle du §8.106 pour la dernière paire SOLIDE :
+le SOLIDE ordinaire de GSE310252 (réel maxsep 0,4090, p95 des 200
+nuls ordinaires 0,3050, 195/200 = 97,5 % sous le plancher 0,07,
+rang 200/201, §8.110) tient-il contre le nul qui permute les
+lignes entières à l'intérieur de strates déposées seulement,
+contrôle `step` inchangé ? Le contrôle de la paire est `step`
+(0..117, ordre KRAS ascendant, KRAS jamais un flux —
+PROTOCOL_8109_gse310252.md), 12 flux v4 dont MUCL3 (ex-DPCR1),
+n = 118 tumeurs réséquées (Dutch Pancreas Parel, Amsterdam UMC).
+
+Méthode héritée sans modification : builder
+`build_null_895_stratifie.py` (SHA `d93eb2f6…`, `--control` et
+`--strata` obligatoires, fichier de strates séparé), 200 nuls
+stratifiés prévus, graines 12201–12400, règle de verdict §8.93 §4
+inchangée (SOLIDE-stratifié si réel > p95 stratifié ET ≥ 95 %
+des nuls stratifiés sous le plancher ; FRAGILE- / NON-stratifié
+sinon selon médiane et %). Lecture registre gelée d'avance :
+porte passée → compte 7/8 ou 6/8 selon le verdict ; porte
+échouée → INUTILISABLE nommé, compte inchangé 6/7 testées.
+
+Porte des strates, gelée avant tout nul (protocole §1) : (a)
+étiquettes extérieures aux 12 flux analysés et au contrôle,
+déposées ou publiées, pas calculées par nous ; (b) jointure aux
+118 lignes vérifiée par reconstruction ; (c) chaque strate
+≥ 10 lignes, ≥ 2 strates (variante min-7 recevable seulement
+pour des étiquettes déposées avec une strate de 7–9 lignes) ;
+(d) une seule strate par paire, choisie avant tout run.
+
+## 8.119.2 — Ce que l'audit a mesuré
+
+Audit machine `audit_8119_strates.py` (SHA `aafb9f31…`), exécuté
+14 déc. 2026 ~18h53 EST, avant le gel ; rapport
+`audit_8119_report.json` (SHA `070a1b2b…`) ; audit écrit
+`audit_8119_strates.md` (SHA `3973f726…`).
+
+**Données tenues, vérifiées.** Matrice d'expression déposée
+`GSE310252_matrix2log_20251117.txt.gz` (SHA `d902a680…`, log2, TPM
+isofox corrigés RIN, Ensembl GRCh37 v75) : 118 colonnes, égales
+aux 118 titres de la series matrix tenue (SHA `aef313ec…`), même
+ordre. Reconstruction de l'ordre KRAS ascendant depuis la
+matrice tenue, valeurs des 12 flux comparées au CSV tenu
+`pdac_8109_gse310252_fluxes.csv` (SHA `32e87453…`, 118 × 13) :
+**écart maximal 0,0** — la jointure ligne par ligne serait
+exacte si des étiquettes existaient. Ce que ça veut dire : le
+blocage n'est pas technique, il est dans les données déposées.
+Ce que ça ne veut pas dire : que des étiquettes existent quelque
+part dans nos fichiers — l'audit a lu toutes les lignes
+d'échantillons.
+
+**Caractéristiques déposées : aucune strate.** Sur les 118
+échantillons : `!Sample_characteristics_ch1` compte **1 valeur
+distincte sur 118** (`tissue: Pancreatic ductal
+adenocarcinoma`) ; `!Sample_source_name_ch1` de même ; toutes
+les autres lignes d'échantillon sont constantes (plateforme
+GPL24676, Illumina NovaSeq 6000, protocole…), sauf les
+identifiants (GSM, titres fr23588343…, noms de librairie) :
+118 valeurs distinctes, une par échantillon — une « strate » de
+taille 1 partout permuterait chaque ligne avec elle-même, ce qui
+ne teste rien. `!Series_supplementary_file` ne liste qu'un seul
+fichier, la matrice d'expression ; `!Sample_supplementary_file_1`
+= `NONE` pour 118/118. **Aucun fichier clinique déposé à GEO**
+pour cette série — contrairement à GSE313117 (§8.111), où le
+fichier clinique PurIST déposé existait.
+
+**Ce que l'article rapporte.** L'article source (Lansbergen et
+al., Int J Cancer 2026, 159(5):1322–1336,
+doi:10.1002/ijc.70519 ; PMID 42041032) a classifié les 118
+tumeurs séquencées avec PurIST et rapporte des pourcentages
+agrégés : **39,0 % basal-like / 61,0 % classical** sur 118.
+Aucune étiquette par échantillon n'est publiée : les tables
+supplémentaires (S1–S7) sont des signatures, des régressions de
+Cox et des statistiques de qualité ; la Figure S2 donne des
+scores ESTIMATE agrégés par sous-type. La déclaration de
+disponibilité des données énonce que les données brutes **et les
+variables cliniques** sont en accès restreint à la Hartwig
+Medical Foundation, sur demande d'accès (Data Access Request) —
+les variables collectées existent (stade UICC 8e édition,
+traitement néoadjuvant chez 25,6 % des patients, statut R,
+survie) mais ne sont pas des données libres déposées. Ce que ça
+veut dire : les groupes existent chez les auteurs, pas dans le
+domaine libre. Ce que ça ne veut pas dire : que nous pouvons
+deviner l'étiquette de chaque tumeur — assigner 46 basal-like et
+72 classical par ordre ou par rang serait inventer des données,
+interdit.
+
+## 8.119.3 — Non-substitutions nommées
+
+Chaque voie de remplacement a été examinée et écartée, avec sa
+raison, avant le gel :
+
+1. **PurIST calculé par nous** depuis la matrice tenue (8 paires
+   publiées, Rashid et al. 2020, doi:10.1158/1078-0432.CCR-19-1467).
+   Écarté pour deux raisons indépendantes : les paires
+   GPR87/**REG4** et PTGES/**CLDN18** contiennent REG4 et CLDN18,
+   deux des 12 flux analysés — la strate ne serait pas
+   extérieure aux flux (règle §8.106(a)) ; et ce seraient des
+   étiquettes calculées par nous, alors que le précédent du
+   projet est de ne pas calculer PurIST nous-mêmes : au §8.106,
+   GSE313117 a été déclarée inutilisable en phase A plutôt que de
+   calculer PurIST à partir du TPM tenu, et les étiquettes n'ont
+   été utilisées qu'après récupération du fichier déposé
+   (§8.111).
+2. **Moffitt calculé par nous** (signature 50 gènes, Moffitt et
+   al. 2015, doi:10.1038/ng.3398). Écarté, mêmes raisons : la
+   signature classical publiée contient **REG4** et **KRT20**,
+   deux flux analysés (liste vérifiée le 14 déc. 2026,
+   https://raw.githubusercontent.com/lazzaralab/Brown-et-al_PDAC-hypoxia-EMT/main/Bulk%20omics%20analyses/TCGA%20analysis/Moffitt_PDAC_signature.txt).
+   Au §8.106, les étiquettes Moffitt TCGA venaient du sampInfo
+   publié (Raphael et al. 2017 via pdacR), « pas calculé ici ».
+3. **Pourcentages agrégés de l'article** (39,0 % / 61,0 %) :
+   écartés — ce ne sont pas des étiquettes par échantillon, rien
+   à joindre aux 118 lignes.
+4. **Pureté / ESTIMATE calculée par nous** : écartée — strate
+   dérivée calculée par nous, seuil de classes à choisir ; le
+   §8.106 a explicitement renvoyé la pureté à un autre lot, autre
+   protocole. Les scores ESTIMATE des auteurs ne sont pas
+   déposés par échantillon non plus.
+5. **Blocs arbitraires de l'ordre tenu** (déciles de `step`,
+   ordre des identifiants) : écartés — aucune structure réelle
+   documentée, contrairement aux blocs temporels HP35 du §8.106
+   justifiés par la fenêtre RMSF. Un nul « stratifié » sur des
+   blocs arbitraires ne testerait rien.
+6. **Variante minimum 7** (modèle §8.113) : sans objet — il n'y a
+   aucune étiquette à compter ; la porte échoue avant tout
+   comptage de tailles.
+7. **Demande d'accès Hartwig** : hors périmètre gelé (budget
+   zéro, données libres). Voie nommée pour une décision future
+   de Zackary ; si des étiquettes libres deviennent disponibles,
+   un addendum gelé avant tout run pourra tester la paire avec
+   les graines réservées 12201–12400.
+
+## 8.119.4 — Verdict et lecture du registre
+
+**INUTILISABLE au nul stratifié en l'état tenu.** 0 strate
+recevable sur les critères gelés (a) et (b) ; 0 nul construit ;
+0 run ; graines 12201–12400 intactes. Le builder n'a pas été
+lancé : il n'y a aucun fichier de strates à lui donner, et en
+fabriquer un violerait la porte.
+
+Lecture du registre, telle que gelée : compte stratifié
+inchangé, **6 SOLIDE-stratifié / 7 paires testées** ; GSE310252
+reste **SOLIDE ordinaire non testée en stratifié**, nommée
+inutilisable à la porte. Registre ordinaire inchangé :
+**8 SOLIDES / 20 paires**. Ce que ce verdict veut dire : le test
+strict n'a pas pu être fait sur cette cohorte avec les données
+libres déposées. Ce qu'il ne veut pas dire : ni que le signal de
+GSE310252 s'explique par la composition en sous-types, ni qu'il
+y survit — la question reste ouverte pour cette paire, et le
+compte « 6/7 » doit toujours être lu avec sa 8e paire manquante
+nommée. Aucun remède démontré ; les résultats cliniques positifs
+du livre blanc viennent de la littérature, pas du pipeline.
+
+## 8.119.5 — Limites
+
+- Le verdict dépend de l'état des dépôts au 14 déc. 2026 : si les
+  auteurs déposent un fichier clinique à GEO, la piste devient
+  faisable sans changer la méthode (jointure déjà démontrée
+  exacte, écart 0,0).
+- L'accès Hartwig sur demande pourrait fournir les étiquettes,
+  mais c'est une démarche d'accès restreint, hors du cadre
+  données libres du projet ; décision de Zackary, pas prise ici.
+- Les pourcentages agrégés de l'article (39,0 % / 61,0 %)
+  suggèrent des strates d'environ 46 et 72 lignes, au-dessus du
+  minimum de 10 : le blocage est l'absence d'étiquettes par
+  échantillon, pas la taille des groupes. Ces effectifs sont
+  cités comme contexte de l'article, jamais comme étiquettes.
+- La variante min-7 du §8.113 ne change rien ici : sans
+  étiquettes, il n'y a pas de taille de strate à comparer à un
+  minimum, quel qu'il soit.
+
+## 8.119.6 — Provenance
+
+Protocole gelé `PROTOCOL_8119_gse310252_stratifie.md` (SHA
+`fb2223d6…`, 14 déc. 2026 ~18h55 EST, avant tout nul et tout
+run). Audit `audit_8119_strates.md` (SHA `3973f726…`), script
+`audit_8119_strates.py` (SHA `aafb9f31…`), rapport machine
+`audit_8119_report.json` (SHA `070a1b2b…`). Matrice tenue
+`GSE310252_matrix2log_20251117.txt.gz` (SHA `d902a680…`,
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE310nnn/GSE310252/suppl/GSE310252_matrix2log_20251117.txt.gz),
+series matrix tenue (SHA `aef313ec…`), CSV de flux tenu (SHA
+`32e87453…`), builder stratifié (SHA `d93eb2f6…`, non lancé),
+pipeline v6.2 (SHA `f07567c4…`, jamais modifié, aucun run).
+Ordinaire tenu §8.110 (réel 0,4090, 195/200). Article source :
+Lansbergen et al., Int J Cancer 2026, doi:10.1002/ijc.70519
+(PMID 42041032), texte lu via le portail EUR
+https://pure.eur.nl/ws/files/252901889/Transcriptome-Based_Classification_of_Resected_Pancreatic_Ductal_Adenocarcinoma_Enhances_Prognostic_Modelling_Accuracy_of_Overall_Survival_Following_Adjuvant_Treatment.pdf
+— pourcentages agrégés et déclaration de disponibilité des
+données cités, aucune étiquette par échantillon reprise (il n'y
+en a pas). Détail complet : `PROVENANCE_8119.md`. Fusion FR+EN,
+PDF, poussée et Release par le parent après ce rapport. Dépôts
+`tlogNext-pdac-phase2`, `universal-log-research` et Kaggle jamais
+touchés ; budget zéro ; aucun fichier de travail en /tmp.
+
+— Fin de la §8.119. —
+
+### 8.120 Discrimination GSE205154 : nul stratifié sur le devenir métastatique — NON-stratifié à 200 nuls : réel maxsep 0,2123 au rang 190/201, 30/200 = 15,0 % sous le plancher 0,07 ; la sélection mesurée n'explique pas seule le NON ordinaire §8.117 (14 décembre 2026)
+
+Go de Zackary le 14 déc. 2026 18h51 : « Fait tout cela »
+(lot §8.119 + §8.120 + §8.121). Protocole gelé
+`PROTOCOL_8120_gse205154_stratifie.md` (SHA-256
+`a97fe3e3c71243562ff68fd62daa17baa59991735166477e8838e81050d62a65`,
+gelé 14 déc. 2026 19h03 EST, après l'audit des métadonnées
+et avant toute construction de nul stratifié et tout run
+§8.120) ; provenance `PROVENANCE_8120.md`. Pipeline v6.2
+(`universal_v6.2.0_cohen.py`, SHA-256
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+jamais modifié), `--mode fast`. Builder stratifié gelé
+`build_null_895_stratifie.py` (SHA-256
+`d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2`).
+Formulation en analyse uniquement (« les données
+montrent »), jamais en prédiction ; aucun jugement
+clinique. Le contrôle `step` (ordre KRAS croissant, KRAS
+jamais colonne) n'est jamais un flux analysé ; les strates
+vivent dans le harnais de nul, jamais dans le pipeline ;
+le pipeline est aveugle à T/Tc.
+
+## Verdict d'abord
+
+En langage simple : la cohorte GSE205154 avait été
+sélectionnée selon le devenir métastatique des patients
+(foie, poumon, ou ni l'un ni l'autre documenté). La
+question gelée était : est-ce cette sélection qui explique
+pourquoi le signal de structure mesuré en §8.117 ne
+séparait pas les données réelles des données mélangées ?
+Pour y répondre, les 200 mélanges de référence (les
+« nuls ») ont été refaits en mélangeant seulement à
+l'intérieur de chaque groupe de devenir, de sorte que la
+sélection elle-même est conservée dans les mélanges et ne
+peut plus servir d'excuse. Réponse mesurée : **non, la
+sélection mesurée n'explique pas à elle seule le résultat
+§8.117**. Même contre ces mélanges plus justes, les
+données réelles restent à l'intérieur de la distribution
+des mélanges.
+
+**NON-stratifié à 200 nuls, rapporté tel quel.**
+
+- Réel maxsep **0,2123** (run §8.117 relu, non relancé,
+  même CSV SHA `847b3e84…`), seuil **14,04 %**, MC
+  secondaire **0,3328** (jamais seul).
+- 200 nuls stratifiés maxsep : min **0,0705** (s12460),
+  p5 **0,1239**, médiane **0,1614**, p95 **0,2148**,
+  max **0,2458** (s12563). Écart réel − p95 **−0,0025**,
+  réel − médiane **+0,0509**. **11/200 nuls atteignent ou
+  dépassent le réel** : rang **190/201**.
+- **30/200 = 15,0 %** des nuls sont sous le plancher 0,07
+  (écart réel − nul > 0,07, c'est-à-dire nul < 0,1423),
+  sous les 50 % qui séparent FRAGILE-stratifié de
+  NON-stratifié dans la règle gelée §8.93 §4, et très loin
+  des ≥ 95 % exigés pour SOLIDE-stratifié. 170/200 nuls
+  restent à ≤ 0,07 du réel. Verdict : **NON-stratifié**.
+- Comparaison au pool ordinaire §8.117 (mêmes 218
+  tumeurs, nuls qui mélangent les strates) : médiane
+  0,1656 contre 0,1614 stratifié (−0,0041), p95 0,2187
+  contre 0,2148 (−0,0039), sous le plancher 39/200 =
+  19,5 % contre 30/200 = 15,0 %, rang du réel 189/201
+  contre 190/201. Les deux étalons se ressemblent de très
+  près : stratifier déplace à peine la distribution de
+  référence, et dans le sens qui ne rapproche pas le réel
+  du critère.
+- MC secondaire, jamais seul : médiane des nuls
+  stratifiés **0,3259**, p95 **0,4305**, **35/200 nuls
+  ≥ réel MC (0,3328)**. Le MC ne sépare pas ici non plus ;
+  il ne change pas le verdict, qui repose sur maxsep,
+  score principal adopté le 20 nov. 2026.
+- Vérification indépendante : **écart 0** (201 scores
+  relus par un second chemin de code, verdict recomposé
+  NON-stratifié, 20/20 CSV porte+ancre intègres par
+  strate).
+
+**Lecture gelée appliquée telle quelle : le verdict
+reste NON, donc la sélection sur le devenir métastatique,
+telle que mesurée par ces 3 strates, n'explique pas à
+elle seule le NON ordinaire §8.117. Ce test ne tranche
+pas capture d'exome contre cohorte elle-même, et le texte
+le dit : il ne sépare que la part « sélection mesurée ».
+Registre ordinaire inchangé 8/20 quel que soit le verdict
+(gel §1) : GSE205154 reste NON au registre ; le verdict
+stratifié est une lecture de discrimination, hors
+registre. Aucun remède n'est démontré par ce lot.**
+
+## Guide de lecture et termes
+
+- Version courte : « Verdict d'abord » ci-dessus.
+- Résultats principaux : §8.120.3 (tables de verdict et
+  comparaison des deux pools).
+- Compte complet : §8.120.1 à §8.120.8, table des 200
+  nuls en §8.120.4, provenance en §8.120.8 et
+  `PROVENANCE_8120.md`.
+
+Termes, en mots ordinaires :
+
+- **Flux** : une colonne de mesure suivie le long de
+  l'ordre KRAS (12 flux d'expression génique, ordre v4).
+  Exemple : le flux CEACAM5 est l'expression de CEACAM5
+  dans les 218 tumeurs rangées par KRAS croissant.
+- **Contrôle `step`** : la position 0..217 dans l'ordre
+  KRAS croissant. C'est l'axe le long duquel on lit les
+  flux ; ce n'est jamais un flux analysé.
+- **Nul** : une version mélangée des données qui sert
+  d'étalon « sans structure fine ». Si le réel ne dépasse
+  pas les nuls, le signal mesuré peut venir du mélange
+  lui-même.
+- **Nul stratifié** : un nul qui mélange les lignes
+  seulement à l'intérieur de chaque strate de devenir
+  (foie / poumon sans foie / ni foie ni poumon
+  documenté). L'association entre l'ordre KRAS, la strate
+  et les marginales de flux par strate est conservée ;
+  seul le couplage fin entre flux au-delà de la structure
+  de sélection est brisé. Exemple : une tumeur « foie »
+  ne peut recevoir que les lignes de flux d'une autre
+  tumeur « foie ».
+- **maxsep** : le score principal du pipeline v6.2
+  (séparation maximale au meilleur seuil). Plus il est
+  haut, plus la structure mesurée sépare les deux côtés
+  du seuil. Le verdict repose sur maxsep.
+- **MC** : score secondaire (0,3·s_norm + 0,3·stabilité +
+  0,2·robustesse + 0,2·sharpness), rapporté, jamais seul.
+- **Plancher 0,07** : écart minimal exigé entre le réel
+  et un nul pour compter ce nul comme « sous le
+  plancher ». Ici : nul < 0,2123 − 0,07 = 0,1423.
+- **p95** : valeur sous laquelle tombent 95 % des nuls.
+  SOLIDE exige réel > p95 et ≥ 95 % des nuls sous le
+  plancher.
+- **Venue** : l'endroit où un run a été exécuté (machine
+  locale ou GitHub Actions). Une déviation de venue est
+  documentée en §8.120.2 ; elle ne change ni les graines,
+  ni les entrées, ni le builder.
+
+## 8.120.1 — Question, strates, règle gelée
+
+§8.117 : GSE205154 NON à 200 nuls ordinaires (réel
+maxsep 0,2123, rang 189/201, 39/200 sous le plancher
+0,07 ; Δρ médian +0,1119, 11/12 flux positifs). Trois
+causes possibles non tranchées : (a) capture d'exome
+xGEN, (b) sélection de la cohorte sur le devenir
+métastatique, (c) la cohorte elle-même. Fait déjà mesuré,
+nommé au gel : le bras tempus de GSE313117, aussi en
+capture, est SOLIDE-stratifié (§8.113 variante A,
+197/200) — la capture seule ne tue pas le signal en
+général.
+
+Test discriminant gelé : nul stratifié à l'intérieur des
+strates de devenir métastatique. Lecture gelée, écrite
+avant tout run (protocole §1) : si le verdict stratifié
+reste NON, la sélection mesurée n'explique pas à elle
+seule le NON ordinaire ; s'il devient FRAGILE-stratifié
+ou SOLIDE-stratifié, la sélection parle ; aucun des deux
+ne tranche capture contre cohorte ; registre ordinaire
+inchangé 8/20 quel que soit le verdict.
+
+Audit préalable (protocole §0, avant le gel) : le dépôt
+GEO GSE205154 ne contient aucune variable de devenir par
+primaire (3 lignes de caractéristiques seulement). La
+variable publique vient du supplément des auteurs
+`Supplemental_Dataset_1.xlsx` (dépôt `engjen/Liver_Lung_PDAC`,
+SHA-256 `62ad1342…`, article Link et al., Nature Cancer
+2025, PMID 39789181). Transcriptions auditées avant le
+gel : 289/289 identifiants égaux aux titres GEO, porte
+croisée classification par indicateurs de spécimen =
+Cohort patient pour 289/289 spécimens, 0 écart ;
+primaires foie-ou-poumon 76/218, exactement le n = 76 de
+la Fig. 1i de l'article ; reconstruction du CSV de flux
+§8.117 valeur par valeur, écart absolu maximal 0,0.
+
+Strates gelées (218 primaires, ordre KRAS §8.117
+inchangé, fichier `strates_8120_gse205154.csv` SHA-256
+`fbb81a81…`, fichier séparé, jamais une colonne de flux) :
+
+- `foie` : Liver_Met_Present = 1 (poumon simultané
+  inclus, définition de l'article). **58/218** spécimens,
+  58 patients.
+- `poumon_sans_foie` : Lung_Met_Present = 1 et
+  Liver_Met_Present ≠ 1. **18/218** spécimens, 17
+  patients (ST-00019598 en double).
+- `ni_foie_ni_poumon_documente` : aucun des deux
+  documenté. **142/218** spécimens, 141 patients
+  (ST-00017945 en double). Nom honnête : ce résidu
+  mélange récidive d'autre site, absence de récidive
+  documentée et patients non réséqués sans documentation
+  foie/poumon ; gardé comme strate propre, pas fusionné
+  ni écarté. Limite nommée au gel : l'hétérogénéité
+  interne du résidu n'est pas préservée au-delà du
+  contraste foie/poumon.
+
+Minimum de strate 18 ≥ 10 : le test gelé est utilisable.
+Repli gelé d'avance (non déclenché) : échec d'une porte
+de construction = INUTILISABLE nommé, 0 run, aucune
+strate de substitution.
+
+Règle de verdict gelée §8.93 §4 (plancher 0,07,
+percentile linéaire numpy) : SOLIDE-stratifié si réel >
+p95 des nuls stratifiés ET ≥ 95 % des nuls stratifiés
+sous le plancher ; FRAGILE-stratifié si réel > médiane
+mais ≤ p95, ou 50–95 % sous le plancher ; NON-stratifié
+si réel ≤ médiane ou < 50 %. Rang /201 rapporté.
+Descriptif gelé (ne décide pas) : tailles de strates,
+médiane de rang KRAS par strate, répartition des strates
+le long de l'ordre KRAS (tiers), comparaison chiffrée
+pool stratifié contre pool ordinaire §8.117.
+
+## 8.120.2 — Exécution du lot
+
+Porte d'équivalence builder, avant tout run (protocole
+§3) : fichier de strates à strate unique + graine 12401 →
+`build_null_895_stratifie.py` produit un CSV identique
+octet à octet à `build_null_894.py` même graine.
+Revérifié à l'extraction de ce lot :
+`test_8120_nul_894_s12401.csv` et
+`test_8120_nul_895_unique_s12401.csv` ont le même SHA-256
+`0af3e2106771a49c9821c77ef41c60ac4ee07b9d8d16e76b0cd31e71f762b117`
+(comparaison `cmp` : aucune différence). Porte passée.
+
+200 nuls stratifiés, graines nouvelles 12401–12600,
+distribution gelée : porte locale 12401–12410 (10),
+GitHub Actions 12411–12590 (180), ancre locale
+12591–12600 (10). Réel : run §8.117 existant relu, non
+relancé (maxsep 0,21231912079864898, seuil
+14,035087719298245, identiques aux valeurs gelées).
+
+**Déviation de venue documentée (14 déc. 2026,
+22h00–22h02 EST).** Le lot local a été tué 4 fois par
+des redémarrages machine (19h31, 20h54, ~21h28, ~21h58)
+puis arrêté volontairement à 22h00 avec 4/20 runs
+terminés (s12401–s12404, `master_results.json` présents,
+36 fichiers par dossier ; s12405/s12406 : 4 figures
+partielles sans `master_results.json`, ignorées). Les 16
+graines restantes (s12405–s12410 + s12591–s12600) ont été
+exécutées sur GitHub Actions : mêmes graines, mêmes
+entrées SHA-vérifiées sur le runner (CSV réel `847b3e84…`,
+strates `fbb81a81…`, builder `d93eb2f6…`, pipeline
+`f07567c4…`), même builder gelé déterministe
+(`default_rng(graine)`, permutation de lignes entières
+dans les strates) — les nuls régénérés sont identiques
+octet à octet à la génération locale, comme pour les 180
+du lot principal (porte d'équivalence ci-dessus). Aucun
+paramètre du protocole gelé n'a changé ; seuls les
+chemins de lecture de l'extraction ont été adaptés pour
+ces 16 graines (dossiers GHA au lieu de v62), déviation
+nommée dans `extract_8120.py`, `verify_8120_independent.py`,
+ici et dans `PROVENANCE_8120.md`.
+
+Venues finales du pool de 200 :
+
+- **Local v62, 4/200** : s12401–s12404
+  (`results_fast_v62_8120_gse205154_strat_nul_s<graine>/`).
+- **GitHub principal, 180/200** : s12411–s12590
+  (`results_fast_gha_8120_gse205154_strat_nul_s<graine>/`),
+  18 artefacts `nulls-8120-gse205154-strat-s<début>-s<fin>`
+  téléchargés le 14 déc. 2026 (~20h16–20h20 EST), SHA-256
+  des 18 zip consignés dans `gha_8120_zips_sha256.txt`,
+  180/180 dossiers présents.
+- **GitHub complément, 16/200** : s12405–s12410 +
+  s12591–s12600. Run vérifié en lecture seule le 14 déc.
+  2026 à 22h28 EST : run **49451751482**,
+  https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/49451751482
+  — workflow `pipeline-nulls-lot-8120-complement` #1,
+  commit `b77227d` (branche main), déclenché manuellement
+  par FindPrint à 22h02 EST, terminé **Success, 2/2
+  jobs** : `nulls (0)` succeeded à 22h23 EST en 20m 27s,
+  `nulls (1)` succeeded à 22h22 EST en 20m 19s (durée
+  totale affichée 20m 31s ; 2 avertissements non
+  bloquants Node.js 20 déprécié). Artefacts téléchargés
+  depuis la page du run : `nulls-8120-complement-s12405-s12410`
+  (digest GitHub `sha256:55064e1601561a56772ade3385e88b4db5bf8e3749cbbc33425bd536609bbf12`,
+  6 684 023 octets) et `nulls-8120-complement-s12591-s12600`
+  (digest `sha256:f2db07a6aa2acb10998e1859801b278253a16750c9d760c7aa12ce9e654fca96`,
+  11 124 284 octets) ; les SHA-256 calculés localement sur
+  les zip téléchargés sont égaux aux digests affichés par
+  GitHub. Décompressés dans
+  `results_fast_gha_8120_gse205154_strat_nul_s<graine>/`
+  (`master_results.json.gz` + `master_results.json` après
+  `gunzip -k`, comme les dossiers du lot principal),
+  16/16 `master_results.json` relus et parsés. Correction
+  de dépôt nommée : le run ne se trouve pas dans
+  `FindPrint/tlogNext-pipeline-actions` (dépôt archivé le
+  27 nov. 2026, dernier commit `111b1e6`, contenu fusionné
+  dans le dépôt unique) mais dans
+  `FindPrint/tlogNext-cancer-pdac` ; vérification en
+  lecture seule, aucune relance, aucune modification.
+
+Cohérence des venues, descriptive seulement (aucun test
+de venue n'était gelé ; ces chiffres ne décident pas) :
+médianes maxsep par venue — local 0,1590 (n = 4, min
+0,1550, max 0,2170, 0/4 sous le plancher, 1/4 ≥ réel :
+s12403), GitHub principal 0,1614 (n = 180, min 0,0705,
+max 0,2458, 25/180 sous le plancher, 8/180 ≥ réel),
+GitHub complément 0,1622 (n = 16, min 0,1204, max
+0,2190, 5/16 sous le plancher, 2/16 ≥ réel : s12592,
+s12596). Les trois médianes tiennent dans 0,0032 l'une
+de l'autre ; c'est un constat de cohérence, pas une
+preuve d'équivalence, et le n = 4 local est trop petit
+pour conclure quoi que ce soit de plus.
+
+Extraction : `extract_8120.py` (SHA-256 après adaptation
+de venue `c03aa87c1dea0f7e2eb44da98d29be9b78591023499c9b45157211a817d19688` ;
+avant adaptation `2f3bffee601e5c18f4154a76f9e8c23c53db77a5756ac1f25de29a98d863fffe`),
+exécuté le 14 déc. 2026 à 22h29 EST, exit 0, sortie
+`extraction_8120.json` (SHA-256
+`dd36036434dacb988d84c7a2eac3622b0a027cca81de3f6ed19bddc602e9bf55`)
+et `table_8120_200nuls_stratifies.csv` (SHA-256
+`8f4493e7a88fb1dc44e0151fe8b0c9639c9738c868f0c3bbe05678c96bfc0f48`).
+Avant l'arrivée des artefacts du complément, l'extracteur
+adapté refusait le lot sur exactement les 16 graines
+manquantes (exit 2) : le garde-fou « refuse un lot
+incomplet » a fonctionné comme gelé.
+
+Vérification indépendante : `verify_8120_independent.py`
+(SHA-256 après adaptation
+`6593679304eeabb2201f1eda1fce2b5cc5aaea84daf0510428a30fbcb413dbd9` ;
+avant `b86b6745f0aa9ed7bcdd57a52fc162e87289ff2218b539ae6516adb952f92959`),
+exit 0 : « ECART 0 : 201 scores relus (4 locaux v62 +
+196 GHA dont 16 complément run 49451751482), verdict
+recomposé NON-stratifié (reel 0,2123, sous plancher
+30/200, rang 190/201), 20/20 CSV porte+ancre intègres
+par strate ». Relecture des 201 `master_results.json` par
+un second chemin de code, recomposition
+p95/médiane/plancher/rang/verdict, comparaison champ par
+champ à `extraction_8120.json`, et intégrité des 20 CSV
+porte+ancre (contrôle `step` inchangé, multiset de lignes
+par strate conservé, 0 NaN, même forme) : aucun écart.
+
+Reproduction (commandes exactes, depuis
+`/home/hatch/workspace/runs/pdac-v6/`) :
+
+```
+python3 extract_8120.py
+python3 verify_8120_independent.py
+```
+
+## 8.120.3 — Tables de verdict : 200 nuls stratifiés, comparaison au pool ordinaire, descriptif des strates
+
+Question à laquelle chaque nombre répond : le réel
+(0,2123) dépasse-t-il l'étalon stratifié au critère gelé
+(réel > p95 et ≥ 95 % des nuls sous 0,1423) ? Non :
+0,2123 < p95 0,2148 et 30/200 = 15,0 % < 50 %.
+
+| Grandeur | Pool stratifié §8.120 (200 nuls) | Pool ordinaire §8.117 (200 nuls) |
+|---|---|---|
+| Réel maxsep | 0,2123 | 0,2123 (même run) |
+| Min des nuls | 0,0705 (s12460) | 0,0509 (s12010) |
+| p5 | 0,1239 | 0,1189 |
+| p25 | 0,1499 | 0,1473 |
+| Médiane | 0,1614 | 0,1656 |
+| p75 | 0,1805 | 0,1799 |
+| p90 | 0,1983 | 0,2019 |
+| p95 | 0,2148 | 0,2187 |
+| p99 | 0,2343 | 0,2406 |
+| Max des nuls | 0,2458 (s12563) | 0,2540 (s12195) |
+| Réel − médiane | +0,0509 | +0,0468 |
+| Réel − p95 | −0,0025 | −0,0063 |
+| Nuls ≥ réel | 11/200 | 12/200 |
+| Rang du réel | 190/201 | 189/201 |
+| Sous le plancher 0,07 | 30/200 = 15,0 % | 39/200 = 19,5 % |
+| Verdict (règle gelée) | **NON-stratifié** | **NON** |
+| MC réel / médiane nuls / p95 nuls | 0,3328 / 0,3259 / 0,4305 | 0,3328 / 0,3265 / 0,4729 |
+| Nuls MC ≥ réel | 35/200 | 34/200 |
+
+Les 11 nuls stratifiés ≥ réel (0,2123) : s12403 (local),
+s12458, s12480, s12481, s12563, s12572, s12578, s12584,
+s12585, s12592 (complément), s12596 (complément).
+Exemple nommé, de bout en bout : s12563, nul stratifié
+GitHub principal, maxsep 0,2458 — le plus haut des 200 —
+dépasse le réel de +0,0335 ; s12460, maxsep 0,0705 — le
+plus bas — est sous le plancher (écart réel − nul =
++0,1419 > 0,07) et compte parmi les 30/200.
+
+Ce que la comparaison des pools veut dire : stratifier
+abaisse très légèrement la médiane et le p95 de l'étalon
+(−0,0041 et −0,0039) mais abaisse aussi le compte sous
+le plancher (30 contre 39), parce que le bas de la
+distribution stratifiée est moins étalé vers le bas (p5
+0,1239 contre 0,1189, min 0,0705 contre 0,0509). Les deux
+effets se compensent presque exactement : rang 190/201
+contre 189/201. Ce que cela ne veut pas dire : cela ne
+prouve pas que la sélection n'a aucun effet sur les
+données — seulement que, préservée dans l'étalon, elle
+ne suffit pas à faire passer le réel au-dessus du
+critère. La sélection mesurée n'est pas l'explication
+unique du NON ordinaire ; une part de sélection non
+mesurée par ces 3 strates (hétérogénéité du résidu
+142/218) reste possible et n'est pas testée ici.
+
+Descriptif gelé des strates le long de l'ordre KRAS (ne
+décide pas ; c'est l'association que le nul stratifié
+préserve) :
+
+| Strate | n/218 | Patients | Rang KRAS médian (min–max) | KRAS médian |
+|---|---|---|---|---|
+| foie | 58 | 58 | 134 (0–212) | 28,6525 |
+| poumon_sans_foie | 18 | 17 | 73,5 (3–181) | 22,1241 |
+| ni_foie_ni_poumon_documente | 142 | 141 | 105 (2–217) | 25,1975 |
+
+Répartition par tiers de l'ordre KRAS (tiers de 73, 73
+et 72 tumeurs) : premier tiers — foie 14, poumon 9, ni/ni
+50 ; deuxième tiers — foie 17, poumon 8, ni/ni 48 ;
+dernier tiers — foie 27, poumon 1, ni/ni 44. Lecture
+descriptive : la strate foie se concentre vers les KRAS
+élevés (27/58 dans le dernier tiers), la strate poumon
+vers les KRAS bas (1/18 dans le dernier tiers) —
+l'association strate ↔ ordre KRAS est réelle, et c'est
+exactement ce que les nuls ordinaires détruisaient et
+que les nuls stratifiés conservent. Même conservée, elle
+ne change pas le verdict.
+
+## 8.120.4 — Table complète des 200 nuls stratifiés
+
+Table générée par script depuis `extraction_8120.json`
+(vérifiée écart 0) ; identique à
+`table_8120_200nuls_stratifies.csv` plus la colonne
+venue. « Sous plancher » = 1 si réel − nul > 0,07
+(nul < 0,1423). Réel maxsep = 0,2123, MC réel = 0,3328.
+
+| Graine | Venue | maxsep | MC | Écart réel − nul | Sous plancher |
+|---|---|---|---|---|---|
+| s12401 | local | 0.1563 | 0.3249 | +0.0560 | 0 |
+| s12402 | local | 0.1616 | 0.3271 | +0.0507 | 0 |
+| s12403 | local | 0.2170 | 0.3340 | -0.0047 | 0 |
+| s12404 | local | 0.1550 | 0.3237 | +0.0574 | 0 |
+| s12405 | GitHub complément | 0.1801 | 0.3281 | +0.0322 | 0 |
+| s12406 | GitHub complément | 0.1806 | 0.4301 | +0.0317 | 0 |
+| s12407 | GitHub complément | 0.1354 | 0.3248 | +0.0769 | 1 |
+| s12408 | GitHub complément | 0.1502 | 0.3237 | +0.0621 | 0 |
+| s12409 | GitHub complément | 0.1364 | 0.3213 | +0.0760 | 1 |
+| s12410 | GitHub complément | 0.1658 | 0.3264 | +0.0465 | 0 |
+| s12411 | GitHub principal | 0.1682 | 0.3271 | +0.0441 | 0 |
+| s12412 | GitHub principal | 0.1497 | 0.3216 | +0.0626 | 0 |
+| s12413 | GitHub principal | 0.1570 | 0.3245 | +0.0553 | 0 |
+| s12414 | GitHub principal | 0.1650 | 0.3228 | +0.0473 | 0 |
+| s12415 | GitHub principal | 0.1075 | 0.3178 | +0.1048 | 1 |
+| s12416 | GitHub principal | 0.1994 | 0.3294 | +0.0129 | 0 |
+| s12417 | GitHub principal | 0.1663 | 0.3260 | +0.0461 | 0 |
+| s12418 | GitHub principal | 0.1726 | 0.3399 | +0.0397 | 0 |
+| s12419 | GitHub principal | 0.1111 | 0.3174 | +0.1012 | 1 |
+| s12420 | GitHub principal | 0.2070 | 0.3830 | +0.0053 | 0 |
+| s12421 | GitHub principal | 0.1500 | 0.3240 | +0.0623 | 0 |
+| s12422 | GitHub principal | 0.1758 | 0.3262 | +0.0365 | 0 |
+| s12423 | GitHub principal | 0.1660 | 0.3254 | +0.0464 | 0 |
+| s12424 | GitHub principal | 0.1982 | 0.3314 | +0.0142 | 0 |
+| s12425 | GitHub principal | 0.1591 | 0.3228 | +0.0533 | 0 |
+| s12426 | GitHub principal | 0.1298 | 0.3204 | +0.0826 | 1 |
+| s12427 | GitHub principal | 0.1597 | 0.3241 | +0.0526 | 0 |
+| s12428 | GitHub principal | 0.1536 | 0.3239 | +0.0587 | 0 |
+| s12429 | GitHub principal | 0.1866 | 0.3287 | +0.0257 | 0 |
+| s12430 | GitHub principal | 0.1765 | 0.3258 | +0.0358 | 0 |
+| s12431 | GitHub principal | 0.1805 | 0.3283 | +0.0318 | 0 |
+| s12432 | GitHub principal | 0.1677 | 0.3263 | +0.0446 | 0 |
+| s12433 | GitHub principal | 0.1762 | 0.3402 | +0.0361 | 0 |
+| s12434 | GitHub principal | 0.1569 | 0.3243 | +0.0554 | 0 |
+| s12435 | GitHub principal | 0.1842 | 0.3273 | +0.0281 | 0 |
+| s12436 | GitHub principal | 0.1898 | 0.3293 | +0.0225 | 0 |
+| s12437 | GitHub principal | 0.1674 | 0.3357 | +0.0450 | 0 |
+| s12438 | GitHub principal | 0.1690 | 0.3270 | +0.0434 | 0 |
+| s12439 | GitHub principal | 0.1728 | 0.3265 | +0.0395 | 0 |
+| s12440 | GitHub principal | 0.1650 | 0.3263 | +0.0473 | 0 |
+| s12441 | GitHub principal | 0.1933 | 0.3298 | +0.0190 | 0 |
+| s12442 | GitHub principal | 0.1851 | 0.3286 | +0.0273 | 0 |
+| s12443 | GitHub principal | 0.1517 | 0.3226 | +0.0607 | 0 |
+| s12444 | GitHub principal | 0.1498 | 0.3230 | +0.0626 | 0 |
+| s12445 | GitHub principal | 0.1573 | 0.3230 | +0.0551 | 0 |
+| s12446 | GitHub principal | 0.1669 | 0.3250 | +0.0455 | 0 |
+| s12447 | GitHub principal | 0.1599 | 0.3244 | +0.0524 | 0 |
+| s12448 | GitHub principal | 0.1433 | 0.3224 | +0.0690 | 0 |
+| s12449 | GitHub principal | 0.1525 | 0.3238 | +0.0599 | 0 |
+| s12450 | GitHub principal | 0.1731 | 0.3262 | +0.0393 | 0 |
+| s12451 | GitHub principal | 0.1951 | 0.3305 | +0.0172 | 0 |
+| s12452 | GitHub principal | 0.1544 | 0.5240 | +0.0579 | 0 |
+| s12453 | GitHub principal | 0.1389 | 0.3220 | +0.0735 | 1 |
+| s12454 | GitHub principal | 0.1450 | 0.3238 | +0.0673 | 0 |
+| s12455 | GitHub principal | 0.1819 | 0.3287 | +0.0304 | 0 |
+| s12456 | GitHub principal | 0.1603 | 0.3252 | +0.0520 | 0 |
+| s12457 | GitHub principal | 0.1432 | 0.3220 | +0.0691 | 0 |
+| s12458 | GitHub principal | 0.2177 | 0.3339 | -0.0054 | 0 |
+| s12459 | GitHub principal | 0.1467 | 0.3234 | +0.0656 | 0 |
+| s12460 | GitHub principal | 0.0705 | 0.5049 | +0.1419 | 1 |
+| s12461 | GitHub principal | 0.1667 | 0.3260 | +0.0456 | 0 |
+| s12462 | GitHub principal | 0.1535 | 0.3235 | +0.0588 | 0 |
+| s12463 | GitHub principal | 0.1628 | 0.4903 | +0.0495 | 0 |
+| s12464 | GitHub principal | 0.1504 | 0.3252 | +0.0620 | 0 |
+| s12465 | GitHub principal | 0.1496 | 0.3244 | +0.0627 | 0 |
+| s12466 | GitHub principal | 0.1756 | 0.3272 | +0.0367 | 0 |
+| s12467 | GitHub principal | 0.1922 | 0.3292 | +0.0201 | 0 |
+| s12468 | GitHub principal | 0.0811 | 0.5066 | +0.1312 | 1 |
+| s12469 | GitHub principal | 0.1609 | 0.3266 | +0.0514 | 0 |
+| s12470 | GitHub principal | 0.1884 | 0.3279 | +0.0239 | 0 |
+| s12471 | GitHub principal | 0.1665 | 0.3243 | +0.0458 | 0 |
+| s12472 | GitHub principal | 0.1405 | 0.3215 | +0.0718 | 1 |
+| s12473 | GitHub principal | 0.1629 | 0.3261 | +0.0494 | 0 |
+| s12474 | GitHub principal | 0.1622 | 0.3241 | +0.0501 | 0 |
+| s12475 | GitHub principal | 0.1394 | 0.3276 | +0.0730 | 1 |
+| s12476 | GitHub principal | 0.0997 | 0.3372 | +0.1126 | 1 |
+| s12477 | GitHub principal | 0.1827 | 0.3290 | +0.0296 | 0 |
+| s12478 | GitHub principal | 0.1474 | 0.3230 | +0.0649 | 0 |
+| s12479 | GitHub principal | 0.1103 | 0.3846 | +0.1020 | 1 |
+| s12480 | GitHub principal | 0.2314 | 0.3360 | -0.0191 | 0 |
+| s12481 | GitHub principal | 0.2390 | 0.4388 | -0.0267 | 0 |
+| s12482 | GitHub principal | 0.1746 | 0.3252 | +0.0377 | 0 |
+| s12483 | GitHub principal | 0.1995 | 0.3320 | +0.0128 | 0 |
+| s12484 | GitHub principal | 0.1909 | 0.3315 | +0.0214 | 0 |
+| s12485 | GitHub principal | 0.1941 | 0.3569 | +0.0183 | 0 |
+| s12486 | GitHub principal | 0.1557 | 0.3243 | +0.0566 | 0 |
+| s12487 | GitHub principal | 0.1491 | 0.3227 | +0.0632 | 0 |
+| s12488 | GitHub principal | 0.1506 | 0.3229 | +0.0618 | 0 |
+| s12489 | GitHub principal | 0.1906 | 0.3285 | +0.0217 | 0 |
+| s12490 | GitHub principal | 0.1416 | 0.3216 | +0.0707 | 1 |
+| s12491 | GitHub principal | 0.2113 | 0.3320 | +0.0010 | 0 |
+| s12492 | GitHub principal | 0.1500 | 0.5199 | +0.0623 | 0 |
+| s12493 | GitHub principal | 0.1728 | 0.3280 | +0.0395 | 0 |
+| s12494 | GitHub principal | 0.1859 | 0.3284 | +0.0264 | 0 |
+| s12495 | GitHub principal | 0.1718 | 0.3259 | +0.0405 | 0 |
+| s12496 | GitHub principal | 0.1611 | 0.3254 | +0.0512 | 0 |
+| s12497 | GitHub principal | 0.1314 | 0.3211 | +0.0810 | 1 |
+| s12498 | GitHub principal | 0.1226 | 0.3346 | +0.0897 | 1 |
+| s12499 | GitHub principal | 0.1261 | 0.3204 | +0.0862 | 1 |
+| s12500 | GitHub principal | 0.2051 | 0.3334 | +0.0072 | 0 |
+| s12501 | GitHub principal | 0.1614 | 0.3247 | +0.0509 | 0 |
+| s12502 | GitHub principal | 0.1695 | 0.3278 | +0.0428 | 0 |
+| s12503 | GitHub principal | 0.1443 | 0.3220 | +0.0680 | 0 |
+| s12504 | GitHub principal | 0.1576 | 0.4483 | +0.0548 | 0 |
+| s12505 | GitHub principal | 0.1951 | 0.3305 | +0.0172 | 0 |
+| s12506 | GitHub principal | 0.1240 | 0.3196 | +0.0884 | 1 |
+| s12507 | GitHub principal | 0.1525 | 0.3247 | +0.0598 | 0 |
+| s12508 | GitHub principal | 0.2097 | 0.5039 | +0.0026 | 0 |
+| s12509 | GitHub principal | 0.1320 | 0.3199 | +0.0804 | 1 |
+| s12510 | GitHub principal | 0.1870 | 0.3293 | +0.0253 | 0 |
+| s12511 | GitHub principal | 0.1920 | 0.3298 | +0.0203 | 0 |
+| s12512 | GitHub principal | 0.1610 | 0.3239 | +0.0514 | 0 |
+| s12513 | GitHub principal | 0.1579 | 0.3248 | +0.0544 | 0 |
+| s12514 | GitHub principal | 0.1692 | 0.3517 | +0.0431 | 0 |
+| s12515 | GitHub principal | 0.1719 | 0.3275 | +0.0404 | 0 |
+| s12516 | GitHub principal | 0.1158 | 0.3186 | +0.0965 | 1 |
+| s12517 | GitHub principal | 0.1557 | 0.3241 | +0.0566 | 0 |
+| s12518 | GitHub principal | 0.1601 | 0.3251 | +0.0522 | 0 |
+| s12519 | GitHub principal | 0.1851 | 0.3296 | +0.0272 | 0 |
+| s12520 | GitHub principal | 0.1555 | 0.3265 | +0.0568 | 0 |
+| s12521 | GitHub principal | 0.1427 | 0.3227 | +0.0696 | 0 |
+| s12522 | GitHub principal | 0.1665 | 0.3253 | +0.0458 | 0 |
+| s12523 | GitHub principal | 0.1904 | 0.3298 | +0.0220 | 0 |
+| s12524 | GitHub principal | 0.1560 | 0.3244 | +0.0563 | 0 |
+| s12525 | GitHub principal | 0.2037 | 0.4917 | +0.0086 | 0 |
+| s12526 | GitHub principal | 0.1729 | 0.3281 | +0.0394 | 0 |
+| s12527 | GitHub principal | 0.1516 | 0.3232 | +0.0608 | 0 |
+| s12528 | GitHub principal | 0.1720 | 0.3272 | +0.0403 | 0 |
+| s12529 | GitHub principal | 0.1501 | 0.3237 | +0.0622 | 0 |
+| s12530 | GitHub principal | 0.1370 | 0.3219 | +0.0753 | 1 |
+| s12531 | GitHub principal | 0.1547 | 0.3214 | +0.0577 | 0 |
+| s12532 | GitHub principal | 0.1713 | 0.3270 | +0.0411 | 0 |
+| s12533 | GitHub principal | 0.1656 | 0.3257 | +0.0467 | 0 |
+| s12534 | GitHub principal | 0.1671 | 0.3258 | +0.0452 | 0 |
+| s12535 | GitHub principal | 0.1389 | 0.3212 | +0.0735 | 1 |
+| s12536 | GitHub principal | 0.1583 | 0.3247 | +0.0540 | 0 |
+| s12537 | GitHub principal | 0.1765 | 0.3280 | +0.0358 | 0 |
+| s12538 | GitHub principal | 0.1562 | 0.3887 | +0.0561 | 0 |
+| s12539 | GitHub principal | 0.1645 | 0.3254 | +0.0478 | 0 |
+| s12540 | GitHub principal | 0.1594 | 0.3228 | +0.0530 | 0 |
+| s12541 | GitHub principal | 0.1590 | 0.3262 | +0.0533 | 0 |
+| s12542 | GitHub principal | 0.1614 | 0.3322 | +0.0510 | 0 |
+| s12543 | GitHub principal | 0.1473 | 0.3229 | +0.0650 | 0 |
+| s12544 | GitHub principal | 0.1678 | 0.3257 | +0.0445 | 0 |
+| s12545 | GitHub principal | 0.1719 | 0.3271 | +0.0404 | 0 |
+| s12546 | GitHub principal | 0.1851 | 0.3347 | +0.0272 | 0 |
+| s12547 | GitHub principal | 0.1811 | 0.3722 | +0.0312 | 0 |
+| s12548 | GitHub principal | 0.1520 | 0.3248 | +0.0603 | 0 |
+| s12549 | GitHub principal | 0.1404 | 0.3216 | +0.0720 | 1 |
+| s12550 | GitHub principal | 0.1478 | 0.3254 | +0.0646 | 0 |
+| s12551 | GitHub principal | 0.1552 | 0.3250 | +0.0571 | 0 |
+| s12552 | GitHub principal | 0.1676 | 0.3234 | +0.0447 | 0 |
+| s12553 | GitHub principal | 0.1912 | 0.3319 | +0.0211 | 0 |
+| s12554 | GitHub principal | 0.1720 | 0.3261 | +0.0404 | 0 |
+| s12555 | GitHub principal | 0.1567 | 0.3244 | +0.0556 | 0 |
+| s12556 | GitHub principal | 0.1516 | 0.3234 | +0.0608 | 0 |
+| s12557 | GitHub principal | 0.1911 | 0.3308 | +0.0212 | 0 |
+| s12558 | GitHub principal | 0.1352 | 0.3218 | +0.0771 | 1 |
+| s12559 | GitHub principal | 0.1483 | 0.3232 | +0.0640 | 0 |
+| s12560 | GitHub principal | 0.1615 | 0.3248 | +0.0508 | 0 |
+| s12561 | GitHub principal | 0.1091 | 0.3964 | +0.1032 | 1 |
+| s12562 | GitHub principal | 0.1740 | 0.3267 | +0.0383 | 0 |
+| s12563 | GitHub principal | 0.2458 | 0.3380 | -0.0335 | 0 |
+| s12564 | GitHub principal | 0.1451 | 0.3209 | +0.0672 | 0 |
+| s12565 | GitHub principal | 0.1578 | 0.3249 | +0.0545 | 0 |
+| s12566 | GitHub principal | 0.1247 | 0.3192 | +0.0876 | 1 |
+| s12567 | GitHub principal | 0.1732 | 0.3524 | +0.0391 | 0 |
+| s12568 | GitHub principal | 0.1808 | 0.3279 | +0.0315 | 0 |
+| s12569 | GitHub principal | 0.1433 | 0.3239 | +0.0691 | 0 |
+| s12570 | GitHub principal | 0.1501 | 0.3235 | +0.0622 | 0 |
+| s12571 | GitHub principal | 0.1484 | 0.3228 | +0.0639 | 0 |
+| s12572 | GitHub principal | 0.2343 | 0.5077 | -0.0220 | 0 |
+| s12573 | GitHub principal | 0.1326 | 0.3606 | +0.0797 | 1 |
+| s12574 | GitHub principal | 0.1704 | 0.3298 | +0.0419 | 0 |
+| s12575 | GitHub principal | 0.1545 | 0.3239 | +0.0579 | 0 |
+| s12576 | GitHub principal | 0.1546 | 0.3230 | +0.0578 | 0 |
+| s12577 | GitHub principal | 0.1473 | 0.3225 | +0.0650 | 0 |
+| s12578 | GitHub principal | 0.2210 | 0.3341 | -0.0086 | 0 |
+| s12579 | GitHub principal | 0.1869 | 0.3304 | +0.0254 | 0 |
+| s12580 | GitHub principal | 0.1385 | 0.3211 | +0.0738 | 1 |
+| s12581 | GitHub principal | 0.1724 | 0.3267 | +0.0399 | 0 |
+| s12582 | GitHub principal | 0.1432 | 0.3200 | +0.0691 | 0 |
+| s12583 | GitHub principal | 0.1838 | 0.3289 | +0.0285 | 0 |
+| s12584 | GitHub principal | 0.2161 | 0.3328 | -0.0038 | 0 |
+| s12585 | GitHub principal | 0.2189 | 0.3330 | -0.0066 | 0 |
+| s12586 | GitHub principal | 0.1970 | 0.3295 | +0.0153 | 0 |
+| s12587 | GitHub principal | 0.1670 | 0.3238 | +0.0453 | 0 |
+| s12588 | GitHub principal | 0.1547 | 0.3248 | +0.0577 | 0 |
+| s12589 | GitHub principal | 0.1979 | 0.3300 | +0.0145 | 0 |
+| s12590 | GitHub principal | 0.1436 | 0.3220 | +0.0687 | 0 |
+| s12591 | GitHub complément | 0.1586 | 0.3243 | +0.0537 | 0 |
+| s12592 | GitHub complément | 0.2190 | 0.3358 | -0.0067 | 0 |
+| s12593 | GitHub complément | 0.2103 | 0.3312 | +0.0020 | 0 |
+| s12594 | GitHub complément | 0.1517 | 0.3243 | +0.0606 | 0 |
+| s12595 | GitHub complément | 0.1684 | 0.3263 | +0.0439 | 0 |
+| s12596 | GitHub complément | 0.2147 | 0.3315 | -0.0024 | 0 |
+| s12597 | GitHub complément | 0.1407 | 0.3194 | +0.0716 | 1 |
+| s12598 | GitHub complément | 0.1204 | 0.3195 | +0.0919 | 1 |
+| s12599 | GitHub complément | 0.1415 | 0.3236 | +0.0708 | 1 |
+| s12600 | GitHub complément | 0.2054 | 0.3394 | +0.0069 | 0 |
+
+## 8.120.5 — Compagnons du réel et des nuls (rapportés, ne décident pas)
+
+Réel : même run §8.117 relu à l'extraction, non relancé
+— les valeurs ci-dessous sont celles de §8.117.5,
+revérifiées identiques dans `extraction_8120.json`. La
+batterie Q1–Q6, les 29 estimateurs et les 4 tests de
+bruit du réel vivent dans
+`results_fast_v62_8117_gse205154/master_results.json` et
+sont rapportés en §8.117.5 ; l'extracteur ne consigne pas
+Q/estimateurs par nul (limite nommée, comme en §8.117),
+donc aucune table Q par nul n'est produite ici.
+
+- **Scores du réel** : maxsep 0,2123 ; s_norm 0,1058
+  (nuls stratifiés : médiane 0,0805, p95 0,1070) ;
+  stabilité 0,9982 (médiane 0,9953, p95 0,9986) ;
+  robustesse 4,49e-43 (médiane 4,49e-43, p95 0,5125) ;
+  sharpness 0,0082 (médiane 0,0124, p95 0,0304) ;
+  MC = 0,3328 (médiane nuls 0,3259, p95 0,4305, 35/200
+  ≥ réel). Seuil du réel 14,04 % ; seuils des nuls :
+  médiane 27,19 %, min 9,38 %, max 90,63 %.
+- **Delta** : réel 3,3856 (régime dominant
+  « divergence ») ; nuls : médiane 3,3163, p95 3,4090,
+  19/200 ≥ réel. Le Delta du réel est dans le haut de la
+  distribution des nuls sans la dépasser au critère —
+  rapporté, ne décide pas.
+- **Falsification vs nul** : réel delta_vs_null 0,6238,
+  significative = oui ; nuls : médiane 0,7764, **200/200
+  significatives**. Le cadre spectral de falsification ne
+  sépare pas le réel des nuls stratifiés (il ne séparait
+  déjà pas au pool ordinaire) ; nommé tel quel, il ne
+  renverse pas le verdict maxsep.
+- **L7a** : réel direction « up », confiance globale
+  0,4180 ; nuls : 197/200 « up », 3/200 « down ». **L7b**
+  (mode light) : réel verdict **FRAGILE** ; nuls :
+  200/200 FRAGILE. Ni L7a ni L7b ne séparent ici.
+- **Cascade F1/F2 du réel** (5 seuils, % de progression) :
+  T−2 F2 pré-onset 16,34 % ; T−1 F1 pré-inflexion
+  73,66 % ; T0 Monte Carlo central 78,12 % ; T+1 F1
+  post-décélération 85,39 % ; T+2 F2 post-attracteur
+  85,39 %. F1 vitesse max 486,0675 (nuls : médiane
+  560,1009) ; F2 courbure max 525,9426 (nuls : médiane
+  577,8478). Le seuil du best_config (14,04 %) se situe
+  avant T−2 de la cascade — les deux lectures sont
+  rapportées, aucune ne remplace l'autre, aucune ne
+  décide du verdict.
+- **Tests directs Spearman flux vs KRAS** (§8.117,
+  inchangés — même réel, cités, pas recalculés comme
+  verdict) : Δρ médian +0,1119, 11/12 flux positifs
+  (CEACAM5 +0,259 et MUC16 +0,209 les plus forts, PGC
+  −0,089 seul négatif ; table complète en §8.117.5).
+  Discordance nommée, comme en §8.117 : les ρ directs
+  sont majoritairement positifs alors que le maxsep ne
+  sépare le réel ni des nuls ordinaires ni des nuls
+  stratifiés. Les deux lectures coexistent ; le test
+  direct ne transforme pas le NON-stratifié en FRAGILE
+  ou SOLIDE.
+
+## 8.120.6 — Ce que cela change et ne change pas
+
+Change : la cause (b) du §8.117 — sélection de la
+cohorte sur le devenir métastatique — est maintenant
+testée et écartée comme explication unique, dans la
+mesure où ces 3 strates la mesurent. Le NON de GSE205154
+survit à l'étalon qui conserve la structure de
+sélection : rang 190/201 stratifié contre 189/201
+ordinaire, 30/200 contre 39/200 sous le plancher. Le
+débat §8.117 se resserre donc sur les causes (a) capture
+d'exome et (c) cohorte elle-même, que ce lot ne sépare
+pas — et le fait déjà mesuré du bras tempus GSE313117
+(SOLIDE-stratifié en capture, §8.113) interdit de
+conclure « la capture tue le signal » en général. Ce lot
+ne dit pas laquelle des deux causes restantes porte le
+NON de cette cohorte-ci.
+
+Ne change pas : le registre ordinaire reste **8 SOLIDES /
+20 paires jugées à 200 nuls**, GSE205154 reste NON au
+registre (gel §1 : le verdict stratifié est une lecture
+de discrimination, hors registre, comme §8.116). Les
+verdicts §8.119 (INUTILISABLE nommé) et §8.121 (veille)
+sont inchangés. Aucun remède n'est démontré ; aucune
+prédiction n'est faite ; aucune affirmation clinique
+n'est portée par ce lot. La publication conjointe
+§8.119–§8.121 (fusion FR+EN, PDF, poussée, Release) est
+faite par le parent après ce verdict.
+
+## 8.120.7 — Limites et dettes
+
+- **Strate résiduelle hétérogène** : 142/218 tumeurs
+  « ni foie ni poumon documenté » mélangent récidive
+  d'autre site, absence de récidive documentée et
+  patients non réséqués sans documentation. Une
+  stratification plus fine (p. ex. Recurrence_Sites_4 du
+  supplément) serait un autre test, non lancé ici ; une
+  part de sélection à l'intérieur du résidu n'est donc
+  pas exclue par ce lot.
+- **Unité d'analyse** : le spécimen (step), comme en
+  §8.117 ; deux patients contribuent 2 spécimens chacun
+  (ST-00019598 poumon, ST-00017945 résidu) et partagent
+  leur strate. L'indépendance au standard du projet est
+  celle de §8.117.
+- **NA du supplément = non documenté** (blanc = NA selon
+  le README du dépôt des auteurs) ; la porte croisée
+  289/289 contre Cohort patient établit la coïncidence
+  sur ces données, pas une vérité clinique au-delà.
+- **Déviation de venue** : 16/200 runs exécutés sur
+  GitHub Actions au lieu de la machine locale (lot local
+  tué 4 fois par redémarrages, arrêté à 22h00). Mitigations
+  mesurées : graines/entrées/builder identiques et
+  SHA-vérifiés, porte d'équivalence octet à octet,
+  digests d'artefacts égaux aux SHA locaux, médianes par
+  venue cohérentes (descriptif). Reste nommé :
+  l'environnement runner n'est pas la machine locale
+  (versions épinglées dans le workflow : numpy 1.26.4,
+  pandas 2.1.4, scipy 1.11.4, matplotlib 3.6.3,
+  seaborn 0.13.2, Python 3.12) ; aucun test de venue
+  n'était gelé et aucun n'est revendiqué.
+- **Réel réutilisé** : run §8.117 relu, non relancé
+  (pipeline déterministe v6.2, même CSV SHA `847b3e84…`) ;
+  précédent §8.106/§8.113, nommé au gel.
+- **Batterie par nul partielle** : l'extracteur consigne
+  maxsep/MC/composantes/Delta/falsification/L7/F1/F2/
+  cascade par nul, pas les Q1–Q6 ni les 29 estimateurs
+  par nul (ils vivent dans chaque `master_results.json`,
+  tenus). Aucune conclusion de ce lot ne repose sur eux.
+- **Données brutes dbGaP** (phs003597.v1.p1) en accès
+  contrôlé : non utilisées (budget zéro, ressources
+  libres seulement), nommé au gel.
+- **Dette de provenance** : l'identifiant du run GitHub
+  principal (180 nuls) n'est pas consigné dans les
+  fichiers locaux tenus ; les 18 artefacts et leurs
+  SHA-256 le sont (`gha_8120_zips_sha256.txt`), et les
+  180 dossiers sont présents et relus écart 0. Le run du
+  complément est, lui, identifié (49451751482).
+
+## 8.120.8 — Provenance (résumé, détail dans PROVENANCE_8120.md)
+
+Protocole gelé `PROTOCOL_8120_gse205154_stratifie.md`
+(SHA `a97fe3e3…`, 14 déc. 2026 19h03 EST). Données :
+GEO GSE205154 (matrice SHA `686582f0…`, série SHA
+`9df141a4…`, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205154),
+article Link et al., Nature Cancer 2025, PMID 39789181,
+DOI 10.1038/s43018-024-00881-3 ; variable de devenir du
+supplément des auteurs `Supplemental_Dataset_1.xlsx`
+(dépôt `engjen/Liver_Lung_PDAC`, SHA `62ad1342…`),
+transcriptions auditées SHA `78030b9f…` et `dbad02e9…`,
+strates SHA `fbb81a81…`. Nature des valeurs : expression
+TPM estimée (kallisto/tximport), FFPE, capture d'exome
+xGEN — mesures instrumentales déposées, prises telles
+que déposées ; strates = étiquettes cliniques transcrites
+du supplément des auteurs (indicateurs de devenir, pas
+des mesures instrumentales). CSV de flux §8.117 SHA
+`847b3e84…` (reconstruction écart maximal 0,0), builder
+stratifié SHA `d93eb2f6…`, builder ordinaire (porte
+d'équivalence) SHA `298a7791…`, pipeline v6.2 SHA
+`f07567c4…`. Runs : 4 locaux v62 + 180 GitHub principal
++ 16 GitHub complément (run 49451751482, commit
+`b77227d`, digests `55064e16…` et `f2db07a6…` vérifiés).
+Extraction SHA `dd360364…`, table SHA `8f4493e7…`,
+vérification indépendante écart 0. Détail complet :
+`PROVENANCE_8120.md`. Fusion FR+EN, PDF, poussée et
+Release par le parent après ce verdict. Dépôts
+`tlogNext-pdac-phase2`, `universal-log-research` et
+Kaggle jamais touchés ; budget zéro ; aucun fichier de
+travail en /tmp.
+
+— Fin de la §8.120. —
+
+### 8.121 Veille vopimetostat/daraxonrasib au 14 décembre 2026 — toujours aucun NCT de phase 3, aucune nouvelle donnée, Canada toujours non soumis ; Europe : procédures nationales en cours, aucun nouveau pays de disponibilité
+
+## 8.121.1 Question, méthode, et les mots d'abord
+
+Go de Zackary le 14 déc. 2026 18 h 51 (« Fait tout cela »).
+Contrôle ponctuel, modèle checkpoint §8.107/§8.114 : comparer
+l'état du 14 décembre 2026 à celui du 5 décembre (§8.114.7),
+item par item, verdict **CHANGÉ** ou **NON CHANGÉ**, daté et
+sourcé. Aucun run du pipeline, aucune donnée mesurée ici :
+tous les faits cliniques ci-dessous sont externes — **trouvés,
+pas prédits** par le pipeline — et aucune recommandation
+clinique n'en découle.
+
+**Verdict en deux phrases.** Neuf jours après §8.114, rien de
+clinique n'a bougé : toujours pas de numéro d'essai de phase 3
+pour vopimetostat + daraxonrasib, aucune nouvelle donnée
+d'efficacité, et le daraxonrasib n'est toujours pas soumis au
+Canada. En Europe, l'accès avance pays par pays en procédures
+administratives (France, Norvège, Pologne, Italie, Allemagne),
+mais aucun nouveau pays ne le rend disponible aux patients.
+
+Les mots, en simple. **ORR** (taux de réponse objective) : la
+part des patients dont la tumeur rétrécit de façon mesurable.
+**DCR** (taux de contrôle de la maladie) : réponses plus
+maladie stable. **PFS** : temps avant que la maladie
+reprogresse. **OS** : survie globale, le temps de vie.
+**NCT** : le numéro d'enregistrement public d'un essai sur
+ClinicalTrials.gov ; sans NCT, un essai annoncé n'existe pas
+encore au registre. **Phase 3** : le grand essai randomisé
+(tirage au sort entre le traitement et le traitement standard)
+qui décide en général d'une autorisation. **JCA** : l'évaluation
+clinique commune européenne, un rapport partagé que chaque
+pays doit prendre en compte avant de fixer prix et
+remboursement. **Sluis** (« écluse », Pays-Bas) : placement
+temporaire hors remboursement le temps de négocier. **Droit
+commun** (France) : la voie ordinaire d'évaluation par la HAS ;
+**accès précoce** : la voie rapide, qui exige que le laboratoire
+la demande. **SUR** : la liste publique de Santé Canada des
+demandes en cours d'examen.
+
+État comparé (§8.114.7, 5 déc. 2026) : vopimetostat +
+daraxonrasib chez MTAP-délétés, ORR 82 % (18/22), DCR 100 %,
+PFS à 9 mois 88 %, médiane de PFS non atteinte, pas d'OS,
+dernière coupure de données 20 août 2026 ; phase 3 planifiée
+au 1er semestre 2027, aucun NCT ; daraxonrasib autorisé aux
+États-Unis (26 août 2026) et en Europe (16 nov. 2026),
+disponible en Allemagne/Autriche (4 déc.), pris en charge en
+Italie par la loi 648/1996 (décision du 3 déc., effective le
+5 déc.) ; Canada non soumis. Les valeurs reprises de §8.114
+sont revérifiées écart 0 (`verify_8121_independent.py`).
+
+## 8.121.2 Item 1 — Un NCT de phase 3 vopimetostat est-il apparu ? NON CHANGÉ
+
+Non. Au 14 décembre 2026, aucun numéro NCT de phase 3
+vopimetostat + daraxonrasib n'existe dans les sources
+indexées, et le plan est inchangé : initiation au 1er
+semestre 2027, randomisation 1:1 contre chimiothérapie
+standard, critères co-primaires ORR + PFS (communiqué Tango
+du 9 nov. 2026, repris §8.114 :
+https://www.morningstar.com/news/globe-newswire/9873036/tango-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-highlights).
+
+Preuves du 14 décembre. (1) L'énumération des essais
+vopimetostat au registre (agrégateur synchronisé
+ClinicalTrials.gov + CTIS européen, mise à jour 11 déc.
+2026) compte **4 essais, tous en phase 1/2** : NCT05732831
+(monothérapie), NCT06188702 (avec l'inhibiteur MAT2A
+S095035), NCT06922591 (TNG462-C102, combinaison), NCT07897734
+(TNG462-C103, avec ERAS-0015) — aucune phase 3
+(https://openlandscape.app/drugs/auto%3Atng462%7Ctangotherapeuticsinc).
+(2) Aucun communiqué clinique Tango depuis le 5 décembre :
+le seul communiqué de décembre est la nomination de David
+Chang au conseil d'administration (3 déc. 2026,
+https://www.globenewswire.com/news-release/2026/12/03/3415257/0/en/tango-therapeutics-appoints-david-chang-m-d-ph-d-to-board-of-directors.html?print=1),
+et le dernier rapport SEC 8-K à contenu clinique reste celui
+du 23 octobre 2026
+(https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613d8k.htm).
+Ce que ça veut dire : l'essai décisif n'est pas encore
+enregistré, donc pas encore ouvert aux patients. Ce que ça
+ne veut pas dire : que le plan est abandonné — l'entreprise
+maintient le 1er semestre 2027, et un NCT apparaît
+typiquement peu avant l'ouverture des centres. Limite
+nommée : l'accès direct à ClinicalTrials.gov reste
+intermittent (voir §8.121.6) ; l'absence est établie par
+les sources indexées et l'énumération du registre, pas par
+une recherche directe au registre le 14 décembre.
+
+## 8.121.3 Item 2 — Nouvelles données TNG462-C102 ? NON CHANGÉ
+
+Non. La dernière coupure de données reste celle du 20 août
+2026, présentée à l'ESMO le 23 octobre 2026 : ORR 82 %
+(18/22 patients évaluables en 2e/3e ligne, MTAP-délétés et
+RAS-mutés ; 11 réponses confirmées à la coupure, 7
+confirmées après), DCR 100 %, PFS à 9 mois 88 % (88,4 %,
+IC 95 % 60,3–97,1 dans le compte rendu de congrès), médiane
+de PFS non atteinte, pas d'OS (8-K SEC du 23 oct. 2026 :
+https://www.sec.gov/Archives/edgar/data/1819133/000119312526429423/d151613d8k.htm ;
+compte rendu : https://www.targetedonc.com/view/vopimetostat-plus-daraxonrasib-yields-82-orr-in-mtap-deleted-pdac).
+Au registre, l'essai TNG462-C102 (NCT06922591, 183 patients
+prévus, 18 centres) est en recrutement, dernière mise à
+jour publiée le 27 novembre 2026, **aucun résultat déposé**,
+fin primaire estimée juin 2027
+(https://www.allclinicaltrials.com/study/NCT06922591 ;
+https://plaintrials.org/trials/NCT06922591). Les prochains
+jalons annoncés restent en janvier 2027 et hors combinaison
+daraxonrasib : données de vopimetostat en monothérapie dans
+le cancer du poumon et premières données TNG456
+(https://biopharmatranscript.com/companies/tango-therapeutics-tngx/).
+Ce que ça veut dire : le 82 % repose toujours sur 22
+patients, sans groupe de comparaison — prometteur, pas
+prouvé. Ce que ça ne veut pas dire : que les réponses ont
+disparu ; simplement, aucune coupe plus récente n'a été
+publiée depuis le 5 décembre.
+
+## 8.121.4 Item 3 — Daraxonrasib au Canada : NON CHANGÉ
+
+Toujours pas soumis à Santé Canada. Vérification directe
+de la source primaire le 14 décembre : la liste publique
+des demandes en cours d'examen (SUR) de Santé Canada,
+à jour au 31 octobre 2026, ne contient ni daraxonrasib ni
+Revolution Medicines
+(https://www.canada.ca/en/health-canada/services/drug-health-product-review-approval/submissions-under-review/new-drug-submissions-under-review.html).
+Limite nommée : la liste couvre les demandes acceptées en
+examen jusqu'au 31 octobre ; un dépôt de novembre ou
+décembre n'y paraîtrait pas encore. La page de suivi de la
+Heather Cutler Foundation, mise à jour vers le 11 décembre,
+dit toujours « non soumis », sans date de dépôt annoncée
+par l'entreprise
+(https://heathercutler.ca/is-daraxonrasib-available-in-canada/).
+Donc : pas d'avis de conformité, et aucun remboursement
+provincial possible — le remboursement vient après
+l'autorisation fédérale, puis l'évaluation de l'Agence des
+médicaments du Canada, puis la négociation de prix (chaîne
+rappelée par la ministre de la Santé de Terre-Neuve-et-
+Labrador le 25 nov. 2026, fait antérieur à §8.114 et non
+nommé là : https://heathercutler.ca/nl-health-minister-response-daraxonrasib-funding/).
+Faits de mobilisation depuis : la pétition parlementaire
+e-8013, ouverte le 27 novembre, compte 2 871 signatures au
+14 décembre et ferme le 25 février 2027
+(https://myparliament.ca/?topic=healthcare&kind=petitions) ;
+le groupe d'action tient sa première réunion publique le
+14 décembre
+(https://heathercutler.ca/join-the-daraxonrasib-action-group/).
+Ce que ça veut dire pour un patient canadien : hors essai
+clinique (RASolute 303/304 recrutent à Toronto et Montréal)
+ou programme d'accès spécial au cas par cas, le médicament
+ne peut pas être prescrit au Canada. Ce que ça ne veut pas
+dire : que Santé Canada a refusé — le dossier n'a
+simplement pas été déposé.
+
+## 8.121.5 Item 4 — Accès européen élargi ? CHANGÉ en procédures, aucun nouveau pays de disponibilité
+
+Aucun nouveau pays ne rend le daraxonrasib disponible
+depuis le 5 décembre : les seuls accès effectifs restent
+l'Allemagne et l'Autriche (commercialisation 4 déc. 2026,
+communiqué Revolution Medicines :
+https://www.morningstar.com/news/globe-newswire/9889856/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-in-germany-and-austria-the-first-european-union-countries-to-commercialize-the-broad-ras-targeted-medicine-for-metastatic-pancreatic-cancer)
+et l'Italie (loi 648/1996, prise en charge à 100 %,
+décision AIFA du 3 déc. effective le 5 déc.). En revanche,
+les procédures nationales ont avancé, chacune datée
+(suivi JCA vérifié le 14 déc. 2026 contre les sources
+nationales : https://www.evidaxia.com/jca-tracker/timeline/) :
+
+- **France — le fait nouveau le plus net.** Le dossier est
+  en droit commun à la HAS (« Remboursement – Inscription »
+  au registre public, consulté le 13 déc. :
+  https://www.has-sante.fr/jcms/p_3114053/fr/contribuer-a-l-evaluation-des-medicaments-en-vue-de-leur-remboursement-ou-d-une-autorisation-d-acces-precoce),
+  sans accès précoce : dans ses réponses publiées au
+  Journal officiel du Sénat le 10 décembre 2026 (questions
+  n° 10259 et n° 10748), le ministère de la Santé écrit que
+  Revolution Medicines a décliné les demandes répétées de
+  l'ANSM d'ouvrir un accès dérogatoire, et que l'ANSM n'a
+  pas pu donner suite aux demandes d'accès compassionnel
+  nominatives
+  (https://www.senat.fr/questions/base/2026/qSEQ261010259.html ;
+  https://www.senat.fr/questions/base/2026/qSEQ261110748.html ;
+  synthèse : https://medilax.fr/news/cancer-pancreas-rasonque-has-droit-commun-essais-france/).
+  La base HAS des décisions d'accès précoce reste vide pour
+  le daraxonrasib au 13 décembre ; les contributions des
+  associations de patients sont ouvertes jusqu'au 15
+  janvier 2027. Délai médian HAS en droit commun : 161
+  jours en 2026 (tableau de bord HAS mis à jour le 11 déc.),
+  contre 88 jours en accès précoce ; un avis HAS entre
+  février et mai 2027 est une estimation de presse, nommée
+  comme telle, pas une date officielle. Gustave Roussy
+  confirme le 14 décembre : « pas encore disponible en
+  pratique courante en France »
+  (https://www.gustaveroussy.fr/en/news/interpretation/latest-advances-pancreatic-cancer).
+  Contexte mesuré : la France a inclus 49 des 500 patients
+  de l'essai pivot RASolute 302 (9,8 % ; Italie 62/500,
+  Allemagne 28/500 — rapport d'évaluation EMA :
+  https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque).
+- **Norvège** : le Bestillerforum de Nye Metoder a examiné
+  la demande ID2026_069 le 7 décembre (étape d'ouverture
+  d'évaluation, pas une décision de remboursement).
+- **Pologne** : date limite d'offres le 10 décembre pour
+  un appel d'offres hospitalier à Cracovie — un achat
+  d'hôpital, pas un remboursement national.
+- **Italie** : la commission AIFA examine le 14 décembre
+  la classification C(nn) (étape du remboursement
+  ordinaire, en parallèle de l'accès loi 648 déjà actif ;
+  issue non connue au moment du contrôle).
+- **Rapport JCA européen** : attendu au plus tard le 16
+  décembre 2026 (30 jours après la décision de la
+  Commission du 16 novembre ; évaluateurs IQWiG et Conseil
+  danois des médicaments) — non publié au contrôle du 14
+  décembre (registre JCA :
+  https://www.evidaxia.com/jca-tracker/register/).
+- Deux faits datés d'avant §8.114 mais non nommés là,
+  ajoutés avec leur date : la procédure allemande G-BA
+  §35a (bénéfice ajouté) a commencé le 1er décembre,
+  évaluation attendue le 1er mars 2027 ; les Pays-Bas ont
+  placé le daraxonrasib dans l'« écluse » (sluis) par
+  règlement ministériel le 4 décembre — un gel temporaire
+  du remboursement pendant la négociation, pas une
+  disponibilité.
+
+Ce que ça veut dire : l'autorisation européenne du 16
+novembre ne donne pas le médicament ; chaque pays décide
+prix et remboursement, et au 14 décembre seuls trois pays
+(Allemagne, Autriche, Italie par voie dérogatoire) le
+mettent entre les mains des patients. Ce que ça ne veut
+pas dire : que les autres pays ont refusé — leurs
+procédures sont en cours, avec des dates nommées ci-dessus.
+
+## 8.121.6 Item 5 — Résultats randomisés PRMT5/RAS nouveaux ? Aucun ; un essai passe en recrutement
+
+Aucun résultat randomisé nouveau, et aucun résultat tout
+court, dans les trois combinaisons suivies :
+
+- **NCT07897734 (TNG462-C103, vopimetostat + ERAS-0015)** —
+  **CHANGÉ administrativement** : la version 2 du registre,
+  soumise le 3 décembre et publiée le 10 décembre 2026,
+  fait passer l'essai de « pas encore en recrutement » à
+  **« en recrutement »**, début réel le 23 novembre 2026,
+  7 centres aux États-Unis, 188 patients prévus
+  (historique du registre lu directement le 14 déc. :
+  https://clinicaltrials.gov/study/NCT07897734?tab=history&a=2).
+  Précision par rapport à §8.114 : « recrutement depuis le
+  4 nov. » reprenait l'annonce d'initiation du communiqué
+  du 4 novembre
+  (https://rss.globenewswire.com/news-release/2026/11/04/3395309/0/en/tango-and-erasca-initiate-phase-1-2-study-of-oral-prmt5-inhibitor-vopimetostat-in-combination-with-pan-ras-molecular-glue-eras-0015.html) ;
+  le registre donne le début réel au 23 novembre. Phase
+  1/2, non randomisé, aucun résultat.
+- **NCT07492680 (MountainTAP-5, navlimetostat ±
+  daraxonrasib)** — **NON CHANGÉ** : dernière mise à jour
+  du registre le 25 novembre 2026, comme à §8.114 ; phase
+  2 à un seul groupe, 254 patients prévus, aucun résultat
+  (registre : https://clinicaltrials.gov/study/NCT07492680 ;
+  miroir synchronisé vérifié le 11 déc. :
+  https://trialsdato.com/study/NCT07492680). Trois centres
+  français recrutent (Dijon, Paris Saint-Louis, Villejuif
+  Gustave Roussy — décompte ClinicalTrials.gov du 13 déc.
+  via https://medilax.fr/news/cancer-pancreas-rasonque-has-droit-commun-essais-france/).
+- **ERAS-0015 + navlimetostat** — **NON CHANGÉ** : toujours
+  aucun NCT trouvé ni aucune donnée depuis l'annonce de
+  collaboration du 17 novembre 2026
+  (https://www.morningstar.com/news/globe-newswire/9880026/erasca-enters-into-clinical-collaboration-with-bristol-myers-squibb-to-evaluate-eras-0015-in-clinical-study-with-navlimetostat) ;
+  le communiqué Erasca du 14 décembre 2026 concerne des
+  nominations au conseil, pas des données.
+
+Limite d'accès nommée, comme §8.107 : le 14 décembre, la
+page d'historique de NCT07897734 s'est lue directement,
+mais la page de NCT06922591 a renvoyé un contrôle
+reCAPTCHA (« Checking your browser »). Les faits de
+registre pour NCT06922591 et NCT07492680 viennent donc de
+miroirs synchronisés sur ClinicalTrials.gov et datés
+(12–14 déc.), nommés comme tels ; le blocage est
+intermittent, pas total.
+
+## 8.121.7 Verdict §8.121 et prochain checkpoint
+
+Quatre items NON CHANGÉS (NCT de phase 3, données
+TNG462-C102, Canada, résultats randomisés), un item CHANGÉ
+en procédures seulement (accès européen), un changement
+administratif (NCT07897734 recrute). Le tableau clinique
+du 5 décembre tient mot pour mot : combinaison
+vopimetostat + daraxonrasib prometteuse sur 22 patients,
+non randomisée, sans survie globale, phase 3 sans numéro ;
+daraxonrasib autorisé aux États-Unis et en Europe,
+disponible dans trois pays européens, absent du Canada.
+**Aucun remède démontré** — ces résultats cliniques sont
+trouvés dans la littérature et les registres, pas prédits
+par le pipeline, et la combinaison PRMT5 + RAS reste à
+prouver en essai randomisé.
+
+Prochain checkpoint recommandé : **fin janvier 2027**, ou
+plus tôt si un déclencheur tombe. Déclencheurs nommés :
+(1) publication du rapport JCA européen (attendu vers le
+16 déc. 2026) ; (2) divulgations Tango de janvier 2027
+(vopimetostat poumon, TNG456, stratégie poumon) ;
+(3) apparition du NCT de phase 3 ou initiation 1er
+semestre 2027 ; (4) mise à jour mensuelle de la liste SUR
+de Santé Canada couvrant novembre-décembre, ou annonce de
+dépôt canadien ; (5) avis HAS (fenêtre estimée février–mai
+2027) et évaluation G-BA du 1er mars 2027 ; (6) clôture de
+la pétition e-8013 le 25 février 2027.
+
+— Fin de la §8.121. —
+
 ### 8.5 Synthèse des 4 versions — ce qui bouge, ce qui ne bouge pas
 
 | | v1 (brute) | v2 (hors pureté) | v3 (+ correction) | v4 (+ hors sexe) |
@@ -34715,5 +36088,9 @@ les NA sont nommés au §8.118.2. `tlogNext-pdac-phase2`,
 - **5 déc. 2026, 18h49 (heure de Montréal) : POUSSÉE GITHUB tlogNext-cancer-pdac — tête `446783ef`, §8.115–§8.116 (19e paire GSE181273 FRAGILE à 200 nuls, registre 8 SOLIDES / 19 paires ; consolidation MTAP SOLIDE sur S_sep à 200 nuls, hors registre), RELEASE v6.2-8.116 À CRÉER.** Go de Zackary (règle permanente « Toujours github et pdf !!! », cartes d'approbation approuvées pour chaque poussée). Dépôt https://github.com/FindPrint/tlogNext-cancer-pdac, branche `main`, ancienne tête `693eb3b4` → nouvelle tête `446783ef` (5 commits : `44256297` (A — livre blanc FR, README, 4 provenance, 2 sections) ; `2c6bcf30` (B — livre blanc EN) ; `5a1af3ce` (C — 9 scripts, 7 résultats) ; `f16f1172` (D — extraction MTAP §8.116) ; `446783ef` (MANIFEST_SHA256.txt) ; snapshot UTF-8 9 670 306 octets, 27 fichiers). Contenu : livre blanc FR §8.1–§8.116 (33 856 lignes, SHA `50aeac89…`), livre blanc EN (32 763 lignes, SHA `dc8bb3cf…`), PDF FR 1883 pages (51 249 067 octets, SHA `27f43766…`), PDF EN 694 pages (38 276 811 octets, SHA `d794bfea…`), MANIFEST 1 934 entrées (SHA `493e1dbe…` ; 1 908 + 23 nouveaux chemins + 3 entrées de dette régularisées sans repoussée : 2 workflows §8.115/§8.116 et flux GSE181273, déjà dans le dépôt), vérification distante 13/13 match bit à bit. `tlogNext-pdac-phase2`, `universal-log-research` et Kaggle jamais touchés. Release `v6.2-8.116` : PDF FR + PDF EN + tarball TCGA. Cette entrée clôt la mention « Poussée GitHub à venir » de l'entrée de fusion §8.115–§8.116 ci-dessus.
 
 - **5 déc. 2026 : 20e PAIRE GSE205154 NON À 200 NULS (§8.117) ; SYNTHÈSE DES 19 PAIRES, AUCUN MOTIF NON CIRCULAIRE FORT, H0 NON REJETÉ (§8.118) — PDF FRANÇAIS 1927 PAGES, PDF ANGLAIS 710 PAGES.** Verdicts en analyse, jamais en prédiction. (§8.117, go de Zackary 5 déc. 18h57 « Fait tout cela », repli nommé §8.115, protocole gelé `PROTOCOL_8117_gse205154.md` SHA `5d8ac6b3…`, consolidation inconditionnelle) : 218 tumeurs primaires FFPE, capture d'exome xGEN (OHSU/Tempus), porte NON à 10 nuls puis 180 runs GitHub (run 47589756373, 18/18 jobs) + ancre locale 10/10, extraction et vérification indépendante à écart 0 : **NON** — réel maxsep 0,2123, médiane des nuls 0,1656, p95 0,2187, rang 189/201, 39/200 = 19,5 % sous le plancher 0,07 ; MC 34/200 nuls ≥ réel, rapporté, ne décide pas. Registre : **8 SOLIDES / 20 paires jugées à 200 nuls** (7 PDAC + HP35), résumé exécutif corrigé à la fusion. (§8.118, même go, protocole gelé `PROTOCOL_8118_synthese_19paires.md` SHA `2e897890…` avant toute association, aucun run nouveau, 24 tests de permutation) : hors l'écart réel−médiane des nuls, qui sépare parfaitement mais est presque tautologique (ρ = +0,941), aucun motif non circulaire fort ne distingue SOLIDE / FRAGILE / NON ; effectif faiblement (p = 0,032, non monotone), Δρ pas du tout sur les 10 paires mesurées ; H0 non rejeté. Sections : `section_8.117_gse205154.md` (645 lignes, SHA `5961dae5…`), `section_8.118_synthese_19paires.md` (197 lignes, SHA `c0aeeda9…`) ; provenances `PROVENANCE_8117.md` (SHA `2bc3baca…`) et `PROVENANCE_8118.md` (SHA `4f52f62a…`). Traduction EN vague 15 (15a §8.117 : 1807 nombres, 16 SHA complets, 7 tronqués ; 15b §8.118 : 650 nombres, 4 SHA complets), vérifiée 0 différence (`verify_wave_11.py`). Fusions : FR `fuse_8118.py` — livre blanc 34 717 lignes, SHA `e749dbc5…` ; EN `fuse_8118_en.py` — 33 624 lignes, SHA `3f4d9c61…` ; contrôle global 789 SHA complets de chaque côté, écart 0, 116 titres §8.x, 54 images. **PDF français** (chaîne `.src/`, WeasyPrint, unité systemd `pdf-build-8118`, FIN 20h59 heure de Montréal, 5 déc., EXIT 0) : **1927 pages A4, 51467997 octets, SHA-256 `367dedded0d24b17e6f152c8544fc30af771ec7d6dac9c9b10ce9f2d3406f07f`** ; couverture §8.1–§8.118, « 39/200 » ×12, « 8 SOLIDES / 20 » ×17 (vérifiés par lecture du PDF le 5 déc. 2026). **PDF anglais** (chaîne `.src/build_pdf_en.py`, sans annexe, unité `pdf-build-en-8118`, FIN 21h02 heure de Montréal, 5 déc., EXIT 0) : **710 pages A4, 38388621 octets, SHA-256 `bd74445dc594bbf2d90c27840e65c4844bbbc49dbf3a707665f5652b4b6b55c6`** ; couverture §8.1–§8.118, « 39/200 » ×6, « 8 SOLID / 20 » ×7. Dépôts `tlogNext-pdac-phase2` (autre IA), `universal-log-research` et Kaggle jamais touchés ; les PDF supersédés §8.116 ne sont pas publiés. Aucun remède démontré. Poussée GitHub à venir (tête distante `1fa450f9`, MANIFEST 1 934 entrées + dette flux et workflow §8.117 à régulariser) ; Release `v6.2-8.118` (PDF FR + PDF EN + tarball TCGA) à créer. Note : cette entrée a été ajoutée APRÈS la régénération des PDF, comme aux publications précédentes — les PDF ne la contiennent pas encore, elle sera dans le PDF de la prochaine publication.
+
+- **5 déc. 2026, 21h38 (heure de Montréal) : POUSSÉE GITHUB tlogNext-cancer-pdac — tête `06945ffe`, §8.117–§8.118 (20e paire GSE205154 NON à 200 nuls, registre 8 SOLIDES / 20 paires ; synthèse des 19 paires, aucun motif non circulaire fort, H0 non rejeté), RELEASE v6.2-8.118 À CRÉER.** Go de Zackary (règle permanente « Toujours github et pdf !!! », cartes d'approbation approuvées pour chaque poussée). Dépôt https://github.com/FindPrint/tlogNext-cancer-pdac, branche `main`, ancienne tête `1fa450f9` → nouvelle tête `06945ffe` (4 commits : `9f63a316` (A — livre blanc FR, README, 4 provenance, 2 sections) ; `e6272881` (B — livre blanc EN) ; `d4fdbfa0` (C — 8 scripts, 6 résultats) ; `06945ffe` (MANIFEST_SHA256.txt) ; snapshot UTF-8 5 684 943 octets, 24 fichiers). Contenu : livre blanc FR §8.1–§8.118 (34 719 lignes, SHA `05a7f481…`), livre blanc EN (33 626 lignes, SHA `8aae21ee…`), PDF FR 1927 pages (51 467 997 octets, SHA `367dedde…`), PDF EN 710 pages (38 388 621 octets, SHA `bd74445d…`), MANIFEST 1 956 entrées (SHA `4ecbf79b…` ; 1 934 + 20 nouveaux chemins + 2 entrées de dette régularisées sans repoussée : workflow et flux §8.117, déjà dans le dépôt), vérification distante 15/15 match bit à bit. `tlogNext-pdac-phase2`, `universal-log-research` et Kaggle jamais touchés. Release `v6.2-8.118` : PDF FR + PDF EN + tarball TCGA. Cette entrée clôt la mention « Poussée GitHub à venir » de l'entrée de fusion §8.117–§8.118 ci-dessus.
+
+- **14 déc. 2026 : GSE310252 INUTILISABLE AU NUL STRATIFIÉ, NOMMÉ (§8.119) ; GSE205154 NON-STRATIFIÉ À 200 NULS SUR LE DEVENIR MÉTASTATIQUE (§8.120) ; VEILLE VOPIMETOSTAT/DARAXONRASIB SANS CHANGEMENT CLINIQUE (§8.121) — PDF FRANÇAIS 1975 PAGES, PDF ANGLAIS 731 PAGES.** Verdicts en analyse, jamais en prédiction. (§8.119, go de Zackary 14 déc. 18h51 « Fait tout cela », protocole `PROTOCOL_8119_gse310252_stratifie.md` SHA `fb2223d6…`, porte appliquée au §3) : audit machine avant tout gel — aucune étiquette par échantillon dans les données tenues ni dans le dépôt GEO (`!Sample_characteristics_ch1` = 1 valeur distincte sur 118, aucun fichier clinique déposé ; article source : PurIST agrégé seulement, variables cliniques en accès restreint Hartwig, hors budget zéro ; jointure démontrée exacte, max|diff| = 0,0) : **INUTILISABLE, nommé**, 0 run, graines 12201–12400 intactes ; non-substitutions nommées (PurIST/Moffitt calculés par nous écartés). Compte stratifié inchangé : **6 SOLIDE-stratifié / 7 paires testées**, 8e paire nommée inutilisable ; registre ordinaire **8 SOLIDES / 20 paires**. (§8.120, même go, protocole gelé `PROTOCOL_8120_gse205154_stratifie.md` SHA `a97fe3e3…` avant tout run, lecture gelée) : nul stratifié sur le devenir métastatique (foie 58/218, poumon sans foie 18/218, ni l'un ni l'autre documenté 142/218), 200 nuls stratifiés, extraction et vérification indépendante à écart 0 : **NON-stratifié** — réel maxsep 0,2123, rang 190/201, 30/200 = 15,0 % sous le plancher 0,07 ; la sélection mesurée n'explique pas seule le NON ordinaire §8.117 ; capture vs cohorte non tranché ; déviation venue documentée : 16 graines sur GitHub après 4 redémarrages locaux, nuls identiques octet à octet. (§8.121, même go, sources primaires comparées à §8.114) : rien de clinique n'a bougé en 9 jours — toujours aucun NCT de phase 3, aucune nouvelle donnée TNG462-C102, Canada non soumis ; Europe en procédures ; résultats trouvés dans la littérature, jamais prédits par le pipeline. Sections : `section_8.119_gse310252_stratifie.md` (263 lignes, SHA `7b875321…`), `section_8.120_gse205154_stratifie.md` (786 lignes, SHA `ce778ec7…`), `section_8.121_veille_vopimetostat.md` (298 lignes, SHA `e3e4e4c5…`) ; provenances `PROVENANCE_8119.md` (SHA `d69ff29a…`), `PROVENANCE_8120.md` (SHA `08ef9290…`), `PROVENANCE_8121.md` (SHA `2cd921f8…`). Traduction EN vague 16 (16a §8.119 : 327 nombres, 2 SHA complets, 19 tronqués ; 16b §8.120 : 2026 nombres, 12 SHA complets, 23 tronqués ; 16c §8.121 : 315 nombres), vérifiée 0 différence (`verify_wave_11.py`). Fusions : FR `fuse_8121.py` — livre blanc 36 094 lignes, SHA `0f681401…` ; EN `fuse_8121_en.py` — 35 001 lignes, SHA `def2b4e2…` ; contrôle global 805 SHA complets de chaque côté, écart 0, 119 titres §8.x, 54 images. **PDF français** (chaîne `.src/`, WeasyPrint, unité systemd `pdf-build-8121`, FIN 22h44 heure de Montréal, 14 déc., EXIT 0) : **1975 pages A4, 51732613 octets, SHA-256 `cd55ffd4e6353462c7af774ca151819546419ebcba01698d8a7965bdbb71389f`** ; couverture §8.1–§8.121, « 30/200 » ×23, « INUTILISABLE » ×54, « 6/7 » ×82 (vérifiés par lecture du PDF le 14 déc. 2026). **PDF anglais** (chaîne `.src/build_pdf_en.py`, sans annexe, unité `pdf-build-en-8121`, FIN 22h47 heure de Montréal, 14 déc., EXIT 0) : **731 pages A4, 38518960 octets, SHA-256 `f00b5e237e3638c796843ee6f992f71ffc5e039d10aeb063de056b4768981b7e`** ; couverture §8.1–§8.121, « 30/200 » ×13, « UNUSABLE » ×27, « 6/7 » ×41. Dépôts `tlogNext-pdac-phase2` (autre IA), `universal-log-research` et Kaggle jamais touchés ; les PDF supersédés §8.118 ne sont pas publiés. Aucun remède démontré. Poussée GitHub à venir (tête distante `b77227d2`, MANIFEST 1 956 entrées + dette strates et 2 workflows §8.120 à régulariser) ; Release `v6.2-8.121` (PDF FR + PDF EN + tarball TCGA) à créer. Note : cette entrée a été ajoutée APRÈS la régénération des PDF, comme aux publications précédentes — les PDF ne la contiennent pas encore, elle sera dans le PDF de la prochaine publication.
 
 *Fin de la version initiale du livre blanc — 15 novembre 2026. Le reste se mesure.*
