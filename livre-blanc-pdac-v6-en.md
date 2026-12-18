@@ -295,6 +295,7 @@ Confirmed tlog28 inventory: real data present = TCGA PAAD via cBioPortal (RNA-se
 | 125 | 14 Dec. 2026 | **GSE310252 at the stratified null — UNUSABLE, named (§8.119)** (machine audit before any freeze: no per-sample label in the held data nor in the GEO deposit — `!Sample_characteristics_ch1` = 1 distinct value out of 118, no deposited clinical file; source article: aggregate PurIST only, clinical variables under restricted Hartwig access, outside the zero budget; join demonstrated exact, max|diff| = 0.0): 0 runs, seeds 12201–12400 intact; non-substitutions named (PurIST/Moffitt computed by us set aside, signatures containing analysed fluxes). Stratified count unchanged: **6 SOLID-stratified / 7 pairs tested**, 8th pair named unusable; ordinary register **8 SOLID / 20 pairs**. Detail in §8.119. |
 | 126 | 14 Dec. 2026 | **GSE205154 discrimination: stratified null on metastatic outcome — NO-stratified at 200 nulls (§8.120)** (outcome variable held: liver 58/218, lung without liver 18/218, neither documented 142/218; frozen protocol SHA `a97fe3e3…` before any run, frozen reading; documented venue deviation: 16 seeds on GitHub after 4 local restarts, nulls byte-identical): real maxsep 0.2123, rank 190/201, **30/200 = 15.0%** below the 0.07 floor — NO-stratified; the measured selection does not by itself explain the ordinary NO of §8.117; capture vs cohort undecided. Ordinary register unchanged: **8 SOLID / 20 pairs**. Detail in §8.120. |
 | 127 | 14 Dec. 2026 | **Vopimetostat/daraxonrasib watch (§8.121)** (compared with §8.114 of 5 Dec., primary sources): **nothing clinical moved in 9 days** — still no phase-3 NCT, no new TNG462-C102 data (latest figure ORR 82% = 18/22, 20 August 2026 cutoff), Canada still not submitted; Europe: national procedures under way (Norway 7 Dec., Poland 10 Dec., France common-law HAS after the laboratory declined early access), no new availability country. Results found in the literature, never predicted by the pipeline. Detail in §8.121. |
+| 128 | 17 Dec. 2026 | **Control rotation on the FRAGILE pairs GSE181273 and GSE184585 (§8.122)** (go 16 Dec. 18:11; frozen protocol SHA `89115c2d…` before any construction; 24 rotations = 12 fluxes × 2 pairs, each flux control in turn, never analysed; 4,824 runs = 24 real + 4,800 fresh nulls seeds 13001–17800; equivalence gate passed twice, GitHub matrix split 156+156 after the 256 limit refusal, deviation named): **6 SOLID / 9 FRAGILE / 9 NO** over 24 rotations — GSE184585 holds under almost every control (5 SOLID, 6 FRAGILE, MUC16 the only NO; under CLDN18, 200/200 nulls below the floor, real 0.4725); GSE181273 depends on the control (1 SOLID CLDN18 197/200, 3 FRAGILE, 8 NO; under PGC the real falls below the null median, rank 38/201); CLDN18 the only control SOLID on both pairs; extraction of 4,824 scores verified gap 0. Ordinary register unchanged by construction: **8 SOLID / 20 pairs**. Detail in §8.122. |
 
 ---
 
@@ -312,10 +313,11 @@ Completed on 5 December 2026 with the §8.113–§8.114 verdicts (GSE313117 SOLI
 Completed on 5 December 2026 with the §8.115–§8.116 verdicts (19th pair GSE181273 FRAGILE at 200 nulls, register 8 SOLID / 19 pairs judged; MTAP consolidation SOLID on S_sep at 200 nulls, outside the register).
 Completed on 5 December 2026 with the §8.117–§8.118 verdicts (20th pair GSE205154 NO at 200 nulls, register 8 SOLID / 20 pairs judged; synthesis of the 19 pairs: no strong non-circular pattern, H0 not rejected).
 Completed on 14 December 2026 with the §8.119–§8.121 verdicts (GSE310252 unusable at the stratified null, named — stratified count 6/7 tested; GSE205154 NO-stratified at 200 nulls, the measured selection does not by itself explain the ordinary NO; vopimetostat watch: nothing clinical moved in 9 days).
+Completed on 17 December 2026 with the §8.122 verdict (control rotation on the two FRAGILE pairs: 6 SOLID / 9 FRAGILE / 9 NO over 24 rotations; GSE184585 holds under almost every control, GSE181273 depends on the control; CLDN18 the only control SOLID on both pairs; ordinary register unchanged 8/20).
 
 Project: find a remedy for pancreatic cancer (PDAC) with the
 UNIVERSAL_LOG pipeline. Single repository: `FindPrint/tlogNext-cancer-pdac` (public).
-White book: `livre-blanc-pdac-v6.md`, 35,001 lines (§8.121 version, 14 December 2026). Working version of the pipeline: **v6.2** (SHA
+White book: `livre-blanc-pdac-v6.md`, 35,944 lines (§8.122 version, 17 December 2026). Working version of the pipeline: **v6.2** (SHA
 `f07567c4…`, deterministic, jitter 0); reference version: v6.1.
 Mandate from Zackary (15 Nov. 2026): "Continue until you find a
 remedy". Honest framework, held throughout the document: a "remedy" is a
@@ -409,7 +411,7 @@ the real exceeds the null p95 AND if ≥ 95% of the real − null gaps exceed
 - **Survival outside KRAS**: TGFB2, HLA-G and the combined 7-gene score
   predict survival like CA125 (3/8 tested), but none rises with
   KRAS in ≥ 2/3 cohorts.
-- **Levels of proof**: A2-distrib 7/19 PDAC pairs (8/20 counting HP35; §8.101.7 reading, denominator = 20 pairs judged: 7/20 and 8/20; 20th pair GSE205154 NO at 200 nulls, §8.117) vs classic A2 13/20 — the two readings coexist; the 200-null distribution is the most demanding; the stratified null (§8.106, §8.113) is the hardest test to date: 6/7 testable SOLID pairs survive it under each variant, ICGC does not; the 8th SOLID pair, GSE310252, is unusable at the stratified null for lack of a free per-sample label (§8.119); GSE205154 stays NO-stratified on metastatic outcome (30/200 below the floor, §8.120) — the measured selection does not by itself explain its ordinary NO; synthesis of the 19 pairs (§8.118): no strong non-circular pattern, H0 not rejected.
+- **Levels of proof**: A2-distrib 7/19 PDAC pairs (8/20 counting HP35; §8.101.7 reading, denominator = 20 pairs judged: 7/20 and 8/20; 20th pair GSE205154 NO at 200 nulls, §8.117) vs classic A2 13/20 — the two readings coexist; the 200-null distribution is the most demanding; the stratified null (§8.106, §8.113) is the hardest test to date: 6/7 testable SOLID pairs survive it under each variant, ICGC does not; the 8th SOLID pair, GSE310252, is unusable at the stratified null for lack of a free per-sample label (§8.119); GSE205154 stays NO-stratified on metastatic outcome (30/200 below the floor, §8.120) — the measured selection does not by itself explain its ordinary NO; synthesis of the 19 pairs (§8.118): no strong non-circular pattern, H0 not rejected; control rotation on the FRAGILE pairs (§8.122): GSE184585 survives the change of lens (5 SOLID, 6 FRAGILE, 1 NO over 12 rotations), GSE181273 is carried by a subset of controls (1 SOLID, 3 FRAGILE, 8 NO), CLDN18 the only control SOLID on both pairs — register unchanged 8/20.
 
 ## 5. Clinical positives — found in the literature, never predicted by the pipeline
 
@@ -450,10 +452,10 @@ literature, not from the pipeline. The pipeline predicted none of them.
 | Co-expression blocks | 3 cohorts + 4th core, never in the nulls | Tested at the stratified null on the SOLID pairs: 6/7 survive under each variant (§8.113), ICGC falls |
 | PRMT5 follows MTAP | 4 confirmations + genome-wide pan-cancer scan rank 9/17,916 (§8.114) | Pancreas alone underpowered (n = 47); newer DepMap |
 | MTAP level step | Consolidated at 200 nulls: SOLID on S_sep, 191/200 under the floor (§8.116, outside the register) | Stratified nulls, another step metric |
-| 8/20 SOLID at 200 nulls (7/19 PDAC pairs + HP35) | 20 pairs × 200 nulls, frozen rule §8.93 §4; 20th pair GSE205154 NO (§8.117) and NO-stratified on outcome (30/200, §8.120); stratified null: 6/7 SOLID-stratified under each variant (§8.113), ICGC FRAGILE-stratified, GSE310252 unusable for lack of free labels (§8.119); synthesis §8.118: no strong non-circular pattern | Therapeutic validation done and failed (§8.112); a free organoid dataset n ≥ 40 with measured AUC |
+| 8/20 SOLID at 200 nulls (7/19 PDAC pairs + HP35) | 20 pairs × 200 nulls, frozen rule §8.93 §4; 20th pair GSE205154 NO (§8.117) and NO-stratified on outcome (30/200, §8.120); stratified null: 6/7 SOLID-stratified under each variant (§8.113), ICGC FRAGILE-stratified, GSE310252 unusable for lack of free labels (§8.119); synthesis §8.118: no strong non-circular pattern; control rotation (§8.122): 6 SOLID / 9 FRAGILE / 9 NO over 24 rotations of the two FRAGILE pairs, CLDN18 the only control SOLID on both pairs | Therapeutic validation done and failed (§8.112); a free organoid dataset n ≥ 40 with measured AUC |
 | Daraxonrasib / vopimetostat | Published trials (phase III / phase 1-2) | Randomised phase 3 1H 2027 (vopimetostat), RASolute 303/304 |
 | No remedy demonstrated by the pipeline | All the batches above | A new batch with new data (not a re-run: v6.2 is deterministic) |
-Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direct tests, survival): see §8.104; 18th pair GSE310252: §8.109–§8.110, stratified unusable §8.119; 19th pair GSE181273 FRAGILE: §8.115; 20th pair GSE205154 NO: §8.117, NO-stratified §8.120; synthesis of the 19 pairs: §8.118; vopimetostat/daraxonrasib watch: §8.121; real-vs-null histograms of the 17 pairs: §8.108.
+Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direct tests, survival): see §8.104; 18th pair GSE310252: §8.109–§8.110, stratified unusable §8.119; 19th pair GSE181273 FRAGILE: §8.115; 20th pair GSE205154 NO: §8.117, NO-stratified §8.120; synthesis of the 19 pairs: §8.118; vopimetostat/daraxonrasib watch: §8.121; real-vs-null histograms of the 17 pairs: §8.108. Control rotations on the FRAGILE pairs: §8.122.
 
 ## 7. What is in progress and what is missing
 
@@ -34779,6 +34781,943 @@ petition e-8013 on 25 February 2027.
 
 — End of §8.121. —
 
+### 8.122 Control rotation on the FRAGILE pairs GSE181273 and GSE184585: the structure holds under almost all controls on GSE184585 (5 SOLID, 6 FRAGILE, 1 NON over 12 rotations), it depends on the control on GSE181273 (1 SOLID, 3 FRAGILE, 8 NON); CLDN18 is the only SOLID control on both pairs; ordinary register unchanged 8/20 (17 December 2026)
+
+Zackary's go on 16 Dec. 2026 18:11: "Control rotation
+on the FRAGILE pairs". Frozen protocol
+`PROTOCOL_8122_rotation_fragiles.md` (SHA-256
+`89115c2dff971a21565277168a63f851440e61ee8e022540603dff58c7bf02a9`,
+frozen 16 Dec. 2026 ~18:20 EST, before any rotation CSV
+construction and any run); provenance
+`PROVENANCE_8122.md`. Pipeline v6.2
+(`universal_v6.2.0_cohen.py`, SHA-256
+`f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`,
+never modified, re-verified after the batch), `--mode fast`.
+Frozen null builder `build_null_894.py` (SHA-256
+`298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683`,
+`--control` mandatory). Wording as analysis
+only ("the data show"), never as
+prediction; no clinical judgment. The control flux
+is never an analyzed flux (rule of 21 Nov., deduplicated
+form §8.44); the pipeline is blind to T/Tc.
+Ordinary register **unchanged 8/20** whatever the
+result (freeze §2): the rotations analyze two existing
+pairs, they do not create new pairs.
+
+## Verdict first
+
+In plain language: two pancreatic tumor cohorts
+had given a "FRAGILE" verdict when the tumors were
+ordered by KRAS expression (the `step` control) —
+the structure signal exceeded the shuffled data,
+but not clearly enough to be called SOLID. The
+frozen question was: does this "FRAGILE" belong to the
+data pair itself, or to the choice of the KRAS control
+as ordering rule? To answer it, each measured flux
+took in turn the place of ordering rule (12 fluxes ×
+2 pairs = 24 rotations), and each rotation was judged
+against its own 200 reference shuffles.
+
+Measured answer, in two halves that do not resemble
+each other:
+
+- **GSE184585 (82 tumors): the structure holds under
+  almost all controls.** 5 SOLID rotations
+  (controls PGC, CLDN18, MUC17, MUCL3, MUC2), 6 FRAGILE
+  (REG4, CR2, KRT20, GSTM1, CEACAM5, CLCA1), only 1 NON
+  (MUC16). Under the CLDN18 control, all 200 shuffles
+  are below the floor (200/200, real 0.4725, the highest
+  of the 24 rotations). The FRAGILE verdict under
+  KRAS control (188/200) therefore underestimates the
+  measured robustness of this pair: it survives the
+  change of lens.
+- **GSE181273 (61 tumors): the structure depends on the
+  control.** Only 1 SOLID rotation (CLDN18, 197/200,
+  real 0.4230 — higher than the real under KRAS control,
+  0.3932), 3 FRAGILE (REG4, MUC17, CLCA1), 8 NON. Under the
+  PGC control, the real (0.2142) falls below the median
+  of the shuffles (rank 38/201): ordering these 61 tumors
+  by PGC erases the step that the KRAS order showed. The
+  FRAGILE verdict under KRAS (183/200) is here carried
+  by a subset of controls, not by the whole pair.
+
+**CLDN18 is the only SOLID control on both
+pairs.** It is the flux that carries the step in both
+cohorts. MUC16 is the weakest control on both
+(NON and NON), with a named discordance on
+GSE184585: its secondary MC separates strongly (3/200
+shuffles above the real) whereas its maxsep does not
+separate (50/200) — the MC is never read alone, and
+this discordance coincides with an extreme Lyapunov
+signature (score 3.69×10¹⁵), named below.
+
+What these verdicts do not change: the ordinary
+register remains **8 SOLID / 20 pairs**. A SOLID
+rotation does not make a pair SOLID in the register;
+it says "under control X, the rotation verdict is
+SOLID". The 24 rotations are **descriptive** multiple
+comparisons: no confirmatory FWER claim on the
+whole, each rotation judged on its own proof at 200
+nulls. CLDN18 designates a flux to test next under a
+new protocol, not a confirmatory proof of pair.
+
+## Reading guide
+
+- "Rotation": a data pair reordered by a flux chosen
+  as control (column 0, rows sorted by this flux
+  ascending), the 11 other fluxes analyzed.
+  The control is never analyzed.
+- "Null": the same table with the rows shuffled
+  (permutation of whole rows by builder 894) —
+  the "no order structure" reference.
+- "maxsep": the main score, the maximum separation
+  measured by the pipeline between the two sides of
+  the found threshold. The higher it is, the clearer
+  the step.
+- "0.07 floor": a shuffle counts as "below the
+  floor" if real − null > 0.07. SOLID requires real >
+  p95 of the nulls AND ≥ 95% of the nulls below the
+  floor; FRAGILE: real > median or 50–95%; NON
+  otherwise (frozen rule §8.93 §4).
+- "Threshold (%)": the position of the step along the
+  control order, in percent of rows. "Cascade
+  T−2…T+2": the five pipeline landmarks around the
+  step (pre-onset F2, pre-inflection F1, MC center,
+  post-F1, post-F2). "F1/F2 before/after": how many
+  estimator-trajectory phases fall before/after the
+  threshold — the order of reaction, read as a causal
+  chain, never as a consensus vote.
+- Each number below is given with the question
+  asked, what was done, a named example, what it
+  means and what it does not mean.
+
+## What was done
+
+Frozen question (§2 of the protocol): under each
+possible control, is the rotation verdict SOLID,
+FRAGILE or NON, and what does the order of thresholds
+between rotations say? Construction (§1): 24 rotation
+CSVs built by `build_rotations_8122.py` (SHA-256
+`4ae657e41c31b1d5eb3bb1200783e4fa14af85115fdb35dc7abdc3fc252d674f`)
+from the frozen pair CSVs (`pdac_8115_gse181273_fluxes.csv`
+SHA `e44cd390…`, `pdac_899_gse184585_fluxes.csv` SHA
+`07540af5…`): column 0 = control flux, stable
+ascending sort, 11 other fluxes in v4 order, row
+multiset identical to the pair CSV, 0 NaN — verified
+by the constructor. Rotations 0–11 = GSE181273, 12–23 =
+GSE184585, controls in v4 order (PGC, REG4, CLDN18,
+MUC17, MUCL3, CR2, KRT20, MUC2, GSTM1, CEACAM5, CLCA1,
+MUC16). Invocation identical to §8.44: without
+`--control`, the pipeline retains the first numeric
+column as control and the first non-control column as
+target (PGC, except the PGC rotation where the
+diagonal case switches to REG4, flagged by the
+pipeline — named, not modified).
+
+Runs: 24 reals + 200 nulls per rotation (new seeds
+13001+r·200 to 13200+r·200, with no overlap with the
+discovery seeds 11601–11800 / 9301–9500 nor with the
+§8.113–§8.120 batches 11401–12600 — exact
+arithmetic). Venues: 144 local runs (24 reals + 5
+anchors per rotation) and 4,680 GitHub Actions runs
+(195 per rotation), run 49932351513, equivalence gate
+passed (null r0 s13001 rebuilt on the runner identical
+byte for byte to the local null, SHA `116af754…`).
+Named deviations: GitHub matrix split nulls-a/nulls-b
+after refusal of the single 312-job matrix (limit 256;
+run 1 49929779849, gate passed, no run started in the
+refused matrix); artifact download incident (first
+download: 298 unique artifacts + 14 duplicates; 14
+artifacts re-downloaded r2-b0 and r3-b0…b12;
+deduplication by artifact name: 312 unique, 14
+SHA-identical duplicates, manifest
+`artefacts_8122_sha.json`); GitHub complement workflow
+prepared during the local CPU contention but never
+uploaded nor executed (the local batch finished
+144/144; detail in provenance). Decompression:
+4,680/4,680 valid `master_results.json`, 0 invalid
+JSON.
+
+Extraction: 4,824 scores (4,680 GitHub + 120 anchors +
+24 reals), script refusing an incomplete batch
+(`extract_8122.py`). Independent verification
+(`verify_8122_independent.py`, hand-written
+percentiles, scipy Spearman): **gap 0** on the 4,824
+scores, the verdicts, ranks and counts; 2 named
+floating-percentile gaps (r13 and r17, pct to within
+7.1×10⁻¹⁵). The `step` comparison rows (KRAS control)
+are reused from §8.115/§8.101 and recomputed from
+their extractions, no re-run.
+
+## Results — the 24 verdicts
+
+| Rotation | Pair | Control | Real maxsep | Null median | Null p95 | Below floor | Rank /201 | Verdict | Real MC | MC nulls ≥ real |
+|---|---|---|---|---|---|---|---|---|---|---|
+| r0 | gse181273 | PGC | 0.2142 | 0.2520 | 0.3429 | 1/200 (0.5%) | 38 | **NON** | 0.3314 | 160/200 |
+| r1 | gse181273 | REG4 | 0.3656 | 0.2525 | 0.3331 | 167/200 (83.5%) | 200 | **FRAGILE** | 0.3506 | 6/200 |
+| r2 | gse181273 | CLDN18 | 0.4230 | 0.2594 | 0.3294 | 197/200 (98.5%) | 201 | **SOLID** | 0.3611 | 6/200 |
+| r3 | gse181273 | MUC17 | 0.3587 | 0.2553 | 0.3301 | 158/200 (79.0%) | 199 | **FRAGILE** | 0.3496 | 9/200 |
+| r4 | gse181273 | MUCL3 | 0.2736 | 0.2574 | 0.3440 | 10/200 (5.0%) | 135 | **NON** | 0.3406 | 64/200 |
+| r5 | gse181273 | CR2 | 0.2813 | 0.2503 | 0.3294 | 26/200 (13.0%) | 143 | **NON** | 0.3379 | 90/200 |
+| r6 | gse181273 | KRT20 | 0.2638 | 0.2575 | 0.3335 | 8/200 (4.0%) | 113 | **NON** | 0.3362 | 125/200 |
+| r7 | gse181273 | MUC2 | 0.3032 | 0.2549 | 0.3281 | 54/200 (27.0%) | 173 | **NON** | 0.3450 | 22/200 |
+| r8 | gse181273 | GSTM1 | 0.2556 | 0.2544 | 0.3288 | 4/200 (2.0%) | 103 | **NON** | 0.3366 | 100/200 |
+| r9 | gse181273 | CEACAM5 | 0.3103 | 0.2501 | 0.3196 | 84/200 (42.0%) | 181 | **NON** | 0.3452 | 23/200 |
+| r10 | gse181273 | CLCA1 | 0.3595 | 0.2503 | 0.3459 | 158/200 (79.0%) | 198 | **FRAGILE** | 0.3519 | 6/200 |
+| r11 | gse181273 | MUC16 | 0.3006 | 0.2535 | 0.3345 | 64/200 (32.0%) | 172 | **NON** | 0.3452 | 29/200 |
+| r12 | gse184585 | PGC | 0.4154 | 0.2275 | 0.3061 | 199/200 (99.5%) | 201 | **SOLID** | 0.3608 | 3/200 |
+| r13 | gse184585 | REG4 | 0.3096 | 0.2321 | 0.3277 | 112/200 (56.0%) | 187 | **FRAGILE** | 0.3447 | 25/200 |
+| r14 | gse184585 | CLDN18 | 0.4725 | 0.2279 | 0.3115 | 200/200 (100.0%) | 201 | **SOLID** | 0.3700 | 7/200 |
+| r15 | gse184585 | MUC17 | 0.4120 | 0.2216 | 0.3000 | 196/200 (98.0%) | 201 | **SOLID** | 0.3608 | 4/200 |
+| r16 | gse184585 | MUCL3 | 0.4053 | 0.2299 | 0.3011 | 198/200 (99.0%) | 201 | **SOLID** | 0.3593 | 5/200 |
+| r17 | gse184585 | CR2 | 0.3105 | 0.2297 | 0.3156 | 116/200 (58.0%) | 189 | **FRAGILE** | 0.3463 | 21/200 |
+| r18 | gse184585 | KRT20 | 0.3071 | 0.2218 | 0.3037 | 124/200 (62.0%) | 191 | **FRAGILE** | 0.3460 | 20/200 |
+| r19 | gse184585 | MUC2 | 0.4299 | 0.2406 | 0.3289 | 195/200 (97.5%) | 200 | **SOLID** | 0.3634 | 10/200 |
+| r20 | gse184585 | GSTM1 | 0.3275 | 0.2344 | 0.3215 | 136/200 (68.0%) | 196 | **FRAGILE** | 0.3468 | 23/200 |
+| r21 | gse184585 | CEACAM5 | 0.3874 | 0.2214 | 0.3231 | 188/200 (94.0%) | 201 | **FRAGILE** | 0.3571 | 8/200 |
+| r22 | gse184585 | CLCA1 | 0.3132 | 0.2215 | 0.3090 | 136/200 (68.0%) | 192 | **FRAGILE** | 0.3461 | 18/200 |
+| r23 | gse184585 | MUC16 | 0.2696 | 0.2288 | 0.3126 | 50/200 (25.0%) | 163 | **NON** | 0.4308 | 3/200 |
+| step (comparison) | gse181273 | step (KRAS) | 0.3932 | 0.2576 | 0.3434 | 183/200 (91.5%) | 201 | **FRAGILE** | — | — |
+| step (comparison) | gse184585 | step (KRAS) | 0.3712 | 0.2257 | 0.3014 | 188/200 (94.0%) | 200 | **FRAGILE** | — | — |
+
+Count: **6 SOLID, 9 FRAGILE, 9 NON** over 24
+rotations. Per pair: GSE181273 = 1 SOLID / 3 FRAGILE /
+8 NON; GSE184585 = 5 SOLID / 6 FRAGILE / 1 NON. The
+two `step` comparison rows remain FRAGILE
+(GSE181273: real 0.3932, 183/200 = 91.5%, rank 201/201;
+GSE184585: real 0.3712, 188/200 = 94.0%, rank 200/201)
+— recomputed from §8.115/§8.101, identical to the
+published verdicts.
+
+Named example, read in full: rotation r14, GSE184585
+under CLDN18 control. Question: ordered by ascending
+CLDN18, do the 82 tumors show a step that the
+shuffles do not show? Done: real maxsep 0.4725
+(threshold 17.50%, raw CLDN18 6.88542), 200 nulls of
+median 0.2279 and p95 0.3115, **200/200 below the
+floor**, rank 201/201, no null above the floor.
+Verdict SOLID. What this means: under this lens, the
+separation is the clearest of the 24 rotations. What
+this does not mean: that GSE184585 becomes SOLID in
+the register (freeze §2: register unchanged), nor
+that CLDN18 causes anything — the pipeline measures
+an order structure, not a mechanism.
+
+Named counter-example: rotation r0, GSE181273 under
+PGC control. Real 0.2142, null median 0.2520, rank
+38/201, 1/200 below the floor — the real is *inside*
+the shuffles, below their median. Verdict NON. This
+is the diagonal case (PGC was the target of the
+`step` runs; the target switches to REG4): ordering
+by PGC, the flux that the KRAS step separated,
+erases the step. Information, not error: on this
+pair, the structure measured under KRAS depends on
+the order, and the PGC order does not carry it.
+
+## Thresholds and order of reaction (causal chain)
+
+| Rotation | Control | MC threshold (%) | Threshold (control units) | Cascade T−2 / T−1 / T0 / T+1 / T+2 (%) | F1 before/after | F2 before/after | F1 max | F2 max | Median Δρ | Positive fluxes /11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| r0 (gse181273) | PGC | 24.14 | 7.94 | 0.0 / 14.6 / 63.8 / 68.7 / 77.0 | 4882/19796 | 4882/19796 | 2.921 | 0.693 | +0.098 | 7 |
+| r1 (gse181273) | REG4 | 79.31 | 73.32 | 8.1 / 88.5 / 93.4 / 96.4 / 99.4 | 20822/3811 | 20822/3807 | 14.951 | 3.955 | +0.212 | 9 |
+| r2 (gse181273) | CLDN18 | 75.86 | 406.5 | 1.6 / 60.9 / 95.1 / 98.1 / 100.0 | 19781/4800 | 19773/4800 | 14.813 | 2.422 | +0.179 | 9 |
+| r3 (gse181273) | MUC17 | 80.00 | 0 | 0.0 / 1.9 / 4.9 / 9.7 / 14.6 | 21144/3747 | 21136/3747 | 15.200 | 2.230 | +0.310 | 8 |
+| r4 (gse181273) | MUCL3 | 55.17 | 216.9 | 1.6 / 85.2 / 90.1 / 93.1 / 96.1 | 13856/10850 | 13856/10846 | 18.182 | 2.655 | +0.073 | 7 |
+| r5 (gse181273) | CR2 | 79.31 | 0.3545 | 4.9 / 32.5 / 51.8 / 55.2 / 83.5 | 20809/3817 | 20803/3817 | 9.191 | 2.277 | +0.027 | 6 |
+| r6 (gse181273) | KRT20 | 20.69 | 0.2976 | 1.6 / 19.4 / 62.4 / 67.1 / 72.0 | 3966/20680 | 3966/20674 | 8.291 | 2.455 | +0.169 | 8 |
+| r7 (gse181273) | MUC2 | 72.41 | 6.92 | 25.9 / 39.0 / 83.5 / 90.1 / 90.1 | 18827/5761 | 18827/5759 | 10.931 | 2.608 | +0.099 | 8 |
+| r8 (gse181273) | GSTM1 | 20.69 | 0 | 8.1 / 24.3 / 62.4 / 67.1 / 67.1 | 3933/20731 | 3927/20731 | 9.762 | 2.541 | -0.026 | 4 |
+| r9 (gse181273) | CEACAM5 | 76.19 | 9.101 | 12.9 / 24.3 / 29.1 / 68.7 / 68.7 | 20045/4926 | 20045/4922 | 13.302 | 3.892 | +0.176 | 8 |
+| r10 (gse181273) | CLCA1 | 65.52 | 0 | 3.2 / 9.7 / 12.9 / 17.8 / 17.8 | 16728/7962 | 16726/7962 | 9.661 | 3.015 | +0.222 | 7 |
+| r11 (gse181273) | MUC16 | 20.69 | 0.7872 | 0.0 / 9.7 / 14.6 / 19.4 / 19.4 | 3939/20623 | 3939/20615 | 15.027 | 4.575 | -0.074 | 5 |
+| r12 (gse184585) | PGC | 47.50 | 6.668 | 1.2 / 59.6 / 65.0 / 97.6 / 97.6 | 14106/15869 | 13628/15407 | 0.147 | 0.043 | -0.078 | 5 |
+| r13 (gse184585) | REG4 | 82.50 | 5.15 | 0.0 / 14.4 / 18.0 / 73.7 / 73.7 | 26117/3879 | 25263/3841 | 0.277 | 0.096 | +0.162 | 9 |
+| r14 (gse184585) | CLDN18 | 17.50 | 6.885 | 7.2 / 65.0 / 71.4 / 75.0 / 77.4 | 3760/26267 | 3758/25357 | 0.599 | 0.132 | +0.144 | 6 |
+| r15 (gse184585) | MUC17 | 17.50 | 10.53 | 1.2 / 14.4 / 82.1 / 85.7 / 97.6 | 3794/26229 | 3794/25287 | 0.426 | 0.173 | +0.151 | 8 |
+| r16 (gse184585) | MUCL3 | 17.50 | 13.22 | 4.8 / 94.0 / 97.6 / 100.0 / 100.0 | 3805/26191 | 3801/25267 | 0.496 | 0.125 | +0.162 | 6 |
+| r17 (gse184585) | CR2 | 28.57 | 4.337 | 7.2 / 14.4 / 18.0 / 95.2 / 95.2 | 7249/21150 | 7221/21014 | 0.311 | 0.107 | +0.011 | 6 |
+| r18 (gse184585) | KRT20 | 17.50 | 3.907 | 0.0 / 0.6 / 3.6 / 7.2 / 15.6 | 3760/26266 | 3758/25338 | 0.717 | 0.148 | +0.066 | 7 |
+| r19 (gse184585) | MUC2 | 22.50 | 5.601 | 4.8 / 46.5 / 96.4 / 99.4 / 100.0 | 5556/24469 | 5556/23567 | 0.675 | 0.150 | +0.047 | 6 |
+| r20 (gse184585) | GSTM1 | 17.50 | 6.02 | 1.2 / 89.3 / 94.0 / 97.0 / 100.0 | 3801/26209 | 3801/25297 | 0.537 | 0.110 | +0.037 | 7 |
+| r21 (gse184585) | CEACAM5 | 40.00 | 6.936 | 2.4 / 14.4 / 18.0 / 89.3 / 89.3 | 11561/18428 | 11265/17876 | 0.453 | 0.171 | +0.011 | 6 |
+| r22 (gse184585) | CLCA1 | 77.50 | 5.134 | 6.0 / 14.4 / 70.2 / 73.7 / 75.0 | 24350/5656 | 23496/5614 | 0.455 | 0.145 | +0.041 | 7 |
+| r23 (gse184585) | MUC16 | 20.93 | 4.778 | 1.2 / 13.2 / 16.8 / 21.6 / 22.8 | 5653/24813 | 5653/24571 | 0.455 | 0.111 | -0.027 | 5 |
+
+Frozen reading: no consensus required between
+rotations; the order of thresholds and of the F1/F2
+phases is information. Several critical thresholds
+can follow one another in a causal chain — one reads
+the order of reaction, not a vote.
+
+**GSE184585 — the step arrives early and the
+estimators react after.** Five controls share the
+same MC threshold at 17.50% (CLDN18, MUC17, MUCL3
+SOLID; GSTM1, KRT20 FRAGILE), MUC2 at 22.50% (SOLID),
+CR2 at 28.57%, CEACAM5 at 40.00%, PGC at 47.50%
+(SOLID), then CLCA1 77.50% and REG4 82.50% (FRAGILE,
+the two weakest of the FRAGILE: 136/200 and 112/200).
+For the early-threshold rotations, the F1/F2 phases
+fall massively *after* the threshold (r14: F1 3,760
+before / 26,267 after; r15: 3,794/26,229; r16:
+3,805/26,191): the step is crossed early in the
+control order, then the estimator trajectories live
+on the other side. The T0 cascades (MC center) are
+later (65.0% r14, 82.1% r15, 97.6% r16): the
+optimized MC threshold and the cascade center do not
+coincide — two distinct landmarks of the same run,
+reported as they stand. The chain reads: early
+threshold shared by five controls → SOLID/FRAGILE
+verdicts → estimator reaction after the step. REG4,
+late threshold (82.50%) and phases mostly before (F1
+26,117/3,879), is the rotation where the reaction
+precedes the step — and it is the weakest FRAGILE of
+the pair (112/200, real 0.3096 below the p95 0.3277).
+MUC16 (NON, 50/200) has an early threshold (20.93%)
+but a weak real (0.2696): the early step is not
+enough, separation is needed.
+
+**GSE181273 — the step, when it holds, arrives late
+and the estimators react before.** The four rotations
+that hold (CLDN18 SOLID 75.86%; REG4 79.31%, MUC17
+80.00%, CLCA1 65.52% FRAGILE) have late thresholds and
+F1/F2 phases mostly *before* the threshold (r2: F1
+19,781/4,800; r1: 20,822/3,811; r3: 21,144/3,747;
+r10: 16,728/7,962): the trajectories climb along the
+control order and the step closes at the end of the
+order. The early-threshold rotations (20.69%: KRT20,
+GSTM1, MUC16; 24.14%: PGC) are all NON, with phases
+mostly after (r6: F1 3,966/20,680): an early step
+without separation. MUCL3 (55.17%, NON, 10/200) and
+MUC2 (72.41%, NON, 54/200) show that the late
+threshold is not enough either: CEACAM5 (76.19%) and
+CR2 (79.31%) are NON despite late thresholds and
+dominant before-phases. On this pair, only CLDN18
+combines late threshold, before-phases and separation
+(197/200; 3 nulls above the floor, named: s13410
+0.3922, s13495 0.3595, s13541 0.4125 — the last
+exceeds the p95 without reaching the real 0.4230).
+
+**F1/F2 speeds.** The F1 max of GSE181273 (2.92 to
+18.18) are an order of magnitude above those of
+GSE184585 (0.147 to 0.717): the units and scales of
+the two cohorts differ (SMARTer TPM against the
+GSE184585 quantification, n = 61 against 82); the
+speeds are compared inside a pair, not between pairs.
+Inside GSE181273, the highest F1 max is MUCL3
+(18.182, NON): a fast reaction does not make a
+separation. Inside GSE184585, the F1 max of the SOLID
+(0.147 PGC to 0.675 MUC2) do not stand out from those
+of the FRAGILE.
+
+**Companion correlations (descriptive, do not
+decide).** Median Δρ (Spearman of the analyzed fluxes
+against the control): on GSE181273, the rotations
+that hold have Δρ +0.179 to +0.310 (MUC17 +0.310,
+CLCA1 +0.222, REG4 +0.212, CLDN18 +0.179); the NON go
+from −0.074 (MUC16) to +0.176 (CEACAM5). On GSE184585,
+Δρ does not follow the verdict: PGC SOLID with Δρ
+−0.078 (negative median ρ, 5 positive fluxes out of
+11) — a non-monotone relation to the control that
+separates anyway: named information, not an error
+(rule of 21 Nov.). CLDN18 r14: Δρ +0.144, strongest ρ
+MUCL3 +0.608, MUC17 +0.591, PGC +0.507, and MUC16
+−0.357 — the MUC16 flux, weakest control of both
+pairs, is also negatively associated with the CLDN18
+order on GSE184585 and with the PGC order on
+GSE181273 (ρ −0.311, r0). Per-flux detail in
+Appendix A.
+
+## Secondary MC and discordances
+
+The MC is reported as secondary, never alone (rule of
+21 Nov.). On 21 rotations out of 24, MC and maxsep go
+in the same direction (SOLID/FRAGILE rotations: 3 to
+25 MC nulls ≥ real; GSE181273 NON rotations: 22 to
+160). Three named discordances:
+
+- **r23 (GSE184585, MUC16 control)**: maxsep NON
+  (50/200, real 0.2696) but real MC 0.4308, the
+  highest of the 24 rotations, with 3/200 MC nulls ≥
+  real. The dominant Q1 signature of this run is
+  `MUC17_Lyapunov` with a score of 3.69×10¹⁵ — an
+  extreme value, off the scale of all other
+  signatures of the batch. The MC separation of r23
+  coincides with this extreme signature; it is
+  reported as a named discordance, not as a verdict:
+  the frozen verdict is maxsep, and the MC does not
+  overturn a NON.
+- **r0 (GSE181273, PGC control)**: maxsep NON at rank
+  38/201 and MC 160/200 nulls ≥ real — both scores
+  say NON, concordance at the bottom.
+- **r7/r9/r11 (GSE181273, MUC2/CEACAM5/MUC16)**:
+  maxsep NON (54, 84, 64/200) with MC at 22, 23,
+  29/200 nulls ≥ real — the MC separates more there
+  than the maxsep without reaching a level that would
+  change the frozen reading.
+
+## Full battery per rotation
+
+| Rotation | Control | Verdict | L7a direction (confidence) | L7b | Significant falsification | Δ vs null | Delta tension | Dominant regime | Spectral width Δ |
+|---|---|---|---|---|---|---|---|---|---|
+| r0 (gse181273) | PGC | NON | down (0.190) | FRAGILE | True | 1.265 | 0.957 | saturation | 0.957 |
+| r1 (gse181273) | REG4 | FRAGILE | up (0.324) | FRAGILE | True | 1.426 | 0.891 | saturation | 0.891 |
+| r2 (gse181273) | CLDN18 | SOLID | down (0.199) | FRAGILE | True | 1.253 | 0.873 | saturation | 0.873 |
+| r3 (gse181273) | MUC17 | FRAGILE | up (0.346) | FRAGILE | True | 1.135 | 0.524 | saturation | 0.524 |
+| r4 (gse181273) | MUCL3 | NON | down (0.175) | FRAGILE | True | 1.289 | 0.578 | saturation | 0.578 |
+| r5 (gse181273) | CR2 | NON | up (0.340) | FRAGILE | True | 1.097 | 0.518 | saturation | 0.518 |
+| r6 (gse181273) | KRT20 | NON | up (0.357) | FRAGILE | True | 1.179 | 0.983 | saturation | 0.983 |
+| r7 (gse181273) | MUC2 | NON | down (0.164) | FRAGILE | True | 1.143 | 0.537 | saturation | 0.537 |
+| r8 (gse181273) | GSTM1 | NON | up (0.355) | FRAGILE | True | 1.398 | 0.866 | saturation | 0.866 |
+| r9 (gse181273) | CEACAM5 | NON | up (0.359) | FRAGILE | True | 1.181 | 0.570 | saturation | 0.570 |
+| r10 (gse181273) | CLCA1 | FRAGILE | up (0.353) | FRAGILE | True | 1.107 | 0.975 | saturation | 0.975 |
+| r11 (gse181273) | MUC16 | NON | up (0.344) | FRAGILE | True | 1.247 | 0.913 | saturation | 0.913 |
+| r12 (gse184585) | PGC | SOLID | up (0.163) | FRAGILE | False | 0.412 | 1.225 | criticality | 1.225 |
+| r13 (gse184585) | REG4 | FRAGILE | down (0.290) | FRAGILE | False | 0.394 | 1.231 | criticality | 1.231 |
+| r14 (gse184585) | CLDN18 | SOLID | down (0.186) | FRAGILE | False | 0.126 | 1.258 | criticality | 1.258 |
+| r15 (gse184585) | MUC17 | SOLID | up (0.313) | FRAGILE | False | 0.216 | 1.266 | criticality | 1.266 |
+| r16 (gse184585) | MUCL3 | SOLID | down (0.198) | FRAGILE | False | 0.274 | 1.256 | criticality | 1.256 |
+| r17 (gse184585) | CR2 | FRAGILE | up (0.161) | FRAGILE | False | 0.173 | 1.509 | criticality | 1.509 |
+| r18 (gse184585) | KRT20 | FRAGILE | down (0.143) | FRAGILE | False | 0.494 | 1.188 | saturation | 1.188 |
+| r19 (gse184585) | MUC2 | SOLID | down (0.201) | FRAGILE | False | 0.485 | 1.219 | criticality | 1.219 |
+| r20 (gse184585) | GSTM1 | FRAGILE | down (0.199) | FRAGILE | False | 0.413 | 1.280 | criticality | 1.280 |
+| r21 (gse184585) | CEACAM5 | FRAGILE | down (0.349) | FRAGILE | False | 0.424 | 1.207 | criticality | 1.207 |
+| r22 (gse184585) | CLCA1 | FRAGILE | up (0.157) | FRAGILE | True | 0.508 | 1.304 | criticality | 1.304 |
+| r23 (gse184585) | MUC16 | NON | down (0.153) | FRAGILE | False | 0.220 | 0.985 | saturation | 0.985 |
+
+- **L7b**: FRAGILE on the 24 rotations (closed L7b
+  verdict non-informative since 13 Nov. — reported,
+  does not decide). L7a: shared directions (13 up, 11
+  down), confidences 0.143–0.359, with no alignment
+  with the maxsep verdicts (r14 SOLID: down 0.186;
+  r2 SOLID: down 0.199; r12 SOLID: up 0.163).
+- **Falsification**: significant on the 12 GSE181273
+  rotations (Δ vs null 1.097–1.426) and on 1 GSE184585
+  rotation (r22 CLCA1, 0.508); not significant on the
+  11 other GSE184585 rotations (0.126–0.494),
+  including the 5 SOLID. The pipeline's internal
+  falsification and the real-against-nulls verdict do
+  not measure the same thing; both are reported,
+  neither replaces the other.
+- **Delta (tension)**: GSE181273 0.518–0.983;
+  GSE184585 0.985–1.509. Delta remains UNELUCIDATED
+  (§8.103, sixth attempt): values reported
+  descriptively, no verdict reading is drawn from it.
+- **Noise tests**: the noise diagnostic of the 24
+  real runs carries the label "Scores proxy complets indisponibles" — the 4 noise tests are not extractable
+  as per-rotation verdicts in this batch; named
+  non-extractable, not invented. The F1/F2
+  before/after counts per flux (Appendix A) and the
+  derivative signs per estimator are extracted.
+- **Q1–Q6 / signatures**: dominant regime
+  "saturation" on 23 rotations, "criticality" on r14
+  (CLDN18 GSE184585, the clearest rotation). Dominant
+  Q1 signatures: r2 `CR2_SpectralDimension` and
+  `CR2_SpectralBeta` (4.229), `MUC2_InformationD1`
+  (4.012); r14 `MUC17_PermutationEntropy` (4.658),
+  `MUC2_PermutationEntropy` (3.481); r23
+  `MUC17_Lyapunov` 3.69×10¹⁵ (extreme named above).
+  The full detail of the Q scores and of the 29
+  estimators per rotation is in `extraction_8122.json`.
+
+## Comparison with the `step` verdicts and overall reading
+
+Question: was the FRAGILE under KRAS control an
+artifact of the control? Measured answer: **no for
+GSE184585, in part for GSE181273** — and in both
+cases, the KRAS control is not the control that
+separates best.
+
+- GSE184585: `step` FRAGILE 188/200 (real 0.3712).
+  11 controls out of 12 give FRAGILE or better; 5
+  give SOLID, including CLDN18 at 200/200 (real
+  0.4725, +0.1013 above the `step` real). The
+  fragility under KRAS there is a property of the
+  KRAS lens, not of the pair: the structure survives
+  the change of control almost everywhere. Only MUC16
+  breaks the structure (NON, 50/200).
+- GSE181273: `step` FRAGILE 183/200 (real 0.3932).
+  4 controls out of 12 give FRAGILE or better; CLDN18
+  exceeds `step` (197/200, real 0.4230, +0.0298), REG4
+  comes close (167/200), MUC17 and CLCA1 are at
+  158/200. The 8 other controls give NON, including
+  PGC at rank 38/201. Here the fragility under KRAS
+  is shared by the pair: the structure depends on the
+  control, and KRAS is among the controls that carry
+  it best — without being the best (CLDN18 exceeds
+  it).
+- Common point: **CLDN18 carries the step on both
+  cohorts** (SOLID/SOLID, reals 0.4230 and 0.4725, the
+  two highest of their pairs). REG4 is FRAGILE on
+  both. MUC17: SOLID (184585) / FRAGILE (181273).
+  MUCL3 and PGC diverge most between pairs (SOLID on
+  184585, NON on 181273 — PGC from 199/200 to 1/200).
+  MUC16 is the weakest control of both pairs.
+
+What this means: the two FRAGILE of the register do
+not have the same nature. That of GSE184585 resembles
+a real structure measured with a middling lens; that
+of GSE181273 resembles a structure carried by only a
+few orders, including KRAS and CLDN18. What this does
+not mean: neither register verdict changes (freeze
+§2); no SOLID rotation proves the pair in the
+confirmatory sense (24 descriptive comparisons, no
+FWER); no threshold measured here says anything about
+a treatment response (§8.112 answered: the threshold
+does not separate the measured therapeutic response,
+and this question is not retested looking for a yes).
+
+Track designated by the data, to test under a new
+protocol if Zackary chooses it: CLDN18 as control on
+the SOLID pairs of the register (does the structure
+survive there too?), and the (CLDN18, REG4) pair as
+alternative reference orders to KRAS. None of these
+tests is launched here.
+
+## Named limitations
+
+- Descriptive multiple comparisons: 24 rotations ×
+  200 nulls, no confirmatory FWER claim on the whole;
+  an isolated strengthening among 24 rotations is not
+  read as a confirmatory proof of pair (freeze §2).
+  CLDN18 SOLID on two independent pairs is a strong
+  descriptive fact, not a confirmatory test — the two
+  pairs share the v4 construction and the pipeline.
+- Sample sizes: 61 and 82 tumors. The rotations do
+  not change the sample size; a control that separates
+  on 61 tumors remains a measurement on 61 tumors.
+- Construction: explicit stable sort (named adaptation
+  of §8.44); at equal control values, the original
+  KRAS order is preserved — the rotations therefore
+  inherit a trace of the `step` order in the ties
+  (frequent for fluxes with many zero values, e.g.
+  MUC17/CLCA1/GSTM1 whose raw threshold falls at 0.0).
+  The control is never analyzed, but the starting
+  order of the ties is not neutral: named.
+- PGC diagonal case: the target switches to REG4 (r0
+  and r12); these two rotations are not strictly
+  comparable to the 22 others as to the target —
+  named, §8.44 behavior preserved.
+- The raw thresholds at 0.0 (r3 MUC17, r8 GSTM1, r10
+  CLCA1 on GSE181273) mark controls whose value at the
+  threshold is the majority zero value: the threshold
+  in % remains readable, the raw threshold does not
+  discriminate — named.
+- Noise tests non-extractable as verdicts (see
+  battery); Delta unelucidated; L7b non-informative.
+  None of these elements decides the verdicts, all
+  are reported.
+- Venues: 144 local runs + 4,680 GitHub, equivalence
+  gate passed before the batch; no inter-venue
+  equality to verify (the prepared GitHub complement
+  was not executed — see provenance). The pipeline is
+  deterministic (L5 jitter = 0, v6.2); the gate covers
+  the builder's equivalence, not each run.
+
+## Files
+
+`PROTOCOL_8122_rotation_fragiles.md` (frozen, SHA
+`89115c2d…`), `build_rotations_8122.py` + 24 rotation
+CSVs + `rotations_8122_sha.json`,
+`pipeline-nulls-lot-8122-rotations-fix.yml` (SHA
+`074dcbe4…`, split matrix), `dedup_artefacts_8122.py`
++ `artefacts_8122_sha.json`, `extract_8122.py` +
+`extraction_8122.json`, `table_8122_rotations.csv`
+(24 rotations + 2 `step` comparison rows),
+`table_8122_4800nuls.csv`, `verify_8122_independent.py`
++ `verification_8122.json` (gap 0), `PROVENANCE_8122.md`.
+Merge into the white book, PDF, pushes and Release
+v6.2-8.122: by the parent after this report.
+### Appendix A — Per-analyzed-flux detail, rotation by rotation
+
+For each rotation: the 11 analyzed fluxes (the control is never analyzed), their Spearman correlation ρ with the control (descriptive companion test, computed on the rotation CSV), the F1/F2 phase counts before/after threshold (summed over the estimators, `estimator_four_tests`), and the signs of the 1st/2nd derivatives per estimator (`transition_analysis`, 23 estimators in success per flux in these runs).
+
+
+**Rotation r0 — gse181273, PGC control (verdict NON, threshold 24.14%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| REG4 | +0.212 | 447 | 1797 | 447 | 1797 | 10/13 | 10/13 |
+| CLDN18 | +0.172 | 451 | 1811 | 451 | 1811 | 13/10 | 13/10 |
+| MUC17 | +0.098 | 451 | 1811 | 451 | 1811 | 14/9 | 12/11 |
+| MUCL3 | +0.249 | 439 | 1811 | 439 | 1811 | 11/12 | 8/15 |
+| CR2 | -0.158 | 439 | 1760 | 439 | 1760 | 10/13 | 10/13 |
+| KRT20 | -0.050 | 442 | 1797 | 442 | 1797 | 14/8 | 12/10 |
+| MUC2 | +0.099 | 451 | 1797 | 451 | 1797 | 13/10 | 12/11 |
+| GSTM1 | +0.092 | 446 | 1790 | 446 | 1790 | 11/11 | 12/10 |
+| CEACAM5 | -0.093 | 451 | 1810 | 451 | 1810 | 11/12 | 8/15 |
+| CLCA1 | +0.244 | 416 | 1801 | 416 | 1801 | 9/14 | 11/12 |
+| MUC16 | -0.311 | 449 | 1811 | 449 | 1811 | 9/14 | 8/15 |
+
+**Rotation r1 — gse181273, REG4 control (verdict FRAGILE, threshold 79.31%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.212 | 1903 | 353 | 1903 | 353 | 8/15 | 8/15 |
+| CLDN18 | +0.676 | 1909 | 340 | 1909 | 340 | 13/10 | 13/10 |
+| MUC17 | +0.360 | 1905 | 340 | 1905 | 340 | 12/11 | 7/16 |
+| MUCL3 | +0.073 | 1906 | 353 | 1906 | 353 | 13/10 | 13/10 |
+| CR2 | -0.029 | 1904 | 345 | 1904 | 345 | 7/15 | 13/9 |
+| KRT20 | +0.169 | 1900 | 347 | 1900 | 345 | 12/10 | 16/6 |
+| MUC2 | +0.031 | 1881 | 344 | 1881 | 344 | 13/10 | 15/8 |
+| GSTM1 | +0.212 | 1881 | 345 | 1881 | 345 | 10/12 | 12/10 |
+| CEACAM5 | +0.239 | 1889 | 353 | 1889 | 353 | 15/8 | 13/10 |
+| CLCA1 | +0.422 | 1835 | 338 | 1835 | 336 | 9/13 | 10/12 |
+| MUC16 | -0.257 | 1909 | 353 | 1909 | 353 | 10/13 | 16/7 |
+
+**Rotation r2 — gse181273, CLDN18 control (verdict SOLID, threshold 75.86%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.172 | 1800 | 445 | 1800 | 445 | 10/13 | 9/14 |
+| REG4 | +0.676 | 1805 | 432 | 1805 | 432 | 13/10 | 18/5 |
+| MUC17 | +0.426 | 1817 | 432 | 1817 | 432 | 11/12 | 13/10 |
+| MUCL3 | +0.366 | 1813 | 445 | 1813 | 445 | 12/11 | 14/9 |
+| CR2 | +0.071 | 1813 | 436 | 1811 | 436 | 11/12 | 10/13 |
+| KRT20 | +0.088 | 1804 | 433 | 1804 | 433 | 12/10 | 14/8 |
+| MUC2 | -0.140 | 1782 | 434 | 1782 | 434 | 13/9 | 14/8 |
+| GSTM1 | +0.179 | 1727 | 436 | 1721 | 436 | 11/12 | 17/6 |
+| CEACAM5 | +0.342 | 1805 | 445 | 1805 | 445 | 13/10 | 18/5 |
+| CLCA1 | +0.222 | 1810 | 417 | 1810 | 417 | 10/11 | 9/12 |
+| MUC16 | -0.124 | 1805 | 445 | 1805 | 445 | 8/15 | 10/13 |
+
+**Rotation r3 — gse181273, MUC17 control (verdict FRAGILE, threshold 80.00%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.098 | 1938 | 346 | 1938 | 346 | 6/17 | 8/15 |
+| REG4 | +0.360 | 1908 | 335 | 1906 | 335 | 12/11 | 11/12 |
+| CLDN18 | +0.426 | 1925 | 334 | 1925 | 334 | 14/9 | 12/11 |
+| MUCL3 | +0.209 | 1948 | 346 | 1948 | 346 | 10/13 | 12/11 |
+| CR2 | -0.167 | 1938 | 339 | 1938 | 339 | 12/11 | 11/12 |
+| KRT20 | +0.358 | 1910 | 343 | 1908 | 343 | 13/10 | 15/8 |
+| MUC2 | +0.310 | 1926 | 346 | 1924 | 346 | 13/10 | 15/8 |
+| GSTM1 | -0.036 | 1838 | 335 | 1836 | 335 | 9/13 | 4/18 |
+| CEACAM5 | +0.508 | 1937 | 346 | 1937 | 346 | 12/11 | 11/12 |
+| CLCA1 | +0.375 | 1934 | 343 | 1934 | 343 | 15/8 | 13/10 |
+| MUC16 | -0.074 | 1942 | 334 | 1942 | 334 | 12/11 | 15/8 |
+
+**Rotation r4 — gse181273, MUCL3 control (verdict NON, threshold 55.17%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.249 | 1265 | 995 | 1265 | 995 | 12/11 | 12/11 |
+| REG4 | +0.073 | 1251 | 997 | 1251 | 997 | 9/14 | 8/15 |
+| CLDN18 | +0.366 | 1265 | 985 | 1265 | 983 | 15/8 | 13/10 |
+| MUC17 | +0.209 | 1264 | 997 | 1264 | 997 | 8/15 | 8/15 |
+| CR2 | +0.065 | 1262 | 997 | 1262 | 997 | 10/13 | 15/8 |
+| KRT20 | -0.040 | 1262 | 987 | 1262 | 987 | 15/8 | 13/10 |
+| MUC2 | -0.044 | 1264 | 988 | 1264 | 988 | 11/12 | 8/15 |
+| GSTM1 | -0.209 | 1258 | 948 | 1258 | 946 | 11/11 | 6/16 |
+| CEACAM5 | +0.110 | 1265 | 983 | 1265 | 983 | 13/10 | 13/10 |
+| CLCA1 | -0.062 | 1235 | 976 | 1235 | 976 | 12/10 | 12/10 |
+| MUC16 | +0.265 | 1265 | 997 | 1265 | 997 | 11/12 | 11/12 |
+
+**Rotation r5 — gse181273, CR2 control (verdict NON, threshold 79.31%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.158 | 1869 | 353 | 1869 | 353 | 15/8 | 12/11 |
+| REG4 | -0.029 | 1909 | 349 | 1909 | 349 | 9/14 | 8/15 |
+| CLDN18 | +0.071 | 1909 | 340 | 1909 | 340 | 7/16 | 8/15 |
+| MUC17 | -0.167 | 1909 | 353 | 1909 | 353 | 12/11 | 13/10 |
+| MUCL3 | +0.065 | 1909 | 340 | 1909 | 340 | 8/15 | 8/15 |
+| KRT20 | +0.176 | 1888 | 348 | 1886 | 348 | 8/15 | 13/10 |
+| MUC2 | +0.027 | 1906 | 353 | 1906 | 353 | 12/11 | 11/12 |
+| GSTM1 | +0.113 | 1863 | 345 | 1861 | 345 | 10/12 | 7/15 |
+| CEACAM5 | -0.126 | 1887 | 352 | 1887 | 352 | 14/9 | 12/11 |
+| CLCA1 | -0.047 | 1868 | 344 | 1868 | 344 | 7/15 | 13/9 |
+| MUC16 | +0.157 | 1892 | 340 | 1890 | 340 | 13/10 | 9/14 |
+
+**Rotation r6 — gse181273, KRT20 control (verdict NON, threshold 20.69%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.050 | 363 | 1863 | 363 | 1863 | 7/16 | 14/9 |
+| REG4 | +0.169 | 360 | 1885 | 360 | 1885 | 14/9 | 11/12 |
+| CLDN18 | +0.088 | 363 | 1899 | 363 | 1899 | 11/12 | 11/12 |
+| MUC17 | +0.358 | 363 | 1886 | 363 | 1886 | 12/11 | 11/12 |
+| MUCL3 | -0.040 | 363 | 1886 | 363 | 1886 | 11/12 | 8/15 |
+| CR2 | +0.176 | 363 | 1894 | 363 | 1894 | 9/14 | 8/15 |
+| MUC2 | +0.401 | 357 | 1879 | 357 | 1879 | 9/14 | 11/12 |
+| GSTM1 | -0.019 | 360 | 1869 | 360 | 1865 | 18/5 | 13/10 |
+| CEACAM5 | +0.201 | 363 | 1899 | 363 | 1899 | 10/13 | 15/8 |
+| CLCA1 | +0.523 | 360 | 1841 | 360 | 1839 | 7/16 | 7/16 |
+| MUC16 | +0.087 | 351 | 1879 | 351 | 1879 | 16/7 | 13/10 |
+
+**Rotation r7 — gse181273, MUC2 control (verdict NON, threshold 72.41%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.099 | 1696 | 529 | 1696 | 529 | 9/14 | 10/13 |
+| REG4 | +0.031 | 1727 | 533 | 1727 | 533 | 11/12 | 10/13 |
+| CLDN18 | -0.140 | 1724 | 535 | 1724 | 535 | 15/8 | 13/10 |
+| MUC17 | +0.310 | 1727 | 522 | 1727 | 522 | 9/14 | 12/11 |
+| MUCL3 | -0.044 | 1715 | 535 | 1715 | 535 | 8/15 | 11/12 |
+| CR2 | +0.027 | 1724 | 515 | 1724 | 515 | 10/13 | 9/14 |
+| KRT20 | +0.401 | 1668 | 511 | 1668 | 511 | 14/9 | 13/10 |
+| GSTM1 | -0.100 | 1699 | 502 | 1699 | 502 | 9/13 | 11/11 |
+| CEACAM5 | +0.165 | 1715 | 535 | 1715 | 535 | 11/12 | 10/13 |
+| CLCA1 | +0.294 | 1705 | 522 | 1705 | 520 | 12/11 | 9/14 |
+| MUC16 | +0.174 | 1727 | 522 | 1727 | 522 | 13/10 | 10/13 |
+
+**Rotation r8 — gse181273, GSTM1 control (verdict NON, threshold 20.69%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.092 | 340 | 1869 | 338 | 1869 | 9/14 | 13/10 |
+| REG4 | +0.212 | 360 | 1899 | 360 | 1899 | 11/12 | 13/10 |
+| CLDN18 | +0.179 | 351 | 1886 | 351 | 1886 | 8/15 | 15/8 |
+| MUC17 | -0.036 | 363 | 1899 | 363 | 1899 | 9/14 | 12/11 |
+| MUCL3 | -0.209 | 351 | 1882 | 351 | 1882 | 12/11 | 11/12 |
+| CR2 | +0.113 | 363 | 1888 | 363 | 1888 | 6/17 | 7/16 |
+| KRT20 | -0.019 | 360 | 1861 | 360 | 1861 | 9/14 | 8/15 |
+| MUC2 | -0.100 | 363 | 1882 | 363 | 1882 | 12/11 | 11/12 |
+| CEACAM5 | -0.106 | 363 | 1899 | 363 | 1899 | 12/11 | 12/11 |
+| CLCA1 | -0.026 | 360 | 1874 | 360 | 1874 | 13/9 | 11/11 |
+| MUC16 | -0.273 | 359 | 1892 | 355 | 1892 | 16/7 | 12/11 |
+
+**Rotation r9 — gse181273, CEACAM5 control (verdict NON, threshold 76.19%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.093 | 1821 | 449 | 1821 | 449 | 13/10 | 16/7 |
+| REG4 | +0.239 | 1826 | 459 | 1826 | 459 | 12/11 | 10/13 |
+| CLDN18 | +0.342 | 1833 | 449 | 1833 | 449 | 10/13 | 13/10 |
+| MUC17 | +0.508 | 1833 | 449 | 1833 | 449 | 15/8 | 12/11 |
+| MUCL3 | +0.110 | 1835 | 461 | 1835 | 461 | 13/10 | 13/10 |
+| CR2 | -0.126 | 1824 | 433 | 1824 | 433 | 10/11 | 8/13 |
+| KRT20 | +0.201 | 1815 | 448 | 1815 | 448 | 10/12 | 13/9 |
+| MUC2 | +0.165 | 1806 | 451 | 1806 | 449 | 13/10 | 13/10 |
+| GSTM1 | -0.106 | 1807 | 415 | 1807 | 413 | 11/10 | 8/13 |
+| CLCA1 | +0.196 | 1821 | 451 | 1821 | 451 | 11/12 | 12/11 |
+| MUC16 | +0.176 | 1824 | 461 | 1824 | 461 | 14/9 | 16/7 |
+
+**Rotation r10 — gse181273, CLCA1 control (verdict FRAGILE, threshold 65.52%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.244 | 1508 | 707 | 1508 | 707 | 9/14 | 10/13 |
+| REG4 | +0.422 | 1529 | 733 | 1529 | 733 | 7/16 | 7/16 |
+| CLDN18 | +0.222 | 1522 | 731 | 1520 | 731 | 9/14 | 8/15 |
+| MUC17 | +0.375 | 1529 | 720 | 1529 | 720 | 11/12 | 14/9 |
+| MUCL3 | -0.062 | 1529 | 733 | 1529 | 733 | 11/12 | 10/13 |
+| CR2 | -0.047 | 1529 | 720 | 1529 | 720 | 8/15 | 14/9 |
+| KRT20 | +0.523 | 1524 | 715 | 1524 | 715 | 8/15 | 14/9 |
+| MUC2 | +0.294 | 1491 | 733 | 1491 | 733 | 10/13 | 12/11 |
+| GSTM1 | -0.026 | 1517 | 704 | 1517 | 704 | 11/11 | 12/10 |
+| CEACAM5 | +0.196 | 1521 | 733 | 1521 | 733 | 12/11 | 16/7 |
+| MUC16 | -0.112 | 1529 | 733 | 1529 | 733 | 14/9 | 12/11 |
+
+**Rotation r11 — gse181273, MUC16 control (verdict NON, threshold 20.69%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.311 | 360 | 1895 | 360 | 1893 | 15/8 | 16/7 |
+| REG4 | -0.257 | 351 | 1897 | 351 | 1897 | 11/12 | 10/13 |
+| CLDN18 | -0.124 | 363 | 1886 | 363 | 1886 | 11/12 | 9/14 |
+| MUC17 | -0.074 | 363 | 1899 | 363 | 1899 | 13/10 | 9/14 |
+| MUCL3 | +0.265 | 363 | 1875 | 363 | 1875 | 8/15 | 13/10 |
+| CR2 | +0.157 | 348 | 1832 | 348 | 1832 | 8/15 | 10/13 |
+| KRT20 | +0.087 | 360 | 1879 | 360 | 1879 | 11/12 | 12/11 |
+| MUC2 | +0.174 | 357 | 1899 | 357 | 1899 | 9/14 | 12/11 |
+| GSTM1 | -0.273 | 360 | 1824 | 360 | 1824 | 14/8 | 8/14 |
+| CEACAM5 | +0.176 | 351 | 1886 | 351 | 1886 | 11/12 | 10/13 |
+| CLCA1 | -0.112 | 363 | 1851 | 363 | 1845 | 12/11 | 11/12 |
+
+**Rotation r12 — gse184585, PGC control (verdict SOLID, threshold 47.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| REG4 | -0.093 | 1269 | 1441 | 1225 | 1395 | 14/13 | 11/16 |
+| CLDN18 | +0.507 | 1289 | 1447 | 1241 | 1401 | 11/16 | 14/13 |
+| MUC17 | +0.151 | 1293 | 1436 | 1249 | 1398 | 16/11 | 17/10 |
+| MUCL3 | +0.386 | 1271 | 1434 | 1233 | 1398 | 11/16 | 12/15 |
+| CR2 | -0.120 | 1289 | 1445 | 1247 | 1399 | 14/13 | 8/19 |
+| KRT20 | -0.171 | 1287 | 1441 | 1245 | 1395 | 17/10 | 16/11 |
+| MUC2 | +0.074 | 1273 | 1454 | 1235 | 1414 | 18/9 | 18/9 |
+| GSTM1 | +0.292 | 1281 | 1441 | 1237 | 1399 | 18/9 | 15/12 |
+| CEACAM5 | -0.165 | 1277 | 1450 | 1235 | 1408 | 13/14 | 11/16 |
+| CLCA1 | -0.078 | 1284 | 1438 | 1236 | 1394 | 15/12 | 14/13 |
+| MUC16 | -0.214 | 1293 | 1442 | 1245 | 1406 | 12/15 | 8/19 |
+
+**Rotation r13 — gse184585, REG4 control (verdict FRAGILE, threshold 82.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.093 | 2360 | 349 | 2280 | 345 | 15/12 | 17/10 |
+| CLDN18 | +0.345 | 2372 | 356 | 2316 | 356 | 15/12 | 10/17 |
+| MUC17 | +0.429 | 2377 | 351 | 2291 | 345 | 17/10 | 17/10 |
+| MUCL3 | +0.162 | 2387 | 349 | 2301 | 345 | 15/12 | 13/14 |
+| CR2 | +0.154 | 2389 | 351 | 2305 | 345 | 12/15 | 16/11 |
+| KRT20 | +0.317 | 2376 | 362 | 2290 | 358 | 16/11 | 18/9 |
+| MUC2 | +0.064 | 2379 | 360 | 2301 | 358 | 12/15 | 14/13 |
+| GSTM1 | +0.057 | 2361 | 351 | 2299 | 347 | 14/13 | 12/15 |
+| CEACAM5 | +0.321 | 2384 | 350 | 2302 | 346 | 10/17 | 10/17 |
+| CLCA1 | +0.336 | 2347 | 350 | 2269 | 348 | 12/15 | 15/12 |
+| MUC16 | -0.027 | 2385 | 350 | 2309 | 348 | 11/16 | 11/16 |
+
+**Rotation r14 — gse184585, CLDN18 control (verdict SOLID, threshold 17.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.507 | 338 | 2403 | 338 | 2317 | 13/14 | 12/15 |
+| REG4 | +0.345 | 341 | 2386 | 341 | 2308 | 18/9 | 14/13 |
+| MUC17 | +0.591 | 352 | 2392 | 352 | 2310 | 12/15 | 14/13 |
+| MUCL3 | +0.608 | 346 | 2380 | 346 | 2290 | 12/15 | 11/16 |
+| CR2 | -0.029 | 352 | 2396 | 352 | 2308 | 14/13 | 10/17 |
+| KRT20 | -0.036 | 337 | 2394 | 335 | 2310 | 14/13 | 15/12 |
+| MUC2 | -0.146 | 335 | 2391 | 335 | 2303 | 17/10 | 14/13 |
+| GSTM1 | +0.144 | 340 | 2372 | 340 | 2308 | 11/16 | 10/17 |
+| CEACAM5 | +0.319 | 340 | 2386 | 340 | 2308 | 17/10 | 17/10 |
+| CLCA1 | -0.105 | 338 | 2369 | 338 | 2289 | 14/13 | 17/10 |
+| MUC16 | -0.357 | 341 | 2398 | 341 | 2306 | 21/6 | 20/7 |
+
+**Rotation r15 — gse184585, MUC17 control (verdict SOLID, threshold 17.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.151 | 352 | 2366 | 352 | 2280 | 12/15 | 15/12 |
+| REG4 | +0.429 | 339 | 2399 | 339 | 2311 | 11/16 | 14/13 |
+| CLDN18 | +0.591 | 352 | 2380 | 352 | 2296 | 12/15 | 13/14 |
+| MUCL3 | +0.499 | 337 | 2380 | 337 | 2292 | 12/15 | 14/13 |
+| CR2 | -0.073 | 341 | 2394 | 341 | 2304 | 15/12 | 17/10 |
+| KRT20 | +0.208 | 339 | 2398 | 339 | 2312 | 12/15 | 16/11 |
+| MUC2 | -0.035 | 352 | 2371 | 352 | 2293 | 14/13 | 9/18 |
+| GSTM1 | +0.122 | 338 | 2385 | 338 | 2299 | 14/13 | 16/11 |
+| CEACAM5 | +0.426 | 351 | 2380 | 351 | 2296 | 13/14 | 15/12 |
+| CLCA1 | +0.099 | 352 | 2396 | 352 | 2310 | 14/13 | 17/10 |
+| MUC16 | -0.163 | 341 | 2380 | 341 | 2294 | 14/13 | 17/10 |
+
+**Rotation r16 — gse184585, MUCL3 control (verdict SOLID, threshold 17.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.386 | 350 | 2393 | 350 | 2305 | 11/16 | 18/9 |
+| REG4 | +0.162 | 349 | 2373 | 349 | 2285 | 13/14 | 9/18 |
+| CLDN18 | +0.608 | 352 | 2390 | 352 | 2302 | 11/16 | 14/13 |
+| MUC17 | +0.499 | 352 | 2388 | 352 | 2298 | 10/17 | 15/12 |
+| CR2 | -0.049 | 352 | 2393 | 352 | 2305 | 21/6 | 15/12 |
+| KRT20 | -0.029 | 338 | 2385 | 338 | 2299 | 13/14 | 9/18 |
+| MUC2 | -0.234 | 350 | 2365 | 350 | 2285 | 18/9 | 16/11 |
+| GSTM1 | +0.288 | 341 | 2391 | 341 | 2305 | 16/11 | 11/16 |
+| CEACAM5 | +0.281 | 334 | 2370 | 330 | 2294 | 14/13 | 13/14 |
+| CLCA1 | -0.110 | 335 | 2362 | 335 | 2300 | 11/16 | 15/12 |
+| MUC16 | -0.270 | 352 | 2381 | 352 | 2289 | 12/15 | 13/14 |
+
+**Rotation r17 — gse184585, CR2 control (verdict FRAGILE, threshold 28.57%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.120 | 663 | 1930 | 659 | 1912 | 11/14 | 11/14 |
+| REG4 | +0.154 | 655 | 1946 | 653 | 1930 | 9/16 | 13/12 |
+| CLDN18 | -0.029 | 657 | 1929 | 653 | 1917 | 10/15 | 11/14 |
+| MUC17 | -0.073 | 653 | 1915 | 651 | 1897 | 14/11 | 15/10 |
+| MUCL3 | -0.049 | 656 | 1937 | 654 | 1927 | 9/16 | 10/15 |
+| KRT20 | +0.220 | 668 | 1908 | 668 | 1890 | 11/14 | 10/15 |
+| MUC2 | +0.047 | 670 | 1918 | 668 | 1908 | 15/10 | 13/12 |
+| GSTM1 | -0.264 | 652 | 1925 | 646 | 1915 | 11/14 | 9/16 |
+| CEACAM5 | +0.011 | 652 | 1915 | 652 | 1913 | 15/10 | 10/15 |
+| CLCA1 | +0.170 | 655 | 1908 | 651 | 1902 | 9/16 | 11/14 |
+| MUC16 | +0.173 | 668 | 1919 | 666 | 1903 | 14/11 | 11/14 |
+
+**Rotation r18 — gse184585, KRT20 control (verdict FRAGILE, threshold 17.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.171 | 340 | 2400 | 340 | 2310 | 16/11 | 15/12 |
+| REG4 | +0.317 | 341 | 2381 | 341 | 2289 | 13/14 | 8/19 |
+| CLDN18 | -0.036 | 339 | 2397 | 339 | 2307 | 12/15 | 15/12 |
+| MUC17 | +0.208 | 339 | 2382 | 339 | 2298 | 16/11 | 16/11 |
+| MUCL3 | -0.029 | 346 | 2391 | 346 | 2307 | 13/14 | 17/10 |
+| CR2 | +0.220 | 352 | 2388 | 352 | 2298 | 10/17 | 17/10 |
+| MUC2 | +0.309 | 352 | 2390 | 352 | 2310 | 20/7 | 13/14 |
+| GSTM1 | +0.037 | 338 | 2385 | 338 | 2303 | 15/12 | 13/14 |
+| CEACAM5 | -0.101 | 335 | 2402 | 335 | 2314 | 12/15 | 15/12 |
+| CLCA1 | +0.743 | 337 | 2369 | 335 | 2303 | 11/16 | 8/19 |
+| MUC16 | +0.066 | 341 | 2381 | 341 | 2299 | 10/17 | 14/13 |
+
+**Rotation r19 — gse184585, MUC2 control (verdict SOLID, threshold 22.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.074 | 508 | 2229 | 508 | 2149 | 12/15 | 14/13 |
+| REG4 | +0.064 | 513 | 2242 | 513 | 2152 | 11/16 | 11/16 |
+| CLDN18 | -0.146 | 511 | 2214 | 511 | 2138 | 15/12 | 16/11 |
+| MUC17 | -0.035 | 511 | 2228 | 511 | 2144 | 10/17 | 13/14 |
+| MUCL3 | -0.234 | 507 | 2236 | 507 | 2144 | 18/9 | 14/13 |
+| CR2 | +0.047 | 514 | 2230 | 514 | 2146 | 14/13 | 13/14 |
+| KRT20 | +0.309 | 501 | 2226 | 501 | 2154 | 15/12 | 15/12 |
+| GSTM1 | -0.158 | 488 | 2215 | 488 | 2139 | 16/11 | 13/14 |
+| CEACAM5 | -0.090 | 503 | 2226 | 503 | 2144 | 18/9 | 12/15 |
+| CLCA1 | +0.529 | 501 | 2196 | 501 | 2118 | 15/12 | 16/11 |
+| MUC16 | +0.122 | 499 | 2227 | 499 | 2139 | 10/17 | 11/16 |
+
+**Rotation r20 — gse184585, GSTM1 control (verdict FRAGILE, threshold 17.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | +0.292 | 352 | 2406 | 352 | 2316 | 10/17 | 8/19 |
+| REG4 | +0.057 | 341 | 2387 | 341 | 2299 | 10/17 | 10/17 |
+| CLDN18 | +0.144 | 352 | 2390 | 352 | 2304 | 16/11 | 9/18 |
+| MUC17 | +0.122 | 340 | 2389 | 340 | 2305 | 13/14 | 19/8 |
+| MUCL3 | +0.288 | 352 | 2367 | 352 | 2281 | 14/13 | 13/14 |
+| CR2 | -0.264 | 348 | 2371 | 348 | 2285 | 6/21 | 9/18 |
+| KRT20 | +0.037 | 337 | 2378 | 337 | 2298 | 12/15 | 11/16 |
+| MUC2 | -0.158 | 350 | 2384 | 350 | 2300 | 11/16 | 16/11 |
+| CEACAM5 | -0.202 | 350 | 2390 | 350 | 2310 | 11/16 | 16/11 |
+| CLCA1 | +0.035 | 338 | 2365 | 338 | 2299 | 14/13 | 14/13 |
+| MUC16 | -0.213 | 341 | 2382 | 341 | 2300 | 12/15 | 13/14 |
+
+**Rotation r21 — gse184585, CEACAM5 control (verdict FRAGILE, threshold 40.00%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.165 | 1058 | 1668 | 1030 | 1614 | 14/13 | 12/15 |
+| REG4 | +0.321 | 1038 | 1684 | 1006 | 1642 | 11/16 | 14/13 |
+| CLDN18 | +0.319 | 1058 | 1673 | 1036 | 1627 | 14/13 | 12/15 |
+| MUC17 | +0.426 | 1039 | 1670 | 1015 | 1632 | 12/15 | 11/16 |
+| MUCL3 | +0.281 | 1064 | 1673 | 1036 | 1621 | 14/13 | 17/10 |
+| CR2 | +0.011 | 1049 | 1671 | 1023 | 1637 | 14/13 | 10/17 |
+| KRT20 | -0.101 | 1054 | 1674 | 1026 | 1622 | 13/14 | 11/16 |
+| MUC2 | -0.090 | 1047 | 1680 | 1019 | 1622 | 18/9 | 14/13 |
+| GSTM1 | -0.202 | 1058 | 1685 | 1032 | 1629 | 14/13 | 12/15 |
+| CLCA1 | -0.228 | 1049 | 1671 | 1021 | 1613 | 15/12 | 11/16 |
+| MUC16 | +0.204 | 1047 | 1679 | 1021 | 1617 | 8/19 | 9/18 |
+
+**Rotation r22 — gse184585, CLCA1 control (verdict FRAGILE, threshold 77.50%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.078 | 2231 | 521 | 2147 | 515 | 12/15 | 9/18 |
+| REG4 | +0.336 | 2202 | 513 | 2130 | 509 | 11/16 | 11/16 |
+| CLDN18 | -0.105 | 2199 | 522 | 2115 | 520 | 14/13 | 14/13 |
+| MUC17 | +0.099 | 2207 | 508 | 2143 | 506 | 14/13 | 16/11 |
+| MUCL3 | -0.110 | 2205 | 512 | 2131 | 508 | 16/11 | 19/8 |
+| CR2 | +0.170 | 2224 | 521 | 2140 | 515 | 14/13 | 17/10 |
+| KRT20 | +0.743 | 2218 | 517 | 2136 | 511 | 14/13 | 15/12 |
+| MUC2 | +0.529 | 2215 | 508 | 2135 | 506 | 12/15 | 9/18 |
+| GSTM1 | +0.035 | 2213 | 507 | 2135 | 505 | 14/13 | 12/15 |
+| CEACAM5 | -0.228 | 2202 | 513 | 2132 | 509 | 11/16 | 16/11 |
+| MUC16 | +0.041 | 2234 | 514 | 2152 | 510 | 16/11 | 17/10 |
+
+**Rotation r23 — gse184585, MUC16 control (verdict NON, threshold 20.93%)**
+
+| Analyzed flux | Spearman ρ vs control | F1 before | F1 after | F2 before | F2 after | D1 −/+ | D2 −/+ |
+|---|---|---|---|---|---|---|---|
+| PGC | -0.214 | 534 | 2267 | 534 | 2245 | 12/15 | 11/16 |
+| REG4 | -0.027 | 534 | 2185 | 534 | 2163 | 15/11 | 14/12 |
+| CLDN18 | -0.357 | 534 | 2262 | 534 | 2240 | 10/17 | 17/10 |
+| MUC17 | -0.163 | 534 | 2250 | 534 | 2228 | 10/17 | 12/15 |
+| MUCL3 | -0.270 | 517 | 2269 | 517 | 2247 | 14/13 | 12/15 |
+| CR2 | +0.173 | 534 | 2270 | 534 | 2248 | 13/14 | 14/13 |
+| KRT20 | +0.066 | 517 | 2253 | 517 | 2231 | 11/16 | 17/10 |
+| MUC2 | +0.122 | 517 | 2268 | 517 | 2246 | 13/14 | 12/15 |
+| GSTM1 | -0.213 | 517 | 2251 | 517 | 2229 | 13/14 | 18/9 |
+| CEACAM5 | +0.204 | 534 | 2270 | 534 | 2248 | 13/14 | 17/10 |
+| CLCA1 | +0.041 | 381 | 2268 | 381 | 2246 | 14/13 | 14/13 |
+
+— End of §8.122. —
+
 ### 8.5 Synthesis of the 4 versions — what moves, what does not move
 
 | | v1 (raw) | v2 (excluding purity) | v3 (+ correction) | v4 (+ excluding sex) |
@@ -34999,5 +35938,7 @@ petition e-8013 on 25 February 2027.
 - **5 Dec. 2026, 21:38 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `06945ffe`, §8.117–§8.118 (20th pair GSE205154 NO at 200 nulls, register 8 SOLID / 20 pairs; synthesis of the 19 pairs, no strong non-circular pattern, H0 not rejected), RELEASE v6.2-8.118 TO CREATE.** Zackary's go (permanent rule “Always github and pdf!!!”, approval cards approved for each push). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `1fa450f9` → new head `06945ffe` (4 commits: `9f63a316` (A — FR white book, README, 4 provenance, 2 sections); `e6272881` (B — EN white book); `d4fdbfa0` (C — 8 scripts, 6 results); `06945ffe` (MANIFEST_SHA256.txt); UTF-8 snapshot 5,684,943 bytes, 24 files). Contents: FR white book §8.1–§8.118 (34,719 lines, SHA `05a7f481…`), EN white book (33,626 lines, SHA `8aae21ee…`), FR PDF 1927 pages (51,467,997 bytes, SHA `367dedde…`), EN PDF 710 pages (38,388,621 bytes, SHA `bd74445d…`), MANIFEST 1,956 entries (SHA `4ecbf79b…`; 1,934 + 20 new paths + 2 debt entries regularised without re-push: §8.117 workflow and fluxes, already in the repository), remote verification 15/15 bit-for-bit match. `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. Release `v6.2-8.118`: FR PDF + EN PDF + TCGA tarball. This entry closes the “GitHub push to come” mention of the §8.117–§8.118 merge entry above.
 
 - **14 Dec. 2026: GSE310252 UNUSABLE AT THE STRATIFIED NULL, NAMED (§8.119); GSE205154 NO-STRATIFIED AT 200 NULLS ON METASTATIC OUTCOME (§8.120); VOPIMETOSTAT/DARAXONRASIB WATCH WITHOUT CLINICAL CHANGE (§8.121) — FRENCH PDF 1975 PAGES, ENGLISH PDF 731 PAGES.** Analysis verdicts, never predictions. (§8.119, Zackary's go 14 Dec. 18:51 “Do all of that”, protocol `PROTOCOL_8119_gse310252_stratifie.md` SHA `fb2223d6…`, gate applied at §3): machine audit before any freeze — no per-sample label in the held data nor in the GEO deposit (`!Sample_characteristics_ch1` = 1 distinct value out of 118, no deposited clinical file; source article: aggregate PurIST only, clinical variables under restricted Hartwig access, outside the zero budget; join demonstrated exact, max|diff| = 0.0): **UNUSABLE, named**, 0 runs, seeds 12201–12400 intact; non-substitutions named (PurIST/Moffitt computed by us set aside). Stratified count unchanged: **6 SOLID-stratified / 7 pairs tested**, 8th pair named unusable; ordinary register **8 SOLID / 20 pairs**. (§8.120, same go, frozen protocol `PROTOCOL_8120_gse205154_stratifie.md` SHA `a97fe3e3…` before any run, frozen reading): stratified null on metastatic outcome (liver 58/218, lung without liver 18/218, neither documented 142/218), 200 stratified nulls, extraction and independent verification gap 0: **NO-stratified** — real maxsep 0.2123, rank 190/201, 30/200 = 15.0% below the 0.07 floor; the measured selection does not by itself explain the ordinary NO of §8.117; capture vs cohort undecided; documented venue deviation: 16 seeds on GitHub after 4 local restarts, nulls byte-identical. (§8.121, same go, primary sources compared with §8.114): nothing clinical moved in 9 days — still no phase-3 NCT, no new TNG462-C102 data, Canada not submitted; Europe in procedures; results found in the literature, never predicted by the pipeline. Sections: `section_8.119_gse310252_stratifie.md` (263 lines, SHA `7b875321…`), `section_8.120_gse205154_stratifie.md` (786 lines, SHA `ce778ec7…`), `section_8.121_veille_vopimetostat.md` (298 lines, SHA `e3e4e4c5…`); provenance `PROVENANCE_8119.md` (SHA `d69ff29a…`), `PROVENANCE_8120.md` (SHA `08ef9290…`), `PROVENANCE_8121.md` (SHA `2cd921f8…`). EN translation wave 16 (16a §8.119: 327 numbers, 2 full SHAs, 19 truncated; 16b §8.120: 2026 numbers, 12 full SHAs, 23 truncated; 16c §8.121: 315 numbers), verified 0 difference (`verify_wave_11.py`). Merges: FR `fuse_8121.py` — white book 36,094 lines, SHA `0f681401…`; EN `fuse_8121_en.py` — 35,001 lines, SHA `def2b4e2…`; global check 805 full SHAs on each side, gap 0, 119 §8.x titles, 54 images. **French PDF** (`.src/` chain, WeasyPrint, systemd unit `pdf-build-8121`, END 22:44 Montreal time, 14 Dec., EXIT 0): **1975 A4 pages, 51732613 bytes, SHA-256 `cd55ffd4e6353462c7af774ca151819546419ebcba01698d8a7965bdbb71389f`**; cover §8.1–§8.121, “30/200” ×23, “INUTILISABLE” ×54, “6/7” ×82 (verified by reading the PDF on 14 Dec. 2026). **English PDF** (`.src/build_pdf_en.py` chain, no appendix, unit `pdf-build-en-8121`, END 22:47 Montreal time, 14 Dec., EXIT 0): **731 A4 pages, 38518960 bytes, SHA-256 `f00b5e237e3638c796843ee6f992f71ffc5e039d10aeb063de056b4768981b7e`**; cover §8.1–§8.121, “30/200” ×13, “UNUSABLE” ×27, “6/7” ×41. Repositories `tlogNext-pdac-phase2` (another AI), `universal-log-research` and Kaggle never touched; superseded §8.118 PDFs are not published. No remedy demonstrated. GitHub push to come (remote head `b77227d2`, MANIFEST 1,956 entries + §8.120 strata and 2 workflows debt to regularise); Release `v6.2-8.121` (FR PDF + EN PDF + TCGA tarball) to create. Note: this entry was added AFTER the PDF regeneration, as in previous publications — the PDFs do not contain it yet; it will be in the next publication's PDF.
+
+- **16 Dec. 2026, 18:00–18:07 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `5ac851e4`, §8.119–§8.121, RELEASE v6.2-8.121 PUBLISHED.** Zackary's go on 16 Dec. 17:56 (“Publish now”; permanent rule “Always github and pdf!!!”). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `b77227d2` → new head `5ac851e4` (4 commits: `74231d58` (A — FR white book, README, provenance/protocols, 3 sections); `bf8681fe` (B — EN white book); `1398f440` (C — scripts and results); `5ac851e4` (MANIFEST_SHA256.txt); UTF-8 snapshot 31 files). Contents: FR white book §8.1–§8.121 (36,096 lines, SHA `9efeef64…`), EN white book (35,003 lines, SHA `66b76ff6…`), MANIFEST 1,986 entries (SHA `0eaf6404…`; §8.120 strata + 2 workflows debt regularised), remote bit-for-bit verification (MANIFEST, white books, README). Release `v6.2-8.121`: https://github.com/FindPrint/tlogNext-cancer-pdac/releases/tag/v6.2-8.121 — FR PDF 1975 pages (SHA `cd55ffd4…`), EN PDF 731 pages (SHA `f00b5e23…`), TCGA tarball (SHA `c3dd138b…`), archive of the 200 §8.120 checkpoints in 4 parts by seeds (part1 s12401–s12450 SHA `9cd90051…`, part2 s12451–s12500 SHA `eb6b5ab6…`, part3 s12501–s12550 SHA `b96cb97e…`, part4 s12551–s12600 SHA `7572220b…`; complete local archive 295,723,089 bytes SHA `a03821f3…`, split because the browser upload limit refused the single file; the 4 parts together hold the 375 entries, internal manifest gap 0); GitHub digests matching for all 7 assets. `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. This entry closes the “GitHub push to come” mention of the §8.119–§8.121 merge entry above. Note: added AFTER the PDF regeneration — it will be in the next publication's PDF.
 
 *End of the initial version of the white book — 15 November 2026. The rest is measured.*
