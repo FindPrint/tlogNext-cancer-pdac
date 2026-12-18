@@ -1,0 +1,9 @@
+{
+  "n_scores_verifies": 4824,
+  "ecarts": [],
+  "ecarts_percentiles": [
+    "r13 pct 56.0 vs 56.00000000000001 diff 7.105e-15",
+    "r17 pct 58.0 vs 57.99999999999999 diff 7.105e-15"
+  ],
+  "verdict_verification": "ECART 0"
+}

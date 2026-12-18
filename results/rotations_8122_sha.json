@@ -1,0 +1,482 @@
+{
+ "r0_gse181273_PGC": {
+  "rotation": 0,
+  "paire": "gse181273",
+  "controle": "PGC",
+  "fichier": "pdac_8122_gse181273_rot_pgc.csv",
+  "sha256": "0f35d64568a5a81ff54723b47c130fa9b898243c7c0bf14ec2506e567cb7f66f",
+  "n": 61,
+  "graines": [
+   13001,
+   13200
+  ],
+  "graines_locales": [
+   13001,
+   13005
+  ],
+  "graines_github": [
+   13006,
+   13200
+  ]
+ },
+ "r1_gse181273_REG4": {
+  "rotation": 1,
+  "paire": "gse181273",
+  "controle": "REG4",
+  "fichier": "pdac_8122_gse181273_rot_reg4.csv",
+  "sha256": "9b9d268f51360439f32620e7d41704c17d8537593e5f277f3b158f69cf8b596a",
+  "n": 61,
+  "graines": [
+   13201,
+   13400
+  ],
+  "graines_locales": [
+   13201,
+   13205
+  ],
+  "graines_github": [
+   13206,
+   13400
+  ]
+ },
+ "r2_gse181273_CLDN18": {
+  "rotation": 2,
+  "paire": "gse181273",
+  "controle": "CLDN18",
+  "fichier": "pdac_8122_gse181273_rot_cldn18.csv",
+  "sha256": "008657a2255d40667078efe3ca2662b0bb48ea071fc8666f7f920564d7e53010",
+  "n": 61,
+  "graines": [
+   13401,
+   13600
+  ],
+  "graines_locales": [
+   13401,
+   13405
+  ],
+  "graines_github": [
+   13406,
+   13600
+  ]
+ },
+ "r3_gse181273_MUC17": {
+  "rotation": 3,
+  "paire": "gse181273",
+  "controle": "MUC17",
+  "fichier": "pdac_8122_gse181273_rot_muc17.csv",
+  "sha256": "71c1745536f2027f440415b261015d04225cf7ab8594808a0c5b8fb6b08c96ae",
+  "n": 61,
+  "graines": [
+   13601,
+   13800
+  ],
+  "graines_locales": [
+   13601,
+   13605
+  ],
+  "graines_github": [
+   13606,
+   13800
+  ]
+ },
+ "r4_gse181273_MUCL3": {
+  "rotation": 4,
+  "paire": "gse181273",
+  "controle": "MUCL3",
+  "fichier": "pdac_8122_gse181273_rot_mucl3.csv",
+  "sha256": "b0191c5dc9f00275a2ea9040db5f3577c4f160b05ba24999d5b0a6d407a87850",
+  "n": 61,
+  "graines": [
+   13801,
+   14000
+  ],
+  "graines_locales": [
+   13801,
+   13805
+  ],
+  "graines_github": [
+   13806,
+   14000
+  ]
+ },
+ "r5_gse181273_CR2": {
+  "rotation": 5,
+  "paire": "gse181273",
+  "controle": "CR2",
+  "fichier": "pdac_8122_gse181273_rot_cr2.csv",
+  "sha256": "af7da919276815b9e77a9657450be6362b45f80138ea2a7de95e067b110d94b8",
+  "n": 61,
+  "graines": [
+   14001,
+   14200
+  ],
+  "graines_locales": [
+   14001,
+   14005
+  ],
+  "graines_github": [
+   14006,
+   14200
+  ]
+ },
+ "r6_gse181273_KRT20": {
+  "rotation": 6,
+  "paire": "gse181273",
+  "controle": "KRT20",
+  "fichier": "pdac_8122_gse181273_rot_krt20.csv",
+  "sha256": "999dc7f42a46f799272c4d3a25800e9707472034e36400653623edfa55e08a7e",
+  "n": 61,
+  "graines": [
+   14201,
+   14400
+  ],
+  "graines_locales": [
+   14201,
+   14205
+  ],
+  "graines_github": [
+   14206,
+   14400
+  ]
+ },
+ "r7_gse181273_MUC2": {
+  "rotation": 7,
+  "paire": "gse181273",
+  "controle": "MUC2",
+  "fichier": "pdac_8122_gse181273_rot_muc2.csv",
+  "sha256": "abb01eae240ecb0724006ee6138b91d200bdf13480025fa54eba9c2d87497783",
+  "n": 61,
+  "graines": [
+   14401,
+   14600
+  ],
+  "graines_locales": [
+   14401,
+   14405
+  ],
+  "graines_github": [
+   14406,
+   14600
+  ]
+ },
+ "r8_gse181273_GSTM1": {
+  "rotation": 8,
+  "paire": "gse181273",
+  "controle": "GSTM1",
+  "fichier": "pdac_8122_gse181273_rot_gstm1.csv",
+  "sha256": "5549ac1b07ef3dd7c1071aa04dce30a91001827050f422e8624395d748854c4d",
+  "n": 61,
+  "graines": [
+   14601,
+   14800
+  ],
+  "graines_locales": [
+   14601,
+   14605
+  ],
+  "graines_github": [
+   14606,
+   14800
+  ]
+ },
+ "r9_gse181273_CEACAM5": {
+  "rotation": 9,
+  "paire": "gse181273",
+  "controle": "CEACAM5",
+  "fichier": "pdac_8122_gse181273_rot_ceacam5.csv",
+  "sha256": "4fb67c3587ac55e23782534ac510f333048e982e4dc963fd56488ad9d010d7c5",
+  "n": 61,
+  "graines": [
+   14801,
+   15000
+  ],
+  "graines_locales": [
+   14801,
+   14805
+  ],
+  "graines_github": [
+   14806,
+   15000
+  ]
+ },
+ "r10_gse181273_CLCA1": {
+  "rotation": 10,
+  "paire": "gse181273",
+  "controle": "CLCA1",
+  "fichier": "pdac_8122_gse181273_rot_clca1.csv",
+  "sha256": "9bd77462f3638a8e2201db682b66378c894780bb217e67268b957785df2a7290",
+  "n": 61,
+  "graines": [
+   15001,
+   15200
+  ],
+  "graines_locales": [
+   15001,
+   15005
+  ],
+  "graines_github": [
+   15006,
+   15200
+  ]
+ },
+ "r11_gse181273_MUC16": {
+  "rotation": 11,
+  "paire": "gse181273",
+  "controle": "MUC16",
+  "fichier": "pdac_8122_gse181273_rot_muc16.csv",
+  "sha256": "a20a685bd7266cb5e255eb7f85a80e5fb1e4c88a385b72408cb410ffad015cc6",
+  "n": 61,
+  "graines": [
+   15201,
+   15400
+  ],
+  "graines_locales": [
+   15201,
+   15205
+  ],
+  "graines_github": [
+   15206,
+   15400
+  ]
+ },
+ "r12_gse184585_PGC": {
+  "rotation": 12,
+  "paire": "gse184585",
+  "controle": "PGC",
+  "fichier": "pdac_8122_gse184585_rot_pgc.csv",
+  "sha256": "3e2ae0bd542f94283386a638c99489d0f345b7158ea2dce5b7b39b91eeca392e",
+  "n": 82,
+  "graines": [
+   15401,
+   15600
+  ],
+  "graines_locales": [
+   15401,
+   15405
+  ],
+  "graines_github": [
+   15406,
+   15600
+  ]
+ },
+ "r13_gse184585_REG4": {
+  "rotation": 13,
+  "paire": "gse184585",
+  "controle": "REG4",
+  "fichier": "pdac_8122_gse184585_rot_reg4.csv",
+  "sha256": "7060e9963668aaf2e5ffcdfc6fdd88235cd2256396bc4707849bcfe776c7d143",
+  "n": 82,
+  "graines": [
+   15601,
+   15800
+  ],
+  "graines_locales": [
+   15601,
+   15605
+  ],
+  "graines_github": [
+   15606,
+   15800
+  ]
+ },
+ "r14_gse184585_CLDN18": {
+  "rotation": 14,
+  "paire": "gse184585",
+  "controle": "CLDN18",
+  "fichier": "pdac_8122_gse184585_rot_cldn18.csv",
+  "sha256": "a44eb5edcfba403229462debc7870f566038ad85cab595135168c5355b4541b7",
+  "n": 82,
+  "graines": [
+   15801,
+   16000
+  ],
+  "graines_locales": [
+   15801,
+   15805
+  ],
+  "graines_github": [
+   15806,
+   16000
+  ]
+ },
+ "r15_gse184585_MUC17": {
+  "rotation": 15,
+  "paire": "gse184585",
+  "controle": "MUC17",
+  "fichier": "pdac_8122_gse184585_rot_muc17.csv",
+  "sha256": "b5a564b4fcd109567935063dd7765f05350d2086bb20c3c25bca3b86b397e526",
+  "n": 82,
+  "graines": [
+   16001,
+   16200
+  ],
+  "graines_locales": [
+   16001,
+   16005
+  ],
+  "graines_github": [
+   16006,
+   16200
+  ]
+ },
+ "r16_gse184585_MUCL3": {
+  "rotation": 16,
+  "paire": "gse184585",
+  "controle": "MUCL3",
+  "fichier": "pdac_8122_gse184585_rot_mucl3.csv",
+  "sha256": "9bc49ce9eea3162072caa6d5eb5b9406e11cde7114930b26648a365005465e80",
+  "n": 82,
+  "graines": [
+   16201,
+   16400
+  ],
+  "graines_locales": [
+   16201,
+   16205
+  ],
+  "graines_github": [
+   16206,
+   16400
+  ]
+ },
+ "r17_gse184585_CR2": {
+  "rotation": 17,
+  "paire": "gse184585",
+  "controle": "CR2",
+  "fichier": "pdac_8122_gse184585_rot_cr2.csv",
+  "sha256": "968e416489a5dc891fbb49f3b35a1fe714701199610a0f62f171c3c1c1d23220",
+  "n": 82,
+  "graines": [
+   16401,
+   16600
+  ],
+  "graines_locales": [
+   16401,
+   16405
+  ],
+  "graines_github": [
+   16406,
+   16600
+  ]
+ },
+ "r18_gse184585_KRT20": {
+  "rotation": 18,
+  "paire": "gse184585",
+  "controle": "KRT20",
+  "fichier": "pdac_8122_gse184585_rot_krt20.csv",
+  "sha256": "924bfc36e455a53a6b6356c15b2b0d0116492af02c57d02ca2afa102d2048e95",
+  "n": 82,
+  "graines": [
+   16601,
+   16800
+  ],
+  "graines_locales": [
+   16601,
+   16605
+  ],
+  "graines_github": [
+   16606,
+   16800
+  ]
+ },
+ "r19_gse184585_MUC2": {
+  "rotation": 19,
+  "paire": "gse184585",
+  "controle": "MUC2",
+  "fichier": "pdac_8122_gse184585_rot_muc2.csv",
+  "sha256": "00872e4142828d41618ecfb8e3b33db62a1064c542e12f9f18fc6b473716dfd1",
+  "n": 82,
+  "graines": [
+   16801,
+   17000
+  ],
+  "graines_locales": [
+   16801,
+   16805
+  ],
+  "graines_github": [
+   16806,
+   17000
+  ]
+ },
+ "r20_gse184585_GSTM1": {
+  "rotation": 20,
+  "paire": "gse184585",
+  "controle": "GSTM1",
+  "fichier": "pdac_8122_gse184585_rot_gstm1.csv",
+  "sha256": "0784b6e7110399c7cd43807aca1f5bd58e9b6002675414da0a697b956c400687",
+  "n": 82,
+  "graines": [
+   17001,
+   17200
+  ],
+  "graines_locales": [
+   17001,
+   17005
+  ],
+  "graines_github": [
+   17006,
+   17200
+  ]
+ },
+ "r21_gse184585_CEACAM5": {
+  "rotation": 21,
+  "paire": "gse184585",
+  "controle": "CEACAM5",
+  "fichier": "pdac_8122_gse184585_rot_ceacam5.csv",
+  "sha256": "358ea344fc65e3d3a5f6bcce47b60ab0050557a05e4e053b89fbcf1ea53ff7d9",
+  "n": 82,
+  "graines": [
+   17201,
+   17400
+  ],
+  "graines_locales": [
+   17201,
+   17205
+  ],
+  "graines_github": [
+   17206,
+   17400
+  ]
+ },
+ "r22_gse184585_CLCA1": {
+  "rotation": 22,
+  "paire": "gse184585",
+  "controle": "CLCA1",
+  "fichier": "pdac_8122_gse184585_rot_clca1.csv",
+  "sha256": "dbbcdf84a06d65fd406b6fe23dbd8411153462949389dceffaf91cc102026322",
+  "n": 82,
+  "graines": [
+   17401,
+   17600
+  ],
+  "graines_locales": [
+   17401,
+   17405
+  ],
+  "graines_github": [
+   17406,
+   17600
+  ]
+ },
+ "r23_gse184585_MUC16": {
+  "rotation": 23,
+  "paire": "gse184585",
+  "controle": "MUC16",
+  "fichier": "pdac_8122_gse184585_rot_muc16.csv",
+  "sha256": "60dd596e2a7b3d1f92d04dfe25adcaa68789c04d3ed0e7b09d22bd9f8718459a",
+  "n": 82,
+  "graines": [
+   17601,
+   17800
+  ],
+  "graines_locales": [
+   17601,
+   17605
+  ],
+  "graines_github": [
+   17606,
+   17800
+  ]
+ }
+}
