@@ -1,0 +1,82 @@
+# §8.126 — 21e paire PDAC : CPTAC-3 (GDC RNA-seq), jugement à 200 nuls.
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Protocole gelé : PROTOCOL_8126_21e_paire.md (SHA consigné au rapport de gel).
+# Design : porte locale (réel + 10 nuls graines 26001-26010, hors YAML) ;
+# jugement 200 nuls graines 26011-26210 = GitHub 26011-26200 (190, ce YAML,
+# 19 blocs de 10) + ancre locale 26201-26210 (10, hors YAML).
+# Porte d'équivalence : le job « porte » vérifie les SHA du pipeline, du
+# builder et du CSV de flux, construit le nul graine 26001 sur le runner et
+# compare son SHA-256 au SHA local gelé ci-dessous ; la matrice ne démarre
+# que si la porte passe (needs). Matrice : 19 jobs (limite GitHub 256).
+# Artefacts master_results.json.gz, rétention 7 jours.
+name: pipeline-nulls-lot-8126-21e-paire
+
+on:
+  workflow_dispatch:
+
+jobs:
+  porte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "6755ade8c72c1cb1fe7f82f549808fdc422b5be705f6d986e39d89c8b2ffef73  data_flux/pdac_8126_cptac_fluxes.csv" | sha256sum -c -
+      - name: Porte d'équivalence — nul s26001 identique octet à octet au local
+        run: |
+          python3 scripts/build_null_894.py --real data_flux/pdac_8126_cptac_fluxes.csv --seed 26001 --control step --out /tmp/nul_s26001.csv
+          echo "3428a31663979c02d88b034be0620e03f04bdf934e5c3d11944012a1da2eeda4  /tmp/nul_s26001.csv" | sha256sum -c -
+
+  nulls:
+    needs: porte
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "6755ade8c72c1cb1fe7f82f549808fdc422b5be705f6d986e39d89c8b2ffef73  data_flux/pdac_8126_cptac_fluxes.csv" | sha256sum -c -
+      - name: Construire et lancer les nuls du bloc (v6.2 fast)
+        run: |
+          FIRST=$(( 26011 + ${{ matrix.block }} * 10 ))
+          LAST=$(( FIRST + 9 ))
+          for SEED in $(seq $FIRST $LAST); do
+            python3 scripts/build_null_894.py --real data_flux/pdac_8126_cptac_fluxes.csv --seed "$SEED" --control step --out "data_flux/pdac_8126_cptac_fluxes.nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/pdac_8126_cptac_fluxes.nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8126_nul_s${SEED}"
+          done
+          COUNT=$(ls results_fast_gha_8126_nul_s*/master_results.json | wc -l)
+          echo "master_results: $COUNT/10"
+          test "$COUNT" = "10"
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8126_nul_s*/master_results.json
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8126-b${{ matrix.block }}
+          path: results_fast_gha_8126_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
