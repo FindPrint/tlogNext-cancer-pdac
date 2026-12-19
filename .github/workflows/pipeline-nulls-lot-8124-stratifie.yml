@@ -1,0 +1,126 @@
+# §8.124 — CLDN18 sous nul stratifié par sous-type (falsification §8.123).
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Protocole gelé : PROTOCOL_8124_cldn18_stratifie.md, SHA-256
+# 742432b03da74cd5803a0198bfbec893cd6d887c9cada3e1e5c93a01ce2fcdfd.
+# 3 rotations CLDN18 (r0 TCGA_v4, r1 ICGC, r2 GSE313117), 200 nuls
+# stratifiés par rotation (builder 895, --control CLDN18, strates
+# permutées strates_8124_<paire>.csv). Graines rotation r :
+# 22001+r*200 .. 22200+r*200 ; GitHub : les 188 dernières du bloc
+# (22013+r*200 .. 22200+r*200), les 12 premières = ancre locale.
+# Porte d'équivalence : SHA du pipeline, du builder 895, des 3 CSV et
+# des 3 fichiers de strates ; nul stratifié r0 s22001 reconstruit sur
+# le runner comparé au SHA local gelé. Matrice unique 3 rotations x
+# 13 blocs de 15 graines (dernier bloc 8 graines) = 39 jobs (limite
+# GitHub 256). Artefacts master_results.json.gz, rétention 7 jours.
+name: pipeline-nulls-lot-8124-stratifie
+
+on:
+  workflow_dispatch:
+
+jobs:
+  porte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2  scripts/build_null_895_stratifie.py" | sha256sum -c -
+          echo "46c6c006265d7b61fa4ee17fc44c411cb068621875d2173a4f5444d688854a28  data_flux/pdac_8124_tcga_v4_rot_cldn18.csv" | sha256sum -c -
+          echo "e4ed54c2abb1295efaa7e2da25b462f90651ee315725770e26c9972e27bd31f4  data_flux/pdac_8124_icgc_rot_cldn18.csv" | sha256sum -c -
+          echo "f64db6cc2d562fe49493c0ac8c9ba87ec189352025804f0c334314a98fea5fb3  data_flux/pdac_8124_gse313117_rot_cldn18.csv" | sha256sum -c -
+          echo "e922cde212d4cb5fe5daa8d8b8b454b0b4ffd3b7e33f1138f12ab636f9371018  data_flux/strates_8124_tcga_v4.csv" | sha256sum -c -
+          echo "acece5cbc279f632c2654458d5c36b5db82a2d3baf38149f2dfdbdc19eed69dd  data_flux/strates_8124_icgc.csv" | sha256sum -c -
+          echo "24b593a2ceec3bfe748fd6545ea85f52185512553286f91224f0feb69e1afce0  data_flux/strates_8124_gse313117.csv" | sha256sum -c -
+      - name: Porte d'équivalence — nul stratifié r0 s22001 identique octet à octet au local
+        run: |
+          python3 scripts/build_null_895_stratifie.py --real data_flux/pdac_8124_tcga_v4_rot_cldn18.csv --seed 22001 --control CLDN18 --strata data_flux/strates_8124_tcga_v4.csv --out /tmp/nul_8124_r0_s22001.csv
+          echo "8115e6ad1176ca77ebd821cb37f7e68d111a91c7b8ee4a7c86718e5f9c860185  /tmp/nul_8124_r0_s22001.csv" | sha256sum -c -
+
+  nulls:
+    needs: porte
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        rotation: [0, 1, 2]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+        include:
+          - rotation: 0
+            paire: tcga_v4
+            fichier: pdac_8124_tcga_v4_rot_cldn18.csv
+            strates: strates_8124_tcga_v4.csv
+            premier_github: 22013
+            dernier_github: 22200
+            sha_csv: 46c6c006265d7b61fa4ee17fc44c411cb068621875d2173a4f5444d688854a28
+            sha_strates: e922cde212d4cb5fe5daa8d8b8b454b0b4ffd3b7e33f1138f12ab636f9371018
+          - rotation: 1
+            paire: icgc
+            fichier: pdac_8124_icgc_rot_cldn18.csv
+            strates: strates_8124_icgc.csv
+            premier_github: 22213
+            dernier_github: 22400
+            sha_csv: e4ed54c2abb1295efaa7e2da25b462f90651ee315725770e26c9972e27bd31f4
+            sha_strates: acece5cbc279f632c2654458d5c36b5db82a2d3baf38149f2dfdbdc19eed69dd
+          - rotation: 2
+            paire: gse313117
+            fichier: pdac_8124_gse313117_rot_cldn18.csv
+            strates: strates_8124_gse313117.csv
+            premier_github: 22413
+            dernier_github: 22600
+            sha_csv: f64db6cc2d562fe49493c0ac8c9ba87ec189352025804f0c334314a98fea5fb3
+            sha_strates: 24b593a2ceec3bfe748fd6545ea85f52185512553286f91224f0feb69e1afce0
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2  scripts/build_null_895_stratifie.py" | sha256sum -c -
+          echo "${{ matrix.sha_csv }}  data_flux/${{ matrix.fichier }}" | sha256sum -c -
+          echo "${{ matrix.sha_strates }}  data_flux/${{ matrix.strates }}" | sha256sum -c -
+
+      - name: Construire et lancer les nuls stratifiés du bloc (v6.2 fast)
+        run: |
+          FIRST=$(( ${{ matrix.premier_github }} + ${{ matrix.block }} * 15 ))
+          LAST=$(( FIRST + 14 ))
+          if [ "$LAST" -gt "${{ matrix.dernier_github }}" ]; then LAST=${{ matrix.dernier_github }}; fi
+          EXPECT=$(( LAST - FIRST + 1 ))
+          for SEED in $(seq $FIRST $LAST); do
+            python3 scripts/build_null_895_stratifie.py --real "data_flux/${{ matrix.fichier }}" --seed "$SEED" --control CLDN18 --strata "data_flux/${{ matrix.strates }}" --out "data_flux/${{ matrix.fichier }}.nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/${{ matrix.fichier }}.nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8124_r${{ matrix.rotation }}_nul_s${SEED}"
+          done
+          COUNT=$(ls results_fast_gha_8124_r${{ matrix.rotation }}_nul_s*/master_results.json | wc -l)
+          echo "master_results: $COUNT/$EXPECT"
+          test "$COUNT" = "$EXPECT"
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8124_r${{ matrix.rotation }}_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8124-r${{ matrix.rotation }}-b${{ matrix.block }}
+          path: results_fast_gha_8124_r${{ matrix.rotation }}_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
