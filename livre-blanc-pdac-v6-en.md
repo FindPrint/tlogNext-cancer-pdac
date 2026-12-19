@@ -296,6 +296,7 @@ Confirmed tlog28 inventory: real data present = TCGA PAAD via cBioPortal (RNA-se
 | 126 | 14 Dec. 2026 | **GSE205154 discrimination: stratified null on metastatic outcome — NO-stratified at 200 nulls (§8.120)** (outcome variable held: liver 58/218, lung without liver 18/218, neither documented 142/218; frozen protocol SHA `a97fe3e3…` before any run, frozen reading; documented venue deviation: 16 seeds on GitHub after 4 local restarts, nulls byte-identical): real maxsep 0.2123, rank 190/201, **30/200 = 15.0%** below the 0.07 floor — NO-stratified; the measured selection does not by itself explain the ordinary NO of §8.117; capture vs cohort undecided. Ordinary register unchanged: **8 SOLID / 20 pairs**. Detail in §8.120. |
 | 127 | 14 Dec. 2026 | **Vopimetostat/daraxonrasib watch (§8.121)** (compared with §8.114 of 5 Dec., primary sources): **nothing clinical moved in 9 days** — still no phase-3 NCT, no new TNG462-C102 data (latest figure ORR 82% = 18/22, 20 August 2026 cutoff), Canada still not submitted; Europe: national procedures under way (Norway 7 Dec., Poland 10 Dec., France common-law HAS after the laboratory declined early access), no new availability country. Results found in the literature, never predicted by the pipeline. Detail in §8.121. |
 | 128 | 17 Dec. 2026 | **Control rotation on the FRAGILE pairs GSE181273 and GSE184585 (§8.122)** (go 16 Dec. 18:11; frozen protocol SHA `89115c2d…` before any construction; 24 rotations = 12 fluxes × 2 pairs, each flux control in turn, never analysed; 4,824 runs = 24 real + 4,800 fresh nulls seeds 13001–17800; equivalence gate passed twice, GitHub matrix split 156+156 after the 256 limit refusal, deviation named): **6 SOLID / 9 FRAGILE / 9 NO** over 24 rotations — GSE184585 holds under almost every control (5 SOLID, 6 FRAGILE, MUC16 the only NO; under CLDN18, 200/200 nulls below the floor, real 0.4725); GSE181273 depends on the control (1 SOLID CLDN18 197/200, 3 FRAGILE, 8 NO; under PGC the real falls below the null median, rank 38/201); CLDN18 the only control SOLID on both pairs; extraction of 4,824 scores verified gap 0. Ordinary register unchanged by construction: **8 SOLID / 20 pairs**. Detail in §8.122. |
+| 129 | 18 Dec. 2026 | **CLDN18 as control on the SOLID pairs, with REG4 couple arm (§8.123)** (go 18 Dec. 06:19; frozen protocol SHA `5da63501…` before any construction; 12 rotations = 5 independent cohorts × 2 controls (CLDN18, REG4) + 2 non-independent TCGA secondary arms, control never analyzed, CLDN18 joined by sample barcode to the secondary arms after an alignment audit; 2,412 runs = 12 real + 2,400 fresh nulls seeds 18001–20400; GitHub run 50285632563, equivalence gate passed, 157/157 jobs): **11 SOLID / 1 FRAGILE / 0 NO** — CLDN18 SOLID on the 5 independent cohorts (200/200 nulls below the floor and rank 201/201 everywhere, reals 0.4957–0.8955): CLDN18 carries the structure in general, the (KRAS, CLDN18) couple becomes a pair of reference orders; paired REG4 SOLID 5/5 (0.5125–0.8174); secondary arm: IMMUNE SOLID (0.5686), PARP FRAGILE (0.2779, 156/200 below the floor, rank 196/201); MC discordances named (r10, r11); extraction of 2,412 scores verified gap 0. Ordinary register unchanged by construction: **8 SOLID / 20 pairs**. Detail in §8.123. |
 
 ---
 
@@ -314,10 +315,11 @@ Completed on 5 December 2026 with the §8.115–§8.116 verdicts (19th pair GSE1
 Completed on 5 December 2026 with the §8.117–§8.118 verdicts (20th pair GSE205154 NO at 200 nulls, register 8 SOLID / 20 pairs judged; synthesis of the 19 pairs: no strong non-circular pattern, H0 not rejected).
 Completed on 14 December 2026 with the §8.119–§8.121 verdicts (GSE310252 unusable at the stratified null, named — stratified count 6/7 tested; GSE205154 NO-stratified at 200 nulls, the measured selection does not by itself explain the ordinary NO; vopimetostat watch: nothing clinical moved in 9 days).
 Completed on 17 December 2026 with the §8.122 verdict (control rotation on the two FRAGILE pairs: 6 SOLID / 9 FRAGILE / 9 NO over 24 rotations; GSE184585 holds under almost every control, GSE181273 depends on the control; CLDN18 the only control SOLID on both pairs; ordinary register unchanged 8/20).
+Completed on 18 December 2026 with the §8.123 verdict (CLDN18 as control on the SOLID pairs, REG4 couple arm: 11 SOLID / 1 FRAGILE / 0 NO over 12 rotations; CLDN18 SOLID on the 5 independent cohorts, paired REG4 SOLID 5/5, PARP FRAGILE; CLDN18 carries the structure in general; ordinary register unchanged 8/20).
 
 Project: find a remedy for pancreatic cancer (PDAC) with the
 UNIVERSAL_LOG pipeline. Single repository: `FindPrint/tlogNext-cancer-pdac` (public).
-White book: `livre-blanc-pdac-v6.md`, 35,944 lines (§8.122 version, 17 December 2026). Working version of the pipeline: **v6.2** (SHA
+White book: `livre-blanc-pdac-v6.md`, 36,479 lines (§8.123 version, 18 December 2026). Working version of the pipeline: **v6.2** (SHA
 `f07567c4…`, deterministic, jitter 0); reference version: v6.1.
 Mandate from Zackary (15 Nov. 2026): "Continue until you find a
 remedy". Honest framework, held throughout the document: a "remedy" is a
@@ -411,7 +413,7 @@ the real exceeds the null p95 AND if ≥ 95% of the real − null gaps exceed
 - **Survival outside KRAS**: TGFB2, HLA-G and the combined 7-gene score
   predict survival like CA125 (3/8 tested), but none rises with
   KRAS in ≥ 2/3 cohorts.
-- **Levels of proof**: A2-distrib 7/19 PDAC pairs (8/20 counting HP35; §8.101.7 reading, denominator = 20 pairs judged: 7/20 and 8/20; 20th pair GSE205154 NO at 200 nulls, §8.117) vs classic A2 13/20 — the two readings coexist; the 200-null distribution is the most demanding; the stratified null (§8.106, §8.113) is the hardest test to date: 6/7 testable SOLID pairs survive it under each variant, ICGC does not; the 8th SOLID pair, GSE310252, is unusable at the stratified null for lack of a free per-sample label (§8.119); GSE205154 stays NO-stratified on metastatic outcome (30/200 below the floor, §8.120) — the measured selection does not by itself explain its ordinary NO; synthesis of the 19 pairs (§8.118): no strong non-circular pattern, H0 not rejected; control rotation on the FRAGILE pairs (§8.122): GSE184585 survives the change of lens (5 SOLID, 6 FRAGILE, 1 NO over 12 rotations), GSE181273 is carried by a subset of controls (1 SOLID, 3 FRAGILE, 8 NO), CLDN18 the only control SOLID on both pairs — register unchanged 8/20.
+- **Levels of proof**: A2-distrib 7/19 PDAC pairs (8/20 counting HP35; §8.101.7 reading, denominator = 20 pairs judged: 7/20 and 8/20; 20th pair GSE205154 NO at 200 nulls, §8.117) vs classic A2 13/20 — the two readings coexist; the 200-null distribution is the most demanding; the stratified null (§8.106, §8.113) is the hardest test to date: 6/7 testable SOLID pairs survive it under each variant, ICGC does not; the 8th SOLID pair, GSE310252, is unusable at the stratified null for lack of a free per-sample label (§8.119); GSE205154 stays NO-stratified on metastatic outcome (30/200 below the floor, §8.120) — the measured selection does not by itself explain its ordinary NO; synthesis of the 19 pairs (§8.118): no strong non-circular pattern, H0 not rejected; control rotation on the FRAGILE pairs (§8.122): GSE184585 survives the change of lens (5 SOLID, 6 FRAGILE, 1 NO over 12 rotations), GSE181273 is carried by a subset of controls (1 SOLID, 3 FRAGILE, 8 NO), CLDN18 the only control SOLID on both pairs — register unchanged 8/20; CLDN18 as control on the SOLID pairs (§8.123): SOLID on the 5 independent cohorts (200/200 nulls below the floor, rank 201/201 everywhere), paired REG4 SOLID 5/5, secondary arm IMMUNE SOLID and PARP FRAGILE (156/200) — CLDN18 carries the structure in general, the (KRAS, CLDN18) couple is a pair of reference orders, register unchanged 8/20.
 
 ## 5. Clinical positives — found in the literature, never predicted by the pipeline
 
@@ -452,10 +454,10 @@ literature, not from the pipeline. The pipeline predicted none of them.
 | Co-expression blocks | 3 cohorts + 4th core, never in the nulls | Tested at the stratified null on the SOLID pairs: 6/7 survive under each variant (§8.113), ICGC falls |
 | PRMT5 follows MTAP | 4 confirmations + genome-wide pan-cancer scan rank 9/17,916 (§8.114) | Pancreas alone underpowered (n = 47); newer DepMap |
 | MTAP level step | Consolidated at 200 nulls: SOLID on S_sep, 191/200 under the floor (§8.116, outside the register) | Stratified nulls, another step metric |
-| 8/20 SOLID at 200 nulls (7/19 PDAC pairs + HP35) | 20 pairs × 200 nulls, frozen rule §8.93 §4; 20th pair GSE205154 NO (§8.117) and NO-stratified on outcome (30/200, §8.120); stratified null: 6/7 SOLID-stratified under each variant (§8.113), ICGC FRAGILE-stratified, GSE310252 unusable for lack of free labels (§8.119); synthesis §8.118: no strong non-circular pattern; control rotation (§8.122): 6 SOLID / 9 FRAGILE / 9 NO over 24 rotations of the two FRAGILE pairs, CLDN18 the only control SOLID on both pairs | Therapeutic validation done and failed (§8.112); a free organoid dataset n ≥ 40 with measured AUC |
+| 8/20 SOLID at 200 nulls (7/19 PDAC pairs + HP35) | 20 pairs × 200 nulls, frozen rule §8.93 §4; 20th pair GSE205154 NO (§8.117) and NO-stratified on outcome (30/200, §8.120); stratified null: 6/7 SOLID-stratified under each variant (§8.113), ICGC FRAGILE-stratified, GSE310252 unusable for lack of free labels (§8.119); synthesis §8.118: no strong non-circular pattern; control rotation (§8.122): 6 SOLID / 9 FRAGILE / 9 NO over 24 rotations of the two FRAGILE pairs, CLDN18 the only control SOLID on both pairs; CLDN18 on the SOLID pairs (§8.123): 11 SOLID / 1 FRAGILE / 0 NO over 12 rotations, CLDN18 and REG4 SOLID on the 5 independent cohorts, PARP FRAGILE | Therapeutic validation done and failed (§8.112); a free organoid dataset n ≥ 40 with measured AUC |
 | Daraxonrasib / vopimetostat | Published trials (phase III / phase 1-2) | Randomised phase 3 1H 2027 (vopimetostat), RASolute 303/304 |
 | No remedy demonstrated by the pipeline | All the batches above | A new batch with new data (not a re-run: v6.2 is deterministic) |
-Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direct tests, survival): see §8.104; 18th pair GSE310252: §8.109–§8.110, stratified unusable §8.119; 19th pair GSE181273 FRAGILE: §8.115; 20th pair GSE205154 NO: §8.117, NO-stratified §8.120; synthesis of the 19 pairs: §8.118; vopimetostat/daraxonrasib watch: §8.121; real-vs-null histograms of the 17 pairs: §8.108. Control rotations on the FRAGILE pairs: §8.122.
+Full evidence matrix for the 17 pairs (classic, 10- and 200-null verdicts, direct tests, survival): see §8.104; 18th pair GSE310252: §8.109–§8.110, stratified unusable §8.119; 19th pair GSE181273 FRAGILE: §8.115; 20th pair GSE205154 NO: §8.117, NO-stratified §8.120; synthesis of the 19 pairs: §8.118; vopimetostat/daraxonrasib watch: §8.121; real-vs-null histograms of the 17 pairs: §8.108. Control rotations on the FRAGILE pairs: §8.122. CLDN18 as control on the SOLID pairs, REG4 couple arm: §8.123.
 
 ## 7. What is in progress and what is missing
 
@@ -35718,6 +35720,537 @@ For each rotation: the 11 analyzed fluxes (the control is never analyzed), their
 
 — End of §8.122. —
 
+### 8.123 CLDN18 as control on the SOLID pairs, with REG4 couple arm: CLDN18 holds on the 5 independent cohorts (5 SOLID), REG4 too (5 SOLID), the secondary arm gives 1 SOLID (IMMUNE) and 1 FRAGILE (PARP); ordinary register unchanged 8/20 (18 December 2026)
+
+## Verdict first
+
+**In one simple sentence: when tumors are ordered by increasing CLDN18 instead of ordering them by KRAS, the structure that the pipeline measures survives on the five already solid independent cohorts — CLDN18 was therefore not only a rescue of the two fragile pairs of §8.122, it is an order that carries the structure in general.**
+
+The detail of the verdict, rotation by rotation (frozen rule §8.93 §4, floor 0.07, 200 nulls per rotation):
+
+| Rotation | Cohort | Control | Real (maxsep) | Median of nulls | p95 of nulls | Nulls below the floor | Rank /201 | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| 0 | tcga_v4 (n=178) | CLDN18 | 0.8709 | 0.1817 | 0.2605 | 200/200 (100.0%) | 201 | **SOLID** |
+| 1 | icgc (n=70) | CLDN18 | 0.6334 | 0.2526 | 0.3388 | 200/200 (100.0%) | 201 | **SOLID** |
+| 2 | gse57495 (n=63) | CLDN18 | 0.8955 | 0.2567 | 0.4101 | 200/200 (100.0%) | 201 | **SOLID** |
+| 3 | gse313117 (n=79) | CLDN18 | 0.4957 | 0.2420 | 0.3388 | 200/200 (100.0%) | 201 | **SOLID** |
+| 4 | gse310252 (n=118) | CLDN18 | 0.8566 | 0.2082 | 0.2983 | 200/200 (100.0%) | 201 | **SOLID** |
+| 5 | tcga_v4 (n=178) | REG4 | 0.6875 | 0.1855 | 0.2703 | 200/200 (100.0%) | 201 | **SOLID** |
+| 6 | icgc (n=70) | REG4 | 0.5885 | 0.2380 | 0.3333 | 200/200 (100.0%) | 201 | **SOLID** |
+| 7 | gse57495 (n=63) | REG4 | 0.8121 | 0.2559 | 0.3902 | 200/200 (100.0%) | 201 | **SOLID** |
+| 8 | gse313117 (n=79) | REG4 | 0.5125 | 0.2457 | 0.3450 | 200/200 (100.0%) | 201 | **SOLID** |
+| 9 | gse310252 (n=118) | REG4 | 0.8174 | 0.2077 | 0.2942 | 200/200 (100.0%) | 201 | **SOLID** |
+| 10 | immune_tcga (n=178) | CLDN18 | 0.5686 | 0.1907 | 0.3309 | 200/200 (100.0%) | 201 | **SOLID** |
+| 11 | parp_tcga (n=178) | CLDN18 | 0.2779 | 0.1823 | 0.2466 | 156/200 (78.0%) | 196 | **FRAGILE** |
+
+What these numbers mean, and what they do not mean:
+
+- **Primary CLDN18 arm (rotations 0–4): 5 SOLID out of 5.** On each cohort, the real is above the 200 nulls (rank 201/201) and the 200 nulls are below the floor (real − null gap > 0.07 against 200/200). According to the frozen reading before the runs, this is the first of the two possible readings: CLDN18 carries the structure in general; the couple (KRAS, CLDN18) becomes a pair of reference orders. The inverse reading (CLDN18 effect specific to the two fragile pairs of §8.122) is ruled out by these data.
+- **REG4 couple arm (rotations 5–9): 5 SOLID out of 5.** REG4, which was FRAGILE on the two pairs of §8.122, holds here on the five solid cohorts, also at 200/200 below the floor and rank 201/201 everywhere. The two paired lenses (CLDN18 and REG4) therefore give the same verdict on each primary cohort; they differ by their thresholds and their F1/F2, read pair by pair below — this is chain information, not a disagreement.
+- **Secondary arm (rotations 10–11, same TCGA cohort as rotation 0, descriptive and not independent): IMMUNE SOLID, PARP FRAGILE.** The CLDN18 order also structures the immune fluxes of the same cohort (real 0.5686, 200/200). On the PARP fluxes, the real (0.2779) is above the p95 of the nulls (0.2466) and at rank 196/201, but only 156/200 nulls (78.0%) are below the floor: the tail of the nulls bites the floor, verdict FRAGILE. These two rotations never count as additional cohorts.
+- **Ordinary register unchanged: 8 SOLID / 20 pairs.** The rotations analyze existing pairs, they do not re-judge the pairs. No remedy is demonstrated by this lot; the threshold does not predict the therapeutic response (§8.112, not retested here). No clinical claim.
+- **Independent verification: gap 0.** The 2,412 scores were re-extracted by an independent path (hand-written percentiles, Spearman by scipy): 0 gap on maxsep, MC, verdicts, ranks and counts; 0 percentile gap. The lot is complete: 12 reals + 2,400 nulls, none missing.
+
+## Reading guide
+
+This section answers a precise question, written before the runs: on the pairs already SOLID under the KRAS order (`step`), does the structure survive when the control order becomes CLDN18? Each rotation orders the samples of a cohort by the increasing control flux (CLDN18 or REG4), removes this flux from the analyzed fluxes, then the v6.2 pipeline measures whether a step (a threshold) exists along this order. The real is judged against 200 nulls: the same data with the rows randomly permuted (the control stays in place, the ordered structure is broken). If the real exceeds almost all the nulls by at least 0.07, the structure holds under this order; otherwise, it depends on the KRAS order.
+
+Glossary (the words used in this section):
+
+- **Rotation**: one cohort + one control flux. Here 12 rotations: 5 cohorts × 2 controls (CLDN18, REG4) + 2 TCGA secondary arms.
+- **Control**: the flux that serves as the order axis (the samples are sorted by it). It is never among the analyzed fluxes (rule of 21 Nov. 2026).
+- **maxsep**: the main score of the pipeline, the maximum separation measured at the best threshold. The higher it is, the more marked the measured step is.
+- **Null**: a copy of the data where the whole rows are randomly permuted; it keeps the same values, it breaks only the order. 200 nulls per rotation, fresh seeds 18001–20400.
+- **Floor 0.07**: the minimum gap required between the real and a null to count this null as "below the floor". SOLID requires at least 190/200 nulls below the floor AND a real above the p95 of the nulls.
+- **p95 / median of the nulls**: the 95th percentile and the median of the 200 null scores — where the real sits in the distribution of the random draws.
+- **Rank /201**: the place of the real among the 200 nulls + itself. Rank 201 = the real is above the 200 nulls.
+- **Threshold**: the position of the step along the order axis, in % of progression (and in raw value of the control). Two controls that place their threshold at different places tell a possible causal chain, not an error.
+- **F1 / F2**: the speed (first derivative) and the curvature (second derivative) of the estimator trajectories; counted before and after the threshold, they say whether the reaction of the estimators concentrates after the step.
+- **MC**: a composite secondary score (0.3·stabilization + 0.3·stability + 0.2·robustness + 0.2·sharpness). It never decides alone; when it contradicts maxsep, the discordance is named.
+- **Median Δρ (delta_rho)**: the median Spearman correlation between each analyzed flux and the control — a companion direct test, which does not decide the verdict.
+- **SOLID / FRAGILE / NON**: the three verdicts of the frozen rule §8.93 §4. SOLID: real > p95 and ≥ 95% of the nulls below the floor. FRAGILE: real above the median but the tail of the nulls bites the floor (50–95%), or real ≤ p95. NON: real ≤ median or < 50% below the floor.
+- **step**: the original KRAS order of the pairs (the comparison point, reused as is, no re-run).
+
+## What was done
+
+**Frozen protocol before the runs**: `PROTOCOL_8123_cldn18_solides.md`, SHA-256 `5da635016403e5b1486275401cda585d64bf1d728e47e6a90304483346fd38c2`, frozen on 18 December 2026 at 06:22 EST on Zackary's word (06:19: "Freeze §8.123 with the REG4 couple arm (12 rotations, 2,412 runs) and launch the construction"). No parameter changed after the results.
+
+**Frozen question and readings** (§0 of the protocol): CLDN18 SOLID on most of the independent cohorts → CLDN18 carries the structure in general, the couple (KRAS, CLDN18) becomes a pair of reference orders. CLDN18 NON/FRAGILE on the SOLID ones → its §8.122 effect is specific to the two FRAGILE ones, it is the KRAS order that carries the step. In all cases, ordinary register unchanged (8/20), causal-chain reading without required consensus.
+
+**Rotations**: 0–4 = CLDN18 on TCGA_v4 (n=178), ICGC (n=70), GSE57495 (n=63, 11 fluxes, GSTM1 absent — named), GSE313117 (n=79), GSE310252 (n=118); 5–9 = REG4 on the same cohorts in the same order; 10–11 = imported CLDN18 (joined by sample barcode, alignment correction §1.3 of the protocol) on the immune fluxes (IMMUNE_TCGA) and PARP (PARP_TCGA) of the same TCGA cohort. CLDN18 has no tied value on the 5 primary cohorts; REG4 has 4 ties on GSE313117 and 3 on GSE310252 (stable sort, the original order is inherited at ties — limit named in advance for rotations 8 and 9). Pipeline targets: PGC (rotations 0–9), CD8A (rotation 10), PARP1 (rotation 11).
+
+**Runs**: 2,412 in total = 12 reals + 2,400 nulls (200 per rotation, seeds 18001 + r×200 to 18200 + r×200, fresh and without overlap with §8.122). Locations: 2,340 nulls on GitHub Actions (run 50285632563, workflow `pipeline-nulls-lot-8123-rotations`, triggered on 18 Dec. 2026 at 06:27 EST, commit f569be3; equivalence gate passed in 2m2s; 157/157 jobs succeeded, 0 failed; 156/156 artifacts) + 72 local runs (12 reals + anchor of 5 seeds per rotation for the place equivalence check). v6.2 fast pipeline unchanged (SHA-256 `f07567c4…`), frozen null builder `build_null_894.py` (SHA-256 `298a7791…`).
+
+**Named incidents (no score affected, no run redone)**: (1) the download of the 156 artifacts was first blocked after 3 files by a reached home disk quota ("Disk quota exceeded" on all writes to /home/hatch); lifted by deleting 5 old redundant browser download sessions (~8 GB of transport copies of campaigns already consolidated and published; the extracted contents remain in pdac-v6), then the 156 artifacts were downloaded in 8 lots verified one by one (156/156 unique, zip integrity verified, 2,340/2,340 folders). (2) The local anchor lost a run on the same quota (s20004, rc=120) then recovered it on relaunch; anchor finished 72/72 on 18 Dec. at 20:15:44 UTC, no finished run redone (the launcher skips any run whose `master_results.json` exists). (3) Several machine restarts during the lot, resumed without loss by the resumable launcher.
+
+**Extraction and verification**: `extract_8123.py` refuses an incomplete lot (2,412 scores required); `verify_8123_independent.py` re-extracts by an independent path: 2,412/2,412 scores verified, gap 0 on maxsep/MC/verdicts/ranks/counts, 0 percentile gap. The `step` comparison rows are reused as is (§8.98 for TCGA_v4/ICGC/GSE57495/IMMUNE/PARP, published values rounded to 4 decimals; §8.105 for GSE313117; §8.110 for GSE310252), no KRAS re-run; the `step` threshold of each pair is read in the original real run, accepted only after identity verification (frozen source CSV, `step` control, maxsep equal to the published real) — identity verified for the 7 pairs.
+
+## Results — the 12 verdicts
+
+| Rot. | Cohort (n) | Control | Real | Null median | Null p95 | Null min–max | Below floor | Rank | Threshold % | Threshold (raw control value) | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | tcga_v4 (178) | CLDN18 | 0.8709 | 0.1817 | 0.2605 | 0.0864–0.3126 | 200/200 (100.0%) | 201/201 | 10.87 | 3.5473 | **SOLID** |
+| 1 | icgc (70) | CLDN18 | 0.6334 | 0.2526 | 0.3388 | 0.1519–0.4303 | 200/200 (100.0%) | 201/201 | 17.65 | 8.8163 | **SOLID** |
+| 2 | gse57495 (63) | CLDN18 | 0.8955 | 0.2567 | 0.4101 | 0.1241–0.5139 | 200/200 (100.0%) | 201/201 | 30.00 | 9.9466 | **SOLID** |
+| 3 | gse313117 (79) | CLDN18 | 0.4957 | 0.2420 | 0.3388 | 0.0696–0.4012 | 200/200 (100.0%) | 201/201 | 17.95 | 15.3353 | **SOLID** |
+| 4 | gse310252 (118) | CLDN18 | 0.8566 | 0.2082 | 0.2983 | 0.0734–0.3921 | 200/200 (100.0%) | 201/201 | 35.00 | 9.1877 | **SOLID** |
+| 5 | tcga_v4 (178) | REG4 | 0.6875 | 0.1855 | 0.2703 | 0.0891–0.3310 | 200/200 (100.0%) | 201/201 | 11.96 | 8.6756 | **SOLID** |
+| 6 | icgc (70) | REG4 | 0.5885 | 0.2380 | 0.3333 | 0.1343–0.4276 | 200/200 (100.0%) | 201/201 | 58.82 | 1.7809 | **SOLID** |
+| 7 | gse57495 (63) | REG4 | 0.8121 | 0.2559 | 0.3902 | 0.1449–0.5397 | 200/200 (100.0%) | 201/201 | 48.39 | 3.9878 | **SOLID** |
+| 8 | gse313117 (79) | REG4 | 0.5125 | 0.2457 | 0.3450 | 0.1325–0.3833 | 200/200 (100.0%) | 201/201 | 74.36 | 41.1433 | **SOLID** |
+| 9 | gse310252 (118) | REG4 | 0.8174 | 0.2077 | 0.2942 | 0.1056–0.4008 | 200/200 (100.0%) | 201/201 | 31.67 | 7.5948 | **SOLID** |
+| 10 | immune_tcga (178) | CLDN18 | 0.5686 | 0.1907 | 0.3309 | 0.0629–0.3906 | 200/200 (100.0%) | 201/201 | 89.13 | -7.7711 | **SOLID** |
+| 11 | parp_tcga (178) | CLDN18 | 0.2779 | 0.1823 | 0.2466 | 0.0600–0.3099 | 156/200 (78.0%) | 196/201 | 10.87 | -1.9697 | **FRAGILE** |
+
+Reading of the results, cohort by cohort:
+
+- **TCGA_v4 (rotations 0 CLDN18, 5 REG4)**: CLDN18 real 0.8709 (median of the nulls 0.1817, p95 0.2605) and REG4 real 0.6875 (median 0.1855, p95 0.2703), both 200/200 and rank 201. Under `step`, the pair was SOLID (real 0.4623, §8.98). The two controls carry a more marked step than the KRAS order on this cohort; CLDN18 carries it the strongest of the three orders.
+- **ICGC (rotations 1, 6)**: CLDN18 0.6334 and REG4 0.5885, 200/200 each. Under `step`, ICGC was the tightest SOLID of §8.98 (0.4080, 191/200, a single null of margin); under CLDN18 as under REG4, the margin becomes full (200/200).
+- **GSE57495 (rotations 2, 7)**: CLDN18 0.8955 and REG4 0.8121, 200/200 each — the highest reals of the primary arm after TCGA_v4. Under `step`: 0.6381, 200/200. Set of 11 fluxes (GSTM1 absent), 10 fluxes analyzed after removal of the control.
+- **GSE313117 (rotations 3, 8)**: CLDN18 0.4957 and REG4 0.5125, 200/200 each — the lowest reals of the primary arm, but still above the 200 nulls with full margin at the floor. Under `step`: 0.4261 (§8.105). REG4 has 4 tied values there (named limit); the verdict holds despite the order inheritance at ties.
+- **GSE310252 (rotations 4, 9)**: CLDN18 0.8566 and REG4 0.8174, 200/200 each. Under `step`: 0.4090 (§8.110). REG4 has 3 tied values there.
+- **IMMUNE_TCGA (rotation 10, secondary)**: 0.5686, 200/200, rank 201 — the CLDN18 order also structures the 12 immune fluxes of the same cohort. Under `step`: 0.5309, 200/200.
+- **PARP_TCGA (rotation 11, secondary)**: 0.2779, rank 196/201, but only 156/200 below the floor → FRAGILE. Five nulls exceed the real (the highest: 0.2915, seed 20249) and 44 nulls are within less than 0.07 of the real (list in Appendix B). Under `step`, PARP was SOLID (0.3680, 194/200): on the DNA repair fluxes, it is the KRAS order that carries the step most clearly, the CLDN18 order carries it weakly. Same cohort as rotation 0: this contrast says something about the PARP fluxes under the CLDN18 order, not about an independent cohort.
+
+## Thresholds and reaction order (causal chain)
+
+The threshold says where, along the order axis, the step is located. Three orders are compared per cohort: `step` (KRAS, reused), CLDN18 and REG4. The F1/F2 count the phases of the estimator trajectories before and after the threshold (totals over the analyzed fluxes): a concentration after the threshold says that the reaction of the estimators follows the step.
+
+| Cohort | step threshold % | CLDN18 threshold % | REG4 threshold % | F1 before/after (CLDN18) | F2 before/after (CLDN18) | F1 before/after (REG4) | F2 before/after (REG4) |
+|---|---|---|---|---|---|---|---|
+| tcga_v4 | 10.87 | 10.87 | 11.96 | 3263/32031 | 3262/32016 | 3925/31425 | 3923/31407 |
+| icgc | 70.59 | 17.65 | 58.82 | 3387/24614 | 3387/24612 | 16732/11258 | 16732/11250 |
+| gse57495 | 29.03 | 30.00 | 48.39 | 6236/16768 | 6236/16766 | 10973/11727 | 10973/11727 |
+| gse313117 | 17.95 | 17.95 | 74.36 | 3892/24421 | 3812/23795 | 21979/6355 | 21409/6153 |
+| gse310252 | 13.33 | 35.00 | 31.67 | 10605/20847 | 10595/20829 | 9498/21946 | 9490/21926 |
+
+Cascades of the five thresholds (T−2, T−1, T0, T+1, T+2 in %; T0 = Monte Carlo central threshold):
+
+| Rotation | T−2 | T−1 | T0 | T+1 | T+2 | F1 max speed | F2 max curvature |
+|---|---|---|---|---|---|---|---|
+| r0 tcga_v4 CLDN18 | 4.26 | 46.59 | 84.42 | 91.14 | 91.14 | 1.4852 | 1.0937 |
+| r1 icgc CLDN18 | 2.81 | 16.87 | 64.21 | 92.84 | 100.00 | 0.2763 | 0.0886 |
+| r2 gse57495 CLDN18 | 0.00 | 31.25 | 60.42 | 64.98 | 100.00 | 0.2021 | 0.0568 |
+| r3 gse313117 CLDN18 | 23.63 | 68.33 | 72.13 | 75.93 | 78.46 | 56.7062 | 18.8319 |
+| r4 gse310252 CLDN18 | 19.06 | 82.66 | 88.97 | 92.12 | 99.21 | 0.3908 | 0.2394 |
+| r5 tcga_v4 REG4 | 0.00 | 74.61 | 98.44 | 100.00 | 100.00 | 1.7386 | 0.8868 |
+| r6 icgc REG4 | 0.00 | 9.84 | 14.06 | 45.73 | 45.73 | 0.3036 | 0.0900 |
+| r7 gse57495 REG4 | 0.00 | 1.69 | 4.69 | 64.98 | 64.98 | 0.3103 | 0.0591 |
+| r8 gse313117 REG4 | 24.87 | 78.46 | 82.26 | 86.07 | 86.07 | 74.3280 | 23.5702 |
+| r9 gse310252 REG4 | 0.00 | 6.63 | 85.03 | 88.18 | 88.18 | 0.7040 | 0.3080 |
+| r10 immune_tcga CLDN18 | 0.00 | 3.19 | 6.39 | 33.67 | 33.67 | 0.6173 | 0.2858 |
+| r11 parp_tcga CLDN18 | 0.00 | 3.19 | 22.63 | 77.34 | 77.34 | 0.1083 | 0.0860 |
+
+Reading of the chain, cohort by cohort (no consensus required; each lens is judged on its own proof):
+
+- **tcga_v4**: order of the thresholds from earliest to latest: step 10.87% = CLDN18 10.87% (tied on the threshold grid) < REG4 11.96%.
+- **icgc**: order of the thresholds from earliest to latest: CLDN18 17.65% < REG4 58.82% < step 70.59%.
+- **gse57495**: order of the thresholds from earliest to latest: step 29.03% < CLDN18 30.00% < REG4 48.39%.
+- **gse313117**: order of the thresholds from earliest to latest: step 17.95% = CLDN18 17.95% (tied on the threshold grid) < REG4 74.36%.
+- **gse310252**: order of the thresholds from earliest to latest: step 13.33% < REG4 31.67% < CLDN18 35.00%.
+
+On the five cohorts, the three orders all place a threshold (each rotation is SOLID) but not at the same place: the position of the step depends on the lens, which is exactly the causal-chain reading of the protocol — several critical thresholds can follow one another, a control that thresholds before another is not wrong. Two grid ties are named: on TCGA_v4 and GSE313117, the CLDN18 threshold falls exactly on the `step` threshold (10.87% and 17.95%) — the two orders place the step there at the same grid point, with different reals (CLDN18 more marked). On ICGC, the order reverses: CLDN18 thresholds early (17.65%), REG4 in the middle (58.82%), `step` late (70.59%) — the cohort where `step` was the tightest SOLID of §8.98 is the one where CLDN18 thresholds the earliest and the most clearly (200/200 against 191/200). The F1/F2 before/after follow the position of the threshold: under CLDN18, the phases concentrate after the threshold on the five cohorts (for example TCGA_v4: 3,263 before / 32,031 after in F1); under REG4, when the threshold is late, the majority of the phases is mechanically before the threshold (ICGC: 16,732 before / 11,258 after; GSE313117: 21,979 before / 6,355 after) — this is the signature of a late step along the REG4 axis, not an absence of reaction: the REG4 verdict remains SOLID at 200/200 on these cohorts. Detail by flux in Appendix A.
+
+Secondary arm: IMMUNE (r10) CLDN18 threshold 89.13% against step threshold 79.35%; PARP (r11) CLDN18 threshold 10.87% against step threshold 35.87%. The PARP step under CLDN18 is early and weak (real 0.2779); under KRAS it is later and more marked (0.3680).
+
+## Secondary MC and discordances
+
+MC never decides alone; it is reported to name the discordances with maxsep.
+
+| Rot. | Real MC | Null MC median | Null MC p95 | Nulls MC ≥ real | maxsep verdict | MC reading |
+|---|---|---|---|---|---|---|
+| 0 | 0.4257 | 0.3303 | 0.4640 | 18/200 | SOLID | concordant in direction |
+| 1 | 0.3913 | 0.3370 | 0.3582 | 5/200 | SOLID | concordant in direction |
+| 2 | 0.4252 | 0.3390 | 0.4460 | 11/200 | SOLID | concordant in direction |
+| 3 | 0.3809 | 0.3384 | 0.4946 | 32/200 | SOLID | named discordance: MC does not separate, maxsep separates (200/200) |
+| 4 | 0.4226 | 0.3335 | 0.4195 | 10/200 | SOLID | concordant in direction |
+| 5 | 0.4015 | 0.3311 | 0.4677 | 25/200 | SOLID | named discordance: MC does not separate, maxsep separates (200/200) |
+| 6 | 0.3862 | 0.3358 | 0.3651 | 7/200 | SOLID | concordant in direction |
+| 7 | 0.4154 | 0.3382 | 0.4389 | 11/200 | SOLID | concordant in direction |
+| 8 | 0.3745 | 0.3371 | 0.5034 | 18/200 | SOLID | concordant in direction |
+| 9 | 0.4160 | 0.3332 | 0.4306 | 15/200 | SOLID | concordant in direction |
+| 10 | 0.3857 | 0.3412 | 0.5296 | 61/200 | SOLID | named discordance: MC does not separate, maxsep separates (200/200) |
+| 11 | 0.5402 | 0.3302 | 0.4833 | 0/200 | FRAGILE | named inverse discordance: MC separates (0 null above), maxsep does not separate at the floor |
+
+Two discordances deserve to be read: (1) rotation 10 (IMMUNE, SOLID in maxsep at 200/200) has 61/200 nulls whose MC exceeds the real MC — the MC composite does not see the step that maxsep sees, on the immune fluxes; (2) rotation 11 (PARP, FRAGILE in maxsep) has 0/200 MC null above the real — MC separates there what maxsep does not separate at the floor. In both cases, the frozen verdict rests on maxsep; the discordances are properties of the two scores on these fluxes, reported without averaging them.
+## Full battery by rotation
+
+| Rot. | median Δρ | Positive fluxes | Delta (tension) | Significant falsification | L7a direction (confidence) | L7b | Noise diagnostic | Dominant regime |
+|---|---|---|---|---|---|---|---|---|
+| 0 | 0.2151 | 9/11 | 3.8619 | True (Δ=0.8125) | up (0.4121) | FRAGILE | Moderate variance proxy - Several fluxes act as residual variance proxies (proxy variance: True) | divergence |
+| 1 | 0.1612 | 9/11 | 1.3877 | False (Δ=0.0921) | up (0.3075) | FRAGILE | Complete proxy scores unavailable (proxy variance: False) | criticality |
+| 2 | 0.4620 | 9/10 | 1.3497 | False (Δ=0.3873) | down (0.1870) | FRAGILE | Complete proxy scores unavailable (proxy variance: False) | criticality |
+| 3 | 0.2708 | 9/11 | 1.4689 | True (Δ=1.0439) | up (0.3345) | FRAGILE | Complete proxy scores unavailable (proxy variance: False) | criticality |
+| 4 | 0.2888 | 8/11 | 2.0435 | False (Δ=0.2611) | up (0.3022) | FRAGILE | Moderate variance proxy - Several fluxes act as residual variance proxies (proxy variance: True) | criticality |
+| 5 | 0.3811 | 9/11 | 4.2643 | True (Δ=0.8053) | down (0.1797) | FRAGILE | Moderate variance proxy - Several fluxes act as residual variance proxies (proxy variance: True) | divergence |
+| 6 | 0.3664 | 9/11 | 1.4051 | False (Δ=0.0500) | down (0.1928) | FRAGILE | Complete proxy scores unavailable (proxy variance: False) | criticality |
+| 7 | 0.4646 | 9/10 | 1.4228 | False (Δ=0.3029) | down (0.2060) | FRAGILE | Complete proxy scores unavailable (proxy variance: False) | criticality |
+| 8 | 0.3713 | 9/11 | 1.5312 | True (Δ=1.0455) | up (0.3349) | FRAGILE | Complete proxy scores unavailable (proxy variance: False) | criticality |
+| 9 | 0.4143 | 10/11 | 2.0432 | False (Δ=0.1644) | down (0.1914) | FRAGILE | Moderate variance proxy - Several fluxes act as residual variance proxies (proxy variance: True) | criticality |
+| 10 | -0.1713 | 1/12 | 4.2618 | True (Δ=0.9117) | up (0.1779) | FRAGILE | Moderate variance proxy - Several fluxes act as residual variance proxies (proxy variance: True) | divergence |
+| 11 | 0.0338 | 8/12 | 4.2246 | True (Δ=0.8327) | up (0.3570) | FRAGILE | Moderate variance proxy - Several fluxes act as residual variance proxies (proxy variance: True) | divergence |
+
+Dominant signatures Q1–Q6 (top 1 per question, real of each rotation; the complete detail of the 29 estimators × fluxes is in `extraction_8123.json`):
+
+| Rot. | Q1 Calm/Chaos | Q2 Tension/Threshold | Q3 Aggressiveness | Q4 Persistence | Q5 Active/Receptive | Q6 Scale |
+|---|---|---|---|---|---|---|
+| 0 | MUC17_Lyapunov | CR2_Fisher | MUC17_Lyapunov | REG4_Higuchi | — | — |
+| 1 | GSTM1_CorrelationD2 | PGC_InformationD1 | GSTM1_CorrelationD2 | MUC17_Higuchi | — | — |
+| 2 | PGC_SampleEn | REG4_PCAIntrinsic | PGC_SampleEn | KRT20_Higuchi | — | — |
+| 3 | MUCL3_MultifractalDeltaAlpha | KRT20_SampleEn | MUCL3_MultifractalDeltaAlpha | MUC16_Higuchi | — | — |
+| 4 | KRT20_PersistentHomology | PGC_SampleEn | KRT20_PersistentHomology | MUCL3_Higuchi | — | — |
+| 5 | MUC16_Lyapunov | PGC_LocalPCA | MUC16_Lyapunov | CEACAM5_Higuchi | — | — |
+| 6 | PGC_GrassbergerProcaccia | CEACAM5_Petrosian | PGC_GrassbergerProcaccia | GSTM1_Higuchi | — | — |
+| 7 | MUC17_CorrelationD2 | CEACAM5_SampleEn | MUC17_CorrelationD2 | PGC_Higuchi | — | — |
+| 8 | MUC17_GrassbergerProcaccia | CLCA1_GrassbergerProcaccia | MUC17_GrassbergerProcaccia | MUC2_Higuchi | — | — |
+| 9 | MUC16_PersistentHomology | MUC2_Sevcik | MUC16_PersistentHomology | CLCA1_Higuchi | — | — |
+| 10 | GZMB_Lyapunov | CD8B_MFA | GZMB_Lyapunov | CD4_Higuchi | — | — |
+| 11 | BRCA2_Lyapunov | BRCA2_Fisher | BRCA2_Lyapunov | ATR_Higuchi | — | — |
+
+## Comparison with the `step` verdicts and overall reading
+
+| Pair | step: real | step: below the floor | step: verdict | CLDN18: real | CLDN18: verdict | REG4: real | REG4: verdict |
+|---|---|---|---|---|---|---|---|
+| tcga_v4 | 0.4623 | 200/200 | SOLID | 0.8709 | SOLID | 0.6875 | SOLID |
+| icgc | 0.4080 | 191/200 | SOLID | 0.6334 | SOLID | 0.5885 | SOLID |
+| gse57495 | 0.6381 | 200/200 | SOLID | 0.8955 | SOLID | 0.8121 | SOLID |
+| gse313117 | 0.4261 | 193/200 | SOLID | 0.4957 | SOLID | 0.5125 | SOLID |
+| gse310252 | 0.4090 | 195/200 | SOLID | 0.8566 | SOLID | 0.8174 | SOLID |
+| immune_tcga | 0.5309 | 200/200 | SOLID | 0.5686 | SOLID | — (no secondary REG4 arm) | — |
+| parp_tcga | 0.3680 | 194/200 | SOLID | 0.2779 | FRAGILE | — | — |
+
+Overall reading, according to the frozen readings before the runs:
+
+1. **Main question (§0): decided in favor of the first reading.** CLDN18 is SOLID on the 5 independent cohorts (5/5, all at 200/200 below the floor). CLDN18 therefore carries the structure in general on these cohorts, not only on the two fragile pairs of §8.122 where it was the only SOLID control of the two. The couple (KRAS, CLDN18) becomes a pair of reference orders: two distinct orders, each carrying a measured step on the same cohorts, at different thresholds.
+2. **REG4 couple arm: the two lenses agree in verdict, differ in threshold.** REG4 is SOLID on the 5 cohorts (5/5, 200/200). On the fragile pairs of §8.122, REG4 was only FRAGILE; on the solid pairs, it holds fully. The paired comparison says that, on these cohorts, the step is carried by at least three orders (KRAS, CLDN18, REG4) — the structure is not an artifact of a single order. The thresholds differ by cohort (threshold table): it is the chain to read, not a consensus to demand.
+3. **Secondary arm: the CLDN18 order structures the immune fluxes, weakly the PARP fluxes.** Same TCGA cohort, same 178 tumors: IMMUNE SOLID (200/200), PARP FRAGILE (156/200). Under KRAS, both were SOLID. The descriptive reading: the step of the DNA repair fluxes is carried more clearly by the KRAS order than by the CLDN18 order; that of the immune fluxes is carried by both.
+4. **What this batch does not say**: it creates no new pair (register 8/20 unchanged), it predicts no therapeutic response, it demonstrates no remedy. The verdicts describe the position of the real in the distribution of its 200 nulls, under each order. Descriptive multiple comparisons: 12 rotations, no confirmatory FWER claim over the whole; each rotation is judged on its own evidence at 200 nulls.
+
+## Named limits
+
+- **Rotations 10–11 non-independent**: same cohort and same CLDN18 order as rotation 0; descriptive readings, never additional cohorts. The imported control carries the v4 residual values of CLDN18 (purity correction) while the immune/PARP fluxes are in raw log2(RSEM+1): the control is an order axis, the mixing of scales is that of the design, named.
+- **REG4 ties (rotations 8 and 9)**: 4 tied values on GSE313117, 3 on GSE310252; the stable sort makes the tied lines inherit the original order (increasing KRAS). The REG4 verdicts of these rotations carry this limit; CLDN18 has no tie on the 5 cohorts.
+- **GSE57495: set of 11 fluxes** (GSTM1 absent, §8.79); DPCR1 versus MUCL3 according to the period of the set (12 DPCR1 fluxes on TCGA_v4/ICGC/GSE57495, MUCL3 on GSE313117/GSE310252) — the flux sets differ between cohorts, as in the whole register.
+- **Pipeline targets**: PGC for rotations 0–9, CD8A (r10), PARP1 (r11) — behavior of §8.44/§8.122, named, not modified. The control is never among the analyzed fluxes.
+- **Rounded `step` comparisons §8.98**: the `step` statistics of TCGA_v4, ICGC, GSE57495, IMMUNE and PARP come from the published table §8.98 (rounded to 4 decimals); GSE313117 and GSE310252 are recalculated in full precision from §8.105/§8.110. The `step` thresholds are read in the original real runs after identity verification (7/7 verified).
+- **Nulls = permutations of whole lines**: they break the ordered structure, not the marginals — the project null since §8.31, not a biological null. The p95 at 200 draws carries a sampling uncertainty; here the primary margins are full (200/200), except PARP (156/200, FRAGILE).
+- **Named MC discordances**: r10 (61/200 MC nulls above the real despite SOLID maxsep) and r11 (0/200 despite FRAGILE maxsep). The verdict rests on maxsep according to the frozen rule; MC is reported without deciding.
+- **Named execution incidents**: home disk quota reached during the download of the artifacts and the local anchor (lifted by deletion of redundant transport copies already consolidated/published); machine restarts resumed without loss; no completed run redone, no GitHub job relaunched, no seed recycled. The content of the artifacts was not compared to the GitHub digests by API (API limit named since §8.98); the zip integrity (156/156), the seed count (2,340/2,340) and the independent verification gap 0 serve as control.
+- **Blind pipeline**: the pipeline sees neither T nor Tc; no post-hoc translation enters the parameters. Analysis only, never prediction.
+
+## Files
+
+- `PROTOCOL_8123_cldn18_solides.md` — SHA-256 `5da635016403e5b1486275401cda585d64bf1d728e47e6a90304483346fd38c2`
+- `build_rotations_8123.py` — SHA-256 `934e16d08808f00c69aaa457580508d3c2aea59090bd9cd87387e1602315afb5`
+- `rotations_8123_sha.json` — SHA-256 `741f7db6a22b45484eafd67892b04cb44bcf56fcae6979ac2b7263f2b508697f`
+- `pipeline-nulls-lot-8123-rotations.yml` — SHA-256 `6049605da1ac0a185e23079f7ab4da0e76632db62692a98241c2bd12ceb3f9df`
+- `consolidate_8123.py` — SHA-256 `75ffe935511c3a2c84fbe89f6df3e95e2f50cb51614077618ede0b84dd6e4600`
+- `consolidation_8123.json` — SHA-256 `55e96b6b75856b3099ce3afd3647d7248dff5efa3a47fd357649fb0666bc1dec`
+- `extract_8123.py` — SHA-256 `82723737a8b872da2756f9b1226f286740c75c642c3a1dccf9aba3ce01cbd268`
+- `extraction_8123.json` — SHA-256 `f92c1d74c85d85cb2c9280ea418e6c3cb8ae9c5b52d639fc5863ff538522a353`
+- `table_8123_rotations.csv` — SHA-256 `269af46014162e54e91b25521af1218012d710d11e5687919148ca2a27d58438`
+- `table_8123_2400nuls.csv` — SHA-256 `53c49dc0995c2454460b375035cb901f17c4eb3a61f8fffabc4aea155bb5864b`
+- `verify_8123_independent.py` — SHA-256 `c4283b09c565ee6fa0f8a6138d41ddaa27f9992c201a65c5993b297c06207e01`
+- `verification_8123.json` — SHA-256 `69c011c8d5f06899cc85c00f6d165cc554393bd0be2d5b5b60d291671884698a`
+- `section_8.123_cldn18_solides.md`
+- `PROVENANCE_8123.md`
+- Runs: 72 local folders `results_fast_v62_8123_r*_…` + 2,340 GitHub folders `results_fast_gha_8123_r*_nul_s*` (original master_results.json.gz kept beside the decompressed .json), log `lot_8123.log`, monitoring `8123-run-watch.log` (goal folder).
+- No merge into the white paper, no PDF, no Release in this workstream (parent), according to the frozen protocol §6.
+### Appendix A — Detail by analyzed flux, rotation by rotation
+
+For each analyzed flux: ρ = Spearman correlation against the rotation's control; d1−/d1+ and d2−/d2+ = number of estimators (out of 29) whose first/second derivative at the threshold is negative/positive; orders = distribution of the estimators' reaction orders; F1/F2 before/after = phases of the trajectories before/after the threshold; proxy = variance_proxy_score from the noise diagnostic.
+
+#### Rotation 0 — tcga_v4, CLDN18 control (n=178, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.6121 | 19 | 10 | 17 | 12 | 18/10/1 | 297 | 2916 | 297 | 2916 | 0.9830 | 0.6200 |
+| REG4 | 0.6251 | 20 | 9 | 21 | 8 | 20/8/1 | 302 | 2910 | 301 | 2907 | 0.7740 | 0.1020 |
+| MUC17 | 0.6665 | 17 | 12 | 17 | 12 | 16/12/1 | 294 | 2905 | 294 | 2905 | 1.0000 | 0.8710 |
+| DPCR1 | 0.5874 | 19 | 10 | 20 | 9 | 18/10/1 | 295 | 2925 | 295 | 2925 | 0.7500 | -0.2780 |
+| CR2 | -0.1163 | 19 | 10 | 19 | 10 | 18/9/2 | 297 | 2909 | 297 | 2905 | 0.7070 | 0.2520 |
+| KRT20 | 0.2086 | 18 | 11 | 22 | 7 | 18/10/1 | 297 | 2900 | 297 | 2898 | 0.5500 | -0.6950 |
+| MUC2 | 0.0695 | 21 | 8 | 19 | 10 | 20/8/1 | 287 | 2905 | 287 | 2903 | 0.6500 | 0.1590 |
+| GSTM1 | 0.0746 | 19 | 10 | 18 | 11 | 18/10/1 | 302 | 2910 | 302 | 2908 | 0.5970 | -0.3430 |
+| CEACAM5 | 0.5515 | 20 | 9 | 20 | 9 | 20/8/1 | 300 | 2914 | 300 | 2912 | 0.5500 | -0.5680 |
+| CLCA1 | 0.2151 | 19 | 10 | 18 | 11 | 18/10/1 | 290 | 2918 | 290 | 2918 | 0.7160 | 0.2650 |
+| MUC16 | -0.1780 | 18 | 11 | 20 | 9 | 17/11/1 | 302 | 2919 | 302 | 2919 | 0.6450 | -0.7140 |
+
+#### Rotation 1 — icgc, CLDN18 control (n=70, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.5849 | 14 | 13 | 17 | 10 | 14/13/0 | 305 | 2240 | 305 | 2240 | nan | 0.0800 |
+| REG4 | 0.7123 | 14 | 13 | 15 | 12 | 14/12/1 | 305 | 2236 | 305 | 2236 | nan | -0.5860 |
+| MUC17 | 0.5171 | 9 | 18 | 11 | 16 | 9/18/0 | 316 | 2246 | 316 | 2246 | nan | -0.6120 |
+| DPCR1 | 0.5447 | 16 | 11 | 18 | 9 | 16/11/0 | 305 | 2230 | 305 | 2230 | nan | 0.0970 |
+| CR2 | 0.1612 | 15 | 12 | 20 | 7 | 15/11/1 | 305 | 2242 | 305 | 2242 | nan | 0.0400 |
+| KRT20 | 0.1198 | 13 | 14 | 14 | 13 | 13/13/1 | 304 | 2234 | 304 | 2234 | nan | -0.3830 |
+| MUC2 | -0.0810 | 17 | 10 | 15 | 12 | 17/10/0 | 305 | 2242 | 305 | 2242 | nan | 0.1790 |
+| GSTM1 | 0.0360 | 15 | 12 | 16 | 11 | 15/12/0 | 316 | 2224 | 316 | 2224 | nan | 0.0040 |
+| CEACAM5 | 0.1394 | 15 | 12 | 10 | 17 | 14/12/1 | 305 | 2246 | 305 | 2246 | nan | -0.2000 |
+| CLCA1 | 0.3849 | 12 | 15 | 12 | 15 | 11/15/1 | 316 | 2244 | 316 | 2244 | nan | -0.0200 |
+| MUC16 | -0.5530 | 18 | 9 | 11 | 16 | 18/9/0 | 305 | 2230 | 305 | 2228 | nan | -0.5060 |
+
+#### Rotation 2 — gse57495, CLDN18 control (n=63, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.6180 | 8 | 15 | 8 | 15 | 8/15/0 | 622 | 1676 | 622 | 1676 | nan | -0.2870 |
+| REG4 | 0.6730 | 15 | 8 | 12 | 11 | 15/8/0 | 622 | 1675 | 622 | 1675 | nan | 0.1380 |
+| MUC17 | 0.6670 | 14 | 9 | 14 | 9 | 14/9/0 | 622 | 1670 | 622 | 1670 | nan | 0.5860 |
+| DPCR1 | 0.5544 | 12 | 11 | 7 | 16 | 12/11/0 | 627 | 1687 | 627 | 1687 | nan | 0.2170 |
+| CR2 | 0.2015 | 14 | 9 | 13 | 10 | 14/9/0 | 622 | 1676 | 622 | 1676 | nan | -0.5230 |
+| KRT20 | 0.3691 | 11 | 12 | 12 | 11 | 11/12/0 | 622 | 1670 | 622 | 1670 | nan | -0.1200 |
+| MUC2 | 0.2175 | 8 | 15 | 6 | 17 | 8/15/0 | 622 | 1687 | 622 | 1687 | nan | 0.6690 |
+| CEACAM5 | 0.5660 | 11 | 12 | 12 | 11 | 11/12/0 | 622 | 1676 | 622 | 1676 | nan | 0.1210 |
+| CLCA1 | 0.3695 | 12 | 11 | 9 | 14 | 12/11/0 | 633 | 1675 | 633 | 1673 | nan | -0.1770 |
+| MUC16 | -0.2246 | 16 | 7 | 14 | 9 | 16/7/0 | 622 | 1676 | 622 | 1676 | nan | -0.1490 |
+
+#### Rotation 3 — gse313117, CLDN18 control (n=79, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.3724 | 10 | 16 | 13 | 13 | 10/16/0 | 355 | 2213 | 344 | 2162 | nan | 1.3700 |
+| REG4 | 0.5128 | 11 | 15 | 11 | 15 | 11/15/0 | 355 | 2218 | 350 | 2159 | nan | 0.6050 |
+| MUC17 | 0.5002 | 13 | 13 | 8 | 18 | 13/13/0 | 356 | 2229 | 350 | 2165 | nan | 1.4180 |
+| MUCL3 | 0.6717 | 14 | 12 | 15 | 11 | 14/12/0 | 360 | 2232 | 350 | 2164 | nan | 0.8160 |
+| CR2 | 0.0401 | 11 | 15 | 15 | 11 | 11/15/0 | 360 | 2227 | 350 | 2165 | nan | -0.0810 |
+| KRT20 | 0.2545 | 12 | 14 | 7 | 19 | 12/14/0 | 337 | 2213 | 335 | 2159 | nan | -0.0570 |
+| MUC2 | 0.1503 | 13 | 13 | 10 | 16 | 13/12/1 | 357 | 2221 | 347 | 2163 | nan | 0.0650 |
+| GSTM1 | -0.0338 | 15 | 11 | 16 | 10 | 15/11/0 | 348 | 2229 | 340 | 2175 | nan | 0.4170 |
+| CEACAM5 | 0.4285 | 18 | 8 | 16 | 10 | 18/8/0 | 355 | 2220 | 346 | 2153 | nan | 0.2300 |
+| CLCA1 | 0.2708 | 15 | 11 | 9 | 17 | 15/11/0 | 351 | 2207 | 350 | 2158 | nan | 1.3200 |
+| MUC16 | -0.0368 | 10 | 16 | 11 | 15 | 10/16/0 | 358 | 2212 | 350 | 2172 | nan | -0.7940 |
+
+#### Rotation 4 — gse310252, CLDN18 control (n=118, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.7271 | 12 | 16 | 20 | 8 | 12/15/1 | 972 | 1891 | 970 | 1891 | 0.5500 | -0.6680 |
+| REG4 | 0.7134 | 17 | 11 | 17 | 11 | 17/10/1 | 972 | 1895 | 972 | 1889 | 0.8250 | 0.2100 |
+| MUC17 | 0.7245 | 9 | 18 | 16 | 11 | 9/17/1 | 944 | 1886 | 942 | 1886 | 0.7500 | -0.0430 |
+| MUCL3 | 0.5932 | 14 | 14 | 16 | 12 | 14/12/2 | 964 | 1915 | 964 | 1909 | 0.9240 | 0.2780 |
+| CR2 | 0.1146 | 14 | 14 | 19 | 9 | 14/12/2 | 955 | 1897 | 955 | 1895 | 0.7950 | 0.5960 |
+| KRT20 | 0.2888 | 14 | 14 | 18 | 10 | 14/12/2 | 971 | 1894 | 971 | 1892 | 0.6680 | 0.0720 |
+| MUC2 | -0.0216 | 14 | 13 | 10 | 17 | 14/12/1 | 972 | 1886 | 970 | 1884 | 0.2790 | -0.0570 |
+| GSTM1 | -0.0297 | 15 | 13 | 14 | 14 | 15/12/1 | 960 | 1890 | 960 | 1890 | 0.3070 | -0.0690 |
+| CEACAM5 | 0.4337 | 14 | 13 | 16 | 11 | 14/12/1 | 960 | 1892 | 960 | 1892 | 0.5500 | -0.1380 |
+| CLCA1 | 0.2580 | 14 | 13 | 17 | 10 | 14/12/1 | 970 | 1903 | 968 | 1903 | 0.5500 | -0.1490 |
+| MUC16 | -0.5248 | 18 | 9 | 21 | 6 | 18/8/1 | 965 | 1898 | 963 | 1898 | 0.6780 | 0.2060 |
+
+#### Rotation 5 — tcga_v4, REG4 control (n=178, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.3432 | 16 | 13 | 20 | 9 | 15/13/1 | 355 | 2860 | 355 | 2858 | 0.4790 | -0.0460 |
+| CLDN18 | 0.6251 | 13 | 16 | 17 | 12 | 12/16/1 | 356 | 2871 | 356 | 2867 | 0.7500 | -0.2010 |
+| MUC17 | 0.6215 | 20 | 9 | 15 | 14 | 19/9/1 | 357 | 2849 | 355 | 2843 | 0.5500 | -0.0440 |
+| DPCR1 | 0.3155 | 18 | 11 | 17 | 12 | 17/11/1 | 353 | 2847 | 353 | 2845 | 0.7690 | 0.3500 |
+| CR2 | -0.0340 | 14 | 15 | 18 | 11 | 13/15/1 | 351 | 2865 | 351 | 2865 | 0.9610 | 0.8460 |
+| KRT20 | 0.4259 | 19 | 10 | 17 | 12 | 17/10/2 | 360 | 2829 | 360 | 2829 | 0.5500 | -0.6450 |
+| MUC2 | 0.3811 | 21 | 8 | 19 | 10 | 20/8/1 | 360 | 2851 | 360 | 2849 | 0.6180 | -0.5530 |
+| GSTM1 | 0.0540 | 17 | 12 | 18 | 11 | 16/12/1 | 360 | 2856 | 360 | 2856 | 0.5500 | -0.0880 |
+| CEACAM5 | 0.6413 | 19 | 10 | 19 | 10 | 18/10/1 | 360 | 2873 | 360 | 2873 | 0.6300 | -0.1320 |
+| CLCA1 | 0.4312 | 18 | 11 | 18 | 11 | 17/11/1 | 353 | 2863 | 353 | 2861 | 0.5500 | -0.1220 |
+| MUC16 | -0.0752 | 20 | 9 | 18 | 11 | 19/9/1 | 360 | 2861 | 360 | 2861 | 0.7180 | -0.1310 |
+
+#### Rotation 6 — icgc, REG4 control (n=70, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.3300 | 13 | 14 | 19 | 8 | 13/13/1 | 1523 | 1025 | 1523 | 1025 | nan | 0.4570 |
+| CLDN18 | 0.7123 | 17 | 10 | 16 | 11 | 17/10/0 | 1524 | 1023 | 1524 | 1023 | nan | -0.2670 |
+| MUC17 | 0.6000 | 11 | 15 | 13 | 13 | 10/15/1 | 1510 | 1022 | 1510 | 1022 | nan | -0.9790 |
+| DPCR1 | 0.3664 | 15 | 12 | 15 | 12 | 14/12/1 | 1524 | 1025 | 1524 | 1025 | nan | -0.5410 |
+| CR2 | 0.1338 | 15 | 12 | 13 | 14 | 15/11/1 | 1535 | 1025 | 1535 | 1021 | nan | 0.1020 |
+| KRT20 | 0.3774 | 16 | 11 | 17 | 10 | 15/11/1 | 1518 | 1027 | 1518 | 1027 | nan | -0.3610 |
+| MUC2 | 0.0760 | 12 | 15 | 13 | 14 | 12/15/0 | 1518 | 1025 | 1518 | 1025 | nan | 0.0980 |
+| GSTM1 | -0.1164 | 16 | 11 | 17 | 10 | 15/11/1 | 1524 | 1027 | 1524 | 1027 | nan | -0.3780 |
+| CEACAM5 | 0.4068 | 13 | 14 | 14 | 13 | 13/12/2 | 1522 | 1015 | 1522 | 1011 | nan | -0.6220 |
+| CLCA1 | 0.4336 | 13 | 14 | 10 | 17 | 13/14/0 | 1510 | 1027 | 1510 | 1027 | nan | -0.4300 |
+| MUC16 | -0.4045 | 15 | 12 | 14 | 13 | 15/11/1 | 1524 | 1017 | 1524 | 1017 | nan | -0.0320 |
+
+#### Rotation 7 — gse57495, REG4 control (n=63, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.4589 | 11 | 12 | 14 | 9 | 11/12/0 | 1103 | 1172 | 1103 | 1172 | nan | -0.6460 |
+| CLDN18 | 0.6730 | 13 | 10 | 12 | 11 | 13/10/0 | 1094 | 1172 | 1094 | 1172 | nan | -0.2770 |
+| MUC17 | 0.6127 | 10 | 13 | 13 | 10 | 10/13/0 | 1106 | 1172 | 1106 | 1172 | nan | -0.1070 |
+| DPCR1 | 0.4704 | 11 | 12 | 10 | 13 | 11/12/0 | 1094 | 1184 | 1094 | 1184 | nan | -0.4000 |
+| CR2 | 0.2085 | 11 | 12 | 12 | 11 | 11/12/0 | 1094 | 1172 | 1094 | 1172 | nan | -0.2110 |
+| KRT20 | 0.4553 | 13 | 10 | 9 | 14 | 13/10/0 | 1106 | 1169 | 1106 | 1169 | nan | 0.2980 |
+| MUC2 | 0.3936 | 12 | 11 | 10 | 13 | 12/11/0 | 1094 | 1172 | 1094 | 1172 | nan | 0.2820 |
+| CEACAM5 | 0.6400 | 10 | 13 | 12 | 11 | 10/13/0 | 1094 | 1172 | 1094 | 1172 | nan | 0.4580 |
+| CLCA1 | 0.5764 | 13 | 10 | 14 | 9 | 13/10/0 | 1094 | 1171 | 1094 | 1171 | nan | 0.0090 |
+| MUC16 | -0.2086 | 10 | 13 | 12 | 11 | 10/13/0 | 1094 | 1171 | 1094 | 1171 | nan | -0.3540 |
+
+#### Rotation 8 — gse313117, REG4 control (n=79, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.4707 | 15 | 11 | 13 | 13 | 14/11/1 | 2008 | 582 | 1952 | 564 | nan | 0.3570 |
+| CLDN18 | 0.5128 | 18 | 8 | 16 | 10 | 18/8/0 | 2004 | 580 | 1954 | 564 | nan | -0.8500 |
+| MUC17 | 0.6425 | 11 | 15 | 11 | 15 | 11/15/0 | 1990 | 584 | 1944 | 564 | nan | 0.1450 |
+| MUCL3 | 0.5069 | 16 | 10 | 18 | 8 | 16/10/0 | 1993 | 580 | 1947 | 564 | nan | -0.6130 |
+| CR2 | -0.0157 | 14 | 12 | 12 | 14 | 13/12/1 | 2020 | 580 | 1966 | 560 | nan | 0.1750 |
+| KRT20 | 0.3075 | 11 | 15 | 9 | 17 | 10/15/1 | 1985 | 584 | 1919 | 564 | nan | 0.2430 |
+| MUC2 | 0.2344 | 15 | 11 | 13 | 13 | 15/11/0 | 1993 | 576 | 1933 | 556 | nan | 0.3300 |
+| GSTM1 | 0.1416 | 14 | 12 | 13 | 13 | 14/11/1 | 1997 | 578 | 1957 | 564 | nan | -0.4830 |
+| CEACAM5 | 0.5160 | 12 | 14 | 13 | 13 | 12/13/1 | 1978 | 568 | 1926 | 546 | nan | 0.0330 |
+| CLCA1 | 0.3713 | 12 | 14 | 12 | 14 | 12/14/0 | 2001 | 569 | 1949 | 553 | nan | 0.0710 |
+| MUC16 | -0.0102 | 12 | 14 | 13 | 13 | 11/14/1 | 2010 | 574 | 1962 | 554 | nan | -0.4640 |
+
+#### Rotation 9 — gse310252, REG4 control (n=118, target PGC) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PGC | 0.4646 | 12 | 16 | 14 | 14 | 12/15/1 | 863 | 2003 | 863 | 2001 | 0.5500 | -0.5680 |
+| CLDN18 | 0.7134 | 15 | 13 | 20 | 8 | 15/12/1 | 862 | 2002 | 860 | 2000 | 0.9110 | 0.2570 |
+| MUC17 | 0.7112 | 15 | 13 | 14 | 14 | 15/12/1 | 865 | 1998 | 863 | 1996 | 0.8780 | 0.2850 |
+| MUCL3 | 0.4143 | 16 | 12 | 14 | 14 | 15/12/1 | 858 | 1998 | 858 | 1998 | 0.9320 | 0.3930 |
+| CR2 | 0.1344 | 11 | 17 | 14 | 14 | 10/17/1 | 866 | 1990 | 866 | 1984 | 0.5210 | 0.5460 |
+| KRT20 | 0.4069 | 13 | 15 | 19 | 9 | 13/14/1 | 866 | 1992 | 866 | 1992 | 0.5030 | -0.1110 |
+| MUC2 | 0.1797 | 17 | 10 | 12 | 15 | 17/9/1 | 869 | 1989 | 869 | 1985 | 0.3130 | -0.0680 |
+| GSTM1 | 0.0608 | 16 | 12 | 13 | 15 | 15/12/1 | 855 | 1998 | 855 | 1996 | 0.3920 | 0.1550 |
+| CEACAM5 | 0.6976 | 16 | 12 | 11 | 17 | 15/12/1 | 854 | 1990 | 854 | 1990 | 0.7080 | -0.0030 |
+| CLCA1 | 0.4391 | 11 | 17 | 15 | 13 | 11/15/2 | 870 | 1992 | 868 | 1990 | 0.5500 | -0.4430 |
+| MUC16 | -0.3664 | 16 | 12 | 16 | 12 | 16/11/1 | 870 | 1994 | 868 | 1994 | 0.5140 | -0.2090 |
+
+#### Rotation 10 — immune_tcga, CLDN18 control (n=178, target CD8A) — SOLID
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| CD8A | -0.2460 | 16 | 12 | 12 | 16 | 16/10/2 | 2896 | 289 | 2892 | 289 | 0.5500 | -0.0540 |
+| CD8B | -0.2456 | 16 | 13 | 8 | 21 | 16/11/2 | 2915 | 298 | 2913 | 298 | 0.6710 | 0.0580 |
+| CD4 | -0.1026 | 17 | 11 | 10 | 18 | 16/10/2 | 2919 | 289 | 2917 | 289 | 0.5740 | 0.0380 |
+| FOXP3 | -0.0573 | 17 | 12 | 13 | 16 | 17/11/1 | 2910 | 292 | 2906 | 292 | 0.7500 | -0.5660 |
+| CD68 | 0.1953 | 18 | 11 | 9 | 20 | 17/10/2 | 2910 | 299 | 2910 | 299 | 0.5500 | -0.3550 |
+| CD163 | -0.2064 | 15 | 14 | 9 | 20 | 15/12/2 | 2923 | 298 | 2921 | 298 | 0.6260 | 0.0110 |
+| CD274 | -0.1882 | 14 | 15 | 12 | 17 | 13/14/2 | 2917 | 292 | 2915 | 292 | 0.8000 | 0.4300 |
+| PDCD1 | -0.1932 | 16 | 12 | 11 | 17 | 15/11/2 | 2929 | 289 | 2929 | 289 | 0.6650 | 0.1840 |
+| CTLA4 | -0.1028 | 17 | 12 | 11 | 18 | 16/11/2 | 2911 | 303 | 2911 | 303 | 0.6320 | -0.1880 |
+| GZMB | -0.1596 | 16 | 12 | 11 | 17 | 16/10/2 | 2906 | 289 | 2896 | 289 | 0.9200 | 0.2720 |
+| IFNG | -0.1830 | 16 | 12 | 12 | 16 | 16/10/2 | 2921 | 289 | 2921 | 289 | 0.5500 | -0.2520 |
+| CD19 | -0.1230 | 17 | 12 | 9 | 20 | 17/10/2 | 2909 | 306 | 2909 | 306 | 0.9640 | 0.3430 |
+
+#### Rotation 11 — parp_tcga, CLDN18 control (n=178, target PARP1) — FRAGILE
+
+| Flux | ρ vs control | d1− | d1+ | d2− | d2+ | Orders (1st/2nd/lin.) | F1 before | F1 after | F2 before | F2 after | Proxy variance | Δcorr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PARP1 | 0.0107 | 17 | 12 | 17 | 12 | 15/12/2 | 302 | 2920 | 302 | 2916 | 0.8470 | 0.1540 |
+| PARP2 | -0.1979 | 20 | 9 | 18 | 11 | 19/9/1 | 301 | 2922 | 301 | 2918 | 0.6920 | 0.2270 |
+| BRCA1 | 0.0031 | 20 | 9 | 20 | 9 | 19/9/1 | 294 | 2909 | 294 | 2909 | 0.8280 | 0.1260 |
+| BRCA2 | 0.0657 | 15 | 14 | 17 | 12 | 14/14/1 | 304 | 2924 | 304 | 2920 | 0.7500 | -0.7180 |
+| ATM | -0.3069 | 17 | 12 | 16 | 13 | 16/11/2 | 290 | 2915 | 290 | 2913 | 0.8000 | 0.7100 |
+| ATR | 0.0570 | 18 | 11 | 21 | 8 | 18/10/1 | 301 | 2927 | 301 | 2925 | 0.7500 | -0.7700 |
+| CHEK1 | -0.0900 | 17 | 12 | 18 | 11 | 16/11/2 | 288 | 2919 | 288 | 2919 | 0.5760 | 0.0420 |
+| CHEK2 | 0.1870 | 15 | 14 | 13 | 16 | 15/13/1 | 290 | 2902 | 290 | 2896 | 0.5500 | -0.6550 |
+| RAD51 | 0.1867 | 18 | 11 | 18 | 11 | 16/11/2 | 297 | 2925 | 297 | 2925 | 0.6570 | -0.5540 |
+| XRCC1 | -0.1482 | 16 | 13 | 18 | 11 | 16/12/1 | 304 | 2923 | 304 | 2917 | 0.8230 | 0.1170 |
+| POLQ | 0.1223 | 16 | 13 | 15 | 14 | 16/12/1 | 288 | 2919 | 288 | 2919 | 0.6640 | -0.4780 |
+| FANCD2 | 0.1681 | 17 | 12 | 15 | 14 | 15/12/2 | 304 | 2905 | 304 | 2903 | 0.6640 | -0.1840 |
+
+### Appendix B — Nulls above the floor, by rotation
+
+A null is "above the floor" when real − null ≤ 0.07. Rotations at 200/200 have none.
+
+#### Rotation 0 — tcga_v4 CLDN18: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 1 — icgc CLDN18: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 2 — gse57495 CLDN18: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 3 — gse313117 CLDN18: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 4 — gse310252 CLDN18: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 5 — tcga_v4 REG4: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 6 — icgc REG4: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 7 — gse57495 REG4: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 8 — gse313117 REG4: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 9 — gse310252 REG4: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 10 — immune_tcga CLDN18: 0 null(s) above the floor
+
+None: the 200 nulls are below the floor.
+
+#### Rotation 11 — parp_tcga CLDN18: 44 null(s) above the floor
+
+| Seed | Null maxsep | Gap real − null |
+|---|---|---|
+| 20203 | 0.2838 | -0.0059 |
+| 20207 | 0.2322 | 0.0457 |
+| 20211 | 0.2136 | 0.0643 |
+| 20217 | 0.2162 | 0.0618 |
+| 20237 | 0.2307 | 0.0472 |
+| 20239 | 0.2248 | 0.0531 |
+| 20249 | 0.2915 | -0.0136 |
+| 20271 | 0.2725 | 0.0055 |
+| 20272 | 0.2132 | 0.0647 |
+| 20274 | 0.2088 | 0.0691 |
+| 20275 | 0.2267 | 0.0512 |
+| 20276 | 0.3099 | -0.0320 |
+| 20278 | 0.2493 | 0.0286 |
+| 20279 | 0.2165 | 0.0614 |
+| 20282 | 0.2099 | 0.0680 |
+| 20287 | 0.2086 | 0.0694 |
+| 20290 | 0.2153 | 0.0626 |
+| 20296 | 0.2326 | 0.0453 |
+| 20298 | 0.2147 | 0.0632 |
+| 20299 | 0.2887 | -0.0108 |
+| 20312 | 0.2192 | 0.0587 |
+| 20314 | 0.2259 | 0.0521 |
+| 20327 | 0.2171 | 0.0608 |
+| 20331 | 0.2352 | 0.0427 |
+| 20336 | 0.2287 | 0.0492 |
+| 20338 | 0.2460 | 0.0319 |
+| 20341 | 0.2586 | 0.0193 |
+| 20342 | 0.2486 | 0.0293 |
+| 20343 | 0.2376 | 0.0404 |
+| 20347 | 0.2635 | 0.0144 |
+| 20348 | 0.2296 | 0.0483 |
+| 20353 | 0.2088 | 0.0691 |
+| 20355 | 0.2427 | 0.0352 |
+| 20361 | 0.2109 | 0.0670 |
+| 20362 | 0.2961 | -0.0182 |
+| 20365 | 0.2181 | 0.0598 |
+| 20367 | 0.2439 | 0.0340 |
+| 20375 | 0.2464 | 0.0315 |
+| 20384 | 0.2339 | 0.0440 |
+| 20387 | 0.2179 | 0.0600 |
+| 20388 | 0.2106 | 0.0673 |
+| 20392 | 0.2160 | 0.0619 |
+| 20398 | 0.2443 | 0.0336 |
+| 20399 | 0.2140 | 0.0639 |
+
+— End of §8.123. —
+
 ### 8.5 Synthesis of the 4 versions — what moves, what does not move
 
 | | v1 (raw) | v2 (excluding purity) | v3 (+ correction) | v4 (+ excluding sex) |
@@ -35940,5 +36473,7 @@ For each rotation: the 11 analyzed fluxes (the control is never analyzed), their
 - **14 Dec. 2026: GSE310252 UNUSABLE AT THE STRATIFIED NULL, NAMED (§8.119); GSE205154 NO-STRATIFIED AT 200 NULLS ON METASTATIC OUTCOME (§8.120); VOPIMETOSTAT/DARAXONRASIB WATCH WITHOUT CLINICAL CHANGE (§8.121) — FRENCH PDF 1975 PAGES, ENGLISH PDF 731 PAGES.** Analysis verdicts, never predictions. (§8.119, Zackary's go 14 Dec. 18:51 “Do all of that”, protocol `PROTOCOL_8119_gse310252_stratifie.md` SHA `fb2223d6…`, gate applied at §3): machine audit before any freeze — no per-sample label in the held data nor in the GEO deposit (`!Sample_characteristics_ch1` = 1 distinct value out of 118, no deposited clinical file; source article: aggregate PurIST only, clinical variables under restricted Hartwig access, outside the zero budget; join demonstrated exact, max|diff| = 0.0): **UNUSABLE, named**, 0 runs, seeds 12201–12400 intact; non-substitutions named (PurIST/Moffitt computed by us set aside). Stratified count unchanged: **6 SOLID-stratified / 7 pairs tested**, 8th pair named unusable; ordinary register **8 SOLID / 20 pairs**. (§8.120, same go, frozen protocol `PROTOCOL_8120_gse205154_stratifie.md` SHA `a97fe3e3…` before any run, frozen reading): stratified null on metastatic outcome (liver 58/218, lung without liver 18/218, neither documented 142/218), 200 stratified nulls, extraction and independent verification gap 0: **NO-stratified** — real maxsep 0.2123, rank 190/201, 30/200 = 15.0% below the 0.07 floor; the measured selection does not by itself explain the ordinary NO of §8.117; capture vs cohort undecided; documented venue deviation: 16 seeds on GitHub after 4 local restarts, nulls byte-identical. (§8.121, same go, primary sources compared with §8.114): nothing clinical moved in 9 days — still no phase-3 NCT, no new TNG462-C102 data, Canada not submitted; Europe in procedures; results found in the literature, never predicted by the pipeline. Sections: `section_8.119_gse310252_stratifie.md` (263 lines, SHA `7b875321…`), `section_8.120_gse205154_stratifie.md` (786 lines, SHA `ce778ec7…`), `section_8.121_veille_vopimetostat.md` (298 lines, SHA `e3e4e4c5…`); provenance `PROVENANCE_8119.md` (SHA `d69ff29a…`), `PROVENANCE_8120.md` (SHA `08ef9290…`), `PROVENANCE_8121.md` (SHA `2cd921f8…`). EN translation wave 16 (16a §8.119: 327 numbers, 2 full SHAs, 19 truncated; 16b §8.120: 2026 numbers, 12 full SHAs, 23 truncated; 16c §8.121: 315 numbers), verified 0 difference (`verify_wave_11.py`). Merges: FR `fuse_8121.py` — white book 36,094 lines, SHA `0f681401…`; EN `fuse_8121_en.py` — 35,001 lines, SHA `def2b4e2…`; global check 805 full SHAs on each side, gap 0, 119 §8.x titles, 54 images. **French PDF** (`.src/` chain, WeasyPrint, systemd unit `pdf-build-8121`, END 22:44 Montreal time, 14 Dec., EXIT 0): **1975 A4 pages, 51732613 bytes, SHA-256 `cd55ffd4e6353462c7af774ca151819546419ebcba01698d8a7965bdbb71389f`**; cover §8.1–§8.121, “30/200” ×23, “INUTILISABLE” ×54, “6/7” ×82 (verified by reading the PDF on 14 Dec. 2026). **English PDF** (`.src/build_pdf_en.py` chain, no appendix, unit `pdf-build-en-8121`, END 22:47 Montreal time, 14 Dec., EXIT 0): **731 A4 pages, 38518960 bytes, SHA-256 `f00b5e237e3638c796843ee6f992f71ffc5e039d10aeb063de056b4768981b7e`**; cover §8.1–§8.121, “30/200” ×13, “UNUSABLE” ×27, “6/7” ×41. Repositories `tlogNext-pdac-phase2` (another AI), `universal-log-research` and Kaggle never touched; superseded §8.118 PDFs are not published. No remedy demonstrated. GitHub push to come (remote head `b77227d2`, MANIFEST 1,956 entries + §8.120 strata and 2 workflows debt to regularise); Release `v6.2-8.121` (FR PDF + EN PDF + TCGA tarball) to create. Note: this entry was added AFTER the PDF regeneration, as in previous publications — the PDFs do not contain it yet; it will be in the next publication's PDF.
 
 - **16 Dec. 2026, 18:00–18:07 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `5ac851e4`, §8.119–§8.121, RELEASE v6.2-8.121 PUBLISHED.** Zackary's go on 16 Dec. 17:56 (“Publish now”; permanent rule “Always github and pdf!!!”). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `b77227d2` → new head `5ac851e4` (4 commits: `74231d58` (A — FR white book, README, provenance/protocols, 3 sections); `bf8681fe` (B — EN white book); `1398f440` (C — scripts and results); `5ac851e4` (MANIFEST_SHA256.txt); UTF-8 snapshot 31 files). Contents: FR white book §8.1–§8.121 (36,096 lines, SHA `9efeef64…`), EN white book (35,003 lines, SHA `66b76ff6…`), MANIFEST 1,986 entries (SHA `0eaf6404…`; §8.120 strata + 2 workflows debt regularised), remote bit-for-bit verification (MANIFEST, white books, README). Release `v6.2-8.121`: https://github.com/FindPrint/tlogNext-cancer-pdac/releases/tag/v6.2-8.121 — FR PDF 1975 pages (SHA `cd55ffd4…`), EN PDF 731 pages (SHA `f00b5e23…`), TCGA tarball (SHA `c3dd138b…`), archive of the 200 §8.120 checkpoints in 4 parts by seeds (part1 s12401–s12450 SHA `9cd90051…`, part2 s12451–s12500 SHA `eb6b5ab6…`, part3 s12501–s12550 SHA `b96cb97e…`, part4 s12551–s12600 SHA `7572220b…`; complete local archive 295,723,089 bytes SHA `a03821f3…`, split because the browser upload limit refused the single file; the 4 parts together hold the 375 entries, internal manifest gap 0); GitHub digests matching for all 7 assets. `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. This entry closes the “GitHub push to come” mention of the §8.119–§8.121 merge entry above. Note: added AFTER the PDF regeneration — it will be in the next publication's PDF.
+
+- **18 Dec. 2026: CONTROL ROTATION ON THE 2 FRAGILE PAIRS (§8.122) — 6 SOLID / 9 FRAGILE / 9 NON OVER 24 ROTATIONS; RELEASE v6.2-8.122 PUBLISHED, 50 ASSETS.** Verdicts as analysis, never as prediction. (Zackary's go 16 Dec. 18:11 “Control rotation on the FRAGILES”; protocol frozen `PROTOCOL_8122_rotation_fragiles.md` SHA `89115c2d…` before any run.) Design: 24 rotations (12 fluxes × 2 pairs GSE181273 §8.115 and GSE184585 §8.99/§8.101), each flux as control axis in turn, the other 11 analysed, the control never analysed (21 Nov. rule), target PGC (REG4 for the PGC rotation); 200 nulls per rotation (builder 894 SHA `298a7791…`), seeds 13001–17800; frozen reading: §8.93 §4 rule per rotation (floor 0.07), causal chain without consensus, register 8/20 unchanged whatever the outcome, multiple comparisons descriptive without FWER claim. GitHub run 49932351513: 313/313 jobs (equivalence gate passed — null r0 s13001 rebuilt byte-identical), 312 artifacts; local anchor 144/144 (24 reals + 120 anchors); extraction 4,824 scores, independent verification gap 0 (2 floating percentile gaps 7.1×10⁻¹⁵ named, r13/r17); pipeline SHA re-verified identical after the lot (`f07567c4…`). **Verdicts: 6 SOLID / 9 FRAGILE / 9 NON.** GSE184585 holds under almost all controls (5 SOLID — PGC, CLDN18 real 0.4725 the highest of the 24, MUC17, MUCL3, MUC2; 6 FRAGILE; only MUC16 NON, with named MC discordance: MC 0.4308, 3/200, verdict unchanged, MC never alone) — its fragility under KRAS is a property of the loupe. GSE181273 depends on the control (1 SOLID — CLDN18, real 0.4230, exceeds its KRAS real 0.3932; 3 FRAGILE; 8 NON; rank 38/201 under PGC). **CLDN18 the sole control SOLID on both pairs.** Causal chain: GSE184585 early shared thresholds (17.50% ×5) + F1/F2 after the step; GSE181273 holding rotations = late thresholds (65.5–80%) + F1/F2 before. The `step` comparison recalculated is identical to published §8.115/§8.101. Ordinary register **8 SOLID / 20 pairs unchanged**. Section `section_8.122_rotation_fragiles.md`, provenance `PROVENANCE_8122.md`; EN translation wave 17 verified 0 difference (4,537 numbers, 4 full SHAs, 5 truncated, 4 seeds, 135 runs — named fidelity note: the battery text announces “saturation” on 23 rotations and “criticality” on r14 while the table shows “criticality” on 10 GSE184585 rotations — source gap, not corrected in translation). Merges: FR white book 37,037 lines SHA `30b615bf…`; EN 35,944 lines SHA `c785abd6…`; 811 full SHAs on each side, gap 0; 142 §8.x titles; 54 images. **French PDF: 2013 pages, 51,950,857 bytes, SHA-256 `a32ef96dbeb4fb4b23f65dc65fe68fd6a9e90945954be53d4fa30ac18cfbd906`**; **English PDF: 751 pages, 38,660,662 bytes, SHA-256 `917ad413eabbca6ffc55ffb779c85376b341afbc2195259b2d8cb1f521f84a95`**. Pushes (Zackary's approvals 18 Dec. 06:18–06:20, the 17 Dec. cards having died in machine restarts — said plainly, relaunched on his word): 6 commits `34418582` (A), `1d9bdf82` (B), `45140622` (C), `eaa1858c` (D), `5d7ab0c7` (E), `e2e3a02c` (F — MANIFEST 2,078 entries SHA `0ab1445c…`, debt regularised: 24 rotation CSVs `c36dca5c`, rotations workflow `cb38151d`, 40 axe V1.4 CSVs `1b894db6`, axe workflow `f48b9e4d`); remote bit-for-bit verification (MANIFEST and FR white book matching). Release `v6.2-8.122`: https://github.com/FindPrint/tlogNext-cancer-pdac/releases/tag/v6.2-8.122 — **50 assets**: FR PDF, EN PDF, TCGA tarball, §8.122 extraction, sources, archive report, SHA256SUMS, independent verification, **40 checkpoint parts** (s13001–s17800, 4,824 files, 3,942,999,224 bytes; each part's internal manifest gap 0, maxsep scores re-verified 4,824/4,824; two-venue provenance named: 144 local + 4,680 GitHub run 49932351513) and 2 automatic source archives. `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. Next step designated by the measurement: §8.123, CLDN18 as control on the SOLID pairs (with REG4 couple arm, frozen 18 Dec. 06:19 on Zackary's word). Note: this entry was added AFTER the PDF regeneration — it will be in the next publication's PDF.
 
 *End of the initial version of the white book — 15 November 2026. The rest is measured.*
