@@ -1,0 +1,109 @@
+{
+  "lot": "8124",
+  "controle": "CLDN18",
+  "cible": "PGC",
+  "rotations": {
+    "tcga_v4": {
+      "r": 0,
+      "n": 178,
+      "source": "pdac_tcga_fluxes_v4.csv",
+      "sha_source": "e7a2adaba5a0ef6858b665251d56d40a26eb9edd116370bf2c686c752213a0b0",
+      "strates_source": "strates_8106/strates_8106_tcga_v4.csv",
+      "sha_strates_source": "7e858e9bfe8267d78205fde452b216bb5954e9c832735196bce86337439fc56a",
+      "csv": "pdac_8124_tcga_v4_rot_cldn18.csv",
+      "sha_csv": "46c6c006265d7b61fa4ee17fc44c411cb068621875d2173a4f5444d688854a28",
+      "strates": "strates_8124_tcga_v4.csv",
+      "sha_strates": "e922cde212d4cb5fe5daa8d8b8b454b0b4ffd3b7e33f1138f12ab636f9371018",
+      "effectifs_strates": {
+        "Basal-like": 65,
+        "Classical": 85,
+        "non_classe": 28
+      },
+      "cldn18_distinctes": 178,
+      "cldn18_valeurs_egales": 0,
+      "cldn18_lignes_en_egalite": 0,
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "MUC17",
+        "DPCR1",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "cible": "PGC"
+    },
+    "icgc": {
+      "r": 1,
+      "n": 70,
+      "source": "pdac_icgc_fluxes.csv",
+      "sha_source": "710d41e55d32360b95f81113579eac4b6de023130b77410bd9ac3df906b61941",
+      "strates_source": "strates_8106/strates_8106_icgc.csv",
+      "sha_strates_source": "1c165f9bd72010d6e87e9bdc54bf17becfe300e8fa9707f7db68317ae552c770",
+      "csv": "pdac_8124_icgc_rot_cldn18.csv",
+      "sha_csv": "e4ed54c2abb1295efaa7e2da25b462f90651ee315725770e26c9972e27bd31f4",
+      "strates": "strates_8124_icgc.csv",
+      "sha_strates": "acece5cbc279f632c2654458d5c36b5db82a2d3baf38149f2dfdbdc19eed69dd",
+      "effectifs_strates": {
+        "ADEX": 14,
+        "Immunogenic": 19,
+        "Pancreatic Progenitor": 19,
+        "Squamous": 18
+      },
+      "cldn18_distinctes": 70,
+      "cldn18_valeurs_egales": 0,
+      "cldn18_lignes_en_egalite": 0,
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "MUC17",
+        "DPCR1",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "cible": "PGC"
+    },
+    "gse313117": {
+      "r": 2,
+      "n": 79,
+      "source": "pdac_8102_gse313117_fluxes.csv",
+      "sha_source": "6b83243f7ddf26ec2b206373b4f0afaa3808572e336079b4f0ceb0ea999224b7",
+      "strates_source": "strates_8113_gse313117_purist_tempus.csv",
+      "sha_strates_source": "9354a00aa6e36158eccb4932c707380ba6d9f0a0fcf1ce14f5a25ba32931ef66",
+      "csv": "pdac_8124_gse313117_rot_cldn18.csv",
+      "sha_csv": "f64db6cc2d562fe49493c0ac8c9ba87ec189352025804f0c334314a98fea5fb3",
+      "strates": "strates_8124_gse313117.csv",
+      "sha_strates": "24b593a2ceec3bfe748fd6545ea85f52185512553286f91224f0feb69e1afce0",
+      "effectifs_strates": {
+        "Basal-like": 22,
+        "Classical": 57
+      },
+      "cldn18_distinctes": 79,
+      "cldn18_valeurs_egales": 0,
+      "cldn18_lignes_en_egalite": 0,
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "cible": "PGC"
+    }
+  }
+}
