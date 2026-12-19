@@ -1,0 +1,58 @@
+{
+  "artefacts_uniques": 156,
+  "artefacts_manquants": [],
+  "doublons": [],
+  "erreurs": [],
+  "par_rotation": {
+    "r0": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r1": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r2": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r3": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r4": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r5": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r6": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r7": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r8": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r9": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r10": {
+      "github_ok": 195,
+      "attendus": 195
+    },
+    "r11": {
+      "github_ok": 195,
+      "attendus": 195
+    }
+  },
+  "total_github_ok": 2340,
+  "graines_manquantes": []
+}

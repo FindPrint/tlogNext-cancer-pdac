@@ -1,0 +1,476 @@
+{
+ "r0_tcga_v4_CLDN18": {
+  "rotation": 0,
+  "paire": "tcga_v4",
+  "controle": "CLDN18",
+  "fichier": "pdac_8123_tcga_v4_rot_cldn18.csv",
+  "sha256": "46c6c006265d7b61fa4ee17fc44c411cb068621875d2173a4f5444d688854a28",
+  "n": 178,
+  "n_flux_analyses": 11,
+  "flux_analyses": [
+   "PGC",
+   "REG4",
+   "MUC17",
+   "DPCR1",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "GSTM1",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 178,
+  "controle_egalites": 0,
+  "source": "pdac_tcga_fluxes_v4.csv",
+  "source_sha256": "e7a2adaba5a0ef6858b665251d56d40a26eb9edd116370bf2c686c752213a0b0",
+  "graines": [
+   18001,
+   18200
+  ],
+  "graines_locales": [
+   18001,
+   18005
+  ],
+  "graines_github": [
+   18006,
+   18200
+  ]
+ },
+ "r1_icgc_CLDN18": {
+  "rotation": 1,
+  "paire": "icgc",
+  "controle": "CLDN18",
+  "fichier": "pdac_8123_icgc_rot_cldn18.csv",
+  "sha256": "e4ed54c2abb1295efaa7e2da25b462f90651ee315725770e26c9972e27bd31f4",
+  "n": 70,
+  "n_flux_analyses": 11,
+  "flux_analyses": [
+   "PGC",
+   "REG4",
+   "MUC17",
+   "DPCR1",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "GSTM1",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 70,
+  "controle_egalites": 0,
+  "source": "pdac_icgc_fluxes.csv",
+  "source_sha256": "710d41e55d32360b95f81113579eac4b6de023130b77410bd9ac3df906b61941",
+  "graines": [
+   18201,
+   18400
+  ],
+  "graines_locales": [
+   18201,
+   18205
+  ],
+  "graines_github": [
+   18206,
+   18400
+  ]
+ },
+ "r2_gse57495_CLDN18": {
+  "rotation": 2,
+  "paire": "gse57495",
+  "controle": "CLDN18",
+  "fichier": "pdac_8123_gse57495_rot_cldn18.csv",
+  "sha256": "f3f4c93135882ab5c91566d1b51a03cad00522abd973c82e52ca72b03dc0d2b0",
+  "n": 63,
+  "n_flux_analyses": 10,
+  "flux_analyses": [
+   "PGC",
+   "REG4",
+   "MUC17",
+   "DPCR1",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 63,
+  "controle_egalites": 0,
+  "source": "pdac_879_geo57495_fluxes.csv",
+  "source_sha256": "224f98eb9cc7092e05b490b1e053edd14793e3def147890be0bab567630bb51c",
+  "graines": [
+   18401,
+   18600
+  ],
+  "graines_locales": [
+   18401,
+   18405
+  ],
+  "graines_github": [
+   18406,
+   18600
+  ]
+ },
+ "r3_gse313117_CLDN18": {
+  "rotation": 3,
+  "paire": "gse313117",
+  "controle": "CLDN18",
+  "fichier": "pdac_8123_gse313117_rot_cldn18.csv",
+  "sha256": "f64db6cc2d562fe49493c0ac8c9ba87ec189352025804f0c334314a98fea5fb3",
+  "n": 79,
+  "n_flux_analyses": 11,
+  "flux_analyses": [
+   "PGC",
+   "REG4",
+   "MUC17",
+   "MUCL3",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "GSTM1",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 79,
+  "controle_egalites": 0,
+  "source": "pdac_8102_gse313117_fluxes.csv",
+  "source_sha256": "6b83243f7ddf26ec2b206373b4f0afaa3808572e336079b4f0ceb0ea999224b7",
+  "graines": [
+   18601,
+   18800
+  ],
+  "graines_locales": [
+   18601,
+   18605
+  ],
+  "graines_github": [
+   18606,
+   18800
+  ]
+ },
+ "r4_gse310252_CLDN18": {
+  "rotation": 4,
+  "paire": "gse310252",
+  "controle": "CLDN18",
+  "fichier": "pdac_8123_gse310252_rot_cldn18.csv",
+  "sha256": "0063fea2a1fa225d2b6a6aac82e79ce70bf030ae89705e6d1dbd2fb5a846c557",
+  "n": 118,
+  "n_flux_analyses": 11,
+  "flux_analyses": [
+   "PGC",
+   "REG4",
+   "MUC17",
+   "MUCL3",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "GSTM1",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 118,
+  "controle_egalites": 0,
+  "source": "pdac_8109_gse310252_fluxes.csv",
+  "source_sha256": "32e874537fc6de7ff3120d5882e24bed1c1e30c47bf664014ebbdc8a0e2a19ed",
+  "graines": [
+   18801,
+   19000
+  ],
+  "graines_locales": [
+   18801,
+   18805
+  ],
+  "graines_github": [
+   18806,
+   19000
+  ]
+ },
+ "r5_tcga_v4_REG4": {
+  "rotation": 5,
+  "paire": "tcga_v4",
+  "controle": "REG4",
+  "fichier": "pdac_8123_tcga_v4_rot_reg4.csv",
+  "sha256": "6740f2e99a60d991743cbb0d71ee9c4f903c76ae08c85662b5d7e07c6b74c903",
+  "n": 178,
+  "n_flux_analyses": 11,
+  "flux_analyses": [
+   "PGC",
+   "CLDN18",
+   "MUC17",
+   "DPCR1",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "GSTM1",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 178,
+  "controle_egalites": 0,
+  "source": "pdac_tcga_fluxes_v4.csv",
+  "source_sha256": "e7a2adaba5a0ef6858b665251d56d40a26eb9edd116370bf2c686c752213a0b0",
+  "graines": [
+   19001,
+   19200
+  ],
+  "graines_locales": [
+   19001,
+   19005
+  ],
+  "graines_github": [
+   19006,
+   19200
+  ]
+ },
+ "r6_icgc_REG4": {
+  "rotation": 6,
+  "paire": "icgc",
+  "controle": "REG4",
+  "fichier": "pdac_8123_icgc_rot_reg4.csv",
+  "sha256": "efa83dfe339050642104ed82ed0cdb99032caf4c0ac6315676bea2ab9933a995",
+  "n": 70,
+  "n_flux_analyses": 11,
+  "flux_analyses": [
+   "PGC",
+   "CLDN18",
+   "MUC17",
+   "DPCR1",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "GSTM1",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 70,
+  "controle_egalites": 0,
+  "source": "pdac_icgc_fluxes.csv",
+  "source_sha256": "710d41e55d32360b95f81113579eac4b6de023130b77410bd9ac3df906b61941",
+  "graines": [
+   19201,
+   19400
+  ],
+  "graines_locales": [
+   19201,
+   19205
+  ],
+  "graines_github": [
+   19206,
+   19400
+  ]
+ },
+ "r7_gse57495_REG4": {
+  "rotation": 7,
+  "paire": "gse57495",
+  "controle": "REG4",
+  "fichier": "pdac_8123_gse57495_rot_reg4.csv",
+  "sha256": "3c9018d484cec164705b057259cc58facec622671aca928c866663eed611096d",
+  "n": 63,
+  "n_flux_analyses": 10,
+  "flux_analyses": [
+   "PGC",
+   "CLDN18",
+   "MUC17",
+   "DPCR1",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 63,
+  "controle_egalites": 0,
+  "source": "pdac_879_geo57495_fluxes.csv",
+  "source_sha256": "224f98eb9cc7092e05b490b1e053edd14793e3def147890be0bab567630bb51c",
+  "graines": [
+   19401,
+   19600
+  ],
+  "graines_locales": [
+   19401,
+   19405
+  ],
+  "graines_github": [
+   19406,
+   19600
+  ]
+ },
+ "r8_gse313117_REG4": {
+  "rotation": 8,
+  "paire": "gse313117",
+  "controle": "REG4",
+  "fichier": "pdac_8123_gse313117_rot_reg4.csv",
+  "sha256": "4f49e6018c1be90dada84da212daeabdf791e460c9602ae9ff3deeef627c852f",
+  "n": 79,
+  "n_flux_analyses": 11,
+  "flux_analyses": [
+   "PGC",
+   "CLDN18",
+   "MUC17",
+   "MUCL3",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "GSTM1",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 75,
+  "controle_egalites": 4,
+  "source": "pdac_8102_gse313117_fluxes.csv",
+  "source_sha256": "6b83243f7ddf26ec2b206373b4f0afaa3808572e336079b4f0ceb0ea999224b7",
+  "graines": [
+   19601,
+   19800
+  ],
+  "graines_locales": [
+   19601,
+   19605
+  ],
+  "graines_github": [
+   19606,
+   19800
+  ]
+ },
+ "r9_gse310252_REG4": {
+  "rotation": 9,
+  "paire": "gse310252",
+  "controle": "REG4",
+  "fichier": "pdac_8123_gse310252_rot_reg4.csv",
+  "sha256": "404d808af18dae5f907f914b14f09f872f5aa7e02c151ffcf823e62ac42ce4d8",
+  "n": 118,
+  "n_flux_analyses": 11,
+  "flux_analyses": [
+   "PGC",
+   "CLDN18",
+   "MUC17",
+   "MUCL3",
+   "CR2",
+   "KRT20",
+   "MUC2",
+   "GSTM1",
+   "CEACAM5",
+   "CLCA1",
+   "MUC16"
+  ],
+  "cible": "PGC",
+  "controle_valeurs_distinctes": 115,
+  "controle_egalites": 3,
+  "source": "pdac_8109_gse310252_fluxes.csv",
+  "source_sha256": "32e874537fc6de7ff3120d5882e24bed1c1e30c47bf664014ebbdc8a0e2a19ed",
+  "graines": [
+   19801,
+   20000
+  ],
+  "graines_locales": [
+   19801,
+   19805
+  ],
+  "graines_github": [
+   19806,
+   20000
+  ]
+ },
+ "r10_immune_tcga_CLDN18": {
+  "rotation": 10,
+  "paire": "immune_tcga",
+  "controle": "CLDN18",
+  "fichier": "pdac_8123_immune_tcga_rot_cldn18.csv",
+  "sha256": "d1099c96b7d300ac040b6bf9f93079d70fd231ccc6043ec4967b6b0d5ab2772c",
+  "n": 178,
+  "n_flux_analyses": 12,
+  "flux_analyses": [
+   "CD8A",
+   "CD8B",
+   "CD4",
+   "FOXP3",
+   "CD68",
+   "CD163",
+   "CD274",
+   "PDCD1",
+   "CTLA4",
+   "GZMB",
+   "IFNG",
+   "CD19"
+  ],
+  "cible": "CD8A",
+  "controle_valeurs_distinctes": 178,
+  "controle_egalites": 0,
+  "source": "pdac_immune_tcga_fluxes.csv",
+  "source_sha256": "66dbb672ea2a305ea67b51be3f9522a47e5003425f271c9cc4f42bc0427bbd2e",
+  "graines": [
+   20001,
+   20200
+  ],
+  "graines_locales": [
+   20001,
+   20005
+  ],
+  "graines_github": [
+   20006,
+   20200
+  ],
+  "jointure": "par code-barres d'échantillon (alignement_8123_tcga.csv)",
+  "controle_echelle": "résidu v4 (correction de pureté)",
+  "flux_echelle": "log2(RSEM+1) brut"
+ },
+ "r11_parp_tcga_CLDN18": {
+  "rotation": 11,
+  "paire": "parp_tcga",
+  "controle": "CLDN18",
+  "fichier": "pdac_8123_parp_tcga_rot_cldn18.csv",
+  "sha256": "410bea5506d05874f2c7333c2c708cd7dee01b027273ad098dd36de83cb54321",
+  "n": 178,
+  "n_flux_analyses": 12,
+  "flux_analyses": [
+   "PARP1",
+   "PARP2",
+   "BRCA1",
+   "BRCA2",
+   "ATM",
+   "ATR",
+   "CHEK1",
+   "CHEK2",
+   "RAD51",
+   "XRCC1",
+   "POLQ",
+   "FANCD2"
+  ],
+  "cible": "PARP1",
+  "controle_valeurs_distinctes": 178,
+  "controle_egalites": 0,
+  "source": "pdac_tcga_fluxes_parp.csv",
+  "source_sha256": "c9549b68280b2f4ca3d9b62020efa21ab97249b10e176de87ec528a0258c4309",
+  "graines": [
+   20201,
+   20400
+  ],
+  "graines_locales": [
+   20201,
+   20205
+  ],
+  "graines_github": [
+   20206,
+   20400
+  ],
+  "jointure": "par code-barres d'échantillon (alignement_8123_tcga.csv)",
+  "controle_echelle": "résidu v4 (correction de pureté)",
+  "flux_echelle": "log2(RSEM+1) brut"
+ }
+}

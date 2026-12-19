@@ -1,0 +1,1255 @@
+{
+ "run_github": "50285632563",
+ "n_artefacts_uniques": 156,
+ "n_fichiers_zip": 156,
+ "artefacts": {
+  "nulls-8123-r0-b0": {
+   "sha256": "cb91ba346ed47f5799f97cf9903930a297de6c6c5a512e0a5cc33312a72cffe2",
+   "octets": 15175156,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2344882329/browser-download-20261218T185310.326007695Z-0-nulls-8123-r0-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b1": {
+   "sha256": "0d519a9d65d3000c28caae00f81798b708003c0a116cf979413b481f0110002f",
+   "octets": 15323572,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2344882329/browser-download-20261218T185342.733263289Z-1-nulls-8123-r0-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b2": {
+   "sha256": "ca62c151e24d00cca0ea4381d81a5b87cff42b43e4860c6050061db46cd4693f",
+   "octets": 15226557,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2344882329/browser-download-20261218T185418.201678172Z-2-nulls-8123-r0-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b3": {
+   "sha256": "465543a5b12a882d517a97137153b25409e90356a374d9cc751de2c472ba65da",
+   "octets": 15128016,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193420.121462217Z-19-nulls-8123-r0-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b4": {
+   "sha256": "acee155f9d395726c817a553ba981d5fced61ec6dc33c202852bab4c24a01890",
+   "octets": 15229038,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193436.018406117Z-20-nulls-8123-r0-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b5": {
+   "sha256": "ae4a1cd36b65f9f36b281dc93b810ad917a0e35bda2be149c8ff88107625fa61",
+   "octets": 15139001,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193505.901916313Z-21-nulls-8123-r0-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b6": {
+   "sha256": "6bd0eb42d4d82b233125c92e0855c578ad212a283a8390d07e4df76a45286c45",
+   "octets": 15289165,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193535.103586718Z-22-nulls-8123-r0-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b7": {
+   "sha256": "e2ae84c17c11c4c1109af4dd62c154c480c804594ccbb22cc8da1a88dc81b601",
+   "octets": 15246224,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193613.707173019Z-23-nulls-8123-r0-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b8": {
+   "sha256": "5befb232659c315680b229785b872cafe1f090a0d09e9ff1ee21c34074b1dbcc",
+   "octets": 15336190,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193642.509033958Z-24-nulls-8123-r0-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b9": {
+   "sha256": "303d5b824435c76d039b12f88cba044df1ec28048b10317f60b0cb00781ef9b7",
+   "octets": 15256421,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193713.807412414Z-25-nulls-8123-r0-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b10": {
+   "sha256": "d1bb96792449e991bd15ac11dc9c9df33c093f4ce28ecd70cba7541e2faafc1c",
+   "octets": 15197350,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193746.096432852Z-26-nulls-8123-r0-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b11": {
+   "sha256": "50306e8a80c11083c224d2891b15f8a43e5073ef98746a47f7c6ad12de02b38f",
+   "octets": 15257941,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193815.408967381Z-27-nulls-8123-r0-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r0-b12": {
+   "sha256": "2259283564217cadbbc210b96c9dcb1b1ea31a0fde208ee212bf7868c5f08188",
+   "octets": 15272183,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193845.124570007Z-28-nulls-8123-r0-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b0": {
+   "sha256": "001e561a3b7c2ea19083788294f7f0340f2cddafd5409aba1870df271fea5b2a",
+   "octets": 12495416,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193919.015924426Z-29-nulls-8123-r1-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b1": {
+   "sha256": "77e0796b7d2c55d65acd68ec9b3275132d7b6996a06bf8ab1c8f92016001378e",
+   "octets": 12357199,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T193946.513480287Z-30-nulls-8123-r1-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b2": {
+   "sha256": "2de912d78be47654f970fe7b2bcff355749990d92f3699f017afb6cc0293db98",
+   "octets": 12374455,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194032.106754741Z-31-nulls-8123-r1-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b3": {
+   "sha256": "603245c0143398d37799f01069be79c737707afe254d89a5b1ee95ce79107712",
+   "octets": 12500647,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194111.493784530Z-32-nulls-8123-r1-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b4": {
+   "sha256": "a7de47bd0301e9189776b0639d87b70595cf0f5cf3eaf1088157038177080de2",
+   "octets": 12121045,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194159.623603741Z-33-nulls-8123-r1-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b5": {
+   "sha256": "effa38298967d31bfbafd8d38b46258f7254ff3fd9b228ace20fd4f8c1e59ade",
+   "octets": 12099849,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194237.222629723Z-34-nulls-8123-r1-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b6": {
+   "sha256": "088bdbe7cdba05f4b442b82bc765522b24bc5c692b8610a7186b555e26f79839",
+   "octets": 12448602,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194334.520544264Z-35-nulls-8123-r1-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b7": {
+   "sha256": "41a92d7a4fc7c124f8b2f644c33bc246ee71e6b8aa5e8453d3af4798cfffb6c0",
+   "octets": 12126842,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194528.799364699Z-36-nulls-8123-r1-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b8": {
+   "sha256": "d351888bf1caf7645707195dd0f8d6b33bcccf71f90e26f5d44834b6d5cf0737",
+   "octets": 12327349,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194623.805102498Z-37-nulls-8123-r1-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b9": {
+   "sha256": "49185b862e0e9905dfd1879bd6d44ff89d29c0392add310fa863d6907045476d",
+   "octets": 12131216,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194711.406601215Z-38-nulls-8123-r1-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b10": {
+   "sha256": "c3563b865c0c4f309b3e271487eefa44d3b2ee9531a0cec50f8c564d69854766",
+   "octets": 12489338,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194733.904413153Z-39-nulls-8123-r1-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b11": {
+   "sha256": "3ad032fba2dd81b470680dd2167c3ffa11c1f3a2696ac6551d24cfbab45069b1",
+   "octets": 12566920,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194808.111948296Z-40-nulls-8123-r1-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r1-b12": {
+   "sha256": "3ab7cdf0bb2f5281ab969c96bc055092bf9faa25cd0ffaab4edde5f2caa4e4a8",
+   "octets": 12786272,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194855.908174352Z-41-nulls-8123-r1-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b0": {
+   "sha256": "66e8cb64f9e815b8d0fa5085c2e9e37603025608cf22699c21d0349ab516957c",
+   "octets": 10164500,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T194945.417031642Z-42-nulls-8123-r2-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b1": {
+   "sha256": "643748080904d1f2310d4ee12f27e494793218a95abed0f01da0a429aafa1801",
+   "octets": 10890475,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195033.903602542Z-43-nulls-8123-r2-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b2": {
+   "sha256": "068eb69d9c1d53d7fafdac6dd72913ee674c8fd9797a5ce2f2c2c61f2d1230c8",
+   "octets": 10510957,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195114.305489042Z-44-nulls-8123-r2-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b3": {
+   "sha256": "b00b5442027e8289cafc3dc238bfb005aeaf75e576724412cccb8545a105f141",
+   "octets": 10289843,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195203.011946647Z-45-nulls-8123-r2-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b4": {
+   "sha256": "407136c606a0ca6f7374f89c5ac199bf8bb01a94d18ae4dc3fd29478fc38f73b",
+   "octets": 10471579,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195247.708060517Z-46-nulls-8123-r2-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b5": {
+   "sha256": "662fc7ffdbfcb70485caac4eb7b2497056cefe3ad132802dde40caa45aa5eec6",
+   "octets": 10294156,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195338.710670640Z-47-nulls-8123-r2-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b6": {
+   "sha256": "8f9104e47ffd27e1b4e4b4b2fbdda816ad06076af9ba05fb474538beeda10cbe",
+   "octets": 10299327,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195425.006979161Z-48-nulls-8123-r2-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b7": {
+   "sha256": "85becc31572ec16ffc8d9213a6f27d1090a1b0a8803f2b0a2d40f24010a8ca74",
+   "octets": 10299186,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195523.108548231Z-49-nulls-8123-r2-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b8": {
+   "sha256": "0a5aaecec0b77df6441d7c8b066c962aad1d3606d83ef5f375046c77922ce19c",
+   "octets": 10446519,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195619.198013886Z-50-nulls-8123-r2-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b9": {
+   "sha256": "50e9d66a5e83252d60323dccd0f883413fc7e90af92abf2a7178462450faaa2f",
+   "octets": 10447306,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195700.204036316Z-51-nulls-8123-r2-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b10": {
+   "sha256": "10c09bdb61582ec24b3f466f29a1e52932820127e1dc7ea4c054f84e0f0d0bc3",
+   "octets": 10364162,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195759.503227343Z-52-nulls-8123-r2-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b11": {
+   "sha256": "6f1119c006ad3e5c025fbc8f1d719e1f6e1924a64b36dca653fbd621f21cd714",
+   "octets": 10446317,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T195903.822980125Z-53-nulls-8123-r2-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r2-b12": {
+   "sha256": "e967a18b7e79aaa866e8beb6bc2aa33dba5bf410472e9db3b3da93833a38ffa0",
+   "octets": 10327749,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T200005.894747783Z-54-nulls-8123-r2-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b0": {
+   "sha256": "9f482499adb3c687d413e3ff3986226a9c597bb86c51bd5574be508345b8aec6",
+   "octets": 13602652,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2218494129/browser-download-20261218T200059.411579552Z-55-nulls-8123-r3-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b1": {
+   "sha256": "602265267e057af5f28c3899d3f645ca70470fe07ced35060ff8d278d5366124",
+   "octets": 13140939,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T200322.453026959Z-0-nulls-8123-r3-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b2": {
+   "sha256": "a35ed2b9d2f34bf52a0a30e13f1555ef130aea03c801219d02b21c8980192a9d",
+   "octets": 13518020,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T200409.957516069Z-1-nulls-8123-r3-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b3": {
+   "sha256": "b6b19d7e01652a3ab6e9a246adf905d8e6068c0113e62d8c2cd66ab560ebf4e5",
+   "octets": 13553182,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T200440.239523077Z-2-nulls-8123-r3-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b4": {
+   "sha256": "bcee6d2872b06e3dfba4fa6691d584cb72d8f53ead87cae031d438a944365135",
+   "octets": 13524194,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T200525.047279125Z-3-nulls-8123-r3-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b5": {
+   "sha256": "c649fa9f98084490f58af61bdb5247ded388dc5c94b861118278985af7688550",
+   "octets": 13517498,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T200618.237909310Z-4-nulls-8123-r3-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b6": {
+   "sha256": "0903c89322d7cb68ead241ae3a4a6fc9b1ebd755f5830fffe8a6feabab20c817",
+   "octets": 13505640,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T200650.943064582Z-5-nulls-8123-r3-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b7": {
+   "sha256": "9f40da856dbc3c9abb07c4da53ba137181920dff45fdaf4569748729a0f87cf2",
+   "octets": 13147911,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T200821.744818385Z-6-nulls-8123-r3-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b8": {
+   "sha256": "ce443c3ce5a900ac145ba995cfa29c07ed4053b7fc1b9200f98a2c7fffaf6f0c",
+   "octets": 13323637,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T200951.365301880Z-7-nulls-8123-r3-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b9": {
+   "sha256": "c24c8a94a94484458ddd015b48885a94e5df68e960fe8df4a74f6b1a6602786b",
+   "octets": 12986675,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201027.054035026Z-8-nulls-8123-r3-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b10": {
+   "sha256": "d1f33edc91b77a7e1ad8d28416439ffdbfbbaa998d18193c105e5cf8a2dc7479",
+   "octets": 13183394,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201053.037701935Z-9-nulls-8123-r3-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b11": {
+   "sha256": "c3a3c678521807ac1f6ed5862c3a23236f71581b2be9c8b24a9238baca460b77",
+   "octets": 13535385,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201119.036492067Z-10-nulls-8123-r3-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r3-b12": {
+   "sha256": "87b205a4d98b289a7c6b6d62e4f0784cdd6cdef8ae98c7a0a0e09b690487380f",
+   "octets": 13280616,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201158.063823772Z-11-nulls-8123-r3-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b0": {
+   "sha256": "9eacd63d2fb032bb8a0b8853e640448b73757f9e8217e919ba760abf343d9f4b",
+   "octets": 14513836,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201238.151038565Z-12-nulls-8123-r4-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b1": {
+   "sha256": "d7340ddaf450d23f65598ce036f420572d890d28e749a85a5e23bba6edc951c0",
+   "octets": 14779683,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201313.469896656Z-13-nulls-8123-r4-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b2": {
+   "sha256": "1234a0ce207ffe235db1b08e264e6d4c17a938e1b435ba67841298f58bf469d6",
+   "octets": 14526672,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201359.939898317Z-14-nulls-8123-r4-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b3": {
+   "sha256": "96413adedbd2dee40c5dd046c75e7844292b77a2d55136b29b18f611e71aae09",
+   "octets": 14719418,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201442.585786771Z-15-nulls-8123-r4-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b4": {
+   "sha256": "5304f5a2c5c29b128e3a459353602e2daa26f3ef8b5eebc9c46a86342b36676c",
+   "octets": 14549479,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201521.551163456Z-16-nulls-8123-r4-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b5": {
+   "sha256": "693108df102e00732cbd91f3e4117d1ce38639a634942ffef2a2f0a6734acd20",
+   "octets": 14632305,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201549.070842246Z-17-nulls-8123-r4-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b6": {
+   "sha256": "31772b29c3cb999428d8848d50d555ac9f8f6215fcf4aaca06dcd421b26c5f27",
+   "octets": 14740200,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201630.932938836Z-18-nulls-8123-r4-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b7": {
+   "sha256": "b2e155ddd26dc6baedc7dfd6de3973552d85cd4b113bdea289b14321603a70c7",
+   "octets": 14689580,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-2727970850/browser-download-20261218T201702.582651883Z-19-nulls-8123-r4-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b8": {
+   "sha256": "0c3e9136fca3ffff278df903ba83667ae96b952e9213792656dbcf4270ea4436",
+   "octets": 14747684,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T201959.783478007Z-20-nulls-8123-r4-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b9": {
+   "sha256": "13bcde6bb8af554bc17543062fdcb21f2184d3bb213b1eb32e0a24aa42709f57",
+   "octets": 14536132,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202023.943051538Z-21-nulls-8123-r4-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b10": {
+   "sha256": "98e2439300bb9f4aebf6b58e79fbc6f91be3e7c28b06fcad84f38b6dbfff39f5",
+   "octets": 14592315,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202040.137186773Z-22-nulls-8123-r4-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b11": {
+   "sha256": "41312e4bca33ee21358d04fc58ad5fb20884ff7c7b2cb6ff5b29035c492f8e8d",
+   "octets": 14598392,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202052.842838284Z-23-nulls-8123-r4-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r4-b12": {
+   "sha256": "309620daf0f3f0be1538abe714d4f4c73e787ba27cf9f5fecb5bc0a1e84b6f6c",
+   "octets": 14473410,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202110.140396099Z-24-nulls-8123-r4-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b0": {
+   "sha256": "538152a40ef986c2b311a9a9fd5e2392dc8b221316be608322390118c44fa48c",
+   "octets": 15328895,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202127.437706674Z-25-nulls-8123-r5-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b1": {
+   "sha256": "05c214e671f31ccafcdd54f4da590c9d899a62331dd430295ddcc3aebf21318e",
+   "octets": 15307406,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202143.661637563Z-26-nulls-8123-r5-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b2": {
+   "sha256": "4f2e1cbdd8df6743ebd36b8ed7b9df3fb661fe9577de9e23abcf88f33e172f10",
+   "octets": 15206394,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202200.746180813Z-27-nulls-8123-r5-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b3": {
+   "sha256": "88ebee355b3b7b918ac12d3da65010db8475b3561f37f4c99fb18b570f08efa4",
+   "octets": 15153248,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202214.447773867Z-28-nulls-8123-r5-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b4": {
+   "sha256": "8a381b06c0c287a90d70fa6b84f64a699be46923e0a3bcd42c501ba0ce33d981",
+   "octets": 15144388,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202229.738398101Z-29-nulls-8123-r5-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b5": {
+   "sha256": "c1cfb74f686c1fc922a7b68610075f78f40cec44e1c1d28cf5ff422c67ee8f2e",
+   "octets": 15250734,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202242.836778998Z-30-nulls-8123-r5-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b6": {
+   "sha256": "fa5badb800c6526f5a20110b563a9163bb6439a4f3453e2a17b9d890dfd2da6d",
+   "octets": 15291891,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202256.871768278Z-31-nulls-8123-r5-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b7": {
+   "sha256": "00a30646b9cfd3481bebea51cc189b248f111d651f70709dcaa842903e85ad67",
+   "octets": 15211172,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202311.638196322Z-32-nulls-8123-r5-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b8": {
+   "sha256": "11bfd8d5e8e952c34bc0093a403b16fd1699f22b065f0a1d37f86c053c18be99",
+   "octets": 15167043,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202328.837528942Z-33-nulls-8123-r5-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b9": {
+   "sha256": "ca4eca09fce96aa3c876b247cafcafdcd59de4ea56cec5bcc470b9024bf7879d",
+   "octets": 15291073,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202349.039558409Z-34-nulls-8123-r5-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b10": {
+   "sha256": "b6fcc545af5686446493efeab72fd83a89e0be97cb5464cb9e969c2a45725db7",
+   "octets": 15174611,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202403.871327617Z-35-nulls-8123-r5-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b11": {
+   "sha256": "f50e8749150cc6f8eddb3d84b538faa9edb95b98c10ec890db57481c80a090a2",
+   "octets": 15209357,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202421.169638962Z-36-nulls-8123-r5-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r5-b12": {
+   "sha256": "f61f04e83b73b4b066ce53eb91d7fe91f012769b5efc029d8093c51e1f6a0990",
+   "octets": 15233046,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202440.342955523Z-37-nulls-8123-r5-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b0": {
+   "sha256": "78614228433de3beaf3cbd4bba4b64ad0b5c687fa7e4fa387a461fde57ba1ea6",
+   "octets": 12677624,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202456.941786117Z-38-nulls-8123-r6-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b1": {
+   "sha256": "a187d2c939940bbc0bf14f15c5c535a9b42facea228df8e7906f771455c9c528",
+   "octets": 12107811,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-1856545461/browser-download-20261218T202514.740581234Z-39-nulls-8123-r6-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b2": {
+   "sha256": "4e4a3c6d5d3a0bc28810d7e324e71491c6ecaf30a46297bcce03c816709563d8",
+   "octets": 12477427,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202614.245857006Z-40-nulls-8123-r6-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b3": {
+   "sha256": "bc3306f09ff9f856bbcf2611d7215ce4847e05508d4094added88d7fc7e9ab17",
+   "octets": 12162234,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202627.737245937Z-41-nulls-8123-r6-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b4": {
+   "sha256": "130ba25c2f37c9fe2e2a6170ca7bef9e344ac6194d0991c85e434064d2bcc0c7",
+   "octets": 12236518,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202646.939704311Z-42-nulls-8123-r6-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b5": {
+   "sha256": "c4d20ecdf6c37d666b9cfef549ea7ed5d1d54fd845e08723a68c619478421cc6",
+   "octets": 12160124,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202703.935078187Z-43-nulls-8123-r6-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b6": {
+   "sha256": "3343c90d1c7aacf586cb3f89ea78395923f16793f371eb917fe3d3bb611b9cef",
+   "octets": 11988906,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202721.881664763Z-44-nulls-8123-r6-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b7": {
+   "sha256": "e13fc750df45bb81abbe3729039240f2af916e168bd2dbe91d4ac131cb1cdf24",
+   "octets": 12764304,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202738.234904221Z-45-nulls-8123-r6-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b8": {
+   "sha256": "6a55e805e08522e478083873ca3ebaac8094da591ff76c65ecaf8fc59fc01aaa",
+   "octets": 12416553,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202754.444964111Z-46-nulls-8123-r6-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b9": {
+   "sha256": "4645a333f18c1bbf46700c25f3b8ce4d87694621491de6f71586dff79cdccf4e",
+   "octets": 12143895,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202809.777886936Z-47-nulls-8123-r6-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b10": {
+   "sha256": "990966d030e6db4f2f9cb3b2d545d6b835419458b2a2b2d80f1dde8c1c720213",
+   "octets": 12234259,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202826.679898604Z-48-nulls-8123-r6-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b11": {
+   "sha256": "7c1ffaf26867a3e87fdb664971339d43599fc3593c0e99984f9012817f4289c0",
+   "octets": 12202302,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202839.441141037Z-49-nulls-8123-r6-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r6-b12": {
+   "sha256": "ee66aaa28745ee8f284d094fbb4a25f09cd84e6156aabd5ae25e6804a6ebe213",
+   "octets": 12122265,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202853.853547796Z-50-nulls-8123-r6-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b0": {
+   "sha256": "9b23451f36550aea5243cde24bd05f4755e07bd6789d49fb9d653b9406f28117",
+   "octets": 10324134,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202911.980376532Z-51-nulls-8123-r7-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b1": {
+   "sha256": "c94f718d449c2436bbd750023b5ee55e8b556e8b0a54b5619ae417759e1e914b",
+   "octets": 10583164,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202928.048724516Z-52-nulls-8123-r7-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b2": {
+   "sha256": "82c437d919dc5368145a212366956707f2695fc9fc322f0060f5d8ee28835ada",
+   "octets": 10384524,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T202945.935642699Z-53-nulls-8123-r7-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b3": {
+   "sha256": "379cf753e0fe0b8d3aaf9ff45133a5728b2156988f28066a3b357842f651a411",
+   "octets": 10373155,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T203001.238015640Z-54-nulls-8123-r7-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b4": {
+   "sha256": "0089ccf62f14467232b90c8da292c6e01b6dab63519d614b5cb4aa53c3dcc30c",
+   "octets": 10258734,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T203023.434011345Z-55-nulls-8123-r7-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b5": {
+   "sha256": "3c85d98d946cb79e2ec081be6f2faadcfb6bdaef5e627679ae16c1ee44d8e6b1",
+   "octets": 10380950,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T203040.674838401Z-56-nulls-8123-r7-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b6": {
+   "sha256": "787baacd2d761544c2095f072b6ae644a0e3e08cbd021bf2faf08f00fe754345",
+   "octets": 10537290,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T203107.188059107Z-57-nulls-8123-r7-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b7": {
+   "sha256": "27ffa6b375bf1a2aa74424e6c05dc43cbee85c3d2c86593791f1572f9d4e44c6",
+   "octets": 10305291,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T203123.932374603Z-58-nulls-8123-r7-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b8": {
+   "sha256": "eb3a7fb0837cc613e9a76f3d4b79cc6803442aeac0cc75f0bb14304b0bf569ed",
+   "octets": 10485722,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-289423812/browser-download-20261218T203141.858183510Z-59-nulls-8123-r7-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b9": {
+   "sha256": "36bf1bf595946469e6bf4888c790750f561959eab58a66ab205142a0df56835d",
+   "octets": 10591873,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203246.441382849Z-60-nulls-8123-r7-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b10": {
+   "sha256": "039384915e125812de6dfde0a080aac65d3f9ae6ddc5e802d53b831772b27b13",
+   "octets": 10149332,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203306.642964014Z-61-nulls-8123-r7-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b11": {
+   "sha256": "2edfed2d1fe3b143697f7594f8cc449c63f61cfd948bf1eddfb2e83451b6fc25",
+   "octets": 10647528,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203324.650052972Z-62-nulls-8123-r7-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r7-b12": {
+   "sha256": "18520b5c77af90ed2178344c554117716a43c189c08feef7b63e9056aebd1a8d",
+   "octets": 10213880,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203341.237522730Z-63-nulls-8123-r7-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b0": {
+   "sha256": "f0c94c6d0535d74f1ace0861dae8c4826c34b109d6616f15d735c54fd977fe7d",
+   "octets": 13481215,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203405.295814325Z-64-nulls-8123-r8-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b1": {
+   "sha256": "bb85e4f4d72c0d978c49772d4fcd5fd8f369a807282b26010db116b79a1ce582",
+   "octets": 13238806,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203423.542331052Z-65-nulls-8123-r8-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b2": {
+   "sha256": "b5b1559633718e258f223fa7f50c509d422d2df1d0be1783d3585b43170c9814",
+   "octets": 13442270,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203444.199956530Z-66-nulls-8123-r8-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b3": {
+   "sha256": "a35ada276ddcc80431c3a4c0e9555474c68fcb583ac498b8e1b1eb198bb31e54",
+   "octets": 13550432,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203506.942575745Z-67-nulls-8123-r8-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b4": {
+   "sha256": "b523c6bab926ea397c931e520cd4a0416c492879d77f50fad1a800b6113ce176",
+   "octets": 13521581,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203529.031585215Z-68-nulls-8123-r8-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b5": {
+   "sha256": "ea0a56ad9091c695e09a75c311d24f926f07903114f48224c1448b519f5253c4",
+   "octets": 13369408,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203613.935599480Z-69-nulls-8123-r8-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b6": {
+   "sha256": "a71685c536cb26d8039324c50a489a3a83111b77666353a4fa8067e910f6890d",
+   "octets": 13655327,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203642.635752875Z-70-nulls-8123-r8-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b7": {
+   "sha256": "0eb09007002712d45fc74a834c5e93b9c1089657f1d99e721f99ad7e4ef06fa3",
+   "octets": 13666315,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203700.159067772Z-71-nulls-8123-r8-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b8": {
+   "sha256": "31c7de0a49a6f4c6372d8e8bde95bb245be4573d5d7501b88fc21d4afb9dd81d",
+   "octets": 13455883,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203719.738318869Z-72-nulls-8123-r8-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b9": {
+   "sha256": "b63e166a82ad22ecefd0e4c0b70b7bcbc17ebd835fe8eabbb2ce0e95899046aa",
+   "octets": 13549771,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203737.199960259Z-73-nulls-8123-r8-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b10": {
+   "sha256": "3b3d7aae0c7b3c9a0b0e4dffcb1983d9fc39f0bcbdafd997a438ea96c0519959",
+   "octets": 13340059,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203759.643572937Z-74-nulls-8123-r8-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b11": {
+   "sha256": "31972ee04786a2f98bbae8218ea8f78e20752cff00743e829cac2f9bdbcd3e04",
+   "octets": 13448800,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203814.778421997Z-75-nulls-8123-r8-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r8-b12": {
+   "sha256": "a5c50fb9220679135837ae79b0a389fe4f41a1ed578d7928d62839ad56e86481",
+   "octets": 13497184,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203831.841390825Z-76-nulls-8123-r8-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b0": {
+   "sha256": "73f4f5ea931fc5c3cebc2171d095a9157b6800b001b41a540db96abfd5d028b1",
+   "octets": 14616269,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203850.735857075Z-77-nulls-8123-r9-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b1": {
+   "sha256": "9ac2ab3825f6261b8ff21e24e2eb66a3e6223b63650e33130a57ffdd84f10822",
+   "octets": 14658033,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203907.490623083Z-78-nulls-8123-r9-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b2": {
+   "sha256": "3a71185175d994af904ba668c9b7613c7a1c4eb5ab3de02197ed3922e17e2304",
+   "octets": 14503163,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3496577584/browser-download-20261218T203927.568427149Z-79-nulls-8123-r9-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b3": {
+   "sha256": "ebd1384cad9c189a9b92d9247a081c530ed0f3e5fa79283ef84b7f39a412c17d",
+   "octets": 14438490,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204130.635664877Z-80-nulls-8123-r9-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b4": {
+   "sha256": "c8fe7cc0decdb579858cb8ea4a1f321ab002a0396e2989d8755dbb5dbf889d72",
+   "octets": 14469826,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204146.934319541Z-81-nulls-8123-r9-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b5": {
+   "sha256": "a508245c55a786b4db63f4ab213dad52e9262532200cbd98ada993cf5fd8992d",
+   "octets": 14595375,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204203.434764319Z-82-nulls-8123-r9-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b6": {
+   "sha256": "bebbe37ce693b65862b72c8e0c0f754598f9e243ef0566530a371ecb82d6c732",
+   "octets": 14643576,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204218.391767640Z-83-nulls-8123-r9-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b7": {
+   "sha256": "dc077996c1e9041df2cbb67313966b29e5faba5cdc2bc6673d8b2f303563441e",
+   "octets": 14692157,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204235.035273697Z-84-nulls-8123-r9-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b8": {
+   "sha256": "266abe6438258c227c011a9da77999931efd4e6cb90f389c548fbdb2335d4bb1",
+   "octets": 14664140,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204251.836672882Z-85-nulls-8123-r9-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b9": {
+   "sha256": "463767a97e3b2ca76514948dbcb9658fef11d19f041b555cf28bc7394b952b12",
+   "octets": 14707323,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204309.472683611Z-86-nulls-8123-r9-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b10": {
+   "sha256": "1b10522a02772f2639d3c66acfb8e51d8f88d96c51f0ee901b4e20a5744c993a",
+   "octets": 14706287,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204330.357177427Z-87-nulls-8123-r9-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b11": {
+   "sha256": "55c32d3ff31bc657f78de4f1435c88144848a77a80426d776d59cd6f32a5c968",
+   "octets": 14674033,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204348.762344497Z-88-nulls-8123-r9-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r9-b12": {
+   "sha256": "88e7dc1bba3fe44ae049a487c189a8f07e9d6e16302d8771c6fc578aae3f7ba1",
+   "octets": 14543996,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204409.941486398Z-89-nulls-8123-r9-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b0": {
+   "sha256": "fa2aae1af6c83512ce2e6293b9bb2950b0a925f4021d911f827509bf9873864b",
+   "octets": 16356463,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204425.349709522Z-90-nulls-8123-r10-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b1": {
+   "sha256": "3654cccc7fed36e01a7860c04319c2e47865a80b394e95682e2573fed37ce684",
+   "octets": 16240117,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204439.835809772Z-91-nulls-8123-r10-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b2": {
+   "sha256": "2c328fb44cbd33b765b6d619132249bade84570c8720067bd3a978c44870e407",
+   "octets": 16388676,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204452.435226454Z-92-nulls-8123-r10-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b3": {
+   "sha256": "09a94397f3d86c0f63ef92f077f1b4350097f39c63394279003c716e95f4e4b4",
+   "octets": 16283969,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204506.235611553Z-93-nulls-8123-r10-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b4": {
+   "sha256": "a5798e829447fe8f88a34b260703fdcd923590734e85380915f19611f16b90e2",
+   "octets": 16300900,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204522.758878293Z-94-nulls-8123-r10-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b5": {
+   "sha256": "9ce564eaf037d0876c2e07c3af746ef5e749012dd79461b5eb3f6d25d7beab7a",
+   "octets": 16343157,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204543.195786452Z-95-nulls-8123-r10-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b6": {
+   "sha256": "ecad8cfb170501579ed49c80958fb9452d351836e40c5a91e1f0c3a49c8e3290",
+   "octets": 16311404,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204603.499423824Z-96-nulls-8123-r10-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b7": {
+   "sha256": "b78403868793b9424a328d562351ddf16c505134159ce003fd57d83d25c2dd9e",
+   "octets": 16345018,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204624.477055712Z-97-nulls-8123-r10-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b8": {
+   "sha256": "4c2921730ca2d2883bddc362ea0fbbf231a2e16ff41c07cafefedfdcad04260e",
+   "octets": 16303289,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204642.067272752Z-98-nulls-8123-r10-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b9": {
+   "sha256": "72c6c6b6856ab38a838cdb445c3006be123bdef71b02101dac353b8c3424f495",
+   "octets": 16277304,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-3677935946/browser-download-20261218T204700.350342971Z-99-nulls-8123-r10-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b10": {
+   "sha256": "366a9c1bbdf941577ebb5eab93711c431b34a268b406ba9d73d1b84e2c3f8505",
+   "octets": 16263067,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T204756.749839821Z-100-nulls-8123-r10-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b11": {
+   "sha256": "32df1be0a65f3be9de1c5eb6b59b5da894ab6ef061ced1f6bdda0de189274ce6",
+   "octets": 16294223,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T204812.735356720Z-101-nulls-8123-r10-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r10-b12": {
+   "sha256": "f5a6d18996439f20c183ac75e3291524bda1e06a1d4a946f07f343907cff32c4",
+   "octets": 16363235,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T204828.288923654Z-102-nulls-8123-r10-b12.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b0": {
+   "sha256": "067f86646c4d675e3fd9af8ead90ddf6d6d633ffcd09b01e79ee841c2e6e9e14",
+   "octets": 16235858,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T204845.035149623Z-103-nulls-8123-r11-b0.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b1": {
+   "sha256": "5950b9ddf420ea11c4dffe7a7f0c2997c3633a3f7e315a1f66829601b4900e3d",
+   "octets": 16340898,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T204900.795978131Z-104-nulls-8123-r11-b1.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b2": {
+   "sha256": "2aab4bc5adee25224fc25dfe2eee066f71a2ced84bc50aedf823e3848fc23581",
+   "octets": 16226394,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T204919.835046831Z-105-nulls-8123-r11-b2.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b3": {
+   "sha256": "41de09290b671e99a9e294b8e00a55cd3406010d04a24aa060b364ccdaa16c5f",
+   "octets": 16299298,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T204941.786819049Z-106-nulls-8123-r11-b3.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b4": {
+   "sha256": "e5fee0b76b79051ad7d7abbd445366cb1f93c22c1c298bc73d2e0ef2a4b4b4fd",
+   "octets": 16345105,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T204957.671870584Z-107-nulls-8123-r11-b4.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b5": {
+   "sha256": "e62665ff7c9883e919a5b1e3e449494e2653158e0a145622900359eb4b31e1a2",
+   "octets": 16309041,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T205011.749183112Z-108-nulls-8123-r11-b5.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b6": {
+   "sha256": "3645ac02120bc4f667ecb6935e9c0f3dcc60bc051d77c0b4f3e11633437f4c75",
+   "octets": 16411430,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T205031.535974851Z-109-nulls-8123-r11-b6.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b7": {
+   "sha256": "8b2dec5f0db5b38850eb75d392e3f466ba2873f063a3a1e5eb69e9507409a0ee",
+   "octets": 16230260,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T205051.158544758Z-110-nulls-8123-r11-b7.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b8": {
+   "sha256": "0ae8c174b385e7824bd9ddb277970832fa0032342ab3c58d36e5689bf957e45d",
+   "octets": 16171073,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T205105.769804869Z-111-nulls-8123-r11-b8.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b9": {
+   "sha256": "f367e839c643033995ca869fab815e11fc1f16734c9dc4517b4bda767dcedeb3",
+   "octets": 16308028,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T205122.037075529Z-112-nulls-8123-r11-b9.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b10": {
+   "sha256": "a92501437d1701ec3a0906d5116777a8f519a23e7e0ec0d6c762d85085b3460f",
+   "octets": 16330588,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T205143.498402759Z-113-nulls-8123-r11-b10.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b11": {
+   "sha256": "667bcdb831cd2dcfb82b9517b369f1ff6a22aca2af84de993b36bcab6423ebd9",
+   "octets": 16415598,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T205201.536713438Z-114-nulls-8123-r11-b11.zip"
+   ],
+   "doublons_identiques": true
+  },
+  "nulls-8123-r11-b12": {
+   "sha256": "d54ee5806e76ab44c83d18d449f6a6805a0bfc1894f1072b3abaccbc38072b66",
+   "octets": 16328329,
+   "fichiers": [
+    "/home/hatch/workspace/browser_downloads/sess-966548436/browser-download-20261218T205215.637172635Z-115-nulls-8123-r11-b12.zip"
+   ],
+   "doublons_identiques": true
+  }
+ }
+}

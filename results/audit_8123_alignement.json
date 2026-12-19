@@ -1,0 +1,36 @@
+{
+ "tarball_md5": "b09569ce3f4721f514bc137bd109ac0a",
+ "n_tumeurs": 178,
+ "ordre_brut_egal_fichier_immune": true,
+ "maxdiff_kras_brut_fichier": 1.7763568394002505e-15,
+ "maxdiff_flux_v4_reconstruit_vs_csv": 1.7763568394002505e-15,
+ "maxdiff_flux_immune_reconstruit_vs_csv": 1.7763568394002505e-15,
+ "maxdiff_flux_parp_reconstruit_vs_csv": 1.7763568394002505e-15,
+ "maxdiff_cldn18_csv_vs_residu": 1.7763568394002505e-15,
+ "ordre_v4_egal_ordre_brut": false,
+ "positions_differentes_v4_vs_brut": 145,
+ "kras_residu_valeurs_distinctes": 178,
+ "kras_brut_valeurs_distinctes": 178,
+ "cldn18_residu_valeurs_distinctes": 178,
+ "flux_v4": [
+  "PGC",
+  "REG4",
+  "CLDN18",
+  "MUC17",
+  "DPCR1",
+  "CR2",
+  "KRT20",
+  "MUC2",
+  "GSTM1",
+  "CEACAM5",
+  "CLCA1",
+  "MUC16"
+ ],
+ "sha_csv": {
+  "pdac_tcga_fluxes_v4.csv": "e7a2adaba5a0ef6858b665251d56d40a26eb9edd116370bf2c686c752213a0b0",
+  "pdac_immune_tcga_fluxes.csv": "66dbb672ea2a305ea67b51be3f9522a47e5003425f271c9cc4f42bc0427bbd2e",
+  "pdac_tcga_fluxes_parp.csv": "c9549b68280b2f4ca3d9b62020efa21ab97249b10e176de87ec528a0258c4309",
+  "immune_kras_order_tcga.csv": "31d31ae64baf0a4a9247424f877ae6b0c3524cf97cf15c19d4bab80af417b62d"
+ },
+ "alignement_csv_sha256": "6bd236375b3d9b5dd1276e3735f9816a22c2fc44bf4d7a026039d74e071e0bb0"
+}
