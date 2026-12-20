@@ -1,0 +1,94 @@
+# §8.125 addendum — complétion r1 en blocs de 5 (graines 23311-23325).
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Addendum gelé : PROTOCOL_8125_addendum_r1_blocs.md (20 déc. 2026,
+# décision Zackary 11 h 53 EST). Protocole parent §8.125 SHA-256
+# 8bc4816c9d3b0bf356432b71c2a3daaba3ecab821ab5458a14d7a3eb0436acca.
+# Rotation r1 uniquement (GSE62452, contrôle CLDN18, cible PGC).
+# 3 jobs de 5 nuls : b7a 23311-23315, b7b 23316-23320, b7c 23321-23325.
+# Porte : empreintes pipeline/builder/CSV + nul ancre r1 s23201
+# reconstruit comparé au SHA local gelé. timeout-minutes: 180 inchangé.
+# Artefacts master_results.json.gz, rétention 7 jours.
+name: pipeline-nulls-lot-8125-r1-blocs
+
+on:
+  workflow_dispatch:
+
+jobs:
+  porte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "ec4dd710eb4284fe7f43643dd4f1d990617d4a70d80053b07395ec393fc56972  data_flux/pdac_8125_gse62452_rot_cldn18.csv" | sha256sum -c -
+      - name: Porte d'équivalence — nul r1 s23201 identique octet à octet au local
+        run: |
+          python3 scripts/build_null_894.py --real data_flux/pdac_8125_gse62452_rot_cldn18.csv --seed 23201 --control CLDN18 --out /tmp/nul_8125_r1_s23201.csv
+          echo "23a4c036f80cdccbe8b946a961c8ac7a30cee0d0c544e998a808c047bb9fd6f2  /tmp/nul_8125_r1_s23201.csv" | sha256sum -c -
+
+  nulls-r1:
+    needs: porte
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - bloc: b7a
+            premiere: 23311
+          - bloc: b7b
+            premiere: 23316
+          - bloc: b7c
+            premiere: 23321
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "ec4dd710eb4284fe7f43643dd4f1d990617d4a70d80053b07395ec393fc56972  data_flux/pdac_8125_gse62452_rot_cldn18.csv" | sha256sum -c -
+
+      - name: Construire et lancer les nuls du bloc (v6.2 fast)
+        run: |
+          FIRST=${{ matrix.premiere }}
+          LAST=$(( FIRST + 4 ))
+          for SEED in $(seq $FIRST $LAST); do
+            python3 scripts/build_null_894.py --real "data_flux/pdac_8125_gse62452_rot_cldn18.csv" --seed "$SEED" --control "CLDN18" --out "data_flux/pdac_8125_gse62452_rot_cldn18.csv.nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/pdac_8125_gse62452_rot_cldn18.csv.nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8125_r1_nul_s${SEED}"
+          done
+          COUNT=$(ls results_fast_gha_8125_r1_nul_s*/master_results.json | wc -l)
+          echo "master_results: $COUNT/5"
+          test "$COUNT" = "5"
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8125_r1_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8125-r1-${{ matrix.bloc }}
+          path: results_fast_gha_8125_r1_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
