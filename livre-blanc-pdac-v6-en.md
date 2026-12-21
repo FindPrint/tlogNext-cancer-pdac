@@ -297,6 +297,9 @@ Confirmed tlog28 inventory: real data present = TCGA PAAD via cBioPortal (RNA-se
 | 127 | 14 Dec. 2026 | **Vopimetostat/daraxonrasib watch (§8.121)** (compared with §8.114 of 5 Dec., primary sources): **nothing clinical moved in 9 days** — still no phase-3 NCT, no new TNG462-C102 data (latest figure ORR 82% = 18/22, 20 August 2026 cutoff), Canada still not submitted; Europe: national procedures under way (Norway 7 Dec., Poland 10 Dec., France common-law HAS after the laboratory declined early access), no new availability country. Results found in the literature, never predicted by the pipeline. Detail in §8.121. |
 | 128 | 17 Dec. 2026 | **Control rotation on the FRAGILE pairs GSE181273 and GSE184585 (§8.122)** (go 16 Dec. 18:11; frozen protocol SHA `89115c2d…` before any construction; 24 rotations = 12 fluxes × 2 pairs, each flux control in turn, never analysed; 4,824 runs = 24 real + 4,800 fresh nulls seeds 13001–17800; equivalence gate passed twice, GitHub matrix split 156+156 after the 256 limit refusal, deviation named): **6 SOLID / 9 FRAGILE / 9 NO** over 24 rotations — GSE184585 holds under almost every control (5 SOLID, 6 FRAGILE, MUC16 the only NO; under CLDN18, 200/200 nulls below the floor, real 0.4725); GSE181273 depends on the control (1 SOLID CLDN18 197/200, 3 FRAGILE, 8 NO; under PGC the real falls below the null median, rank 38/201); CLDN18 the only control SOLID on both pairs; extraction of 4,824 scores verified gap 0. Ordinary register unchanged by construction: **8 SOLID / 20 pairs**. Detail in §8.122. |
 | 129 | 18 Dec. 2026 | **CLDN18 as control on the SOLID pairs, with REG4 couple arm (§8.123)** (go 18 Dec. 06:19; frozen protocol SHA `5da63501…` before any construction; 12 rotations = 5 independent cohorts × 2 controls (CLDN18, REG4) + 2 non-independent TCGA secondary arms, control never analyzed, CLDN18 joined by sample barcode to the secondary arms after an alignment audit; 2,412 runs = 12 real + 2,400 fresh nulls seeds 18001–20400; GitHub run 50285632563, equivalence gate passed, 157/157 jobs): **11 SOLID / 1 FRAGILE / 0 NO** — CLDN18 SOLID on the 5 independent cohorts (200/200 nulls below the floor and rank 201/201 everywhere, reals 0.4957–0.8955): CLDN18 carries the structure in general, the (KRAS, CLDN18) couple becomes a pair of reference orders; paired REG4 SOLID 5/5 (0.5125–0.8174); secondary arm: IMMUNE SOLID (0.5686), PARP FRAGILE (0.2779, 156/200 below the floor, rank 196/201); MC discordances named (r10, r11); extraction of 2,412 scores verified gap 0. Ordinary register unchanged by construction: **8 SOLID / 20 pairs**. Detail in §8.123. |
+| 130 | 19 Dec. 2026 | **CLDN18 under subtype-stratified nulls (§8.124)** (Zackary's go "Do the 3", 19 Dec. 2026 11:16; frozen protocol SHA `742432b0…` before any run; 3 CLDN18 rotations × 200 subtype-stratified nulls (external labels: Moffitt TCGA_v4 85/65/28, Bailey ICGC 19/19/18/14, PurIST tempus arm GSE313117 57/22), seeds 22001–22603; GitHub run 50515477752, 40/40 jobs; local reals conforming 3/3 to the §8.123 reals): **3 SOLID-stratified / 3** — 200/200 nulls below the floor and rank 201/201 everywhere (reals 0.8709 / 0.6334 / 0.4957); the stratified pools are harder than the §8.123 ordinary pools (medians 0.3206/0.3311/0.2581 against 0.1817/0.2526/0.2420) and the maximal stratified null stays below the real everywhere; ICGC diverges between loupes (KRAS FRAGILE-stratified §8.106, CLDN18 SOLID-stratified); MC discordances named (r0 19/200, r2 27/200); extraction of 603 scores verified gap 0. The §8.123 reading survives its designated falsification: the structure under CLDN18 order exists beyond subtype composition. Ordinary register unchanged. Detail in §8.124. |
+| 131 | 19–20 Dec. 2026 | **CLDN18+REG4 rotations on the 6 NO pairs (§8.125)** (go "Do the 3", 19 Dec. 11:16; frozen protocol SHA `8bc4816c…`; 12 rotations = 6 NO pairs × 2 controls (CLDN18 r0–r5, REG4 r6–r11), target PGC, 2,412 runs seeds 23001–25412; GitHub run 50515535693: job `nulls-a (1, 7)` cancelled twice at the 180-min timeout (attempts 1 and 2), completed by the frozen addendum of 20 Dec. (SHA `d39d581a…`, Zackary's decision 11:53: local production + GitHub blocks of 5, run 50653492464 success, bit-for-bit concordance 15/15 gap 0)): **10 SOLID / 0 FRAGILE / 2 NO** — 5 of the 6 KRAS NO pairs become SOLID under CLDN18 and REG4 (GSE71729, GSE62452, GSE21501, GSE194249, GSE205154): their NO was a property of the KRAS loupe (frozen reading, descriptive); GDC_ORGANOID remains a robust NO under the three loupes (38.0% and 40.5% below the floor); r1 GSE62452/CLDN18 SOLID (real 0.5094, 200/200, rank 201/201); extraction of 2,412 scores verified gap 0. Ordinary register unchanged by construction: **8 SOLID / 21 pairs** (with §8.126). Detail in §8.125. |
+| 132 | 19 Dec. 2026 | **21st pair — CPTAC-3 PDAC (§8.126)** (go "Do the 3", 19 Dec. 11:16; cohort chosen before any run by the frozen §8.109 hierarchy: CPTAC-3 PDAC RNA-seq GDC, 161 primary tumours, Cao et al. Cell 2021; frozen protocol SHA `7aefe095…`; local gate of 10 nulls then judgment of 200 nulls seeds 26011–26210, GitHub run 50515581690 20/20): **NO** — gate NO (real 0.1832, rank 6/11), judgment NO (median 0.1769, p95 0.2211, 0/200 below the floor, rank 117/201); MC does not separate either (87/200); extraction of 212 scores verified gap 0. Register: **8 SOLID / 21 pairs judged**. Detail in §8.126. |
 
 ---
 
@@ -316,10 +319,11 @@ Completed on 5 December 2026 with the §8.117–§8.118 verdicts (20th pair GSE2
 Completed on 14 December 2026 with the §8.119–§8.121 verdicts (GSE310252 unusable at the stratified null, named — stratified count 6/7 tested; GSE205154 NO-stratified at 200 nulls, the measured selection does not by itself explain the ordinary NO; vopimetostat watch: nothing clinical moved in 9 days).
 Completed on 17 December 2026 with the §8.122 verdict (control rotation on the two FRAGILE pairs: 6 SOLID / 9 FRAGILE / 9 NO over 24 rotations; GSE184585 holds under almost every control, GSE181273 depends on the control; CLDN18 the only control SOLID on both pairs; ordinary register unchanged 8/20).
 Completed on 18 December 2026 with the §8.123 verdict (CLDN18 as control on the SOLID pairs, REG4 couple arm: 11 SOLID / 1 FRAGILE / 0 NO over 12 rotations; CLDN18 SOLID on the 5 independent cohorts, paired REG4 SOLID 5/5, PARP FRAGILE; CLDN18 carries the structure in general; ordinary register unchanged 8/20).
+Completed on 19 December 2026 with the §8.124–§8.126 verdicts (CLDN18 under subtype-stratified nulls: 3 SOLID-stratified / 3, the structure exists beyond subtype composition; CLDN18+REG4 rotations on the NO pairs: 10 SOLID / 2 NO, 5 of the 6 KRAS NOs become SOLID under CLDN18/REG4, GDC_ORGANOID robust NO; 21st pair CPTAC-3: NO at 200 nulls; register 8 SOLID / 21 pairs judged).
 
 Project: find a remedy for pancreatic cancer (PDAC) with the
 UNIVERSAL_LOG pipeline. Single repository: `FindPrint/tlogNext-cancer-pdac` (public).
-White book: `livre-blanc-pdac-v6.md`, 36,479 lines (§8.123 version, 18 December 2026). Working version of the pipeline: **v6.2** (SHA
+White book: `livre-blanc-pdac-v6.md`, 37,476 lines (§8.126 version, 19 December 2026). Working version of the pipeline: **v6.2** (SHA
 `f07567c4…`, deterministic, jitter 0); reference version: v6.1.
 Mandate from Zackary (15 Nov. 2026): "Continue until you find a
 remedy". Honest framework, held throughout the document: a "remedy" is a
@@ -413,7 +417,7 @@ the real exceeds the null p95 AND if ≥ 95% of the real − null gaps exceed
 - **Survival outside KRAS**: TGFB2, HLA-G and the combined 7-gene score
   predict survival like CA125 (3/8 tested), but none rises with
   KRAS in ≥ 2/3 cohorts.
-- **Levels of proof**: A2-distrib 7/19 PDAC pairs (8/20 counting HP35; §8.101.7 reading, denominator = 20 pairs judged: 7/20 and 8/20; 20th pair GSE205154 NO at 200 nulls, §8.117) vs classic A2 13/20 — the two readings coexist; the 200-null distribution is the most demanding; the stratified null (§8.106, §8.113) is the hardest test to date: 6/7 testable SOLID pairs survive it under each variant, ICGC does not; the 8th SOLID pair, GSE310252, is unusable at the stratified null for lack of a free per-sample label (§8.119); GSE205154 stays NO-stratified on metastatic outcome (30/200 below the floor, §8.120) — the measured selection does not by itself explain its ordinary NO; synthesis of the 19 pairs (§8.118): no strong non-circular pattern, H0 not rejected; control rotation on the FRAGILE pairs (§8.122): GSE184585 survives the change of lens (5 SOLID, 6 FRAGILE, 1 NO over 12 rotations), GSE181273 is carried by a subset of controls (1 SOLID, 3 FRAGILE, 8 NO), CLDN18 the only control SOLID on both pairs — register unchanged 8/20; CLDN18 as control on the SOLID pairs (§8.123): SOLID on the 5 independent cohorts (200/200 nulls below the floor, rank 201/201 everywhere), paired REG4 SOLID 5/5, secondary arm IMMUNE SOLID and PARP FRAGILE (156/200) — CLDN18 carries the structure in general, the (KRAS, CLDN18) couple is a pair of reference orders, register unchanged 8/20.
+- **Levels of proof**: A2-distrib 7/19 PDAC pairs (8/20 counting HP35; §8.101.7 reading, denominator = 20 pairs judged: 7/20 and 8/20; 20th pair GSE205154 NO at 200 nulls, §8.117; 21st pair CPTAC-3 NO at 200 nulls, §8.126 — register 8 SOLID / 21 pairs judged) vs classic A2 13/20 — the two readings coexist; the 200-null distribution is the most demanding; the stratified null (§8.106, §8.113) is the hardest test to date: 6/7 testable SOLID pairs survive it under each variant, ICGC does not; the 8th SOLID pair, GSE310252, is unusable at the stratified null for lack of a free per-sample label (§8.119); GSE205154 stays NO-stratified on metastatic outcome (30/200 below the floor, §8.120) — the measured selection does not by itself explain its ordinary NO; synthesis of the 19 pairs (§8.118): no strong non-circular pattern, H0 not rejected; control rotation on the FRAGILE pairs (§8.122): GSE184585 survives the change of lens (5 SOLID, 6 FRAGILE, 1 NO over 12 rotations), GSE181273 is carried by a subset of controls (1 SOLID, 3 FRAGILE, 8 NO), CLDN18 the only control SOLID on both pairs — register unchanged 8/20; CLDN18 as control on the SOLID pairs (§8.123): SOLID on the 5 independent cohorts (200/200 nulls below the floor, rank 201/201 everywhere), paired REG4 SOLID 5/5, secondary arm IMMUNE SOLID and PARP FRAGILE (156/200) — CLDN18 carries the structure in general, the (KRAS, CLDN18) couple is a pair of reference orders, register unchanged 8/20; CLDN18 under subtype-stratified nulls (§8.124): 3 SOLID-stratified / 3 (200/200 below the floor everywhere, stratified pools harder than the ordinary pools) — the structure under CLDN18 order exists beyond subtype composition, the §8.123 reading holds; CLDN18+REG4 rotations on the NO pairs (§8.125): 10 SOLID / 2 NO over 12 rotations, 5 of the 6 KRAS NOs become SOLID under CLDN18 and REG4 (their NO was a property of the KRAS loupe, descriptive reading), GDC_ORGANOID robust NO under the three loupes — register unchanged by construction; 21st pair CPTAC-3 (§8.126): NO at 200 nulls (real 0.1832, rank 117/201, 0/200 below the floor) — register 8 SOLID / 21 pairs judged.
 
 ## 5. Clinical positives — found in the literature, never predicted by the pipeline
 
@@ -36251,6 +36255,996 @@ None: the 200 nulls are below the floor.
 
 — End of §8.123. —
 
+### 8.124 CLDN18 under subtype-stratified null (falsification of the §8.123 reading): the structure survives stratification on the 3 tested cohorts (3 SOLID-stratified, 200/200 below the floor everywhere); ordinary register unchanged 8/20 (19 December 2026)
+
+## Verdict first
+
+**In one simple sentence: even when chance is forbidden to mix tumor subtypes with each other — the hardest test for the CLDN18 order — the structure measured by the pipeline holds on the three tested cohorts; the structure under CLDN18 order is therefore not only the subtype composition read through CLDN18, it exists beyond the composition.**
+
+The detail of the verdict, rotation by rotation (frozen rule §8.93 §4 applied to the pool of 200 stratified nulls per rotation, floor 0.07):
+
+| Rotation | Cohort (n) | Stratum (counts) | Real (maxsep) | Median of stratified nulls | p95 of stratified nulls | Nulls below the floor | Rank /201 | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| 0 | tcga_v4 (178) | Moffitt: Classical 85, Basal-like 65, non_classe 28 | 0.8709 | 0.3206 | 0.4293 | 200/200 (100.0%) | 201 | **SOLID-stratified** |
+| 1 | icgc (70) | Bailey: Pancreatic Progenitor 19, Immunogenic 19, Squamous 18, ADEX 14 | 0.6334 | 0.3311 | 0.4522 | 200/200 (100.0%) | 201 | **SOLID-stratified** |
+| 2 | gse313117 (79) | PurIST tempus arm: Classical 57, Basal-like 22 | 0.4957 | 0.2581 | 0.3576 | 200/200 (100.0%) | 201 | **SOLID-stratified** |
+
+What these figures mean, and what they do not mean:
+
+- **The falsification failed to falsify.** §8.123 had concluded "CLDN18 carries the structure in general" (5 independent cohorts SOLID under CLDN18 order, ordinary nulls). The named fact that threatened this reading: CLDN18 is a marker of the classical subtype of PDAC, so ordering by CLDN18 could make a structure appear that is only the classical versus basal-like contrast. The stratified null of this lot only mixes the analyzed fluxes within each subtype: it keeps the composition intact and only breaks the fine order inside the subtypes. If the §8.123 structure had only been the composition, the reals would have fallen into their stratified pools. They do not fall into them: on the 3 cohorts, the real is above the 200 stratified nulls (rank 201/201) and the 200 nulls are below the floor (real − null gap > 0.07 against 200/200). According to the reading frozen before the runs: **the structure under CLDN18 order exists beyond the subtype composition; the §8.123 reading holds.**
+- **The stratified pools are harder than the ordinary pools, as expected.** The medians of the stratified nulls (0.3206 / 0.3311 / 0.2581) are above the medians of the §8.123 ordinary nulls of the same rotations (0.1817 / 0.2526 / 0.2420): keeping the composition gives the nulls part of the structure. The real − median gap therefore narrows (r0: 0.5502 against 0.6892 in ordinary; r1: 0.3022 against 0.3808; r2: 0.2376 against 0.2537), but the real − maximum null gap stays positive everywhere (r0: +0.3539; r1: +0.1196; r2: +0.0794). Named example: on ICGC (r1), the highest stratified null reaches 0.5138, still 0.1196 below the real 0.6334.
+- **Comparison with the KRAS order under stratification (§8.106/§8.113, comparison points named at freezing, no re-run):** TCGA_v4 was SOLID-stratified under KRAS (200/200) and is so under CLDN18 (200/200); GSE313117 (tempus arm) was SOLID-stratified under KRAS (197/200) and is so under CLDN18 (200/200); **ICGC diverges between the two orders**: under KRAS, ICGC was FRAGILE-stratified (177/200, re-read as "carried by the Bailey composition" in §8.106), under CLDN18 it is SOLID-stratified (200/200). The CLDN18 order therefore survives the Bailey stratification where the KRAS order was partially carried by the composition there. This is chain information between lenses, not a required consensus (rule of 10 Nov. 2026).
+- **Named MC discordances (MC secondary, does not decide):** on r0, 19/200 stratified nulls have an MC ≥ MC of the real (real MC 0.4257, MC median of the nulls 0.3522, MC p95 0.4775); on r2, 27/200 (real MC 0.3809, median 0.3405, p95 0.4733); on r1, 0/200 (real MC 0.3913 above the MC p95 of the nulls 0.3664 — MC in agreement with maxsep on r1). The MC therefore does not separate the reals from the stratified nulls on r0 and r2, as already measured on the ordinary nulls: it stays secondary, never alone.
+- **Ordinary register unchanged: 8 SOLID / 20 pairs.** This lot runs rotations on existing pairs; it does not re-judge the pairs. No remedy is demonstrated by this lot; the threshold does not predict the therapeutic response (§8.112, not retested here). No clinical claim.
+- **Independent verification: gap 0.** The 603 scores were re-extracted by an independent path (SHAs of the 39 artifacts recomputed, percentiles by hand-written linear interpolation, Spearman by Pearson correlation on average ranks): 0 gap on maxsep, MC, verdicts, ranks and counts. The lot is complete: 3 reals + 600 nulls, none missing, no seed duplicate.
+
+## Reading guide
+
+This section answers a precise question, written before the runs: does the structure measured under the CLDN18 order (§8.123) survive a null that only mixes samples within each tumor subtype? Imagine two boxes of marbles mixed, one "classical" box and one "basal-like" box. The ordinary null of §8.123 shakes the two boxes together: it breaks both the fine order and the contrast between boxes. The stratified null of this lot shakes each box separately: the contrast between boxes stays exactly as in the real data, only the order inside each box is broken. If the pipeline only measured the contrast between boxes, the real and the stratified nulls would resemble each other. If it also measures a fine order inside the boxes, the real stays above the stratified nulls. It is this second case that is measured here, on the three cohorts.
+
+Glossary (the words used in this section):
+
+- **Rotation**: a cohort + a control flux. Here 3 rotations, all under CLDN18 control, target PGC.
+- **Control**: the flux that serves as ordering axis (samples are sorted by increasing CLDN18). It is never among the analyzed fluxes (rule of 21 Nov. 2026).
+- **Stratum**: a group of samples defined by an external subtype label (never computed from the analyzed fluxes). The stratified null permutes the rows of the analyzed fluxes inside each stratum only.
+- **maxsep**: the pipeline's main score, the maximum separation measured at the best threshold. The higher it is, the more marked the measured step.
+- **Stratified null**: a copy of the data where the whole rows of the analyzed fluxes are permuted at random inside each stratum; the CLDN18 column and the subtype composition stay unchanged. 200 stratified nulls per rotation, fresh seeds 22001–22600.
+- **Floor 0.07**: the minimum gap required between the real and a null to count that null as "below the floor". SOLID-stratified requires at least 190/200 nulls below the floor AND a real above the p95 of the nulls.
+- **p95 / median of the nulls**: the 95th percentile and the median of the 200 stratified null scores — where the real sits in the distribution of the chances that keep the composition.
+- **Rank /201**: the place of the real among the 200 nulls + itself. Rank 201 = the real is above the 200 nulls.
+- **Threshold**: the position of the step along the CLDN18 axis, in % of progression (and in raw CLDN18 value).
+- **F1 / F2**: the speed (first derivative) and the curvature (second derivative) of the estimator trajectories; counted before and after the threshold, they say whether the estimators' reaction concentrates after the step.
+- **MC**: a secondary composite score (0.3·s_norm + 0.3·stability + 0.2·robustness + 0.2·sharpness). It never decides alone; when it contradicts maxsep, the discordance is named.
+- **median Δρ**: the median Spearman correlation between each analyzed flux and CLDN18 — a direct companion test, which does not decide the verdict.
+- **Within-stratum Spearman**: the same correlation computed inside each stratum separately, then summarized by its median over the strata (new companion named at freezing, descriptive, outside the verdict). It says whether the flux–CLDN18 link also exists inside the subtypes, not only between them.
+- **SOLID-stratified / FRAGILE-stratified / NON-stratified**: the three verdicts of the frozen rule §8.93 §4 applied to the stratified pool. SOLID-stratified: real > p95 and ≥ 95% of the nulls below the floor. FRAGILE-stratified: real above the median but the tail of the nulls bites the floor (50–95%), or real ≤ p95. NON-stratified: real ≤ median or < 50% below the floor.
+
+## What was done
+
+**Protocol frozen before the runs**: `PROTOCOL_8124_cldn18_stratifie.md`, SHA-256 `742432b03da74cd5803a0198bfbec893cd6d887c9cada3e1e5c93a01ce2fcdfd`, frozen on 19 December 2026 on Zackary's word (11:16 EST: "Do the 3"). No parameter changed after the results. Pipeline v6.2 `universal_v6.2.0_cohen.py` (SHA-256 `f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`), never modified, blind to T/Tc. Frozen stratified null builder `build_null_895_stratifie.py` (SHA-256 `d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2`; `--control` and `--strata` mandatory, minimum stratum 10 hard-coded, separate strata file never read as a flux). Rotation builder `build_rotations_8124.py` (SHA-256 `5a843cfe2d4477e84788cd37070e1c02fd76a4d99c49716e59c2720557247728`), manifest `rotations_8124_sha.json` (SHA-256 `b8762f18df9221019f2a81f0fbef7e3443eab7a030eaf8a762f50fde44824a9e`).
+
+**Frozen question and readings** (§0 and §4 of the protocol): SOLID-stratified under CLDN18 → the structure under CLDN18 order exists beyond the subtype composition, the §8.123 reading holds. NON-stratified → the §8.123 structure was carried by the composition, reading revised to "CLDN18 carries the subtype composition". FRAGILE-stratified → intermediate reading named in advance: structure partially carried by the composition, cohort-by-cohort reading, no required consensus. In all cases, ordinary register unchanged (8/20); descriptive multiple comparisons, no FWER claim; MC secondary only; analysis only, never prediction.
+
+**Rotations**: 3 CLDN18 rotations, target PGC, §8.122/§8.123 mechanics (stable ascending sort, control never analyzed). Cohorts retained: those whose subtype labels are external and free, never computed from the analyzed fluxes (rule §8.106; self-computed PurIST/Moffitt forbidden). r0 = TCGA_v4 (n=178), Moffitt stratum (Classical 85, Basal-like 65, non_classe 28 — the 28 unclassified form an explicit stratum, no exclusion nor imputation). r1 = ICGC PACA-AU (n=70), Bailey NMF stratum (Pancreatic Progenitor 19, Immunogenic 19, Squamous 18, ADEX 14). r2 = GSE313117 (n=79), PurIST tempus arm stratum (Classical 57, Basal-like 22). The two other SOLID cohorts of §8.123 (GSE57495, GSE310252) have no usable free external subtype labels (GSE310252 named unusable for stratified in §8.119): the lot tests 3 cohorts out of 5, named limit. CLDN18 has no equal value on the 3 cohorts (178, 70 and 79 distinct values): the sort is a total order, no tie ambiguity. The 3 rotation CSVs are byte-for-byte identical to the §8.123 rotations r0/r1/r3 (same sources, same stable sort): only the nulls change (stratified against ordinary). The strata are permuted by the same stable permutation as the rows, so each sample keeps its stratum; the joins to the labels had been verified in §8.106 (TCGA 178/178, ICGC 70/70) and §8.113 (GSE313117 79/79, flux reconstruction max_diff = 0.0).
+
+**Runs**: 603 in total = 3 reals + 600 stratified nulls (200 per rotation; frozen seeds r0: 22001–22200, r1: 22201–22400, r2: 22401–22600, fresh and without overlap with §8.123 18001–20400; seeds 22601–22603 reserved unused). Locations: 564 nulls on GitHub Actions (run [50515477752](https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/50515477752), workflow `pipeline-nulls-lot-8124-stratifie.yml` SHA-256 `e4d88511…`, triggered on 19 Dec. 2026 around 12:07 EST, commit `ea83534`; equivalence gate passed — the r0 stratified null seed 22001 rebuilt on the runner has the frozen local SHA `8115e6ad1176ca77ebd821cb37f7e68d111a91c7b8ee4a7c86718e5f9c860185`; 40/40 jobs succeeded, 0 failed; 39/39 artifacts `nulls-8124-r{rotation}-b{bloc}`) + 39 local runs (3 reals + anchor of the first 12 seeds of each block, resumable launcher `run_lot_8124.sh`, log `lot_8124.log`, finished on 20 Dec. 2026 at 01:13:47 UTC). The 3 local reals reproduce the §8.123 scores (r0: 0.870883 against 0.8709, gap 1.65×10⁻⁵; r1: 0.633377 against 0.6334, gap 2.27×10⁻⁵; r2: 0.495734 against 0.4957, gap 3.37×10⁻⁵ — rounding gaps of the values published at 4 decimals, protocol stop condition not triggered).
+
+**Extraction and verification**: `extract_8124.py` (SHA-256 `669d5fb93552b714e16ca9e299fe8e8fc1ade1cef01be6faba42788d4de48940`) inventories the 39 artifacts (SHA-256 per zip in `artefacts_8124_sha.json`, SHA-256 `bdf1c2c4636beb41d3e5fc7e15ed0db18bc50fb1eec3d589faddacbdaca551bd`; coverage 564 GitHub seeds, 0 missing, 0 duplicate), extracts in streaming from the zips (`extraction_8124_github.json`, SHA-256 `adf002947e7e4a149d24201abbac1a103805a78fe16459f5b1fdba1712a7a578`), then merges with the local anchor refusing an incomplete lot (603 scores required): `extraction_8124.json` (SHA-256 `4b0c6e803f2414816e3f4545e22ce96f4a26f0dbb7059213450884fe00dbbbde`), `table_8124_rotations.csv` (SHA-256 `2862bc67c123d913dbbb8f5e5978024edc29271f4e89fe4db96f9cb34358aaba`), `table_8124_600nuls.csv` (SHA-256 `9eac106ec85e47738121611665678539ffaded6ff82ac5ff94fc8dc7419e65af`, 600 nulls + header). `verify_8124_independent.py` (SHA-256 `202087ba5da070e85e7e5c4b356d3c2d78482fc3fd428338bdf88954024c5bca`) re-extracts by an independent path: 603/603 scores verified, gap 0 on maxsep, MC, verdicts, ranks and counts; percentiles recomputed by hand-written linear interpolation (gap 0, frozen tolerance 1e-15); companion Spearmans recomputed by Pearson correlation on average ranks (gap ≤ 1e-12); SHAs of the 39 zips recomputed conforming. Result: `verification_8124.json` (SHA-256 `fed9e44cc588e7d898f53a587ca1bc537ac44fbdd28476157b25b1dc5620e417`), PASS gap 0.
+
+**Named incidents (no score affected)**: (1) repeated platform restarts during the lot (19 Dec. around 13:15 and 13:34 EST, 20:07 UTC, 21:58 UTC, 00:20 UTC): the local units were relaunched by the watch and by the coordinator, resumption on checkpoints without loss (the launcher skips any run whose `master_results.json` exists); the GitHub extraction interrupted by the 20:07 UTC restart resumed on its incremental checkpoint (5 zips / 68 scores already extracted, none redone). (2) A local run failed on the transient disk quota: `ECHEC rc=120 results_fast_v62_8124_r2_gse313117_rot_cldn18_nul_s22401` (19 Dec. 23:06 UTC, Errno 122 "Disk quota exceeded" at report writing, while `df` showed 48 GB free); the run was re-executed by the resumable launcher and finished OK (23:40 UTC, maxsep 0.2751758373369309, input CSV `pdac_8124_gse313117_rot_cldn18_nul_s22401.csv` of frozen SHA `8b9e0846…`; deterministic pipeline, no parameter changed). (3) The independent verifier was stopped twice for slowness under contention (recursive search too slow on 564 JSONs of 8–15 MB, then insufficient CPU share) and relaunched with explicit localization of `best_config` and parallel re-extraction on the zips (scheduling only, comparison logic unchanged, execution notes in the script header); the final verification is PASS gap 0.
+
+## Results — the 3 verdicts
+
+| Rot. | Cohort (n) | Stratum | Real | Median strat. nulls | p95 strat. nulls | min–max strat. nulls | Below floor | Rank | Threshold % | Threshold (raw CLDN18) | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | tcga_v4 (178) | Moffitt 85/65/28 | 0.8709 | 0.3206 | 0.4293 | 0.1249–0.5169 | 200/200 (100.0%) | 201/201 | 10.87 | 3.5473 | **SOLID-stratified** |
+| 1 | icgc (70) | Bailey 19/19/18/14 | 0.6334 | 0.3311 | 0.4522 | 0.1780–0.5138 | 200/200 (100.0%) | 201/201 | 17.65 | 8.8163 | **SOLID-stratified** |
+| 2 | gse313117 (79) | PurIST tempus 57/22 | 0.4957 | 0.2581 | 0.3576 | 0.1013–0.4163 | 200/200 (100.0%) | 201/201 | 17.95 | 15.3353 | **SOLID-stratified** |
+
+The thresholds are those of the §8.123 reals (same rotation CSVs, same real runs re-run identically): stratification only changes the nulls, not the real nor its threshold. What changes is the height of the chance pool: the stratified pools are shifted upward relative to the §8.123 ordinary pools (ordinary medians: r0 0.1817, r1 0.2526, r2 0.2420; ordinary p95: 0.2605, 0.3388, 0.3388; ordinary max: 0.3126, 0.4303, 0.4012). The shift is strongest on r0 (median +0.1389) and r1 (+0.0785), weak on r2 (+0.0161): the Moffitt (TCGA) and Bailey (ICGC) compositions carry a measurable part of the structure that the ordinary null broke, the PurIST tempus composition (GSE313117) much less. Despite this shift, no stratified null passes the floor: the real − null gap stays > 0.07 against 200/200 on the three rotations, and the maximum stratified null stays below the real (r0: 0.5169 against 0.8709; r1: 0.5138 against 0.6334; r2: 0.4163 against 0.4957).
+
+Overall reading, according to the frozen readings: **3 SOLID-stratified out of 3, no FRAGILE-stratified, no NON-stratified.** The structure under CLDN18 order exists beyond the subtype composition on the three tested cohorts. The §8.123 reading ("CLDN18 carries the structure in general", couple (KRAS, CLDN18) as reference orders) survives its designated falsification. What this lot does not say: it does not say that CLDN18 *causes* the structure (the pipeline measures an order structure, not a mechanism); it does not say that the structure is independent of all subtype biology (the Moffitt/Bailey/PurIST classifiers are published expression classifiers that may share information with the fluxes — that is precisely what the stratified null preserves, inherited §8.106 limit); it covers only 3 of the 5 SOLID cohorts (GSE57495 and GSE310252 without free labels); and it says nothing about the therapeutic response (§8.112).
+
+## Full battery, rotation by rotation
+
+For each rotation: the real's threshold and its cascade of five thresholds, the F1/F2 before and after the threshold per flux, the signs of the estimators' derivatives, Delta, L7a/L7b, the falsification, the MC and the direct companion tests (Spearman against CLDN18 and within-stratum Spearman). The reals' values are those of the §8.123 runs re-run identically; the null distributions are those of this lot's stratified pools.
+
+### Rotation 0 — tcga_v4 (n=178), Moffitt stratum (Classical 85, Basal-like 65, non_classe 28)
+
+- **Threshold and cascade**: central threshold at 10.87% of the CLDN18 progression (raw value 3.5473). Cascade of the five thresholds (% / raw CLDN18 value): T−2 (F2 pre-onset) 4.26% / −8.1303; T−1 (F1 pre-inflection) 46.59% / 0.6701; T0 (central) 84.42% / 3.5473; T+1 (F1 post-deceleration) 91.14% / 4.2945; T+2 (F2 post-attractor) 91.14% / 4.2945. Median of the thresholds of the 200 stratified nulls: 14.13% (min 10.71%, max 89.29%) — the real threshold is in the lower part of the null threshold distribution, the null thresholds are dispersed.
+- **F1/F2**: maximum F1 speed of the real 1.4852 (median of the stratified nulls 1.4573, min 0.9878, max 2.4286); maximum F2 curvature 1.0937 (median of the nulls 1.0397, min 0.7086, max 1.9419). The maximum F1/F2 do not separate the real from the stratified nulls on this rotation; what separates is maxsep and the concentration of the phases after the threshold (below).
+- **Derivative signs per flux (29 successful estimators per flux)**: PGC 19 negative / 10 positive in first derivative, 17/12 in second; REG4 20/9 and 21/8; MUC17 17/12 and 17/12; DPCR1 19/10 and 20/9; CR2 19/10 and 19/10; KRT20 18/11 and 22/7; MUC2 21/8 and 19/10; GSTM1 19/10 and 18/11; CEACAM5 20/9 and 20/9; CLCA1 19/10 and 18/11; MUC16 18/11 and 20/9. Dominant orders: 1st for most fluxes (16 to 20 estimators), 2nd in the minority (8 to 12), linear rare (1 to 2). F1 phases before/after threshold (aggregate counts of the 4 noise tests): PGC 297/2916, REG4 302/2910, MUC17 294/2905, DPCR1 295/2925, CR2 297/2909, KRT20 297/2900, MUC2 287/2905, GSTM1 302/2910, CEACAM5 300/2914, CLCA1 290/2918, MUC16 302/2919; F2 phases almost identical (before 287–302, after 2898–2925). The estimators' reaction concentrates after the threshold on all fluxes.
+- **Per-flux diagnostics**: delta_corr PGC +0.620, REG4 +0.102, MUC17 +0.871, DPCR1 −0.278, CR2 +0.252, KRT20 −0.695, MUC2 +0.159, GSTM1 −0.343, CEACAM5 −0.568, CLCA1 +0.265, MUC16 −0.714; score coverage 1.0 on all fluxes. Noise diagnostic label of the real: "Moderate variance proxy — Several fluxes act as residual variance proxies" (is_variance_proxy = true) — named: part of this rotation's signal passes through variance proxies, as in §8.123; the stratified verdict does not rest on this diagnostic, it rests on maxsep against the stratified nulls.
+- **Delta, L7, falsification**: Delta_tension of the real 3.8619 (median of the stratified nulls 3.8184, min 2.3117, max 4.8264 — Delta does not separate, as always so far); L7a direction "up", confidence 0.4121 (nulls: 182 up, 18 down); L7b FRAGILE (light mode) on the real and on 199/200 nulls (1 ROBUST) — L7b does not separate; falsification delta_vs_null +0.8125, significant on the real and on 200/200 nulls — does not separate. Dominant regime of the real: divergence.
+- **MC**: real MC 0.4257; MC median of the stratified nulls 0.3522, MC p95 0.4775; 19/200 nulls with MC ≥ real. Named discordance: the MC, secondary, does not separate on this rotation.
+- **Direct companions (do not decide)**: Spearman of each flux against CLDN18 — PGC +0.6121, REG4 +0.6251, MUC17 +0.6665, DPCR1 +0.5874, CR2 −0.1163, KRT20 +0.2086, MUC2 +0.0695, GSTM1 +0.0746, CEACAM5 +0.5515, CLCA1 +0.2151, MUC16 −0.1780; median Δρ +0.2151, 9 positive fluxes out of 11. Within-stratum Spearman (median over the 3 strata, per flux) — PGC +0.5097 (Basal-like 0.414, Classical 0.510, non_classe 0.684), REG4 +0.4680 (0.468 / 0.383 / 0.737), MUC17 +0.6369 (0.637 / 0.401 / 0.840), DPCR1 +0.5797 (0.461 / 0.580 / 0.670), CR2 −0.0191 (−0.019 / −0.250 / 0.344), KRT20 +0.0471 (0.004 / 0.047 / 0.421), MUC2 −0.0452 (−0.045 / −0.324 / 0.644), GSTM1 +0.0982 (0.098 / −0.073 / 0.234), CEACAM5 +0.4392 (0.316 / 0.439 / 0.868), CLCA1 +0.1617 (0.162 / −0.108 / 0.510), MUC16 −0.2190 (−0.219 / −0.248 / 0.471); within-stratum median over the fluxes +0.1617. Companion reading: the stomach/mucus block (PGC, REG4, MUC17, DPCR1) and CEACAM5 keep a clear positive correlation with CLDN18 inside each Moffitt stratum, including in the non_classe stratum where the correlations are strongest; the link is not only a contrast between subtypes. CR2, KRT20, MUC2, GSTM1, CLCA1 are weak or of unstable sign between strata; MUC16 is negative in the two classified strata.
+
+### Rotation 1 — icgc (n=70), Bailey stratum (Pancreatic Progenitor 19, Immunogenic 19, Squamous 18, ADEX 14)
+
+- **Threshold and cascade**: central threshold at 17.65% (raw CLDN18 value 8.8163). Cascade (% / raw): T−2 2.81% / −0.1155; T−1 16.87% / 2.6504; T0 64.21% / 8.8163; T+1 92.84% / 10.0182; T+2 100.00% / 11.6766. Median of the stratified null thresholds: 29.41% (min 17.65%, max 80.00%).
+- **F1/F2**: maximum F1 of the real 0.2763 (median of the nulls 0.4386, min 0.2573, max 0.7188 — the real is below the median of the nulls in maximum F1); maximum F2 0.0886 (median of the nulls 0.1099, min 0.0598, max 0.1625). The maximum F1/F2 do not separate; the separation is carried by maxsep.
+- **Derivative signs per flux (27 successful estimators per flux)**: PGC 14/13 in first derivative, 17/10 in second; REG4 14/13 and 15/12; MUC17 9/18 and 11/16; DPCR1 16/11 and 18/9; CR2 15/12 and 20/7; KRT20 13/14 and 14/13; MUC2 17/10 and 15/12; GSTM1 15/12 and 16/11; CEACAM5 15/12 and 10/17; CLCA1 12/15 and 12/15; MUC16 18/9 and 11/16. F1 phases before/after: PGC 305/2240, REG4 305/2236, MUC17 316/2246, DPCR1 305/2230, CR2 305/2242, KRT20 304/2234, MUC2 305/2242, GSTM1 316/2224, CEACAM5 305/2246, CLCA1 316/2244, MUC16 305/2230; F2 before/after almost identical (before 304–316, after 2224–2246). Concentration after the threshold on all fluxes.
+- **Per-flux diagnostics**: delta_corr PGC +0.080, REG4 −0.586, MUC17 −0.612, DPCR1 +0.097, CR2 +0.040, KRT20 −0.383, MUC2 +0.179, GSTM1 +0.004, CEACAM5 −0.200, CLCA1 −0.020, MUC16 −0.506; coverage 0.75 on all fluxes. Noise diagnostic label: "Complete proxy scores unavailable" (is_variance_proxy = false).
+- **Delta, L7, falsification**: Delta of the real 1.3877 (median of the nulls 1.3968, min 1.2689, max 1.7333 — does not separate); L7a "up", confidence 0.3075 (nulls: 90 up, 108 down, 2 flat); L7b FRAGILE (light) on the real and 199/200 nulls — does not separate; falsification delta_vs_null +0.0921, not significant on the real and on 0/200 nulls. Dominant regime of the real: criticality.
+- **MC**: real MC 0.3913; MC median of the nulls 0.3492, MC p95 0.3664; 0/200 null with MC ≥ real. On this rotation, the MC separates in the same direction as maxsep (real above the MC p95 of the nulls) — named concordance, the verdict stays carried by maxsep.
+- **Direct companions**: Spearman against CLDN18 — PGC +0.5849, REG4 +0.7123, MUC17 +0.5171, DPCR1 +0.5447, CR2 +0.1612, KRT20 +0.1198, MUC2 −0.0810, GSTM1 +0.0360, CEACAM5 +0.1394, CLCA1 +0.3849, MUC16 −0.5530; median Δρ +0.1612, 9 positive fluxes out of 11. Within-stratum Spearman (median over the 4 Bailey strata) — PGC +0.3759 (ADEX 0.705, Immunogenic 0.635, Pancreatic Progenitor 0.054, Squamous 0.117), REG4 +0.6021 (0.560 / 0.644 / 0.275 / 0.794), MUC17 +0.2105 (0.077 / 0.293 / 0.128 / 0.719), DPCR1 +0.2746 (0.218 / 0.323 / 0.226 / 0.478), CR2 +0.0605 (0.525 / −0.142 / 0.263 / −0.216), KRT20 +0.1800 (0.134 / −0.072 / 0.239 / 0.226), MUC2 −0.0159 (0.037 / −0.377 / 0.400 / −0.069), GSTM1 +0.0017 (0.446 / −0.019 / −0.109 / 0.023), CEACAM5 +0.0459 (0.081 / −0.056 / 0.011 / 0.269), CLCA1 +0.2117 (−0.059 / 0.523 / 0.239 / 0.185), MUC16 −0.4093 (−0.310 / −0.570 / −0.454 / −0.364); within-stratum median over the fluxes +0.1800. Companion reading: REG4 keeps a strong within-stratum correlation in the 4 Bailey strata (0.275 to 0.794); PGC is strong in ADEX and Immunogenic but weak in Pancreatic Progenitor and Squamous; MUC16 is negative in the 4 strata. The CLDN18 link of the mucus block exists inside the strata, with a between-strata heterogeneity named as is.
+
+### Rotation 2 — gse313117 (n=79), PurIST tempus arm stratum (Classical 57, Basal-like 22)
+
+- **Threshold and cascade**: central threshold at 17.95% (raw CLDN18 value 15.3353). Cascade (% / raw): T−2 23.63% / 1.7505; T−1 68.33% / 14.4956; T0 72.13% / 15.3353; T+1 75.93% / 16.6282; T+2 78.46% / 18.8130. Median of the stratified null thresholds: 47.44% (min 17.95%, max 82.05%) — the real threshold is at the minimum of the null threshold distribution.
+- **F1/F2**: maximum F1 of the real 56.7062 (median of the nulls 54.8404, min 32.2339, max 121.5913); maximum F2 18.8319 (median of the nulls 18.7849, min 9.4638, max 41.0860). The maximum F1/F2 do not separate; the separation is carried by maxsep.
+- **Derivative signs per flux (26 successful estimators per flux)**: PGC 10/16 in first derivative, 13/13 in second; REG4 11/15 and 11/15; MUC17 13/13 and 8/18; MUCL3 14/12 and 15/11; CR2 11/15 and 15/11; KRT20 12/14 and 7/19; MUC2 13/13 and 10/16; GSTM1 15/11 and 16/10; CEACAM5 18/8 and 16/10; CLCA1 15/11 and 9/17; MUC16 10/16 and 11/15. F1 phases before/after: PGC 355/2213, REG4 355/2218, MUC17 356/2229, MUCL3 360/2232, CR2 360/2227, KRT20 337/2213, MUC2 357/2221, GSTM1 348/2229, CEACAM5 355/2220, CLCA1 351/2207, MUC16 358/2212; F2 before 335–360, after 2153–2175. Concentration after the threshold on all fluxes.
+- **Per-flux diagnostics**: delta_corr PGC +1.370, REG4 +0.605, MUC17 +1.418, MUCL3 +0.816, CR2 −0.081, KRT20 −0.057, MUC2 +0.065, GSTM1 +0.417, CEACAM5 +0.230, CLCA1 +1.320, MUC16 −0.794; coverage 0.75 on all fluxes. Noise diagnostic label: "Complete proxy scores unavailable" (is_variance_proxy = false).
+- **Delta, L7, falsification**: Delta of the real 1.4689 (median of the nulls 1.4721, min 0.4795, max 1.6243 — does not separate); L7a "up", confidence 0.3345 (nulls: 145 up, 55 down); L7b FRAGILE (light) on the real and 200/200 nulls — does not separate; falsification delta_vs_null +1.0439, significant on the real and on 200/200 nulls — does not separate. Dominant regime of the real: criticality.
+- **MC**: real MC 0.3809; MC median of the nulls 0.3405, MC p95 0.4733; 27/200 nulls with MC ≥ real. Named discordance: the MC does not separate on this rotation.
+- **Direct companions**: Spearman against CLDN18 — PGC +0.3724, REG4 +0.5128, MUC17 +0.5002, MUCL3 +0.6717, CR2 +0.0401, KRT20 +0.2545, MUC2 +0.1503, GSTM1 −0.0338, CEACAM5 +0.4285, CLCA1 +0.2708, MUC16 −0.0368; median Δρ +0.2708, 9 positive fluxes out of 11. Within-stratum Spearman (median over the 2 strata) — PGC +0.3928 (Basal-like 0.583, Classical 0.203), REG4 +0.3993 (0.259 / 0.539), MUC17 +0.4174 (0.397 / 0.438), MUCL3 +0.7350 (0.801 / 0.669), CR2 +0.0980 (0.025 / 0.170), KRT20 +0.1342 (0.107 / 0.161), MUC2 +0.1676 (0.263 / 0.073), GSTM1 +0.0087 (0.165 / −0.147), CEACAM5 +0.3784 (0.220 / 0.537), CLCA1 +0.1779 (0.217 / 0.138), MUC16 −0.0258 (−0.168 / 0.116); within-stratum median over the fluxes +0.1779. Companion reading: MUCL3 keeps the strongest within-stratum correlation (0.669 to 0.801); the mucus block stays positive in the two PurIST strata; MUC16 is close to zero in the two strata.
+
+## Comparison to the points named at freezing
+
+**Against §8.123 (same rotations, ordinary nulls)**: the three reals are identical (same CSVs, same scores up to the published rounding); only the pools change. Ordinary pool → stratified pool, median / p95 / max: r0 0.1817 / 0.2605 / 0.3126 → 0.3206 / 0.4293 / 0.5169; r1 0.2526 / 0.3388 / 0.4303 → 0.3311 / 0.4522 / 0.5138; r2 0.2420 / 0.3388 / 0.4012 → 0.2581 / 0.3576 / 0.4163. Stratification shifts the pools upward (the kept composition gives the nulls part of the structure), most on r0, least on r2; the verdict changes on no rotation (SOLID → SOLID-stratified, 200/200 and rank 201/201 in both null regimes). The real − median gap narrows but stays wide: r0 0.6892 → 0.5502; r1 0.3808 → 0.3022; r2 0.2537 → 0.2376.
+
+**Against §8.106/§8.113 (same cohorts, KRAS order, stratified nulls)**: r0 TCGA_v4 — KRAS SOLID-stratified 200/200 (real 0.4623, median 0.1921, p95 0.2678), CLDN18 SOLID-stratified 200/200 (real 0.8709, median 0.3206, p95 0.4293); r1 ICGC — KRAS FRAGILE-stratified 177/200 (real 0.4080, median 0.2519, p95 0.3756, rank 197/201), CLDN18 SOLID-stratified 200/200 (real 0.6334, median 0.3311, p95 0.4522, rank 201/201); r2 GSE313117 tempus arm — KRAS SOLID-stratified 197/200 (real 0.4261, rank 201/201), CLDN18 SOLID-stratified 200/200 (real 0.4957, rank 201/201). Chain reading, without required consensus: on ICGC, the structure under KRAS order was partially carried by the Bailey composition (§8.106), the structure under CLDN18 order is not to the same degree — the two lenses do not threshold on the same part of the structure, and stratification shows it instead of masking it.
+
+**Stratified counter**: with this lot, the cohorts tested at the stratified null under one or the other order keep their §8.106/§8.111/§8.113/§8.119/§8.120 history (6 SOLID-stratified / 7 pairs tested under KRAS, GSE310252 named unusable); §8.124 adds the CLDN18 regime: 3 SOLID-stratified / 3 cohorts tested. The ordinary register stays 8/20.
+
+## Named limits
+
+- **3 cohorts out of 5.** GSE57495 and GSE310252, SOLID under CLDN18 in §8.123, have no free external subtype labels (GSE310252: §8.119, labels in the restricted Hartwig access, outside zero budget). The "beyond the composition" reading is established on TCGA_v4, ICGC and GSE313117; it is not tested on the other two.
+- **GSE313117: tempus arm only.** The rnaseq arm (72/7) is named as a non-run alternative: its Basal-like stratum of 7 is below the minimum 10 of the frozen rule (the 895 builder refuses it); the min-7 variant of §8.113 B is not taken up here. Between-arm agreement 64/79 = 81.0% (§8.113): the r2 verdict is that of the tempus arm.
+- **TCGA `non_classe` stratum (28 samples).** The Raphael non-whitelisted form an explicit stratum (≥ 10) rather than an exclusion: the r0 stratified null also preserves that composition. The within-stratum correlations there are the strongest (PGC 0.684, MUC17 0.840, CEACAM5 0.868) — named, descriptive.
+- **The strata are published expression classifiers** (Moffitt, Bailey, PurIST), not computed here nor derived from the 12 fluxes analyzed by us; they may share biological information with the fluxes — that is precisely the structure that the stratified null preserves (inherited §8.106 limit). SOLID-stratified says "beyond this composition", not "beyond all subtype biology".
+- **Descriptive multiple comparisons**: 3 rotations, no FWER claim; each rotation is judged on its own proof (frozen reading).
+- **Discordant MC on r0 and r2** (19/200 and 27/200 MC nulls ≥ real): the MC does not separate the reals from the stratified nulls on these rotations; it stays secondary and does not overturn the maxsep verdicts, but the discordance is named as is.
+- **Delta, L7b and the falsification do not separate** on these pools (Delta of the reals in the null distributions; L7b FRAGILE on the reals and on 199–200/200 nulls; falsification significant on the r0/r2 reals and on 200/200 nulls). The battery is reported complete; only maxsep (main) and the Spearman companions carry this lot's discriminating information.
+- **Order structure, not mechanism, not clinical.** The pipeline measures that a step exists along the CLDN18 order beyond the composition; it does not say why, and nothing here speaks of response to treatment (§8.112 stays the answer to that question: the threshold did not separate the measured response).
+
+## Provenance
+
+- **Pipeline**: v6.2 `universal_v6.2.0_cohen.py`, SHA-256 `f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf`, never modified, blind to T/Tc. Fast mode, `--input <csv> --mode fast --output <dossier>`.
+- **Frozen protocol**: `PROTOCOL_8124_cldn18_stratifie.md`, SHA-256 `742432b03da74cd5803a0198bfbec893cd6d887c9cada3e1e5c93a01ce2fcdfd` (freezing of 19 Dec. 2026, Zackary's word 11:16 EST). Stratified builder `build_null_895_stratifie.py`, SHA-256 `d93eb2f69fe2bcdc492873ad20b8ae5864e66143c8c16e0f45b2155491e6aaf2`. Builder `build_rotations_8124.py`, SHA-256 `5a843cfe2d4477e84788cd37070e1c02fd76a4d99c49716e59c2720557247728`; manifest `rotations_8124_sha.json`, SHA-256 `b8762f18df9221019f2a81f0fbef7e3443eab7a030eaf8a762f50fde44824a9e`. Workflow `pipeline-nulls-lot-8124-stratifie.yml`, SHA-256 `e4d88511…`, commit `ea83534`.
+- **GitHub run**: [50515477752](https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/50515477752) (40/40 jobs, equivalence gate passed: r0 null seed 22001 rebuilt on the runner, SHA `8115e6ad1176ca77ebd821cb37f7e68d111a91c7b8ee4a7c86718e5f9c860185` conforming to the freeze). Artifacts: 39 zips `nulls-8124-r{0,1,2}-b{0..12}`, SHA-256 per zip in `artefacts_8124_sha.json` (SHA-256 `bdf1c2c4636beb41d3e5fc7e15ed0db18bc50fb1eec3d589faddacbdaca551bd`); 564 GitHub nulls (188 per rotation, seeds 22013–22200, 22213–22400, 22413–22600), 0 missing, 0 duplicate.
+- **Local anchor**: 39 runs (3 reals + seeds 22001–22012, 22201–22212, 22401–22412), folders `results_fast_v62_8124_*`, log `lot_8124.log` (finished 2026-12-20T01:13:47Z; historical ECHEC s22401 rc=120 resolved, see incidents).
+- **r0 TCGA_v4**: fluxes `pdac_tcga_fluxes_v4.csv`, SHA-256 `e7a2adaba5a0ef6858b665251d56d40a26eb9edd116370bf2c686c752213a0b0` (TCGA-PAAD Firehose). Moffitt stratum from `purity_855_sampinfo.csv` (SHA `7a09dde3…b014`), transcription of the sampInfo pdacR / Raphael et al., Cancer Cell 2017, Table S1 (pdacR, Torre-Healy et al. 2023, https://raw.githubusercontent.com/rmoffitt/pdacR/master/data/TCGA_PAAD.rds); join 178/178 verified §8.106. Rotation `pdac_8124_tcga_v4_rot_cldn18.csv`, SHA-256 `46c6c006265d7b61fa4ee17fc44c411cb068621875d2173a4f5444d688854a28`; permuted strata `strates_8124_tcga_v4.csv`, SHA-256 `e922cde212d4cb5fe5daa8d8b8b454b0b4ffd3b7e33f1138f12ab636f9371018`.
+- **r1 ICGC PACA-AU**: fluxes `pdac_icgc_fluxes.csv`, SHA-256 `710d41e55d32360b95f81113579eac4b6de023130b77410bd9ac3df906b61941`. Bailey stratum from `data/icgc_pacaau_nmf.txt.gz` (SHA `f1e84b99…e2f`), column `expression subtype`, Bailey et al., Nature 2016, https://doi.org/10.1038/nature16965 (PACA-AU via UCSC Xena); join 70/70 verified §8.106. Rotation `pdac_8124_icgc_rot_cldn18.csv`, SHA-256 `e4ed54c2abb1295efaa7e2da25b462f90651ee315725770e26c9972e27bd31f4`; permuted strata `strates_8124_icgc.csv`, SHA-256 `acece5cbc279f632c2654458d5c36b5db82a2d3baf38149f2dfdbdc19eed69dd`.
+- **r2 GSE313117**: fluxes `pdac_8102_gse313117_fluxes.csv`, SHA-256 `6b83243f…24b7` (GEO deposit GSE313117, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313117). PurIST tempus arm stratum from `data/GSE313117_deidentified_clinical_data_final.csv.gz` (SHA `1c064fb4…93f4`), columns `PurIST_tempus` / `PurIST_rnaseq` provided by the deposit; join 79/79, flux reconstruction max_diff = 0.0 (§8.113). Rotation `pdac_8124_gse313117_rot_cldn18.csv`, SHA-256 `f64db6cc…5fb3`; permuted strata `strates_8124_gse313117.csv`, SHA-256 `24b593a2…`.
+- **Nature of the lines**: instrumental measurements (RNA-seq expression quantified by the source deposits, transformed into fluxes by the frozen constructions of the earlier lots); the stratum labels are published classifications provided by the deposits, never computed here. No value is a human word nor a hypothetical sample.
+- **Extraction and verification**: `extract_8124.py` (SHA-256 `669d5fb93552b714e16ca9e299fe8e8fc1ade1cef01be6faba42788d4de48940`) → `extraction_8124_github.json` (`adf002947e7e4a149d24201abbac1a103805a78fe16459f5b1fdba1712a7a578`), `extraction_8124.json` (`4b0c6e803f2414816e3f4545e22ce96f4a26f0dbb7059213450884fe00dbbbde`, 603 scores), `table_8124_rotations.csv` (`2862bc67c123d913dbbb8f5e5978024edc29271f4e89fe4db96f9cb34358aaba`), `table_8124_600nuls.csv` (`9eac106ec85e47738121611665678539ffaded6ff82ac5ff94fc8dc7419e65af`). `verify_8124_independent.py` (`202087ba5da070e85e7e5c4b356d3c2d78482fc3fd428338bdf88954024c5bca`) → `verification_8124.json` (`fed9e44cc588e7d898f53a587ca1bc537ac44fbdd28476157b25b1dc5620e417`), PASS gap 0.
+- **What is missing**: GSE57495 and GSE310252 at CLDN18 stratified (no free labels); rnaseq arm of GSE313117 (stratum 7 < 10); no mechanistic nor clinical reading (outside the pipeline's scope, §8.112 unchanged).
+
+— End of §8.124. —
+
+### 8.125 CLDN18+REG4 rotations on the 6 NON pairs: 10 SOLID / 2 NON over 12 judged rotations (20 December 2026)
+
+#### Verdict first
+
+In simple language: five of the six cohorts that showed no step when they
+were ordered by KRAS show a clear step when they are ordered by CLDN18 or
+by REG4. Their "non" therefore said "the KRAS order carries no step here",
+not "there is no structure here". A single cohort stays without a step
+under the three lenses: the GDC organoids (44 samples). The GSE62452
+rotation under CLDN18, first blocked at 185/200 nulls by two GitHub
+cancellations, is now complete: it is SOLID too.
+
+**Figures.** Over the 12 complete rotations (200 nulls each): **10 SOLID,
+0 FRAGILE, 2 NON**. Under CLDN18 (primary arm): GSE71729 SOLID (real
+0.6246, 200/200 nulls below the floor, rank 201/201), GSE62452 SOLID
+(0.5094, 200/200, 201/201), GSE21501 SOLID (0.6980, 200/200, 201/201),
+GSE194249 SOLID (0.3817, 198/200, 201/201), GSE205154 SOLID (0.2865,
+199/200, 201/201), GDC_ORGANOID NON (0.2628, 76/200, rank 187/201). Under
+REG4 (paired couple arm): the same five pairs SOLID, GDC_ORGANOID NON
+(0.2630, 81/200, rank 179/201). Frozen reading applied: the NONs of
+GSE71729, GSE62452, GSE21501, GSE194249 and GSE205154 were properties of
+the KRAS lens; the NON of GDC_ORGANOID is robust to the CLDN18 and REG4
+lenses tested. The ordinary register stays unchanged (8/21 after §8.126;
+8/20 at the freezing of this protocol): the rotations bear on existing
+pairs and do not create a pair.
+
+What it means: the NON verdict of a pair is not a verdict on the cohort
+alone — it is a verdict on the couple (cohort, order). What it does not
+mean: that these cohorts "respond" to anything, nor that the CLDN18 step
+predicts a response to treatment (§8.112 answered no to that question on
+PRINCE, and it is not retested here), nor that a mechanism is
+demonstrated. The pipeline measures an order structure, not a mechanism.
+
+#### Reading guide
+
+This section answers a single question, frozen before the runs: do the six
+NON pairs of the register stay so when the lens is changed (the flux that
+orders the samples)? One reads first the verdict table (§8.125.3), then
+pair by pair (§8.125.4): for each pair, what was done, the figure, a named
+example, what it means and does not mean. The full battery of each
+rotation (thresholds on all fluxes, F1/F2 before/after, Delta, L7b,
+falsification, noise) is in §8.125.5, the direct companions (rank
+correlations) in §8.125.6, the limits in §8.125.7, the provenance in
+§8.125.8. Rotation r1 (GSE62452 under CLDN18) was completed by the frozen
+addendum of 20 December 2026: its 15 missing nulls were produced locally
+and on GitHub in blocks of 5, with bit-for-bit concordance; the GitHub
+scores enter the merge.
+
+#### Glossary
+
+- **Lens / control**: the flux whose values order the samples (here CLDN18
+  or REG4; KRAS in the original verdicts). The control is never analyzed
+  itself.
+- **Analyzed flux**: a measured gene whose behavior is followed along the
+  order imposed by the lens. Target: PGC, on the 12 rotations.
+- **Real**: the pipeline run on the data as they are.
+- **Null**: a witness run where the rows of the analyzed fluxes are
+  permuted (mixed) while the lens stays in place. 200 nulls per rotation.
+- **maxsep**: the main score — the best separation before/after a
+  threshold along the order. The larger it is, the more marked the step.
+- **Floor 0.07**: a null is "below the floor" if its maxsep is at least
+  0.07 below that of the real.
+- **SOLID / FRAGILE / NON** (rule §8.93 §4): SOLID if the real exceeds the
+  95th percentile of the nulls AND at least 95% of the nulls are below the
+  floor; FRAGILE if the real exceeds the median without reaching the p95,
+  or 50–95% below the floor; NON if the real is below the median or less
+  than 50% below the floor.
+- **MC**: secondary score (Monte Carlo), never used alone.
+- **Threshold**: the position along the order where the step is most
+  marked, in % of samples and in raw control value. **F1/F2 cascade**:
+  five positions (T−2 to T+2) that describe the shape of the step (F1
+  speed, F2 curvature). **Delta**: internal tension of the pipeline (not
+  elucidated, §8.103). **L7b**: internal robustness diagnostic (closed
+  non-informative verdict, 13 Nov.). **Falsification**: internal test
+  against a run-specific null — diagnostic, does not overturn the
+  permutation verdict (lesson §8.31).
+- **Δρ**: median rank correlation (Spearman) of the analyzed fluxes
+  against the lens — direct companion, does not decide.
+
+#### 8.125.1 Question and construction
+
+Frozen question (protocol `PROTOCOL_8125_rotations_non.md`, SHA-256
+`8bc4816c…acca`, frozen on 19 December 2026 on Zackary's word "Do the 3",
+no run launched before the freezing): are the NON verdicts a property of
+the KRAS lens? §8.122 had shown that the fragility of the 2 FRAGILE pairs
+is largely a property of the KRAS lens; §8.123, that the SOLID pairs hold
+under CLDN18 and REG4. The 6 NON pairs had never been looked at under a
+lens other than KRAS.
+
+Construction (§8.122/§8.123 mechanics replicated): for each pair and
+each lens, a rotation CSV places the control in column 0, sorts the rows
+by increasing control (stable sort), keeps the other fluxes in the
+original order. No value recomputed, imputed nor scaled. Target PGC on
+the 12 rotations (PGC present in the 6 datasets, no fallback). Sources:
+the flux CSVs of the 200-null register (§8.98, §8.117 for GSE205154),
+SHAs verified by the builder. Control value ties (stable sort, named
+limit): CLDN18 — GSE71729 3 values (6 rows), GSE21501 1 (2 rows); REG4 —
+GSE71729 3 (6), GSE21501 4 (8), GSE194249 1 (4), GSE205154 1 (2). Flux
+sets from different eras, named not corrected: 12 fluxes with DPCR1
+(r0–r2, r6–r8), 12 with MUCL3 (r3, r5, r9, r11), 11 without DPCR1 nor
+MUCL3 (r4, r10, GSE194249).
+
+Runs: 12 local reals + 200 nulls per rotation (builder 894, frozen seeds
+23001+r·200 to 23200+r·200; 195 per rotation on GitHub Actions, 5 local
+anchors). Frozen volume: 2,412 runs. Equivalence gate passed (SHA of the
+r0 null seed 23001 identical to the frozen local SHA `7cab9000…a34`).
+
+**Named incident — a block of 15 nulls first missing, then completed.** GitHub
+run 50515535693 ended with 156 successful jobs out of 157; job `nulls-a (1, 7)`
+was cancelled by the workflow's `timeout-minutes: 180` after exactly 3 h
+(attempt 1: 19 Dec. 19:13:32Z → 22:13:47Z). Relaunched on Zackary's go of
+20 Dec. 07:49 EST, it was cancelled a second time at the same timeout
+(attempt 2: 20 Dec. 12:50:09Z → 15:50Z, displayed duration 3 h 0 min 14 s).
+Its artifact `nulls-8125-r1-b7` (seeds 23311–23325, rotation r1) therefore
+did not exist; 155 artifacts were downloaded and inventoried
+(`artefacts_8125_sha.json`), and the intermediate state counted 2,397 scores.
+
+Completion by frozen addendum (`PROTOCOL_8125_addendum_r1_blocs.md`,
+SHA-256 `d39d581a…a883`, Zackary's decision of 20 Dec. 11:53 EST: the two
+paths). Local path: the 15 nulls produced on the local machine, log
+`lot_8125_r1b7.log` 16:53:59Z → 17:19:10Z. GitHub path: run 50653492464
+successful (gate 2 min 9 s; blocks b7a 13 min 14 s, b7b 13 min 38 s, b7c
+9 min 24 s), artifacts `nulls-8125-r1-b7a/b/c` inventoried in
+`artefacts_8125_r1b7_sha.json`. Concordance: the 15 GitHub scores equal
+the 15 local scores bit for bit, in maxsep and in MC (maximum absolute
+gap 0.0; `concordance_8125_r1b7.json`). According to the addendum's
+frozen rule, the GitHub scores enter the merge and the local scores serve
+as proof. The final lot counts 2,412 scores (12 reals + 2,400 nulls).
+
+#### 8.125.2 What was done
+
+1. GitHub extraction in streaming from the 155 initial zips (2,325 scores),
+   identity of each run verified (control, target PGC, n):
+   `extraction_8125_github.json` (initial state saved in
+   `extraction_8125_github_2385.json`: 2,325 GitHub scores, 2,385 nulls in
+   total with the local anchors).
+2. r1-b7 completion: extraction of the 15 GitHub scores of run 50653492464
+   with the same function (`extraction_8125_github_r1b7.json`), local
+   bit-for-bit concordance, then merge into `extraction_8125_github.json` —
+   2,340 GitHub scores in the end (195 × 12; + 60 local anchors = 2,400 nulls).
+3. Local extraction of the anchor (72 scores: 12 full-battery reals + 60
+   nulls), identity verified likewise; the 15 local r1-b7 folders serve
+   the concordance, not the merge.
+4. Merge: `final` phase of `extract_8125.py` → `extraction_8125.json`,
+   2,412 scores with provenance per score (source, seed, rotation).
+5. Verdicts of the 12 rotations according to the frozen rule. Tables:
+   `table_8125_rotations.csv`, `table_8125_2400nuls.csv` (2,400 nulls);
+   the old table at 2,385 nulls is kept as
+   `table_8125_nuls_2385_avant_r1b7.csv`.
+6. Independent verification by the frozen verifier
+   `verify_8125_independent.py` (complete re-extraction from the raw
+   sources, manual linear percentile): **gap 0** on the 2,412 scores and
+   the 12 verdicts (see §8.125.8).
+7. Direct companions: Spearman of each analyzed flux against the lens,
+   median Δρ, positive fluxes — do not decide.
+
+The KRAS comparison point (`step`) is reused as is (§8.98 for five
+pairs, §8.117 for GSE205154); no KRAS re-run.
+
+#### 8.125.3 Verdict table
+
+| r | pair | lens | n | real | null median | p95 | % below floor | rank | verdict | real MC | MC ≥ real | reused KRAS (real, rank, %) |
+|---|-------|-------|---|------|--------------|-----|-----------------|------|---------|---------|-----------|----------------------------------|
+| 0 | GSE71729 | CLDN18 | 145 | 0.6246 | 0.1893 | 0.2658 | 100.0% (200/200) | 201/201 | **SOLID** | 0.3912 | 14/200 | 0.2593, 183/201, 45.5% NON |
+| 1 | GSE62452 | CLDN18 | 69 | 0.5094 | 0.2417 | 0.3228 | 100.0% (200/200) | 201/201 | **SOLID** | 0.3745 | 3/200 | 0.3100, 176/201, 48.5% NON |
+| 2 | GSE21501 | CLDN18 | 132 | 0.6980 | 0.1919 | 0.2629 | 100.0% (200/200) | 201/201 | **SOLID** | 0.4022 | 11/200 | 0.2121, 124/201, 3.0% NON |
+| 3 | GDC_ORGANOID | CLDN18 | 44 | 0.2628 | 0.2027 | 0.2798 | 38.0% (76/200) | 187/201 | **NON** | 0.3895 | 21/200 | 0.2542, 171/201, 24.0% NON |
+| 4 | GSE194249 | CLDN18 | 84 | 0.3817 | 0.2240 | 0.2793 | 99.0% (198/200) | 201/201 | **SOLID** | 0.3571 | 4/200 | 0.2306, 111/201, 0.5% NON |
+| 5 | GSE205154 | CLDN18 | 218 | 0.2865 | 0.1619 | 0.2064 | 99.5% (199/200) | 201/201 | **SOLID** | 0.3449 | 21/200 | 0.2123, 189/201, 19.5% NON |
+| 6 | GSE71729 | REG4 | 145 | 0.5319 | 0.1937 | 0.2705 | 100.0% (200/200) | 201/201 | **SOLID** | 0.3764 | 12/200 | idem r0 |
+| 7 | GSE62452 | REG4 | 69 | 0.4254 | 0.2426 | 0.3457 | 97.5% (195/200) | 201/201 | **SOLID** | 0.3594 | 9/200 | idem r1 |
+| 8 | GSE21501 | REG4 | 132 | 0.6683 | 0.1979 | 0.2796 | 100.0% (200/200) | 201/201 | **SOLID** | 0.3974 | 14/200 | idem r2 |
+| 9 | GDC_ORGANOID | REG4 | 44 | 0.2630 | 0.2038 | 0.2797 | 40.5% (81/200) | 179/201 | **NON** | 0.3912 | 15/200 | idem r3 |
+| 10 | GSE194249 | REG4 | 84 | 0.3476 | 0.2230 | 0.2725 | 96.5% (193/200) | 201/201 | **SOLID** | 0.3504 | 3/200 | idem r4 |
+| 11 | GSE205154 | REG4 | 218 | 0.3307 | 0.1661 | 0.2207 | 99.5% (199/200) | 201/201 | **SOLID** | 0.3500 | 19/200 | idem r5 |
+
+Frozen reading: five pairs out of six flip NON→SOLID under the two lenses.
+GDC_ORGANOID stays NON under CLDN18 and REG4. No FRAGILE. The real−median
+gaps of the SOLIDs go from +0.125 (r5, r10) to +0.506 (r2); r1 is at
++0.268. The two NONs are at +0.060 (r3) and +0.059 (r9), with a real
+below the p95 (−0.017 in both cases) — the NON of GDC_ORGANOID is not a
+rank failure (187/201 and 179/201: the real exceeds most nulls) but a
+floor failure: less than 50% of the nulls are 0.07 below the real. The
+secondary MC separates no better: the MC ≥ real go from 3/200 (r1, r10)
+to 21/200 (r3, r5) without following the verdicts — discordances named in §8.125.5.
+
+#### 8.125.4 Pair by pair
+
+**GSE71729 (n=145, Agilent microarray, Moffitt 2015) — NON→SOLID under the
+two lenses.** Under KRAS: real 0.2593, rank 183/201, 45.5% — NON. Under
+CLDN18 (r0): real 0.6246 against null median 0.1893 and p95 0.2658;
+200/200 nulls below the floor; rank 201/201. Named example: the highest
+null reaches 0.3449, still 0.28 below the real. Under REG4 (r6): real
+0.5319, 200/200, 201/201. What it means: the CLDN18 order (and REG4)
+carries a clear step on this cohort; the KRAS order carried none. What it
+does not mean: that the step is a mechanism — CLDN18 and REG4 belong to
+the mucus/stomach block already measured (§8.51–§8.68), and ordering by a
+member of the block makes the block's step appear; that is exactly what
+the rotation tests, and the frozen reading says it so: property of the
+lens. CLDN18 threshold: 27.27% of the samples (raw value 3.344), cascade T−2 7.2% → T+2 89.7%.
+
+**GSE62452 (n=69, Affymetrix microarray) — NON→SOLID under the two lenses.**
+Under KRAS: 0.3100, 176/201, 48.5% — NON, the closest to the FRAGILE
+threshold of the six. Under REG4 (r7): real 0.4254, median 0.2426, p95
+0.3457, 195/200 below the floor, rank 201/201 — SOLID. Under CLDN18 (r1,
+completed by the addendum): real 0.5094, median of the 200 nulls 0.2417,
+p95 0.3228, 200/200 below the floor, rank 201/201 — **SOLID**. Named
+example: the highest of the 15 added nulls (seed 23314) reaches 0.3659,
+still 0.1435 below the real; adding the 15 nulls only moved the median
+from 0.2407 to 0.2417 and the p95 from 0.3219 to 0.3228 — the descriptive
+verdict of the 185-null state becomes a frozen verdict without changing
+direction. Gaps: real−median +0.2677, real−p95 +0.1866, real−maximum null
++0.1435. Secondary MC: real 0.3745, null median 0.3364, MC p95 0.3513,
+3/200 MC nulls ≥ real — concordant with the maxsep verdict, without
+deciding it. What it means: the pair flips under REG4 and under CLDN18;
+its KRAS NON was a property of the KRAS lens. What it does not mean:
+neither mechanism, nor response to treatment — the step is measured on
+the CLDN18 order, a member of the mucus/stomach block, and that is exactly
+what the rotation tests. r1 real battery: threshold 75.76% (raw 4.3338),
+cascade T−2 0.0% → T−1 19.9% → T0 29.9% → T+1 37.2% → T+2 38.6% (late
+step, in the upper quarter), F1 max 0.1089, F2 max 0.0265, Delta 1.3872,
+internal falsification not significant (0.2961) — named discordance:
+SOLID at the permutation verdict, internal falsification not significant,
+the diagnostic does not overturn the verdict (§8.31). L7a up / 0.322, L7b
+FRAGILE, dominant regime "criticality", noise "Complete proxy scores
+unavailable". Companions: median Δρ +0.107, the lowest of the lot, 8
+positive fluxes out of 11 (MUC17 +0.674, DPCR1 +0.621, CEACAM5 +0.521,
+REG4 +0.439, PGC +0.360; negatives MUC16 −0.083, CR2 −0.070, MUC2 −0.036)
+— the companion is weak but positive, the thresholded step is clear. REG4
+threshold: 81.82% (raw 3.04968) — the two lenses place the step in the upper quarter of the cohort.
+
+**GSE21501 (n=132, Agilent GPL4133 microarray) — NON→SOLID, the strongest
+flip.** Under KRAS: 0.2121, rank 124/201, 3.0% — the frankest NON of the
+six (the KRAS real was in the middle of the nulls). Under CLDN18 (r2):
+real 0.6980, median 0.1919, real−median gap +0.5061, the largest of the
+12 rotations; 200/200, 201/201. Under REG4 (r8): 0.6683, +0.4704,
+200/200. Named example: under KRAS, 194 nulls out of 200 were within
+0.07 of the real; under CLDN18, none. What it means: on this cohort, the
+KRAS order carried practically nothing and the CLDN18 order carries the
+most marked step of the lot. What it does not mean: that KRAS is "false"
+— KRAS and CLDN18 order differently (median Δρ of the fluxes against
+CLDN18: +0.314; REG4 +0.705, the highest companion of the lot); two
+lenses, two questions. Thresholds: CLDN18 13.43% (raw 2.819), REG4
+16.42% (raw 3.8375) — low steps in the cohort, coherent between lenses.
+
+**GDC_ORGANOID (n=44, GDC organoid RNA-seq) — NON robust to the lenses.**
+Under KRAS: 0.2542, 171/201, 24.0%. Under CLDN18 (r3): real 0.2628,
+median 0.2027, p95 0.2798 — the real exceeds the median (+0.0601) but
+stays below the p95 (−0.0170) and only 76/200 nulls (38.0%) are below
+the floor: NON by the <50% condition. Under REG4 (r9): 0.2630, 81/200
+(40.5%), rank 179/201: NON likewise. Named example: the reals of the
+three lenses hold within 0.01 (0.2542 / 0.2628 / 0.2630) — changing lens
+barely moves the real, whereas on GSE21501 it goes from 0.2121 to 0.6980.
+What it means: on these organoids, none of the three tested lenses
+carries a step in the floor's sense; the NON is a property of the cohort
+under these lenses, not of the KRAS lens alone. What it does not mean:
+that there is "nothing" in these data — the real exceeds 186 nulls out
+of 200 under CLDN18; it is the 0.07 gap that is not reached, and n=44 is
+the smallest count of the lot (the nulls there are more dispersed:
+0.111–0.344). Limit named at freezing: organoids have no tumor
+microenvironment; a robust NON there is compatible with a structure
+carried by the stroma, without proving it. Companion: median Δρ +0.272
+(CLDN18) and +0.338 (REG4), 8–9 positive fluxes out of 11 — the rank
+correlations exist, the thresholded step does not. The two measures do
+not say the same thing, and it is the permutation verdict that judges.
+
+**GSE194249 (n=84, FPKM organoid RNA-seq, 11 fluxes) — NON→SOLID.** Under
+KRAS: 0.2306, rank 111/201, 0.5% — the KRAS real was below the null
+median. Under CLDN18 (r4): real 0.3817, median 0.2240, 198/200, 201/201.
+Under REG4 (r10): 0.3476, 193/200, 201/201. Named example: it is the pair
+whose KRAS verdict was the lowest (rank 111/201); under CLDN18 it goes
+to 201/201. What it means: even in organoids (no stroma), the CLDN18/REG4
+order carries a step that the KRAS order did not carry — the contrast
+with GDC_ORGANOID (robust NON) shows that "organoid" alone does not
+explain GDC's NON. What it does not mean: that the two organoid cohorts
+are comparable in everything (11 fluxes against 12, FPKM against GDC
+counts, n=84 against 44) — differences named, not corrected. Thresholds:
+CLDN18 26.83% (raw 92.63), REG4 82.93% (raw 9.06) — very different
+positions: the two lenses do not place the step at the same place, chain
+information, no required consensus.
+
+**GSE205154 (n=218, xGEN OHSU/Tempus exome capture) — NON→SOLID,
+capture-vs-cohort question still open.** Under KRAS: 0.2123, 189/201,
+19.5% — NON, confirmed NON-stratified on the metastatic outcome in §8.120
+(30/200). Under CLDN18 (r5): real 0.2865, median 0.1619, p95 0.2064,
+199/200, 201/201. Under REG4 (r11): 0.3307, 199/200, 201/201. Named
+example: the real−p95 gap is the smallest of the CLDN18 SOLIDs (+0.0801)
+but the real exceeds the maximum null (0.2192) — the verdict holds by
+rank and floor, not by a huge gap. What it means: the CLDN18 order
+carries a step on this cohort despite the exome capture; the KRAS NON
+was not an effect of the selection on outcome (§8.120 had already ruled
+that out) nor, now, an absence of structure under every lens. What it
+does not mean: the frozen "capture against cohort" question (§8.120)
+stays undecided — §8.125 only says that the CLDN18 order carries a step
+there, as the protocol had written in advance. Thresholds: CLDN18 21.05%
+(raw 110.48), REG4 90.35% (raw 566.16); cascades of the two lenses
+saturated at the top (T+1/T+2 at 100%) — the REG4 step is at the very
+start of the high raw-value distribution, named chain reading, not a disagreement.
+
+#### 8.125.5 Full battery per rotation (internal diagnostics — do not overturn the verdicts)
+
+Question: do the pipeline's internal diagnostics tell the same story as
+the permutation verdict? What was done: extraction, for each real, of
+the maxsep threshold, of the F1/F2 cascade (five positions T−2 to T+2),
+of the F1/F2 phases before/after threshold per flux, of the derivative
+signs, of Delta, of the internal falsification, of L7a/L7b and of the
+noise diagnostic — when the JSON carries them. Named example: on r5
+(GSE205154, CLDN18), the cascade rises from 30.0% (T−2) to 91.8% (T−1)
+then 98.8% (T0) and 100% (T+1/T+2): the step is late and steep, coherent
+with a threshold at 21.05% followed by a high plateau. On r3 (GDC_ORGANOID,
+CLDN18), the cascade is already at 72.5% at T−2 and the threshold at 59.09%: no clear transition, coherent with the NON.
+
+| r | threshold % (raw) | cascade T−2/T−1/T0/T+1/T+2 (%) | F1 max | F2 max | Delta | signif. falsification | L7a (dir./conf.) | L7b | dominant regime | noise |
+|---|----------------|--------------------------------|--------|--------|-------|------------------------|------------------|-----|-----------------|-------|
+| 0 | 27.27 (3.344) | 7.2 / 43.9 / 60.8 / 89.7 / 89.7 | 0.6315 | 0.4722 | 2.1052 | yes (0.5363) | up / 0.421 | FRAGILE | criticality | Moderate variance proxy |
+| 1 | 75.76 (4.3338) | 0.0 / 19.9 / 29.9 / 37.2 / 38.6 | 0.1089 | 0.0265 | 1.3872 | no (0.2961) | up / 0.322 | FRAGILE | criticality | Complete proxy scores unavailable |
+| 2 | 13.43 (2.819) | 0.0 / 51.2 / 63.5 / 91.6 / 91.6 | 0.4714 | 0.2450 | 2.7885 | no (0.0998) | down / 0.179 | FRAGILE | criticality | Moderate variance proxy |
+| 3 | 59.09 (946.53) | 72.5 / 86.3 / 93.1 / 96.1 / 99.1 | 324.83 | 31.14 | 0.7929 | yes (1.8098) | down / 0.212 | FRAGILE | saturation | Complete proxy scores unavailable |
+| 4 | 26.83 (92.63) | 69.7 / 79.1 / 82.6 / 86.1 / 90.7 | 41.40 | 17.53 | 1.0033 | yes (1.0471) | down / 0.192 | FRAGILE | saturation | Complete proxy scores unavailable |
+| 5 | 21.05 (110.48) | 30.0 / 91.8 / 98.8 / 100 / 100 | 1136.92 | 625.92 | 3.3259 | yes (0.8111) | up / 0.165 | FRAGILE | divergence | Mixed |
+| 6 | 86.36 (3.634) | 0.7 / 4.6 / 55.2 / 60.2 / 60.2 | 0.4856 | 0.2794 | 2.2526 | yes (0.5534) | down / 0.395 | FRAGILE | criticality | Mixed |
+| 7 | 81.82 (3.04968) | 4.0 / 7.0 / 10.0 / 14.2 / 14.2 | 0.1476 | 0.0554 | 1.4381 | no (0.2826) | down / 0.151 | FRAGILE | criticality | Complete proxy scores unavailable |
+| 8 | 16.42 (3.8375) | 0.7 / 33.8 / 73.3 / 77.1 / 78.6 | 0.4216 | 0.2429 | 2.8083 | no (0.2640) | up / 0.329 | FRAGILE | criticality | Moderate variance proxy |
+| 9 | 54.55 (35.98) | 58.9 / 67.9 / 72.5 / 79.4 / 95.4 | 183.56 | 34.81 | 0.8477 | yes (1.2931) | up / 0.365 | FRAGILE | saturation | Complete proxy scores unavailable |
+| 10 | 82.93 (9.0606) | 43.1 / 49.2 / 54.3 / 58.1 / 58.1 | 33.99 | 13.39 | 1.0340 | yes (0.9039) | up / 0.352 | FRAGILE | saturation | Complete proxy scores unavailable |
+| 11 | 90.35 (566.16) | 18.3 / 88.8 / 98.4 / 100 / 100 | 640.54 | 399.74 | 3.2826 | yes (0.6776) | up / 0.391 | FRAGILE | divergence | Mixed |
+
+What it means: the cascades of the SOLIDs show a localized transition
+(T−1 and T0 clearly separated, T+1/T+2 saturated); those of the two NONs
+(r3, r9) already start high at T−2 (72.5% and 58.9%) without a clear
+transition — the internal battery and the permutation verdict tell the
+same story on this lot. The r1 cascade is an exception in shape: late
+and compressed in the upper quarter (0.0% → 19.9% → 29.9% → 37.2% →
+38.6%, F1 max 0.1089), but the permutation verdict is SOLID by floor and
+rank (200/200, 201/201). What it does not mean: the internal diagnostics
+stay diagnostics. Named discordances, as the §8.31 lesson requires: r3
+and r9 are NON at the permutation verdict while their internal
+falsification is significant (1.8098 and 1.2931) — the internal
+diagnostic does not overturn the verdict; r1, r2, r7, r8 are SOLID with
+non-significant falsification; L7b says FRAGILE on the 12 rotations
+(closed non-informative L7b verdict); Delta goes from 0.7929 (r3) to
+3.3259 (r5) without following the verdicts (Delta not elucidated,
+§8.103); the dominant regime reads "criticality" on the SOLID
+microarrays, "saturation" on the organoids (r3, r4, r9, r10 — two of
+them SOLID), "divergence" on GSE205154 (r5, r11, SOLID): descriptive
+reading, none of these labels decides. The raw F1/F2 maxima depend on
+the control's units (GDC counts and capture: hundreds) and do not
+compare between cohorts. F1/F2 phases per flux and derivative signs:
+extracted for the 12 reals in `extraction_8125.json` (`par_flux` field);
+on r0 for example, each flux counts ~820 phases before threshold against
+~2,310 after (29 estimators × positions), coherent with a low threshold
+(27.27%). The discordant secondary MC is named: r5 and r3 count 21/200
+MC nulls ≥ real, one SOLID the other NON — the MC does not separate, as on the earlier lots.
+
+#### 8.125.6 Direct companions (do not decide)
+
+Spearman of each analyzed flux against the lens, on the rotation CSV:
+median Δρ positive on the 12 rotations (+0.107 to +0.364), 8 to 11
+positive fluxes out of 10–11. The mucus block follows CLDN18 everywhere
+(REG4 +0.44 to +0.71, MUC17 +0.30 to +0.67, DPCR1/MUCL3 +0.39 to +0.62,
+PGC +0.36 to +0.48); MUC16 is negative on 10 rotations out of 12 (−0.37
+to +0.02); MUC2 and CR2 are close to zero. Named example: GDC_ORGANOID
+(NON) has median Δρ +0.272/+0.338 and 8–9 positive fluxes — real rank
+correlations without a floor-thresholded step. What it means: the
+companion measures a monotone tendency, the verdict measures a step; the
+two can diverge, and it is the frozen verdict that judges. What it does
+not mean: Δρ does not "save" GDC_ORGANOID and does not reinforce the SOLIDs — it describes.
+
+#### 8.125.7 Named limits
+
+1. **r1 completed by addendum**: the block of 15 nulls was cancelled twice
+   at the 180 min timeout (attempts 1 and 2 of run 50515535693), then
+   produced by two frozen paths on 20 Dec. 2026 — local (concordance
+   proof) and GitHub in blocks of 5 (run 50653492464, scores entered in
+   the merge). Bit-for-bit concordance gap 0 in maxsep and in MC. Named
+   gap: the frozen verifier recognizes the historical name
+   `nulls-8125-r1-b7.zip`; a transport repackaging (`nulls-8125-r1-b7.zip`,
+   same .gz bytes, same internal paths) was prepared to present it to it —
+   the three original artifacts b7a/b/c stay the inventoried sources.
+2. **Nature of the pairs**: 3 microarrays + 2 organoid cohorts + 1 exome
+   capture. A flip under CLDN18 on microarray does not separate "lens"
+   from "platform" without another test (§8.118: nature not tested). The
+   lot's internal contrast helps without deciding: GSE194249 (organoids)
+   flips, GDC_ORGANOID (organoids) does not; the 3 microarrays flip.
+3. **GSE205154**: capture against cohort still undecided (§8.120);
+   selection on the metastatic outcome named; patient uniqueness not
+   demonstrable.
+4. **Organoids without stroma**: the robust NON of GDC_ORGANOID is
+   compatible with a structure carried by the microenvironment, without proving it.
+5. **Microarray/FPKM ties**: stable sort, counts in §8.125.1; at equal
+   values the original KRAS order is kept — the order of a few rows
+   stays inherited from KRAS on r0, r2, r6, r8, r10, r11.
+6. **Descriptive multiple comparisons**: 12 rotations, no FWER claim;
+   each rotation judged on its own proof.
+7. **Flux sets from different eras** (DPCR1 against MUCL3, GSE194249 at
+   11 fluxes): named, not corrected.
+8. **Analysis, not prediction**: none of these verdicts speaks of response
+   to treatment (§8.112). The ordinary register is unchanged (8/21; 8/20
+   at freezing).
+
+#### 8.125.8 Provenance and verification
+
+- Frozen protocol: `PROTOCOL_8125_rotations_non.md`, SHA-256
+  `8bc4816c9d3b0bf356432b71c2a3daaba3ecab821ab5458a14d7a3eb0436acca`.
+  Pipeline v6.2 `f07567c4…3abf`, builder 894 `298a7791…683`, builder
+  `build_rotations_8125.py` `521cd6cb…df4`, manifest
+  `rotations_8125_sha.json` `5660946d…736` — none modified.
+- Frozen addendum: `PROTOCOL_8125_addendum_r1_blocs.md`, SHA-256
+  `d39d581a44ee5a3a020a664751b625b3a511ba833a746798b04c61867a35a883`
+  (Zackary's decision of 20 Dec. 2026, 11:53 EST).
+- Runs: GitHub Actions run 50515535693 (156/157 jobs, `nulls-a (1, 7)`
+  cancelled at the 180 min timeout at attempts 1 and 2); GitHub
+  completion run 50653492464 (gate 2 min 9 s, b7a 13 min 14 s, b7b 13 min
+  38 s, b7c 9 min 24 s); local anchor 72/72 (log `lot_8125.log`, "LOT
+  8125 LOCAL TERMINE 2026-12-20T07:01:01Z"; 2 historical quota ECHEC
+  s23001/s23002 resolved by resumable relaunch, truncated folders kept
+  as evidence); local r1-b7 lot 15/15 (log `lot_8125_r1b7.log`,
+  16:53:59Z → 17:19:10Z).
+- Files: `artefacts_8125_sha.json` (155 initial artifacts),
+  `artefacts_8125_r1b7_sha.json` (3 completion artifacts, SHAs of the
+  zips and of the 15 `master_results.json.gz`),
+  `extraction_8125_github_r1b7.json` (15 scores),
+  `concordance_8125_r1b7.json` (gap 0), `extraction_8125_github.json`
+  (2,340 GitHub scores; backup `extraction_8125_github_2385.json`),
+  `extraction_8125.json` (2,412 scores; backup
+  `extraction_8125_2397.json`), `resume_8125.json` (regenerated at 12
+  rotations), `table_8125_rotations.csv`, `table_8125_2400nuls.csv`
+  (2,400 nulls; old table kept as `table_8125_nuls_2385_avant_r1b7.csv`),
+  `nulls-8125-r1-b7.zip` (transport repackaging for the frozen verifier,
+  .gz members unchanged), scripts `extract_8125.py` (github and final
+  phases, intact), `completer_8125_r1b7.py` (separate auxiliary:
+  inventory, extraction, concordance, GitHub merge),
+  `verify_8125_independent.py` (frozen, intact). Named history:
+  `finaliser_8125.py` and `verify_8125_independent_2397.py` served the
+  intermediate state at 2,397 scores (backups `extraction_8125_2397.json`,
+  `verification_8125_2397.json`, `resume_8125_2397.json`).
+- Independent verification: re-extraction of the 2,412 scores from the
+  raw sources by the frozen verifier, recount median/p95/rank/verdicts
+  by manual linear percentile — **gap 0**, EXIT=0
+  (`verification_8125.json`: GitHub coverage 2,340, local 60, reals 12;
+  problems [], gaps []).
+- Sources per pair: see `PROVENANCE_8125.md` (GEO/GDC URLs, SHAs of the
+  source CSVs, nature of the lines, ties). What is missing: nothing for
+  the §8.125 scores; the merge into the white book, the PDFs and the
+  Release stay with the parent.
+
+— End of §8.125. —
+
+### 8.126 21st pair — CPTAC-3 PDAC (161 primary tumors): NON at 200 nulls, register 8/21 (19 December 2026)
+
+#### Verdict, in simple language
+
+**The 21st pair does not pass.** On 161 pancreatic tumors measured by
+another team, with another machine, the pipeline sees no structure that
+exceeds what chance produces: the real score (0.1832) sits at **rank 117
+of 201** scores — in the middle of the pack of the 200 random shuffles.
+**Frozen verdict: NON.** The register therefore goes from 8/20 to **8/21
+solid pairs**: the new pair adds to the denominator, not to the
+numerator.
+
+In one image: 161 tumors were ordered by their KRAS level, then the
+pipeline was asked whether the 12 expression fluxes change regime along
+this ordering. Measured answer: no, no more than if the labels were
+shuffled at random. The local gate (10 shuffles) already said NON (rank
+6/11); the 200 shuffles of the judgment confirm.
+
+This result does not say that the cohort is bad, nor that the pipeline is
+broken. It says that, on this cohort, with this control (KRAS), the
+ordered structure that the pipeline measured elsewhere is not there. The
+8 solid pairs stay solid; the 13 others stay non-solid. No remedy is
+demonstrated by this section, and the pipeline threshold still does not
+predict the response to treatment (§8.112, not retested here).
+
+#### Reading guide
+
+This section always follows the same order:
+
+1. **The question asked** — before any result.
+2. **The cohort and its provenance** — where the 161 tumors come from, who
+   measured them, what is missing.
+3. **What was done** — the 211 runs (1 real + 210 shuffles), where they
+   ran, how the scores were extracted and verified.
+4. **The numbered results** — each number with: the question,
+   the facts, a named example, what it means, what it does
+   not mean.
+5. **The full battery of the real run** — thresholds on all fluxes,
+   F1/F2 derivatives, cascade, internal diagnostics, and the named
+   discordances between internal diagnostics and permutation verdict.
+6. **Comparison to the register** — descriptive only, no cause
+   claimed.
+7. **Limits** — what this section cannot decide.
+8. **Files and fingerprints** — everything is replayable.
+
+#### Glossary
+
+- **Pair**: a couple (cohort, control) judged together. Here: the
+  161 CPTAC-3 tumors ordered by increasing KRAS.
+- **Flux**: a series of measurements along the ordering. Here, 12 genes
+  measured in each tumor (PGC, REG4, CLDN18, MUC17, MUCL3, CR2, KRT20,
+  MUC2, GSTM1, CEACAM5, CLCA1, MUC16).
+- **Control**: the column that serves to order the tumors (here the KRAS
+  rank, `step` column). The control is never an analyzed flux.
+- **Null (shuffle)**: the same fluxes, but with the tumor labels shuffled
+  at random. If the real does not exceed the shuffles, there is no
+  measurable ordered structure.
+- **maxsep**: the main score. The larger it is, the more clearly the
+  pipeline separates a "before" and an "after" along the ordering.
+- **Floor 0.07**: the minimum margin required between the real and a null
+  to count that null as "below the floor". Frozen rule §8.93 §4.
+- **SOLID / FRAGILE / NON**: the three frozen verdicts. SOLID = real
+  above the 95th percentile of the nulls AND at least 95% of the nulls
+  below the floor. FRAGILE = real above the median but not above the
+  95th percentile, or 50–95% below the floor. NON = real below the
+  median, or less than 50% below the floor.
+- **Gate**: a first local judgment at 10 nulls. It does not decide the
+  register; it is reported as is.
+- **Register**: the count of solid pairs over the total of pairs judged
+  at 200 nulls (here 8/21 after this section).
+- **MC**: the pipeline's secondary Monte Carlo score. It never decides
+  alone.
+- **Battery**: the set of diagnostics that the pipeline computes in each
+  run (29 estimators, thresholds, derivatives, noise tests…).
+
+#### 1. The question asked
+
+The question was frozen before any run (protocol
+`PROTOCOL_8126_21e_paire.md`, SHA
+`7aefe09551ccbf7e48483f0c6c8ded952816a1374bec8e9f3b741bc1b5687ec1`):
+
+> On a 21st independent pair, chosen before any run according to the
+> frozen §8.109 hierarchy (whole transcriptome first, count second),
+> does the pipeline measure an ordered structure along the KRAS
+> ordering that exceeds 200 random shuffles, according to rule
+> §8.93 §4?
+
+Frozen reading: SOLID → register 9/21; FRAGILE or NON → register 8/21.
+The pair is judged on its own proof; no comparison to the register
+changes its verdict.
+
+#### 2. The cohort and its provenance
+
+**Who measured what.** The CPTAC-3 PDAC cohort: 161 primary pancreatic
+tumors, frozen (FF), untreated before sampling, measured in
+whole-transcriptome RNA-seq (STAR, TPM, GENCODE v36) and deposited at
+the GDC. Reference publication: Cao et al., *Cell* 2021
+(PMID [34534465](https://pubmed.ncbi.nlm.nih.gov/34534465/),
+DOI [10.1016/j.cell.2021.08.023](https://doi.org/10.1016/j.cell.2021.08.023)).
+GDC project: [CPTAC-3](https://portal.gdc.cancer.gov/projects/CPTAC-3).
+
+**How the 161 rows were produced.** 161 STAR files from the GDC
+(per-file fingerprints in `build_fluxes_8126_report.json`, GDC manifest
+`8423dd26…`), reduced to the 12 project fluxes + KRAS by
+`build_fluxes_8126_cptac.py` (`58579f1b…`). Final CSV
+`pdac_8126_cptac_fluxes.csv`, SHA
+`6755ade8c72c1cb1fe7f82f549808fdc422b5be705f6d986e39d89c8b2ffef73`:
+161 rows, column 0 = increasing KRAS rank (`step`), 0 missing value,
+0 KRAS tie. The 12 fluxes and KRAS are complete 161/161. The barcodes
+are C3L/C3N: no TCGA barcode.
+
+**What is missing, named in advance in the protocol.** (a) Patient-by-
+patient non-overlap with the 20 held pairs is not provable between
+identifier systems; it is established at the project's standard
+(distinct prospective CPTAC collection, 0 common barcode). (b) The GDC
+state counts 161 cases against 140 tumors in Cao 2021: §8.126 judges
+the GDC state filtered by diagnosis at 19 December 2026, without a
+neoplastic cellularity filter (Cao retains 105/140 for his analyses).
+(c) DPCR1 does not exist as a GENCODE v36 row and MUCL3 is a remapped
+locus: the 12 fluxes are present, but two of them pass through this
+annotation correspondence. (d) The STAR TPM scale differs from the
+scales of the register's other pairs.
+
+**Why this cohort and not another.** The complete screening
+(`criblage_8126/RAPPORT_criblage_8126.md`, `4a6b9688…`) applied the
+§8.109 hierarchy to all free candidates: CPTAC-3 wins on whole
+transcriptome + count. Named reserves: GSE343673 COMPaC (132,
+micro-dissected, without PMID), GSE85916 (80, chip), GSE293744 (40,
+capture). Motivated rejections: GSE242915 (21 naive cases < 40), sorted
+cells, PDX, longitudinal series, super-series of already-held cohorts.
+
+#### 3. What was done
+
+- **211 runs of pipeline v6.2** (`f07567c4…`, unchanged) on the frozen
+  CSV: 1 real, 10 local gate nulls (seeds 26001–26010), 200 judgment
+  nulls (seeds 26011–26210).
+- **190 judgment nulls ran on GitHub Actions** (run
+  [50515581690](https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/50515581690),
+  20/20 jobs, duration 1 h 45 min 32 s, 19 artifacts `nulls-8126-b0` to
+  `b18`). Inventory: 19/19 artifacts, coverage 26011–26200 = 190/190,
+  0 missing, 0 duplicate (`artefacts_8126_sha.json`, SHA
+  `1591f7a778193931e7cfbf55410057f0f74da9b569f31d80c847c8b633ca0571`).
+- **21 runs ran locally** (unit `pdac-8126-local`, resumable launcher
+  `run_lot_8126.sh` SHA `81c50606…`): the real, the 10 gate nulls, and
+  10 judgment anchors (26201–26210). Log: "LOT 8126 LOCAL TERMINE
+  2026-12-20T00:15:12Z", 21/21 OK, 0 failure.
+- **Streaming extraction** from the 19 zips and the 21 local folders
+  (`extract_8126.py`, SHA `1362d909…`): `extraction_8126.json` (SHA
+  `d9d3f3df…`) carries 201 judgment scores (real + 200 nulls) and
+  11 gate scores (real + 10 nulls), plus the real's full battery.
+- **Independent verification** (`verify_8126_independent.py`, SHA
+  `283606ac…`, separate path: re-reading of the sources, manual linear
+  percentile, verdict rule reimplemented from the protocol text):
+  **gap 0** (`verification_8126.json`, SHA `dd648079…`). No verdict was
+  read before this verification.
+- **Named incidents** (none corrected in silence): platform restart
+  around 20:07 UTC on 19 December (anchor and watch killed, relaunch of
+  the resumable launcher, 0 checkpoint lost); transient disk quota around
+  23:12 UTC (writes refused, anchor killed at 17/21; ~2.3 GB of
+  already-published §8.123 transport copies deleted, writes restored,
+  resumable relaunch); restart during the first independent verification
+  attempt (~00:21 UTC on 20 December), verification relaunched and
+  finished gap 0. Detail in `PROVENANCE_8126.md` §5.
+
+#### 4. The numbered results
+
+##### 4.1 Local gate (10 nulls) — NON, rank 6/11
+
+- **Question**: on 10 local shuffles, does the real stand out?
+- **Facts**: real 0.1832; median of the 10 nulls 0.1789; p95 0.2237;
+  nulls from 0.1298 to 0.2430; **0/10 null below the floor** (no null is
+  more than 0.07 below the real); rank **6/11**; 5/10 nulls have an MC
+  score greater than or equal to the real.
+- **Named example**: null s26001 reaches 0.2430 — a simple label shuffle
+  separates better than the true labels.
+- **What it means**: from the gate on, nothing stands out. The gate does
+  not decide the register; it is reported as is, as frozen.
+- **What it does not mean**: 10 nulls prove nothing alone; it is the
+  200-null judgment that decides.
+
+##### 4.2 Judgment (200 nulls) — NON, rank 117/201, register 8/21
+
+- **Question**: on 200 shuffles, does the structure along KRAS exceed
+  chance, according to the frozen rule?
+- **Facts**: real **0.1832**; median of the 200 nulls **0.1769**;
+  p95 **0.2211**; nulls from 0.1144 to 0.2492 (q25 0.1606, q75
+  0.1942, p90 0.2111); real − median gap **+0.0063**; real − p95
+  gap **−0.0388**; **0/200 null below the floor** (0.0%); rank
+  **117/201** (84 nulls above the real, 116 below); verdict **NON**
+  by the rule's two conditions (real ≤ p95, and 0% < 50% below
+  the floor).
+- **Named example**: null s26080 reaches 0.2492, i.e. 0.0660 above the
+  real. The five highest nulls: s26080 (0.2492), s26025 (0.2402), s26065
+  (0.2398), s26189 (0.2388), s26162 (0.2333). At the other end, the
+  lowest null (0.1144) stays within less than 0.07 of the real: none of
+  the 200 shuffles is "far" below the real.
+- **Consistency of the two origins**: median of the 190 GitHub nulls
+  0.1769, median of the 10 local anchors 0.1761 — the two null lots tell
+  the same distribution.
+- **What it means**: the real score is a typical shuffle score.
+  Along the KRAS ordering of these 161 tumors, the pipeline measures
+  no regime change that exceeds labeling chance. Register:
+  **8/21**.
+- **What it does not mean**: this does not say that these tumors
+  have no ordered biology — only that this order (KRAS), read by
+  this instrument, on these 12 fluxes, produces no separation.
+  Other controls on this cohort stay open questions (rotations not
+  frozen here).
+
+##### 4.3 The secondary MC score — does not separate either
+
+- **Facts**: real MC 0.3284; null median 0.3278; null p95 0.3681;
+  **87/200 nulls have an MC greater than or equal to the real**.
+- **Reading**: consistent with the whole project — the MC does not
+  separate the real from the nulls on the PDAC pairs. It is reported,
+  never used alone, and it does not contradict the maxsep verdict: the
+  two scores tell the same absence of separation.
+
+#### 5. The full battery of the real run
+
+The real run produces a rich battery. It is reported in full; it
+does not change the verdict, which comes from the 200 nulls. Two
+internal discordances are named explicitly (§5.4): that is exactly
+why the project judges on permutation nulls and not on internal
+diagnostics.
+
+##### 5.1 Thresholds and cascade
+
+- **Optimal maxsep threshold**: 78.31% of the ordering (KRAS rank 94 out
+  of 161). It is the cut point that maximizes the separation of the real
+  run — but this separation (0.1832) is that of a typical shuffle.
+- **Cascade T** (successive pipeline thresholds, in % of the ordering
+  and in KRAS rank): T−1 = 55.81% (rank 89), T0 = 58.83% (rank 94),
+  T+1 = 64.47% (rank 103), T+2 = 67.38% (rank 107). Four staggered
+  thresholds exist in the real run; on the nulls, cascades of the same
+  order produce equal or greater separations. A cascade in a single
+  run is not a proof: only the nulls say whether it exceeds chance.
+  Here, no.
+- **F1/F2 derivatives before/after threshold, per flux** (number of
+  window points on each side of the threshold; the ~2,500 before / ~650
+  after split mechanically reflects the threshold position at 78% — it
+  describes the geometry of the cut, not a structure):
+
+| Flux | F1 before | F1 after | F2 before | F2 after | F1 signs (−/+) | F2 signs (−/+) |
+|---|---|---|---|---|---|---|
+| PGC | 2513 | 653 | 2505 | 651 | 19/10 | 16/13 |
+| REG4 | 2490 | 654 | 2483 | 653 | 19/10 | 17/12 |
+| CLDN18 | 2537 | 654 | 2535 | 652 | 16/13 | 14/15 |
+| MUC17 | 2531 | 653 | 2529 | 653 | 14/15 | 16/13 |
+| MUCL3 | 2532 | 650 | 2524 | 650 | 15/14 | 16/13 |
+| CR2 | 2537 | 653 | 2528 | 652 | 15/14 | 19/10 |
+| KRT20 | 2504 | 649 | 2496 | 647 | 18/11 | 17/12 |
+| MUC2 | 2496 | 643 | 2484 | 639 | 18/11 | 17/12 |
+| GSTM1 | 2406 | 622 | 2400 | 616 | 15/13 | 17/11 |
+| CEACAM5 | 2534 | 653 | 2528 | 651 | 18/11 | 18/11 |
+| CLCA1 | 2504 | 644 | 2498 | 642 | 17/12 | 20/9 |
+| MUC16 | 2528 | 654 | 2518 | 652 | 14/15 | 16/13 |
+
+  (29 estimators per flux, 28 for GSTM1. F1 max 712.27; F2 max
+  724.76.) The derivative signs are split on all fluxes — no frank
+  dominant direction, coherent with a real in the middle of the
+  nulls.
+
+##### 5.2 Direct companion tests (do not decide)
+
+Spearman correlations between each flux and the KRAS rank:
+
+| Flux | ρ | Flux | ρ |
+|---|---|---|---|
+| PGC | −0.1049 | KRT20 | −0.0502 |
+| REG4 | −0.0453 | MUC2 | +0.0610 |
+| CLDN18 | +0.0107 | GSTM1 | +0.0721 |
+| MUC17 | +0.0052 | CEACAM5 | +0.0620 |
+| MUCL3 | +0.0302 | CLCA1 | +0.0683 |
+| CR2 | +0.0274 | MUC16 | +0.2361 |
+
+Median Δρ **+0.0288**, 9/12 fluxes positive but weak; the strongest,
+MUC16 (+0.2361), stays modest; the PGC target is at −0.1049. Reading:
+no frank monotone tendency along KRAS — coherent with the NON verdict,
+without replacing it.
+
+##### 5.3 Q signatures and noise
+
+- Dominant signatures of the real run (descriptive): Q2 (tension/
+  threshold) — MUCL3_PCAIntrinsic (5.885), CLCA1_SampleEn (4.244),
+  GSTM1_KolmogorovLZ (4.023); Q4 (persistence) — CLCA1 (Higuchi/DFA/
+  Katz at 0.398); Q5 — KolmogorovLZ of CLCA1 (13.881), MUC2 (13.860),
+  PGC (13.810). The Q1/Q3/Q6 scores are dominated by Lyapunov
+  estimators with extreme values (up to ~10¹⁵), a known scale artifact
+  of these estimators on short series: reported as is, not
+  interpreted.
+- Noise diagnostic: "Mixed — coexistence of white noise and residual
+  variance proxies" (is_variance_proxy = true). Variance proxy scores
+  per flux: CLCA1 0.789, CLDN18 0.748, MUC2 0.699, GSTM1 0.600, MUCL3
+  0.577, MUC16 0.550, MUC17 0.543, REG4 0.531, PGC 0.502, CR2 0.366,
+  KRT20 0.361, CEACAM5 0.291.
+- CSD (early warning signals): **0/12 fluxes in majority**, all
+  classified `indeterminate_low_synthetic_power` — no CSD reading is
+  possible on this run, and none is claimed.
+- Dominant regime (TLog layer, descriptive): `criticality`. L7a:
+  direction "up", confidence 0.438. L7b: FRAGILE (light mode).
+
+##### 5.4 Named discordances: internal diagnostics vs permutation verdict
+
+The real run contains two internal signals that, alone, could make one
+believe in a structure: **Delta = 1.3167** with "significant" internal
+falsification (delta_vs_null = 0.8442 > 0.5), and **L7b = FRAGILE**.
+These diagnostics compare the real to a reference frame internal to the
+pipeline, not to the 200 label shuffles. The frozen verdict, for its
+part, asks the shuffle question — and answers it NON: 84 shuffles
+separate better than the real. The two facts coexist without
+contradiction: a run can be internally "nonlinear" while being
+indistinguishable from its own shuffles. That is the project's
+methodological lesson since §8.31: **without permutation nulls, internal
+diagnostics overestimate structure**. They are reported here in full,
+and they do not overturn the verdict.
+
+#### 6. Comparison to the register (descriptive only)
+
+- **Register: 8 SOLID / 21 pairs.** CPTAC-3 joins the 13 non-solid pairs
+  (6 FRAGILE, 7 NON after this section).
+- CPTAC-3 is a whole-transcriptome RNA-seq, frozen tumors,
+  n = 161 — the second largest count of the register. It is NON.
+  This adds to the counter-example already named in §8.118
+  (GSE71729, n = 145, NON) against any "large count → SOLID"
+  reading. The §8.118 synthesis (no strong non-circular pattern
+  distinguishing SOLID/FRAGILE/NON) stays standing; CPTAC-3 does
+  not overturn it, it illustrates it.
+- By measurement nature: the whole-transcriptome RNA-seq pairs now count
+  6 SOLID out of 12 judged (against 6/11 before §8.126). No cause
+  (platform, cohort, composition) is claimed: §8.118 showed that these
+  readings do not hold in permutation tests, and §8.126 froze no
+  comparison of this type.
+- The KRAS control on CPTAC-3 gives NON, as on 12 other pairs. Whether
+  another control (CLDN18, REG4…) would carry a structure on this cohort
+  is a rotation question — not frozen, not tested here, named as a
+  possible lead and nothing more.
+
+#### 7. Limits
+
+1. **Patient non-overlap not provable** between identifier systems
+   (C3L/C3N against TCGA/GSM/ICGC): established at the project's
+   standard, not demonstrated patient by patient.
+2. **161 GDC cases ≠ 140 Cao 2021 tumors**, no cellularity filter: the
+   judged pair is the GDC state at 19 December 2026.
+3. **DPCR1 absent as a GENCODE v36 row, MUCL3 remapped locus**: two
+   fluxes pass through an annotation correspondence.
+4. **A single control (KRAS), a single target (PGC)**: the verdict holds
+   for this lens; the control rotations on CPTAC-3 were neither frozen
+   nor tested.
+5. **STAR TPM scale** different from the other pairs: the inter-pair
+   comparison stays descriptive.
+6. **No therapeutic reading**: the threshold does not predict the
+   response to treatment (§8.112); this section tests no treatment and
+   demonstrates no remedy.
+
+#### 8. Files and fingerprints
+
+| File | Role | SHA-256 |
+|---|---|---|
+| `PROTOCOL_8126_21e_paire.md` | frozen protocol | `7aefe09551ccbf7e48483f0c6c8ded952816a1374bec8e9f3b741bc1b5687ec1` |
+| `PROVENANCE_8126.md` | provenance (completed §5) | see §5 of the file |
+| `pdac_8126_cptac_fluxes.csv` | data (161 × 13) | `6755ade8c72c1cb1fe7f82f549808fdc422b5be705f6d986e39d89c8b2ffef73` |
+| `artefacts_8126_sha.json` | inventory 19 artifacts | `1591f7a778193931e7cfbf55410057f0f74da9b569f31d80c847c8b633ca0571` |
+| `extraction_8126_github.json` | extraction 190 GitHub nulls | `0d36d8ac7fdee57cd67c558b5aff76c5c1db3fb1bd36af32f2720d2f75427f91` |
+| `extraction_8126.json` | merged extraction (201 + 11) | `d9d3f3df50406b689d0553dd925247ddc75bf8d91b7d65dd15912ae4a73a214d` |
+| `verification_8126.json` | independent verification, gap 0 | `dd64807988bd3ee1fc51ccccb8b5c41389e5bdb97b8cb9c27e0314d62c8b5ea5` |
+| `table_8126_porte.csv` | gate (real + 10 nulls) | `a3f2a418b7a057f187946f0caed7b90fcc3c0ba9b48e7f6a82c3f94ac5501652` |
+| `table_8126_jugement.csv` | judgment (real + 200 nulls) | `b433e844f45e60ed4a4cc6b3f3e6959a41770ba44e78f4ef4f85fb9c9cc7ead2` |
+| `extract_8126.py` | extraction | `1362d90983d675cff5fe3a97b771582a984b16a642f2935edb63e13e186eaffe` |
+| `verify_8126_independent.py` | verification | `283606acd05a9c84a5b2dd1ecb18df4f238062f2ea134a251b79b54f4d7a529e` |
+| `inventory_8126.py` | inventory | `08843691c0b7284981e537c821c568fabee1160b7db95f2e87415c156291ae44` |
+| `run_lot_8126.sh` | local launcher | `81c5060694ac2a80e935c4e14a81625c0691f7d1bcf70d49644c17b1464452c0` |
+| `lot_8126.log` | local anchor log | `1bf217c1aee0db70dd1f5be1ae682cfa0b4865a805a5e7c8360513f1f1962419` |
+
+GitHub run: [50515581690](https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/50515581690).
+Repository: [FindPrint/tlogNext-cancer-pdac](https://github.com/FindPrint/tlogNext-cancer-pdac).
+Data source: [GDC CPTAC-3](https://portal.gdc.cancer.gov/projects/CPTAC-3);
+Cao et al. 2021, [PubMed 34534465](https://pubmed.ncbi.nlm.nih.gov/34534465/),
+[DOI 10.1016/j.cell.2021.08.023](https://doi.org/10.1016/j.cell.2021.08.023).
+
+#### Appendix A — The 200 judgment nulls, in summary
+
+Distribution of the maxsep of the 200 nulls: min 0.1144; q25 0.1606;
+median 0.1769; q75 0.1942; p90 0.2111; p95 0.2211; max 0.2492.
+Real: 0.1832 (rank 117/201). Nulls above the real: 84. Nulls below
+the floor (gap > 0.07): 0. MC: null median 0.3278, 87/200 ≥ real
+(0.3284). The complete table, seed by seed, is in
+`table_8126_jugement.csv` (201 score rows + header) and the raw
+scores in `extraction_8126.json`.
+
+#### Appendix B — What this section changes, and does not change
+
+- **Changes**: the register (8/20 → 8/21); the count of whole-
+  transcriptome RNA-seq pairs (6/12 SOLID); one more counter-example to
+  the "large count → SOLID" reading.
+- **Does not change**: the 8 solid pairs and their verdicts; the §8.123
+  reading (CLDN18/REG4 carry the structure on the solid cohorts); the
+  §8.118 synthesis; the §8.112 therapeutic verdict; the §8.121 watch.
+  No remedy is demonstrated.
+
+— End of §8.126. —
+
+
 ### 8.5 Synthesis of the 4 versions — what moves, what does not move
 
 | | v1 (raw) | v2 (excluding purity) | v3 (+ correction) | v4 (+ excluding sex) |
@@ -36475,5 +37469,7 @@ None: the 200 nulls are below the floor.
 - **16 Dec. 2026, 18:00–18:07 (Montreal time): GITHUB PUSH tlogNext-cancer-pdac — head `5ac851e4`, §8.119–§8.121, RELEASE v6.2-8.121 PUBLISHED.** Zackary's go on 16 Dec. 17:56 (“Publish now”; permanent rule “Always github and pdf!!!”). Repository https://github.com/FindPrint/tlogNext-cancer-pdac, branch `main`, old head `b77227d2` → new head `5ac851e4` (4 commits: `74231d58` (A — FR white book, README, provenance/protocols, 3 sections); `bf8681fe` (B — EN white book); `1398f440` (C — scripts and results); `5ac851e4` (MANIFEST_SHA256.txt); UTF-8 snapshot 31 files). Contents: FR white book §8.1–§8.121 (36,096 lines, SHA `9efeef64…`), EN white book (35,003 lines, SHA `66b76ff6…`), MANIFEST 1,986 entries (SHA `0eaf6404…`; §8.120 strata + 2 workflows debt regularised), remote bit-for-bit verification (MANIFEST, white books, README). Release `v6.2-8.121`: https://github.com/FindPrint/tlogNext-cancer-pdac/releases/tag/v6.2-8.121 — FR PDF 1975 pages (SHA `cd55ffd4…`), EN PDF 731 pages (SHA `f00b5e23…`), TCGA tarball (SHA `c3dd138b…`), archive of the 200 §8.120 checkpoints in 4 parts by seeds (part1 s12401–s12450 SHA `9cd90051…`, part2 s12451–s12500 SHA `eb6b5ab6…`, part3 s12501–s12550 SHA `b96cb97e…`, part4 s12551–s12600 SHA `7572220b…`; complete local archive 295,723,089 bytes SHA `a03821f3…`, split because the browser upload limit refused the single file; the 4 parts together hold the 375 entries, internal manifest gap 0); GitHub digests matching for all 7 assets. `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. This entry closes the “GitHub push to come” mention of the §8.119–§8.121 merge entry above. Note: added AFTER the PDF regeneration — it will be in the next publication's PDF.
 
 - **18 Dec. 2026: CONTROL ROTATION ON THE 2 FRAGILE PAIRS (§8.122) — 6 SOLID / 9 FRAGILE / 9 NON OVER 24 ROTATIONS; RELEASE v6.2-8.122 PUBLISHED, 50 ASSETS.** Verdicts as analysis, never as prediction. (Zackary's go 16 Dec. 18:11 “Control rotation on the FRAGILES”; protocol frozen `PROTOCOL_8122_rotation_fragiles.md` SHA `89115c2d…` before any run.) Design: 24 rotations (12 fluxes × 2 pairs GSE181273 §8.115 and GSE184585 §8.99/§8.101), each flux as control axis in turn, the other 11 analysed, the control never analysed (21 Nov. rule), target PGC (REG4 for the PGC rotation); 200 nulls per rotation (builder 894 SHA `298a7791…`), seeds 13001–17800; frozen reading: §8.93 §4 rule per rotation (floor 0.07), causal chain without consensus, register 8/20 unchanged whatever the outcome, multiple comparisons descriptive without FWER claim. GitHub run 49932351513: 313/313 jobs (equivalence gate passed — null r0 s13001 rebuilt byte-identical), 312 artifacts; local anchor 144/144 (24 reals + 120 anchors); extraction 4,824 scores, independent verification gap 0 (2 floating percentile gaps 7.1×10⁻¹⁵ named, r13/r17); pipeline SHA re-verified identical after the lot (`f07567c4…`). **Verdicts: 6 SOLID / 9 FRAGILE / 9 NON.** GSE184585 holds under almost all controls (5 SOLID — PGC, CLDN18 real 0.4725 the highest of the 24, MUC17, MUCL3, MUC2; 6 FRAGILE; only MUC16 NON, with named MC discordance: MC 0.4308, 3/200, verdict unchanged, MC never alone) — its fragility under KRAS is a property of the loupe. GSE181273 depends on the control (1 SOLID — CLDN18, real 0.4230, exceeds its KRAS real 0.3932; 3 FRAGILE; 8 NON; rank 38/201 under PGC). **CLDN18 the sole control SOLID on both pairs.** Causal chain: GSE184585 early shared thresholds (17.50% ×5) + F1/F2 after the step; GSE181273 holding rotations = late thresholds (65.5–80%) + F1/F2 before. The `step` comparison recalculated is identical to published §8.115/§8.101. Ordinary register **8 SOLID / 20 pairs unchanged**. Section `section_8.122_rotation_fragiles.md`, provenance `PROVENANCE_8122.md`; EN translation wave 17 verified 0 difference (4,537 numbers, 4 full SHAs, 5 truncated, 4 seeds, 135 runs — named fidelity note: the battery text announces “saturation” on 23 rotations and “criticality” on r14 while the table shows “criticality” on 10 GSE184585 rotations — source gap, not corrected in translation). Merges: FR white book 37,037 lines SHA `30b615bf…`; EN 35,944 lines SHA `c785abd6…`; 811 full SHAs on each side, gap 0; 142 §8.x titles; 54 images. **French PDF: 2013 pages, 51,950,857 bytes, SHA-256 `a32ef96dbeb4fb4b23f65dc65fe68fd6a9e90945954be53d4fa30ac18cfbd906`**; **English PDF: 751 pages, 38,660,662 bytes, SHA-256 `917ad413eabbca6ffc55ffb779c85376b341afbc2195259b2d8cb1f521f84a95`**. Pushes (Zackary's approvals 18 Dec. 06:18–06:20, the 17 Dec. cards having died in machine restarts — said plainly, relaunched on his word): 6 commits `34418582` (A), `1d9bdf82` (B), `45140622` (C), `eaa1858c` (D), `5d7ab0c7` (E), `e2e3a02c` (F — MANIFEST 2,078 entries SHA `0ab1445c…`, debt regularised: 24 rotation CSVs `c36dca5c`, rotations workflow `cb38151d`, 40 axe V1.4 CSVs `1b894db6`, axe workflow `f48b9e4d`); remote bit-for-bit verification (MANIFEST and FR white book matching). Release `v6.2-8.122`: https://github.com/FindPrint/tlogNext-cancer-pdac/releases/tag/v6.2-8.122 — **50 assets**: FR PDF, EN PDF, TCGA tarball, §8.122 extraction, sources, archive report, SHA256SUMS, independent verification, **40 checkpoint parts** (s13001–s17800, 4,824 files, 3,942,999,224 bytes; each part's internal manifest gap 0, maxsep scores re-verified 4,824/4,824; two-venue provenance named: 144 local + 4,680 GitHub run 49932351513) and 2 automatic source archives. `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. Next step designated by the measurement: §8.123, CLDN18 as control on the SOLID pairs (with REG4 couple arm, frozen 18 Dec. 06:19 on Zackary's word). Note: this entry was added AFTER the PDF regeneration — it will be in the next publication's PDF.
+
+- **18 Dec. 2026: CLDN18 AS CONTROL ON THE SOLID PAIRS, REG4 COUPLE ARM (§8.123) — 11 SOLID / 1 FRAGILE / 0 NO OVER 12 ROTATIONS; RELEASE v6.2-8.123 PUBLISHED 19 DEC. 2026, 33 ASSETS.** Verdicts as analysis, never as prediction. (Zackary's go 18 Dec. 06:19 “Freeze §8.123 with the REG4 couple arm (12 rotations, 2,412 runs) and launch construction”; protocol frozen `PROTOCOL_8123_cldn18_solides.md` SHA `5da63501…` before any run.) Design: 12 rotations — 5 independent cohorts SOLID under KRAS (TCGA_v4 178, ICGC 70, GSE57495 63, GSE313117 79, GSE310252 118) × 2 controls (CLDN18 primary, REG4 paired couple arm) + 2 non-independent TCGA secondary arms (IMMUNE, PARP; CLDN18 joined by sample barcode after an alignment audit — the v4 order differs from the raw order on 145/178 positions); control never analyzed (21 Nov. rule); 200 nulls per rotation (builder 894 SHA `298a7791…`), seeds 18001–20400; frozen reading: §8.93 §4 rule per rotation (floor 0.07), CLDN18 general vs fragile-specific effect, register 8/20 unchanged whatever the outcome, multiple comparisons descriptive without FWER claim. GitHub run 50285632563: 157/157 jobs (equivalence gate passed — null r0 s18001 rebuilt byte-identical), 156 artifacts; local anchor 72/72; extraction 2,412 scores, independent verification gap 0; pipeline SHA re-verified identical (`f07567c4…`). **Verdicts: 11 SOLID / 1 FRAGILE / 0 NO.** CLDN18 SOLID on the 5 independent cohorts (reals 0.4957–0.8955, 200/200 nulls below the floor, rank 201/201 everywhere) — CLDN18 carries the structure in general, the (KRAS, CLDN18) couple becomes a pair of reference orders; paired REG4 SOLID 5/5 (0.5125–0.8174); secondary arm: IMMUNE SOLID (0.5686), PARP FRAGILE (0.2779, 156/200 below the floor, rank 196/201); MC discordances named (r10 SOLID despite 61/200 nulls MC ≥ real; r11 FRAGILE despite 0/200 — verdicts unchanged, MC never alone). Ordinary register **8 SOLID / 20 pairs unchanged**. Section `section_8.123_cldn18_solides.md` (SHA `7b7802b0…`), provenance `PROVENANCE_8123.md`; EN translation wave 18 verified 0 difference (3,830 numbers, 13 full SHAs, 2 truncated, 1 seed, 18 runs — fidelity observations named, nothing silently corrected: “out of 29” denominator in Appendix A while effective sums vary by rotation; “Proxy variance” label kept verbatim; Δcorr values > 1 in rotation 3 reproduced identically). Merges: FR white book 37,574 lines SHA `d765d730…`; EN 36,479 lines SHA `ea995370…`; 826 full SHAs on each side, gap 0; 143 §8.x titles; 54 images. **French PDF: 2,056 pages, 52,190,358 bytes, SHA-256 `f6ad478a584fb65f859b168c9600b3d303894435307c35c374f8ecddde2222ef`**; **English PDF: 768 pages, 38,792,674 bytes, SHA-256 `df5d57fe15704d73d362d1703d72d86d5f077afe08cf2aa6c18f289f35376e9e`**; covers updated (§8.1–§8.123, §8.122 and §8.123 additions paragraphs added — §8.122 had none, cover gap filled and named). Checkpoint archive: 23 parts, 2,412 files (72 local + 2,340 GitHub), internal manifests verified gap 0, maxsep scores cross-checked 2,412/2,412, independent verification gap 0. Snapshot: MANIFEST 2,115 entries SHA `a178e8da…` (2,078 §8.122 base + 24 new + 13 regularized debts: 12 §8.123 CSVs commit `904cb1eb`, workflow `f569be3b`; README_EN aligned with the FR README through §8.123, verification 0 difference — 747 numbers, 11 hashes — §8.99 debt settled). Preparation incidents named (19 Dec.): machine restart and transient disk quota (Errno 122) during the archive and PDF renders; ~5.2 GB freed (browser transport copies outside §8.123 and the §8.77 reproduction folder, all published or regenerable); resumable lots relaunched, 0 checkpoint lost. Pushes (Zackary's go 19 Dec. 08:06 “Publish §8.123 now”, cards approved 19 Dec.): 7 commits `d4a1aec4` (A), `12afe76a` (B), `7394ae9b` (C), `a05fd198` (D), `8f819241` (E), `c3b80c52` (F — MANIFEST), `6847166a` (G — README_EN); remote bit-for-bit verification (MANIFEST `a178e8da…`, FR white book `d765d730…`, README_EN `edaba3d8…` matching). Release `v6.2-8.123`: https://github.com/FindPrint/tlogNext-cancer-pdac/releases/tag/v6.2-8.123 — **33 assets**: FR PDF, EN PDF, TCGA tarball, full §8.123 extraction, SHA256SUMS, archive report, sources, independent verification, **23 checkpoint parts** (s18001–s20400, 2,412 files, 2,206,303,245 bytes) and 2 automatic source archives; sizes and digests re-verified through the public API (31 attached assets, 0 gap). `tlogNext-pdac-phase2`, `universal-log-research` and Kaggle never touched. Note: this entry was added AFTER the PDF regeneration, as in previous publications — the PDFs do not contain it yet, it will be in the next publication's PDFs.
 
 *End of the initial version of the white book — 15 November 2026. The rest is measured.*
