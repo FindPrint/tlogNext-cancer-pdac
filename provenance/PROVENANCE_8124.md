@@ -1,7 +1,8 @@
 # PROVENANCE §8.124 — CLDN18 sous nul stratifié par sous-type
 
-État : provenance de préparation (19 déc. 2026, avant tout run) ;
-complétée après extraction (parent).
+État : provenance de préparation (19 déc. 2026, avant tout run),
+complétée après extraction le 19 déc. 2026 (section « Exécution et
+résultats » ci-dessous ; les parties de préparation sont inchangées).
 
 ## Sources
 
@@ -100,3 +101,55 @@ et GSE310252 absentes (pas d'étiquette de sous-type libre tenue ;
 GSE57495 n'a que le stade, GSE310252 aucune étiquette par
 échantillon — §8.119). Aucun run lancé à la rédaction de cette
 provenance de préparation.
+
+## Exécution et résultats (ajouté après extraction, 19 déc. 2026)
+
+- **Run GitHub Actions** : 50515477752
+  (https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/50515477752),
+  workflow `pipeline-nulls-lot-8124-stratifie.yml` (SHA-256 `e4d88511…`,
+  commit `ea83534`), déclenché le 19 déc. 2026 vers 12h07 EST, terminé
+  en succès à 19:43:13Z (durée 2h33m09s) ; porte d'équivalence passée
+  (nul r0 graine 22001 reconstruit sur le runner, SHA
+  `8115e6ad1176ca77ebd821cb37f7e68d111a91c7b8ee4a7c86718e5f9c860185`
+  conforme au gel) ; 40/40 jobs (porte + 39 blocs), 0 échoué.
+- **Artefacts** : 39 zips `nulls-8124-r{0,1,2}-b{0..12}` téléchargés
+  39/39 (dossier `browser_downloads/sess-2015556366/`) ; SHA-256 par
+  zip dans `artefacts_8124_sha.json` (SHA-256
+  `bdf1c2c4636beb41d3e5fc7e15ed0db18bc50fb1eec3d589faddacbdaca551bd`) ;
+  564 nuls GitHub (188/rotation : graines 22013–22200, 22213–22400,
+  22413–22600), 0 manquant, 0 doublon.
+- **Ancre locale** : 39 runs (3 réels + graines 22001–22012,
+  22201–22212, 22401–22412), dossiers `results_fast_v62_8124_*`,
+  journal `lot_8124.log`, terminée le 2026-12-20T01:13:47Z. Réels
+  conformes §8.123 : r0 0,870883 (écart 1,65×10⁻⁵), r1 0,633377
+  (2,27×10⁻⁵), r2 0,495734 (3,37×10⁻⁵).
+- **Extraction** : `extract_8124.py` (SHA-256
+  `669d5fb93552b714e16ca9e299fe8e8fc1ade1cef01be6faba42788d4de48940`) →
+  `extraction_8124_github.json` (`adf002947e7e4a149d24201abbac1a103805a78fe16459f5b1fdba1712a7a578`),
+  `extraction_8124.json` (`4b0c6e803f2414816e3f4545e22ce96f4a26f0dbb7059213450884fe00dbbbde`,
+  603 scores), `table_8124_rotations.csv`
+  (`2862bc67c123d913dbbb8f5e5978024edc29271f4e89fe4db96f9cb34358aaba`),
+  `table_8124_600nuls.csv`
+  (`9eac106ec85e47738121611665678539ffaded6ff82ac5ff94fc8dc7419e65af`).
+- **Vérification indépendante** : `verify_8124_independent.py`
+  (SHA-256 `202087ba5da070e85e7e5c4b356d3c2d78482fc3fd428338bdf88954024c5bca`)
+  → `verification_8124.json`
+  (`fed9e44cc588e7d898f53a587ca1bc537ac44fbdd28476157b25b1dc5620e417`),
+  PASS écart 0 (603 scores, percentiles, rangs, comptes, Spearman).
+- **Verdicts** : r0 SOLIDE-stratifié (réel 0,8709, médiane 0,3206,
+  p95 0,4293, 200/200, rang 201/201, MC ≥ réel 19/200) ; r1
+  SOLIDE-stratifié (0,6334, 0,3311, 0,4522, 200/200, 201/201, MC
+  0/200) ; r2 SOLIDE-stratifié (0,4957, 0,2581, 0,3576, 200/200,
+  201/201, MC 27/200). Registre ordinaire inchangé 8/20.
+- **Section** : `section_8.124_cldn18_stratifie.md` (SHA dans le
+  rapport final du coordinateur).
+- **Incidents nommés** : redémarrages de plateforme (19 déc. ~13h15,
+  ~13h34 EST, 20h07 UTC, 21h58 UTC, 00h20 UTC) absorbés par reprise
+  sur checkpoints, 0 run terminé perdu ; `ECHEC rc=120` sur
+  s22401 (quota disque transitoire Errno 122, 23h06 UTC) résolu par
+  ré-exécution du lanceur reprenable (OK 23h40 UTC, maxsep
+  0,2751758373369309) ; extraction GitHub interrompue par SIGTERM au
+  redémarrage de 20h07 UTC, reprise sur checkpoint incrémental ;
+  vérificateur arrêté deux fois pour lenteur puis relancé avec
+  localisation explicite et ré-extraction parallèle (comparaisons
+  inchangées), PASS écart 0.

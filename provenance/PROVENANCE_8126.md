@@ -99,3 +99,71 @@
 - Aucun run pipeline lancé, aucune poussée GitHub dans ce chantier de
   préparation ; verdict et section §8.126 restent à produire après
   les runs, sur le mot de Zackary.
+
+## 5. Faits de run (ajoutés après exécution, 19–20 déc. 2026)
+
+Les parties gelées ci-dessus (§1–§4, version de préparation) ne sont pas
+réécrites. Les faits ci-dessous complètent la provenance avec
+l'exécution réelle.
+
+- **Poussées de préparation** (19 déc. 2026) : CSV + protocole +
+  provenance + constructeur + criblage poussés au commit
+  `dcd2b0aae9157d617cb50414f84898181327c8ed` ; workflow
+  `pipeline-nulls-lot-8126-21e-paire.yml` (SHA
+  `5245f8388ea450b69b37f4f25117d5d518effe9875541eb7ae9d6ce12ba5d562`)
+  téléversé via navigateur au commit `71ecb05`. Vérification distante
+  bit-à-bit des fichiers poussés : MATCH.
+- **Run GitHub 50515581690**
+  (https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/50515581690) :
+  terminé succès 20/20 jobs (porte 1 + 19 blocs), durée 1 h 45 min 32 s,
+  19 artefacts `nulls-8126-b0` à `b18`. Téléchargés 19/19 dans
+  `~/workspace/browser_downloads/sess-2015556366/`. Inventaire
+  (`inventory_8126.py`, SHA `08843691…`) : couverture graines
+  26011–26200 = 190/190, 0 manquant, 0 doublon, 0 hors plage ;
+  manifeste `artefacts_8126_sha.json` SHA
+  `1591f7a778193931e7cfbf55410057f0f74da9b569f31d80c847c8b633ca0571`
+  (SHA-256 des 19 zips, empreintes par bloc).
+- **Ancre locale** : unité `pdac-8126-local`, lanceur reprenable
+  `run_lot_8126.sh` SHA
+  `81c5060694ac2a80e935c4e14a81625c0691f7d1bcf70d49644c17b1464452c0`
+  (parallélisé xargs -P 2 le 19 déc. 14 h 16 EST ; mêmes graines, mêmes
+  dossiers, mêmes règles de reprise — seul l'ordonnancement a changé ;
+  cette version du lanceur n'était pas dans la poussée `dcd2b0aa`, elle
+  part avec la poussée des résultats). 21 runs : réel + porte
+  26001–26010 + ancres jugement 26201–26210. Journal `lot_8126.log`
+  SHA `1bf217c1aee0db70dd1f5be1ae682cfa0b4865a805a5e7c8360513f1f1962419` :
+  « LOT 8126 LOCAL TERMINE 2026-12-20T00:15:12Z », 21/21 OK, 0 échec.
+- **Incidents nommés** (aucun checkpoint perdu, aucune correction
+  silencieuse) : (1) redémarrage plateforme ~20 h 07 UTC le 19 déc. —
+  unité ancre et unité de veille tuées ; lanceur reprenable relancé,
+  SKIP vérifiés, veille réinstallée depuis le workspace (la copie /tmp
+  avait été effacée par le redémarrage) ; (2) quota disque transitoire
+  ~23 h 12 UTC le 19 déc. — écritures refusées (Errno 122), ancre tuée
+  à 17/21 ; ~2,3 Go de copies de transport §8.123 déjà publiées
+  (sessions navigateur du 18 déc.) supprimées, écritures restaurées,
+  lanceur relancé à 17/21 ; (3) redémarrage plateforme pendant la
+  première tentative de vérification indépendante (~00 h 21 UTC le
+  20 déc., processus SIGTERM) — vérification relancée et terminée.
+- **Extraction** : `extract_8126.py` SHA
+  `1362d90983d675cff5fe3a97b771582a984b16a642f2935edb63e13e186eaffe`,
+  en flux par bloc avec checkpoints incrémentaux (aucune décompression
+  globale en mémoire ; aucune copie datée nécessaire, le quota n'a pas
+  bloqué l'extraction). `extraction_8126_github.json` SHA
+  `0d36d8ac7fdee57cd67c558b5aff76c5c1db3fb1bd36af32f2720d2f75427f91`
+  (190/190) ; `extraction_8126.json` SHA
+  `d9d3f3df50406b689d0553dd925247ddc75bf8d91b7d65dd15912ae4a73a214d`
+  (201 scores de jugement + 11 de porte, batterie complète du réel).
+- **Vérification indépendante** : `verify_8126_independent.py` SHA
+  `283606acd05a9c84a5b2dd1ecb18df4f238062f2ea134a251b79b54f4d7a529e`
+  (chemin séparé, percentile linéaire manuel, règle réimplémentée
+  depuis le protocole) → **écart 0**, `verification_8126.json` SHA
+  `dd64807988bd3ee1fc51ccccb8b5c41389e5bdb97b8cb9c27e0314d62c8b5ea5`.
+- **Verdicts** : porte NON (réel 0,1832, médiane 0,1789, p95 0,2237,
+  0/10 sous plancher, rang 6/11) ; jugement NON (réel 0,1832, médiane
+  0,1769, p95 0,2211, 0/200 sous plancher, rang 117/201, MC ≥ réel
+  87/200) ; registre 8/21. Section : `section_8.126_21e_paire.md`.
+  Tables : `table_8126_porte.csv` SHA `a3f2a418…`,
+  `table_8126_jugement.csv` SHA `b433e844…`.
+- **Ce qui reste à faire** : publication (traduction, fusions, PDF,
+  poussées, Release) sur le mot de Zackary uniquement ; rien n'a été
+  poussé par le chantier d'extraction.
