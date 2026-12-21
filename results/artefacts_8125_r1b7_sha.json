@@ -1,0 +1,180 @@
+{
+  "addendum_sha256": "d39d581a44ee5a3a020a664751b625b3a511ba833a746798b04c61867a35a883",
+  "run_github_completion": "50653492464",
+  "rotation": "r1",
+  "paire": "GSE62452",
+  "controle": "CLDN18",
+  "dossier_telechargement": "/home/hatch/workspace/browser_downloads/sess-354626607",
+  "artefacts": {
+    "nulls-8125-r1-b7a": {
+      "fichier_telecharge": "browser-download-20261220T172648.984949572Z-0-nulls-8125-r1-b7a.zip",
+      "sha256_zip": "16f6bca08586cf9e4ac7d7aeb7164fb625231cd7aa3b438d35f2b0562c089197",
+      "octets_zip": 4067983,
+      "n_runs": 5,
+      "graines": [
+        23311,
+        23312,
+        23313,
+        23314,
+        23315
+      ],
+      "membres": [
+        {
+          "graine": 23311,
+          "dossier": "results_fast_gha_8125_r1_nul_s23311",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23311/master_results.json.gz",
+          "octets_gz": 888651,
+          "sha256_master_results_json_gz": "ecf035d28fc0b90faf7d85d2b21cf716560384dcd427c99cfa67549d45052460"
+        },
+        {
+          "graine": 23312,
+          "dossier": "results_fast_gha_8125_r1_nul_s23312",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23312/master_results.json.gz",
+          "octets_gz": 797144,
+          "sha256_master_results_json_gz": "d61a19a39dfe9de8120dcc92959b570c678d32770885a22e8823bb4b13574896"
+        },
+        {
+          "graine": 23313,
+          "dossier": "results_fast_gha_8125_r1_nul_s23313",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23313/master_results.json.gz",
+          "octets_gz": 823946,
+          "sha256_master_results_json_gz": "65872f777c4f7a1f481206ca20cd5028b2a604eac202786080e8dabe645d6474"
+        },
+        {
+          "graine": 23314,
+          "dossier": "results_fast_gha_8125_r1_nul_s23314",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23314/master_results.json.gz",
+          "octets_gz": 759529,
+          "sha256_master_results_json_gz": "cdaf62191720bed1aec844b4874f961a539a04cec8c9581d32ae662eeae0a44b"
+        },
+        {
+          "graine": 23315,
+          "dossier": "results_fast_gha_8125_r1_nul_s23315",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23315/master_results.json.gz",
+          "octets_gz": 819579,
+          "sha256_master_results_json_gz": "96599736e85548668641ff5ded8a29f616c10cddee8f51ca7bffe77e5ebb7493"
+        }
+      ]
+    },
+    "nulls-8125-r1-b7b": {
+      "fichier_telecharge": "browser-download-20261220T172700.391300684Z-1-nulls-8125-r1-b7b.zip",
+      "sha256_zip": "db4a9ae4feb5effd1136d7095605bea0df59ab72f07e3dde693d05f8a6230a7f",
+      "octets_zip": 4266729,
+      "n_runs": 5,
+      "graines": [
+        23316,
+        23317,
+        23318,
+        23319,
+        23320
+      ],
+      "membres": [
+        {
+          "graine": 23316,
+          "dossier": "results_fast_gha_8125_r1_nul_s23316",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23316/master_results.json.gz",
+          "octets_gz": 900243,
+          "sha256_master_results_json_gz": "d2bb58e8535141fec8fd356e07ce7af2b1d3f4b943373052d024d97605573e22"
+        },
+        {
+          "graine": 23317,
+          "dossier": "results_fast_gha_8125_r1_nul_s23317",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23317/master_results.json.gz",
+          "octets_gz": 942333,
+          "sha256_master_results_json_gz": "49afe5d4fb77257a871bd809a7faccb997595868192365a8978ee99c38ebbf81"
+        },
+        {
+          "graine": 23318,
+          "dossier": "results_fast_gha_8125_r1_nul_s23318",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23318/master_results.json.gz",
+          "octets_gz": 759571,
+          "sha256_master_results_json_gz": "c6ccb792ec365bf377229ba0421d423db69664c4afe51681fb54ea418cb9a61e"
+        },
+        {
+          "graine": 23319,
+          "dossier": "results_fast_gha_8125_r1_nul_s23319",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23319/master_results.json.gz",
+          "octets_gz": 814808,
+          "sha256_master_results_json_gz": "11c4ccbcd9726c390177ffbda8d646c79f25899992c8a7d62b4daf5d82aa1251"
+        },
+        {
+          "graine": 23320,
+          "dossier": "results_fast_gha_8125_r1_nul_s23320",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23320/master_results.json.gz",
+          "octets_gz": 863774,
+          "sha256_master_results_json_gz": "8fb706dd90df22ed910d0c76d40fe69a0f2678554170e00aec09c85362566e74"
+        }
+      ]
+    },
+    "nulls-8125-r1-b7c": {
+      "fichier_telecharge": "browser-download-20261220T172719.986707977Z-2-nulls-8125-r1-b7c.zip",
+      "sha256_zip": "c526d17b8ea45d21e429c02b6eb31e92eac6bd43eaf0542c911854f574b93678",
+      "octets_zip": 3820435,
+      "n_runs": 5,
+      "graines": [
+        23321,
+        23322,
+        23323,
+        23324,
+        23325
+      ],
+      "membres": [
+        {
+          "graine": 23321,
+          "dossier": "results_fast_gha_8125_r1_nul_s23321",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23321/master_results.json.gz",
+          "octets_gz": 760602,
+          "sha256_master_results_json_gz": "dc27b7e6c9d21ea9565a8e2d08cdb6f0b5a03cc6f295124c97753f6d9f2e1c68"
+        },
+        {
+          "graine": 23322,
+          "dossier": "results_fast_gha_8125_r1_nul_s23322",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23322/master_results.json.gz",
+          "octets_gz": 757515,
+          "sha256_master_results_json_gz": "9b09ce3f420c99eb0a08afdaa3bc1cf7d2d8975db73bbd1229350a76c334adaa"
+        },
+        {
+          "graine": 23323,
+          "dossier": "results_fast_gha_8125_r1_nul_s23323",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23323/master_results.json.gz",
+          "octets_gz": 757920,
+          "sha256_master_results_json_gz": "c03326de8abf928e991bd9a56bcf8f148bdd3f569e03ec65906e841933226aa2"
+        },
+        {
+          "graine": 23324,
+          "dossier": "results_fast_gha_8125_r1_nul_s23324",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23324/master_results.json.gz",
+          "octets_gz": 782891,
+          "sha256_master_results_json_gz": "7b2564a9d05987d2e5bfb137f301d214d112ebf1e69ff92470d4b5eebd0b6c83"
+        },
+        {
+          "graine": 23325,
+          "dossier": "results_fast_gha_8125_r1_nul_s23325",
+          "chemin_dans_zip": "results_fast_gha_8125_r1_nul_s23325/master_results.json.gz",
+          "octets_gz": 798565,
+          "sha256_master_results_json_gz": "8245f07aa67591af95ebca7a0a6a184fda0e75060d1b7943c0d7ae356f308df7"
+        }
+      ]
+    }
+  },
+  "problemes": [],
+  "n_artefacts": 3,
+  "n_runs_total": 15,
+  "graines": [
+    23311,
+    23312,
+    23313,
+    23314,
+    23315,
+    23316,
+    23317,
+    23318,
+    23319,
+    23320,
+    23321,
+    23322,
+    23323,
+    23324,
+    23325
+  ]
+}

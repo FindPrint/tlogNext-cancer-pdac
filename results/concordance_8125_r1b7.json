@@ -1,0 +1,346 @@
+{
+  "addendum_sha256": "d39d581a44ee5a3a020a664751b625b3a511ba833a746798b04c61867a35a883",
+  "run_github_completion": "50653492464",
+  "graines": [
+    23311,
+    23312,
+    23313,
+    23314,
+    23315,
+    23316,
+    23317,
+    23318,
+    23319,
+    23320,
+    23321,
+    23322,
+    23323,
+    23324,
+    23325
+  ],
+  "methode": "maxsep et MC extraits par extrait_depuis_json() des deux côtés ; égalité bit à bit par float.hex()",
+  "n_scores_compares": 15,
+  "n_maxsep_bit_a_bit": 15,
+  "n_mc_bit_a_bit": 15,
+  "ecart_absolu_max_maxsep": 0.0,
+  "ecart_absolu_max_mc": 0.0,
+  "problemes_identite": [],
+  "ecart_zero": true,
+  "par_graine": {
+    "23311": {
+      "graine": 23311,
+      "github": {
+        "maxsep": 0.22190432269570473,
+        "mc": 0.3310627570796902,
+        "maxsep_hex": "0x1.c675c6068d7b1p-3",
+        "mc_hex": "0x1.53021d8a52cd7p-2"
+      },
+      "local": {
+        "maxsep": 0.22190432269570473,
+        "mc": 0.3310627570796902,
+        "maxsep_hex": "0x1.c675c6068d7b1p-3",
+        "mc_hex": "0x1.53021d8a52cd7p-2"
+      },
+      "maxsep_local_fourni": 0.22190432269570473,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23312": {
+      "graine": 23312,
+      "github": {
+        "maxsep": 0.24225098615814275,
+        "mc": 0.33476423849887427,
+        "maxsep_hex": "0x1.f02148f7c8a57p-3",
+        "mc_hex": "0x1.56cc6fc0e45c8p-2"
+      },
+      "local": {
+        "maxsep": 0.24225098615814275,
+        "mc": 0.33476423849887427,
+        "maxsep_hex": "0x1.f02148f7c8a57p-3",
+        "mc_hex": "0x1.56cc6fc0e45c8p-2"
+      },
+      "maxsep_local_fourni": 0.24225098615814275,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23313": {
+      "graine": 23313,
+      "github": {
+        "maxsep": 0.28145727892710004,
+        "mc": 0.34107776838865717,
+        "maxsep_hex": "0x1.20365640da286p-2",
+        "mc_hex": "0x1.5d437d927cdf3p-2"
+      },
+      "local": {
+        "maxsep": 0.28145727892710004,
+        "mc": 0.34107776838865717,
+        "maxsep_hex": "0x1.20365640da286p-2",
+        "mc_hex": "0x1.5d437d927cdf3p-2"
+      },
+      "maxsep_local_fourni": 0.28145727892710004,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23314": {
+      "graine": 23314,
+      "github": {
+        "maxsep": 0.36585527864979395,
+        "mc": 0.35426236275229955,
+        "maxsep_hex": "0x1.76a2c4237ab54p-2",
+        "mc_hex": "0x1.6ac3c0b8e635fp-2"
+      },
+      "local": {
+        "maxsep": 0.36585527864979395,
+        "mc": 0.35426236275229955,
+        "maxsep_hex": "0x1.76a2c4237ab54p-2",
+        "mc_hex": "0x1.6ac3c0b8e635fp-2"
+      },
+      "maxsep_local_fourni": 0.36585527864979395,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23315": {
+      "graine": 23315,
+      "github": {
+        "maxsep": 0.25409459607816914,
+        "mc": 0.3685576866529605,
+        "maxsep_hex": "0x1.04315fb0fbf8dp-2",
+        "mc_hex": "0x1.79672fab749d4p-2"
+      },
+      "local": {
+        "maxsep": 0.25409459607816914,
+        "mc": 0.3685576866529605,
+        "maxsep_hex": "0x1.04315fb0fbf8dp-2",
+        "mc_hex": "0x1.79672fab749d4p-2"
+      },
+      "maxsep_local_fourni": 0.25409459607816914,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23316": {
+      "graine": 23316,
+      "github": {
+        "maxsep": 0.23962232998315336,
+        "mc": 0.33611531695436986,
+        "maxsep_hex": "0x1.eabf1cb55a09cp-3",
+        "mc_hex": "0x1.582e9d1803c81p-2"
+      },
+      "local": {
+        "maxsep": 0.23962232998315336,
+        "mc": 0.33611531695436986,
+        "maxsep_hex": "0x1.eabf1cb55a09cp-3",
+        "mc_hex": "0x1.582e9d1803c81p-2"
+      },
+      "maxsep_local_fourni": 0.23962232998315336,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23317": {
+      "graine": 23317,
+      "github": {
+        "maxsep": 0.34295007496785224,
+        "mc": 0.35119301748058457,
+        "maxsep_hex": "0x1.5f2e4df09737cp-2",
+        "mc_hex": "0x1.679f2472a6923p-2"
+      },
+      "local": {
+        "maxsep": 0.34295007496785224,
+        "mc": 0.35119301748058457,
+        "maxsep_hex": "0x1.5f2e4df09737cp-2",
+        "mc_hex": "0x1.679f2472a6923p-2"
+      },
+      "maxsep_local_fourni": 0.34295007496785224,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23318": {
+      "graine": 23318,
+      "github": {
+        "maxsep": 0.2215960492416233,
+        "mc": 0.33305014463757127,
+        "maxsep_hex": "0x1.c5d42643531a6p-3",
+        "mc_hex": "0x1.550b18dc95f3fp-2"
+      },
+      "local": {
+        "maxsep": 0.2215960492416233,
+        "mc": 0.33305014463757127,
+        "maxsep_hex": "0x1.c5d42643531a6p-3",
+        "mc_hex": "0x1.550b18dc95f3fp-2"
+      },
+      "maxsep_local_fourni": 0.2215960492416233,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23319": {
+      "graine": 23319,
+      "github": {
+        "maxsep": 0.2065172770637032,
+        "mc": 0.32802003218265413,
+        "maxsep_hex": "0x1.a6f287b8616fap-3",
+        "mc_hex": "0x1.4fe47bbaa124dp-2"
+      },
+      "local": {
+        "maxsep": 0.2065172770637032,
+        "mc": 0.32802003218265413,
+        "maxsep_hex": "0x1.a6f287b8616fap-3",
+        "mc_hex": "0x1.4fe47bbaa124dp-2"
+      },
+      "maxsep_local_fourni": 0.2065172770637032,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23320": {
+      "graine": 23320,
+      "github": {
+        "maxsep": 0.26063113428948154,
+        "mc": 0.33730714522840144,
+        "maxsep_hex": "0x1.0ae2e3585eeebp-2",
+        "mc_hex": "0x1.59670b55da38ap-2"
+      },
+      "local": {
+        "maxsep": 0.26063113428948154,
+        "mc": 0.33730714522840144,
+        "maxsep_hex": "0x1.0ae2e3585eeebp-2",
+        "mc_hex": "0x1.59670b55da38ap-2"
+      },
+      "maxsep_local_fourni": 0.26063113428948154,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23321": {
+      "graine": 23321,
+      "github": {
+        "maxsep": 0.2150875895533435,
+        "mc": 0.3305124306191644,
+        "maxsep_hex": "0x1.b87fd79741b40p-3",
+        "mc_hex": "0x1.5271d9c1b91e7p-2"
+      },
+      "local": {
+        "maxsep": 0.2150875895533435,
+        "mc": 0.3305124306191644,
+        "maxsep_hex": "0x1.b87fd79741b40p-3",
+        "mc_hex": "0x1.5271d9c1b91e7p-2"
+      },
+      "maxsep_local_fourni": 0.2150875895533435,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23322": {
+      "graine": 23322,
+      "github": {
+        "maxsep": 0.2890932283841599,
+        "mc": 0.3417817962097354,
+        "maxsep_hex": "0x1.28080e259ebf1p-2",
+        "mc_hex": "0x1.5dfc0c145b15dp-2"
+      },
+      "local": {
+        "maxsep": 0.2890932283841599,
+        "mc": 0.3417817962097354,
+        "maxsep_hex": "0x1.28080e259ebf1p-2",
+        "mc_hex": "0x1.5dfc0c145b15dp-2"
+      },
+      "maxsep_local_fourni": 0.2890932283841599,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23323": {
+      "graine": 23323,
+      "github": {
+        "maxsep": 0.27619837990848056,
+        "mc": 0.34081578334007256,
+        "maxsep_hex": "0x1.1ad3bf83a911fp-2",
+        "mc_hex": "0x1.5cfed00d9ffbap-2"
+      },
+      "local": {
+        "maxsep": 0.27619837990848056,
+        "mc": 0.34081578334007256,
+        "maxsep_hex": "0x1.1ad3bf83a911fp-2",
+        "mc_hex": "0x1.5cfed00d9ffbap-2"
+      },
+      "maxsep_local_fourni": 0.27619837990848056,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23324": {
+      "graine": 23324,
+      "github": {
+        "maxsep": 0.2767264911073445,
+        "mc": 0.3405262451427653,
+        "maxsep_hex": "0x1.1b5e3074f8b56p-2",
+        "mc_hex": "0x1.5cb2e979457c0p-2"
+      },
+      "local": {
+        "maxsep": 0.2767264911073445,
+        "mc": 0.3405262451427653,
+        "maxsep_hex": "0x1.1b5e3074f8b56p-2",
+        "mc_hex": "0x1.5cb2e979457c0p-2"
+      },
+      "maxsep_local_fourni": 0.2767264911073445,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    },
+    "23325": {
+      "graine": 23325,
+      "github": {
+        "maxsep": 0.18695335805846788,
+        "mc": 0.3279178809370797,
+        "maxsep_hex": "0x1.7ee166f5e8717p-3",
+        "mc_hex": "0x1.4fc9b47997f0bp-2"
+      },
+      "local": {
+        "maxsep": 0.18695335805846788,
+        "mc": 0.3279178809370797,
+        "maxsep_hex": "0x1.7ee166f5e8717p-3",
+        "mc_hex": "0x1.4fc9b47997f0bp-2"
+      },
+      "maxsep_local_fourni": 0.18695335805846788,
+      "ecart_maxsep_github_moins_local": 0.0,
+      "ecart_mc_github_moins_local": 0.0,
+      "maxsep_bit_a_bit": true,
+      "mc_bit_a_bit": true,
+      "maxsep_local_conforme_au_fichier_fourni": true
+    }
+  }
+}

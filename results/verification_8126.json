@@ -1,0 +1,36 @@
+{
+  "protocole_sha256": "7aefe09551ccbf7e48483f0c6c8ded952816a1374bec8e9f3b741bc1b5687ec1",
+  "methode": "recomputation indépendante depuis zips GitHub + dossiers locaux ; percentile linéaire manuel ; règle §8.93 §4 réimplémentée depuis le texte",
+  "n_scores_verifies": 211,
+  "couverture": {
+    "github": 190,
+    "local": 20,
+    "reel": 1
+  },
+  "problemes": [],
+  "ecarts": [],
+  "ecart_zero": true,
+  "porte_recalculee": {
+    "verdict": "NON",
+    "mediane": 0.17885305418392958,
+    "p95": 0.2236544912854474,
+    "pct": 0.0,
+    "rang": 6,
+    "n_sous": 0,
+    "min": 0.1297849425017826,
+    "max": 0.24301986085440488
+  },
+  "jugement_recalcule": {
+    "verdict": "NON",
+    "mediane": 0.17690883469485036,
+    "p95": 0.22110048536944568,
+    "pct": 0.0,
+    "rang": 117,
+    "n_sous": 0,
+    "min": 0.11437037076812268,
+    "max": 0.2492299097448344
+  },
+  "mc_ge_porte": 5,
+  "mc_ge_jugement": 87,
+  "registre_recalcule": "8/21"
+}

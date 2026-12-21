@@ -1,0 +1,45 @@
+{
+  "protocole_sha256": "742432b03da74cd5803a0198bfbec893cd6d887c9cada3e1e5c93a01ce2fcdfd",
+  "n_scores_verifies": 603,
+  "n_ecarts": 0,
+  "ecarts": [],
+  "resume_par_rotation": {
+    "r0": {
+      "verdict": "SOLIDE-stratifié",
+      "reel_maxsep": 0.870883492122232,
+      "mediane": 0.3206368338592307,
+      "p95": 0.4292674527750136,
+      "pct_sous_plancher": 100.0,
+      "rang": 201,
+      "n_sous_plancher": 200,
+      "n_mc_ge": 19,
+      "delta_rho_median": 0.21505773308409465,
+      "spearman_intra_strate_median": 0.16166958041958043
+    },
+    "r1": {
+      "verdict": "SOLIDE-stratifié",
+      "reel_maxsep": 0.6333773119903493,
+      "mediane": 0.3311465830574479,
+      "p95": 0.45218099433934744,
+      "pct_sous_plancher": 100.0,
+      "rang": 201,
+      "n_sous_plancher": 200,
+      "n_mc_ge": 0,
+      "delta_rho_median": 0.1611582538710524,
+      "spearman_intra_strate_median": 0.18003606300819924
+    },
+    "r2": {
+      "verdict": "SOLIDE-stratifié",
+      "reel_maxsep": 0.4957336584787084,
+      "mediane": 0.25814527043025015,
+      "p95": 0.35760626381242716,
+      "pct_sous_plancher": 100.0,
+      "rang": 201,
+      "n_sous_plancher": 200,
+      "n_mc_ge": 27,
+      "delta_rho_median": 0.27078634937944157,
+      "spearman_intra_strate_median": 0.17791108253251314
+    }
+  },
+  "resultat": "PASS écart 0"
+}
