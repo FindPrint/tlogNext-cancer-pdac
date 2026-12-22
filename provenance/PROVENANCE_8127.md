@@ -89,18 +89,59 @@ GDC_ORGANOID §8.125) ; registre ordinaire inchangé 8/21 dans tous
 les cas. Analyse uniquement, jamais prédiction ; le seuil ne
 prédit pas la réponse thérapeutique (§8.112, non retesté).
 
-## 5. Ce qui manque au gel
+## 5. Ce qui manquait au gel (état au gel, conservé)
 
-- Aucun run §8.127 n'existe encore : ni réels, ni nuls, ni
+- Aucun run §8.127 n'existait au gel : ni réels, ni nuls, ni
   verdicts. L'extraction (`extract_8127.py`), le vérificateur
   indépendant (`verify_8127_independent.py`, écart 0 exigé) et le
-  lanceur local (`run_lot_8127.sh`) sont gelés avant les runs ;
-  la section `section_8.127_cptac_loupes.md` sera écrite après.
+  lanceur local (`run_lot_8127.sh`) étaient gelés avant les runs.
 - Limites héritées de §8.126, inchangées : non-chevauchement
   patient non prouvable entre systèmes d'identifiants ; 161 cas
   GDC contre 140 tumeurs dans Cao 2021 (pas de filtre de
   cellularité) ; DPCR1 absent comme ligne GENCODE v36, MUCL3 =
   locus remappé.
-- Le workflow `pipeline-nulls-lot-8127-cptac-loupes.yml` est
-  construit et gelé avec le protocole ; son téléversement et le
-  lancement relèvent du parent, sur le go déjà donné.
+- Le workflow `pipeline-nulls-lot-8127-cptac-loupes.yml` était
+  construit et gelé avec le protocole ; téléversement et lancement
+  par le parent, sur le go déjà donné.
+
+## 6. Exécution et verdicts (ajouté après les runs, 21 décembre 2026)
+
+- **Run GitHub** : 50932044059, succès 79/79 (porte d'équivalence
+  franchie avant la matrice, 78 blocs de 5 graines) —
+  https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/50932044059 .
+- **Artefacts** : 78/78 zips `nulls-8127-r{0,1}-b{0..38}`
+  téléchargés (sessions `~/workspace/browser_downloads/sess-3008648614/`
+  : 32 zips ; `sess-1850062264/` : 46 zips ; noms préfixés
+  `browser-download-…-nulls-8127-…`), recensés par nom unique,
+  0 manquant, 0 doublon. Inventaire SHA-256 :
+  `artefacts_8127_sha.json`
+  (`c0058806211b4135772449bbdfc2ee3da7f67fd398f9f8a80a9b45b97c48d0c1`).
+- **Ancre locale** : 12/12 (2 réels + graines 27001–27005,
+  27201–27205). Incident nommé : premier lancement disparu,
+  relance à 20h04 EST le 21 déc. 2026 ; lanceur reprenable,
+  aucun dossier de run écrasé, aucun run perdu. Journal effectif
+  `lot_8127.log` (« LOT 8127 LOCAL TERMINE 2026-12-22T01:15:11Z ») ;
+  `run_lot_8127.log` vide (0 octet) — écart de nommage nommé.
+- **Extraction** : `extract_8127.py` gelé (`9ab59d87…6c39`), phases
+  `github` puis `final` ; `extraction_8127_github.json` 390 scores
+  (`22fdefdc…55c2a`), `extraction_8127.json` **402 scores**
+  (`3920c97a3a639c3b96ff7f025bcaab89ca04469417fe21b1444b3f85366103a7`),
+  tables `table_8127_rotations.csv` (`1412fa28…5ea`) et
+  `table_8127_400nuls.csv` (`fbcaeb4a…85ca3`).
+- **Vérification indépendante** : `verify_8127_independent.py` gelé
+  (`602c73d3…14c7`), ré-extraction depuis les sources brutes,
+  **écart 0**, EXIT=0 ; `verification_8127.json`
+  (`968663a9974eb7d24adb26ef955b705248d7790f8072dee0f2232da1c65375ac`,
+  couverture GitHub 390, local 10, réels 2, problèmes [], écarts []).
+- **Verdicts** (règle §8.93 §4, plancher 0,07) : r0 CLDN18 réel
+  0,3225, médiane 0,1818, p95 0,2348, 194/200 sous le plancher,
+  rang 201/201, MC ≥ réel 16/200 — **SOLIDE** ; r1 REG4 réel
+  0,3507, médiane 0,1760, p95 0,2244, 200/200, rang 201/201,
+  MC ≥ réel 9/200 — **SOLIDE**. Lecture gelée appliquée :
+  NON→SOLIDE sous CLDN18 = le NON §8.126 était une propriété de la
+  loupe KRAS (descriptif) ; registre ordinaire inchangé **8/21**.
+  Section : `section_8.127_cptac_loupes.md`.
+- **Ce qui manque** : rien pour les scores §8.127. Fusion dans le
+  livre blanc, PDF, poussées et Release : au parent, sur le mot de
+  Zackary. Analyse uniquement, jamais prédiction ; le seuil ne
+  prédit pas la réponse thérapeutique (§8.112, non retesté).
