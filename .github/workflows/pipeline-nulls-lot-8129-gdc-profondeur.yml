@@ -1,0 +1,216 @@
+# §8.129 — GDC_ORGANOID en profondeur : 10 rotations restantes.
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Protocole gelé : PROTOCOL_8129_gdc_profondeur.md (SHA dans le protocole).
+# 10 rotations (r0 PGC cible REG4, r1 MUC17, r2 MUCL3, r3 CR2, r4 KRT20,
+# r5 MUC2, r6 GSTM1, r7 CEACAM5, r8 CLCA1, r9 MUC16 ; cible PGC sauf r0),
+# 195 graines GitHub par rotation (les 5 premières graines de chaque bloc
+# de 200 sont l'ancre locale). Graines rotation r : 28001+r*200 ..
+# 28200+r*200 ; GitHub : 28006+r*200 .. 28200+r*200. Blocs de 5 graines
+# (leçon r1 §8.125). 39 blocs par rotation ; matrice unique de 390 jobs
+# interdite (limite GitHub 256) : deux matrices nulls-a (r0-r4) et
+# nulls-b (r5-r9), 195 jobs chacune. Porte d'équivalence : SHA du
+# pipeline, du builder et des 10 CSV ; nul r0 s28001 reconstruit sur le
+# runner comparé au SHA local gelé. Artefacts master_results.json.gz,
+# rétention 7 jours.
+name: pipeline-nulls-lot-8129-gdc-profondeur
+
+on:
+  workflow_dispatch:
+
+jobs:
+  porte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "7111070b19a22949ace789643875bed4aa6440d49dc0f3601fef5f7cabbf0223  data_flux/pdac_8129_gdc_organoid_rot_pgc.csv" | sha256sum -c -
+          echo "6c58349666f2ed2121da60eebf478cd08b48e30cd1ac85e577bf6155748fcced  data_flux/pdac_8129_gdc_organoid_rot_muc17.csv" | sha256sum -c -
+          echo "dad09737fedf44eab372e57f0e5cecdd9ea710422a3f3a18965026e30a3d4abf  data_flux/pdac_8129_gdc_organoid_rot_mucl3.csv" | sha256sum -c -
+          echo "dc3d9c615d80c8c2d59168eb4a72be3e359b103bc8e799343963c34d4ac2601b  data_flux/pdac_8129_gdc_organoid_rot_cr2.csv" | sha256sum -c -
+          echo "ece3d1488b0c23633212aadde2bd03780bf9fe58c9d4e5bef2fcc5270b833d24  data_flux/pdac_8129_gdc_organoid_rot_krt20.csv" | sha256sum -c -
+          echo "8babf29b1c27e54e5de9c8c405b585781e17a22e62651880bfffeeb8fd768b08  data_flux/pdac_8129_gdc_organoid_rot_muc2.csv" | sha256sum -c -
+          echo "333fbbf74fc4ee33e7ead902b15b0a0a87d0c2b3357c1b5a0be777d975973be5  data_flux/pdac_8129_gdc_organoid_rot_gstm1.csv" | sha256sum -c -
+          echo "7c0c3aa2f8d25526fb2719c18af598fb39d4554b983b26d5abcf691f3dd5c1f7  data_flux/pdac_8129_gdc_organoid_rot_ceacam5.csv" | sha256sum -c -
+          echo "5393f1af6120f5b6fdec34a7fb45c704ff990d9144e3c360eb1334f579f40234  data_flux/pdac_8129_gdc_organoid_rot_clca1.csv" | sha256sum -c -
+          echo "757a910f84ea9ed0f0b3528109e6ad00051e14ce6c9e9d6fafd95eaa8c896eb0  data_flux/pdac_8129_gdc_organoid_rot_muc16.csv" | sha256sum -c -
+      - name: Porte d'équivalence — nul r0 s28001 identique octet à octet au local
+        run: |
+          python3 scripts/build_null_894.py --real data_flux/pdac_8129_gdc_organoid_rot_pgc.csv --seed 28001 --control PGC --out /tmp/nul_8129_r0_s28001.csv
+          echo "f69eb278502a1274d3fc7a0896abed4ff46cea020ca584765c36c713029e555c  /tmp/nul_8129_r0_s28001.csv" | sha256sum -c -
+
+  nulls-a:
+    needs: porte
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        rotation: [0, 1, 2, 3, 4]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+        include:
+          - rotation: 0
+            paire: gdc_organoid
+            controle: PGC
+            fichier: pdac_8129_gdc_organoid_rot_pgc.csv
+            premier_github: 28006
+            sha_csv: 7111070b19a22949ace789643875bed4aa6440d49dc0f3601fef5f7cabbf0223
+          - rotation: 1
+            paire: gdc_organoid
+            controle: MUC17
+            fichier: pdac_8129_gdc_organoid_rot_muc17.csv
+            premier_github: 28206
+            sha_csv: 6c58349666f2ed2121da60eebf478cd08b48e30cd1ac85e577bf6155748fcced
+          - rotation: 2
+            paire: gdc_organoid
+            controle: MUCL3
+            fichier: pdac_8129_gdc_organoid_rot_mucl3.csv
+            premier_github: 28406
+            sha_csv: dad09737fedf44eab372e57f0e5cecdd9ea710422a3f3a18965026e30a3d4abf
+          - rotation: 3
+            paire: gdc_organoid
+            controle: CR2
+            fichier: pdac_8129_gdc_organoid_rot_cr2.csv
+            premier_github: 28606
+            sha_csv: dc3d9c615d80c8c2d59168eb4a72be3e359b103bc8e799343963c34d4ac2601b
+          - rotation: 4
+            paire: gdc_organoid
+            controle: KRT20
+            fichier: pdac_8129_gdc_organoid_rot_krt20.csv
+            premier_github: 28806
+            sha_csv: ece3d1488b0c23633212aadde2bd03780bf9fe58c9d4e5bef2fcc5270b833d24
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "${{ matrix.sha_csv }}  data_flux/${{ matrix.fichier }}" | sha256sum -c -
+
+      - name: Construire et lancer les nuls du bloc (v6.2 fast)
+        run: |
+          FIRST=$(( ${{ matrix.premier_github }} + ${{ matrix.block }} * 5 ))
+          LAST=$(( FIRST + 4 ))
+          for SEED in $(seq $FIRST $LAST); do
+            python3 scripts/build_null_894.py --real "data_flux/${{ matrix.fichier }}" --seed "$SEED" --control "${{ matrix.controle }}" --out "data_flux/${{ matrix.fichier }}.nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/${{ matrix.fichier }}.nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8129_r${{ matrix.rotation }}_nul_s${SEED}"
+          done
+          COUNT=$(ls results_fast_gha_8129_r${{ matrix.rotation }}_nul_s*/master_results.json | wc -l)
+          echo "master_results: $COUNT/5"
+          test "$COUNT" = "5"
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8129_r${{ matrix.rotation }}_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8129-r${{ matrix.rotation }}-b${{ matrix.block }}
+          path: results_fast_gha_8129_r${{ matrix.rotation }}_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
+
+  nulls-b:
+    needs: porte
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        rotation: [5, 6, 7, 8, 9]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+        include:
+          - rotation: 5
+            paire: gdc_organoid
+            controle: MUC2
+            fichier: pdac_8129_gdc_organoid_rot_muc2.csv
+            premier_github: 29006
+            sha_csv: 8babf29b1c27e54e5de9c8c405b585781e17a22e62651880bfffeeb8fd768b08
+          - rotation: 6
+            paire: gdc_organoid
+            controle: GSTM1
+            fichier: pdac_8129_gdc_organoid_rot_gstm1.csv
+            premier_github: 29206
+            sha_csv: 333fbbf74fc4ee33e7ead902b15b0a0a87d0c2b3357c1b5a0be777d975973be5
+          - rotation: 7
+            paire: gdc_organoid
+            controle: CEACAM5
+            fichier: pdac_8129_gdc_organoid_rot_ceacam5.csv
+            premier_github: 29406
+            sha_csv: 7c0c3aa2f8d25526fb2719c18af598fb39d4554b983b26d5abcf691f3dd5c1f7
+          - rotation: 8
+            paire: gdc_organoid
+            controle: CLCA1
+            fichier: pdac_8129_gdc_organoid_rot_clca1.csv
+            premier_github: 29606
+            sha_csv: 5393f1af6120f5b6fdec34a7fb45c704ff990d9144e3c360eb1334f579f40234
+          - rotation: 9
+            paire: gdc_organoid
+            controle: MUC16
+            fichier: pdac_8129_gdc_organoid_rot_muc16.csv
+            premier_github: 29806
+            sha_csv: 757a910f84ea9ed0f0b3528109e6ad00051e14ce6c9e9d6fafd95eaa8c896eb0
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "${{ matrix.sha_csv }}  data_flux/${{ matrix.fichier }}" | sha256sum -c -
+
+      - name: Construire et lancer les nuls du bloc (v6.2 fast)
+        run: |
+          FIRST=$(( ${{ matrix.premier_github }} + ${{ matrix.block }} * 5 ))
+          LAST=$(( FIRST + 4 ))
+          for SEED in $(seq $FIRST $LAST); do
+            python3 scripts/build_null_894.py --real "data_flux/${{ matrix.fichier }}" --seed "$SEED" --control "${{ matrix.controle }}" --out "data_flux/${{ matrix.fichier }}.nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/${{ matrix.fichier }}.nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8129_r${{ matrix.rotation }}_nul_s${SEED}"
+          done
+          COUNT=$(ls results_fast_gha_8129_r${{ matrix.rotation }}_nul_s*/master_results.json | wc -l)
+          echo "master_results: $COUNT/5"
+          test "$COUNT" = "5"
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8129_r${{ matrix.rotation }}_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8129-r${{ matrix.rotation }}-b${{ matrix.block }}
+          path: results_fast_gha_8129_r${{ matrix.rotation }}_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
