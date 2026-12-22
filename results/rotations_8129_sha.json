@@ -1,0 +1,385 @@
+{
+  "lot": "8129",
+  "rotations": {
+    "r0": {
+      "paire": "gdc_organoid",
+      "controle": "PGC",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_pgc.csv",
+      "sha_csv": "7111070b19a22949ace789643875bed4aa6440d49dc0f3601fef5f7cabbf0223",
+      "distinctes": 44,
+      "valeurs_egales": 0,
+      "lignes_en_egalite": 0,
+      "cible": "REG4",
+      "flux_analyses": [
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "graines": [
+        28001,
+        28200
+      ],
+      "graines_locales": [
+        28001,
+        28005
+      ],
+      "graines_github": [
+        28006,
+        28200
+      ]
+    },
+    "r1": {
+      "paire": "gdc_organoid",
+      "controle": "MUC17",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_muc17.csv",
+      "sha_csv": "6c58349666f2ed2121da60eebf478cd08b48e30cd1ac85e577bf6155748fcced",
+      "distinctes": 40,
+      "valeurs_egales": 1,
+      "lignes_en_egalite": 5,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "graines": [
+        28201,
+        28400
+      ],
+      "graines_locales": [
+        28201,
+        28205
+      ],
+      "graines_github": [
+        28206,
+        28400
+      ]
+    },
+    "r2": {
+      "paire": "gdc_organoid",
+      "controle": "MUCL3",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_mucl3.csv",
+      "sha_csv": "dad09737fedf44eab372e57f0e5cecdd9ea710422a3f3a18965026e30a3d4abf",
+      "distinctes": 44,
+      "valeurs_egales": 0,
+      "lignes_en_egalite": 0,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "graines": [
+        28401,
+        28600
+      ],
+      "graines_locales": [
+        28401,
+        28405
+      ],
+      "graines_github": [
+        28406,
+        28600
+      ]
+    },
+    "r3": {
+      "paire": "gdc_organoid",
+      "controle": "CR2",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_cr2.csv",
+      "sha_csv": "dc3d9c615d80c8c2d59168eb4a72be3e359b103bc8e799343963c34d4ac2601b",
+      "distinctes": 44,
+      "valeurs_egales": 0,
+      "lignes_en_egalite": 0,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "graines": [
+        28601,
+        28800
+      ],
+      "graines_locales": [
+        28601,
+        28605
+      ],
+      "graines_github": [
+        28606,
+        28800
+      ]
+    },
+    "r4": {
+      "paire": "gdc_organoid",
+      "controle": "KRT20",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_krt20.csv",
+      "sha_csv": "ece3d1488b0c23633212aadde2bd03780bf9fe58c9d4e5bef2fcc5270b833d24",
+      "distinctes": 44,
+      "valeurs_egales": 0,
+      "lignes_en_egalite": 0,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "graines": [
+        28801,
+        29000
+      ],
+      "graines_locales": [
+        28801,
+        28805
+      ],
+      "graines_github": [
+        28806,
+        29000
+      ]
+    },
+    "r5": {
+      "paire": "gdc_organoid",
+      "controle": "MUC2",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_muc2.csv",
+      "sha_csv": "8babf29b1c27e54e5de9c8c405b585781e17a22e62651880bfffeeb8fd768b08",
+      "distinctes": 44,
+      "valeurs_egales": 0,
+      "lignes_en_egalite": 0,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "graines": [
+        29001,
+        29200
+      ],
+      "graines_locales": [
+        29001,
+        29005
+      ],
+      "graines_github": [
+        29006,
+        29200
+      ]
+    },
+    "r6": {
+      "paire": "gdc_organoid",
+      "controle": "GSTM1",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_gstm1.csv",
+      "sha_csv": "333fbbf74fc4ee33e7ead902b15b0a0a87d0c2b3357c1b5a0be777d975973be5",
+      "distinctes": 29,
+      "valeurs_egales": 1,
+      "lignes_en_egalite": 16,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ],
+      "graines": [
+        29201,
+        29400
+      ],
+      "graines_locales": [
+        29201,
+        29205
+      ],
+      "graines_github": [
+        29206,
+        29400
+      ]
+    },
+    "r7": {
+      "paire": "gdc_organoid",
+      "controle": "CEACAM5",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_ceacam5.csv",
+      "sha_csv": "7c0c3aa2f8d25526fb2719c18af598fb39d4554b983b26d5abcf691f3dd5c1f7",
+      "distinctes": 44,
+      "valeurs_egales": 0,
+      "lignes_en_egalite": 0,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CLCA1",
+        "MUC16"
+      ],
+      "graines": [
+        29401,
+        29600
+      ],
+      "graines_locales": [
+        29401,
+        29405
+      ],
+      "graines_github": [
+        29406,
+        29600
+      ]
+    },
+    "r8": {
+      "paire": "gdc_organoid",
+      "controle": "CLCA1",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_clca1.csv",
+      "sha_csv": "5393f1af6120f5b6fdec34a7fb45c704ff990d9144e3c360eb1334f579f40234",
+      "distinctes": 10,
+      "valeurs_egales": 1,
+      "lignes_en_egalite": 35,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "MUC16"
+      ],
+      "graines": [
+        29601,
+        29800
+      ],
+      "graines_locales": [
+        29601,
+        29605
+      ],
+      "graines_github": [
+        29606,
+        29800
+      ]
+    },
+    "r9": {
+      "paire": "gdc_organoid",
+      "controle": "MUC16",
+      "n": 44,
+      "source": "pdac_885_gdc_organoid_fluxes.csv",
+      "sha_source": "a83b98175bdbc33525ba8a175aa898504d2cc44125b891d0902c6c6c26345eaf",
+      "csv": "pdac_8129_gdc_organoid_rot_muc16.csv",
+      "sha_csv": "757a910f84ea9ed0f0b3528109e6ad00051e14ce6c9e9d6fafd95eaa8c896eb0",
+      "distinctes": 41,
+      "valeurs_egales": 2,
+      "lignes_en_egalite": 5,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1"
+      ],
+      "graines": [
+        29801,
+        30000
+      ],
+      "graines_locales": [
+        29801,
+        29805
+      ],
+      "graines_github": [
+        29806,
+        30000
+      ]
+    }
+  }
+}
