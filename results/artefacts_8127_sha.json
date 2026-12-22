@@ -1,0 +1,1100 @@
+{
+  "n_artefacts": 78,
+  "n_runs_total": 390,
+  "graines_manquantes": [],
+  "graines_en_doublon": [],
+  "artefacts": {
+    "nulls-8127-r0-b0": {
+      "fichier_telecharge": "browser-download-20261222T011804.692329566Z-0-nulls-8127-r0-b0.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "aaaa88c779fb96b53807af5dc087b06d3d427ca71564057b4adc9c5394c8ebac",
+      "octets": 5076753,
+      "n_runs": 5,
+      "graines": [
+        27006,
+        27007,
+        27008,
+        27009,
+        27010
+      ]
+    },
+    "nulls-8127-r0-b1": {
+      "fichier_telecharge": "browser-download-20261222T011825.294445216Z-1-nulls-8127-r0-b1.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "f9125293d8208093bb0eff70fa7406cc5f01b606054714121ef1e6ca78dd70dc",
+      "octets": 5049588,
+      "n_runs": 5,
+      "graines": [
+        27011,
+        27012,
+        27013,
+        27014,
+        27015
+      ]
+    },
+    "nulls-8127-r0-b10": {
+      "fichier_telecharge": "browser-download-20261222T011929.732462188Z-2-nulls-8127-r0-b10.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "b8d2e247291fa4a72a5a49d0517f8650b10401cb00e6f9eca90b408b7e475f7b",
+      "octets": 5094037,
+      "n_runs": 5,
+      "graines": [
+        27056,
+        27057,
+        27058,
+        27059,
+        27060
+      ]
+    },
+    "nulls-8127-r0-b11": {
+      "fichier_telecharge": "browser-download-20261222T011938.594534349Z-3-nulls-8127-r0-b11.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "c15813a6899fc2888a79ecb8c65e03695f3050859e9991bf639aab91944008d6",
+      "octets": 5081165,
+      "n_runs": 5,
+      "graines": [
+        27061,
+        27062,
+        27063,
+        27064,
+        27065
+      ]
+    },
+    "nulls-8127-r0-b12": {
+      "fichier_telecharge": "browser-download-20261222T011947.192387558Z-4-nulls-8127-r0-b12.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "cd1f5ea7f0671f45bd85ecb397d4a0117ab0b6b189a0b99922935e53055eccc4",
+      "octets": 5099447,
+      "n_runs": 5,
+      "graines": [
+        27066,
+        27067,
+        27068,
+        27069,
+        27070
+      ]
+    },
+    "nulls-8127-r0-b13": {
+      "fichier_telecharge": "browser-download-20261222T011955.695935839Z-5-nulls-8127-r0-b13.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "7d935c26a40e3b198963d333df7bf6d5889a966127d17b1911cfd2d86824643e",
+      "octets": 5136581,
+      "n_runs": 5,
+      "graines": [
+        27071,
+        27072,
+        27073,
+        27074,
+        27075
+      ]
+    },
+    "nulls-8127-r0-b14": {
+      "fichier_telecharge": "browser-download-20261222T012005.201690386Z-6-nulls-8127-r0-b14.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "8221e1b1efbbf4b5642428a63d5ba24359f4ca20d088f1ea191b739440581379",
+      "octets": 5086526,
+      "n_runs": 5,
+      "graines": [
+        27076,
+        27077,
+        27078,
+        27079,
+        27080
+      ]
+    },
+    "nulls-8127-r0-b15": {
+      "fichier_telecharge": "browser-download-20261222T012012.841822508Z-7-nulls-8127-r0-b15.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "8cdf4bfe453241e63d125082e6978ce62e9c27cf2a02abe12bed69a780d44e86",
+      "octets": 5180383,
+      "n_runs": 5,
+      "graines": [
+        27081,
+        27082,
+        27083,
+        27084,
+        27085
+      ]
+    },
+    "nulls-8127-r0-b16": {
+      "fichier_telecharge": "browser-download-20261222T012022.045641192Z-8-nulls-8127-r0-b16.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "aea81b7fcaaf73da584609736b00d003d5cdca9b308e2ecdfc47a310bd754397",
+      "octets": 5078830,
+      "n_runs": 5,
+      "graines": [
+        27086,
+        27087,
+        27088,
+        27089,
+        27090
+      ]
+    },
+    "nulls-8127-r0-b17": {
+      "fichier_telecharge": "browser-download-20261222T012033.517359644Z-9-nulls-8127-r0-b17.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "117b9e9525ec5fe49da6a585d762f9058ffd866dc8500068fcc8b4d9da26cd18",
+      "octets": 5037995,
+      "n_runs": 5,
+      "graines": [
+        27091,
+        27092,
+        27093,
+        27094,
+        27095
+      ]
+    },
+    "nulls-8127-r0-b18": {
+      "fichier_telecharge": "browser-download-20261222T012041.337766544Z-10-nulls-8127-r0-b18.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "f754940db6e17f87f51a86ed38442caf7ba81a755f289b4016cd2210ad4c7777",
+      "octets": 5074699,
+      "n_runs": 5,
+      "graines": [
+        27096,
+        27097,
+        27098,
+        27099,
+        27100
+      ]
+    },
+    "nulls-8127-r0-b19": {
+      "fichier_telecharge": "browser-download-20261222T012050.457828907Z-11-nulls-8127-r0-b19.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "fd9e50e187118e8ecba45aac67b5c95477ae5f71b5310fb195b63ed7efeb538d",
+      "octets": 5070597,
+      "n_runs": 5,
+      "graines": [
+        27101,
+        27102,
+        27103,
+        27104,
+        27105
+      ]
+    },
+    "nulls-8127-r0-b2": {
+      "fichier_telecharge": "browser-download-20261222T012058.497497051Z-12-nulls-8127-r0-b2.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "d6abbfc3a91c0b67c969782ef66de5b7e0605d5f3de7958ab7c24e3d26cd7ee2",
+      "octets": 5060493,
+      "n_runs": 5,
+      "graines": [
+        27016,
+        27017,
+        27018,
+        27019,
+        27020
+      ]
+    },
+    "nulls-8127-r0-b20": {
+      "fichier_telecharge": "browser-download-20261222T012106.895257307Z-13-nulls-8127-r0-b20.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "c22dbcd6baec75336353aa99fda82f37074ad7fabdb7a1ee0960033fd6241ab8",
+      "octets": 5116300,
+      "n_runs": 5,
+      "graines": [
+        27106,
+        27107,
+        27108,
+        27109,
+        27110
+      ]
+    },
+    "nulls-8127-r0-b21": {
+      "fichier_telecharge": "browser-download-20261222T012114.898208478Z-14-nulls-8127-r0-b21.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "fdbb375aa1ce29275ef1c0a91e53f852fa6c1907fd52e5ad9170e386d9ed0ba2",
+      "octets": 5083799,
+      "n_runs": 5,
+      "graines": [
+        27111,
+        27112,
+        27113,
+        27114,
+        27115
+      ]
+    },
+    "nulls-8127-r0-b22": {
+      "fichier_telecharge": "browser-download-20261222T012124.207220045Z-15-nulls-8127-r0-b22.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "2a6a52f288f3110f98031b557c33fb4ecd22d229d9c9af7a910b335df0b6e2a2",
+      "octets": 5093622,
+      "n_runs": 5,
+      "graines": [
+        27116,
+        27117,
+        27118,
+        27119,
+        27120
+      ]
+    },
+    "nulls-8127-r0-b23": {
+      "fichier_telecharge": "browser-download-20261222T012132.995626714Z-16-nulls-8127-r0-b23.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "b6d9c2e0fd4d696dab33f77e014e755b303d448938fae2c3c9e4c1603a7a2456",
+      "octets": 5113404,
+      "n_runs": 5,
+      "graines": [
+        27121,
+        27122,
+        27123,
+        27124,
+        27125
+      ]
+    },
+    "nulls-8127-r0-b24": {
+      "fichier_telecharge": "browser-download-20261222T012141.806502352Z-17-nulls-8127-r0-b24.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "f4b1ccbe554815d0b346472451b184742dd33b7c889bf3d8f2f0e0a5d618ab44",
+      "octets": 5126320,
+      "n_runs": 5,
+      "graines": [
+        27126,
+        27127,
+        27128,
+        27129,
+        27130
+      ]
+    },
+    "nulls-8127-r0-b25": {
+      "fichier_telecharge": "browser-download-20261222T012150.450461190Z-18-nulls-8127-r0-b25.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "ef5659fc91b0ff95fec59173c18f4a3089aa38c736bc72cd2d87994f13a48cb4",
+      "octets": 5183692,
+      "n_runs": 5,
+      "graines": [
+        27131,
+        27132,
+        27133,
+        27134,
+        27135
+      ]
+    },
+    "nulls-8127-r0-b26": {
+      "fichier_telecharge": "browser-download-20261222T012159.695179398Z-19-nulls-8127-r0-b26.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "5be25c944c1964b885b9c1e6e1fe7f565c3ba38f5b93018cf9aa125a8e7ee060",
+      "octets": 5051753,
+      "n_runs": 5,
+      "graines": [
+        27136,
+        27137,
+        27138,
+        27139,
+        27140
+      ]
+    },
+    "nulls-8127-r0-b27": {
+      "fichier_telecharge": "browser-download-20261222T012210.328995084Z-20-nulls-8127-r0-b27.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "d40962345492d5b0a398c5fd8ae2dd269340b995e75e365f914493ec0968ea04",
+      "octets": 5069995,
+      "n_runs": 5,
+      "graines": [
+        27141,
+        27142,
+        27143,
+        27144,
+        27145
+      ]
+    },
+    "nulls-8127-r0-b28": {
+      "fichier_telecharge": "browser-download-20261222T012218.894729165Z-21-nulls-8127-r0-b28.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "2beaf36c7d0e21aeb5ba69d958551e515eaf238ce1d25da8d02f73841cdafd4d",
+      "octets": 5055800,
+      "n_runs": 5,
+      "graines": [
+        27146,
+        27147,
+        27148,
+        27149,
+        27150
+      ]
+    },
+    "nulls-8127-r0-b29": {
+      "fichier_telecharge": "browser-download-20261222T012228.401935249Z-22-nulls-8127-r0-b29.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "f51b962ebe8a9a3602a3eeac6f522d068852b939e4b5b58def766d8ef1955959",
+      "octets": 5068878,
+      "n_runs": 5,
+      "graines": [
+        27151,
+        27152,
+        27153,
+        27154,
+        27155
+      ]
+    },
+    "nulls-8127-r0-b3": {
+      "fichier_telecharge": "browser-download-20261222T012237.848991135Z-23-nulls-8127-r0-b3.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "17364a9dd353fa8fdcb05f1b27f54341b7d416ec14b790f3785564d6d5c86211",
+      "octets": 5180040,
+      "n_runs": 5,
+      "graines": [
+        27021,
+        27022,
+        27023,
+        27024,
+        27025
+      ]
+    },
+    "nulls-8127-r0-b30": {
+      "fichier_telecharge": "browser-download-20261222T012246.212558453Z-24-nulls-8127-r0-b30.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "82ebd2ddf2c9933c7c5c9f9bb79b3627cbe4807e4ba78c38f5260639209fc226",
+      "octets": 5112869,
+      "n_runs": 5,
+      "graines": [
+        27156,
+        27157,
+        27158,
+        27159,
+        27160
+      ]
+    },
+    "nulls-8127-r0-b31": {
+      "fichier_telecharge": "browser-download-20261222T012254.031977462Z-25-nulls-8127-r0-b31.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "15ef25e2aeee62007569cccb5a76730bc2a9534f279bd80ac5f286114d60af59",
+      "octets": 5079982,
+      "n_runs": 5,
+      "graines": [
+        27161,
+        27162,
+        27163,
+        27164,
+        27165
+      ]
+    },
+    "nulls-8127-r0-b32": {
+      "fichier_telecharge": "browser-download-20261222T012303.719651284Z-26-nulls-8127-r0-b32.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "81044e222461bf51e1b4775fd2917fee82db173aca913a5235934f57f7953e69",
+      "octets": 5159681,
+      "n_runs": 5,
+      "graines": [
+        27166,
+        27167,
+        27168,
+        27169,
+        27170
+      ]
+    },
+    "nulls-8127-r0-b33": {
+      "fichier_telecharge": "browser-download-20261222T012314.076870410Z-27-nulls-8127-r0-b33.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "fc6c76b53ac1f55f5cb8ba086226fe0fe78213cab3fde4dbac62dcb4a2686bd5",
+      "octets": 5124370,
+      "n_runs": 5,
+      "graines": [
+        27171,
+        27172,
+        27173,
+        27174,
+        27175
+      ]
+    },
+    "nulls-8127-r0-b34": {
+      "fichier_telecharge": "browser-download-20261222T012323.695507430Z-28-nulls-8127-r0-b34.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "36bac37018e75d0922609c259f92350aa462270661bfcfb1a987b1b1c74dacc4",
+      "octets": 5076590,
+      "n_runs": 5,
+      "graines": [
+        27176,
+        27177,
+        27178,
+        27179,
+        27180
+      ]
+    },
+    "nulls-8127-r0-b35": {
+      "fichier_telecharge": "browser-download-20261222T012333.821526262Z-29-nulls-8127-r0-b35.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "a0f2462043b57c5c3c96a67344c828ec4602fafa9e74a4dcd3596d5653ebb0b0",
+      "octets": 5108932,
+      "n_runs": 5,
+      "graines": [
+        27181,
+        27182,
+        27183,
+        27184,
+        27185
+      ]
+    },
+    "nulls-8127-r0-b36": {
+      "fichier_telecharge": "browser-download-20261222T012343.696390030Z-30-nulls-8127-r0-b36.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "1afb826a249f74d41a514f1ad642c9568af6483ed0aeafd15715bb2b886bcaba",
+      "octets": 5115861,
+      "n_runs": 5,
+      "graines": [
+        27186,
+        27187,
+        27188,
+        27189,
+        27190
+      ]
+    },
+    "nulls-8127-r0-b37": {
+      "fichier_telecharge": "browser-download-20261222T012354.432451300Z-31-nulls-8127-r0-b37.zip",
+      "dossier": "sess-3008648614",
+      "sha256": "97ff4ab849e1abfa0159a96877c6311c65eaf9de1dd76f1ed510424e1d0cc6c0",
+      "octets": 5065294,
+      "n_runs": 5,
+      "graines": [
+        27191,
+        27192,
+        27193,
+        27194,
+        27195
+      ]
+    },
+    "nulls-8127-r0-b38": {
+      "fichier_telecharge": "browser-download-20261222T012534.199635207Z-39-nulls-8127-r0-b38.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "b365f35db42040989f5ef86f73ab2032922c24f954b9ff68e09a8894693aed2a",
+      "octets": 5028095,
+      "n_runs": 5,
+      "graines": [
+        27196,
+        27197,
+        27198,
+        27199,
+        27200
+      ]
+    },
+    "nulls-8127-r0-b4": {
+      "fichier_telecharge": "browser-download-20261222T012433.331307844Z-33-nulls-8127-r0-b4.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "3157d01840961310b7d83f28040dd0a3e70490908420b6ef807a695be783fc57",
+      "octets": 5112032,
+      "n_runs": 5,
+      "graines": [
+        27026,
+        27027,
+        27028,
+        27029,
+        27030
+      ]
+    },
+    "nulls-8127-r0-b5": {
+      "fichier_telecharge": "browser-download-20261222T012443.296333197Z-34-nulls-8127-r0-b5.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "95d098431cc9358b6183e47b4de0756052d6e999899032dd3208da1989dde64e",
+      "octets": 5061739,
+      "n_runs": 5,
+      "graines": [
+        27031,
+        27032,
+        27033,
+        27034,
+        27035
+      ]
+    },
+    "nulls-8127-r0-b6": {
+      "fichier_telecharge": "browser-download-20261222T012452.403346755Z-35-nulls-8127-r0-b6.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "0b5313e34482997b9068e286db1c94202c0cae493377dc4169ead51a4113b0da",
+      "octets": 5119201,
+      "n_runs": 5,
+      "graines": [
+        27036,
+        27037,
+        27038,
+        27039,
+        27040
+      ]
+    },
+    "nulls-8127-r0-b7": {
+      "fichier_telecharge": "browser-download-20261222T012502.395256078Z-36-nulls-8127-r0-b7.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "81bc7ba8e9d0752f9b862da8c53e706c3ee01c77aa1d990f84013e1e2d6a7f3b",
+      "octets": 5142040,
+      "n_runs": 5,
+      "graines": [
+        27041,
+        27042,
+        27043,
+        27044,
+        27045
+      ]
+    },
+    "nulls-8127-r0-b8": {
+      "fichier_telecharge": "browser-download-20261222T012512.041191518Z-37-nulls-8127-r0-b8.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "b1234e4cf3c032812dbb0ada7920813ba980b3825371f8294fa63bcac206a026",
+      "octets": 5051577,
+      "n_runs": 5,
+      "graines": [
+        27046,
+        27047,
+        27048,
+        27049,
+        27050
+      ]
+    },
+    "nulls-8127-r0-b9": {
+      "fichier_telecharge": "browser-download-20261222T012524.611050106Z-38-nulls-8127-r0-b9.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "31290841943365162188a878e8b5ec3e9671b65e892fe2892e82497cb59d61aa",
+      "octets": 5118893,
+      "n_runs": 5,
+      "graines": [
+        27051,
+        27052,
+        27053,
+        27054,
+        27055
+      ]
+    },
+    "nulls-8127-r1-b0": {
+      "fichier_telecharge": "browser-download-20261222T012619.256286753Z-40-nulls-8127-r1-b0.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "ffeddd12e57db4ecde502033dd11eddcf75805ef679a3f7e1cdba7a159d8d3cf",
+      "octets": 5059586,
+      "n_runs": 5,
+      "graines": [
+        27206,
+        27207,
+        27208,
+        27209,
+        27210
+      ]
+    },
+    "nulls-8127-r1-b1": {
+      "fichier_telecharge": "browser-download-20261222T012630.249328181Z-41-nulls-8127-r1-b1.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "f2674466dcd5ba298f36d607e694a667a16627aebad732ac24cab6e98b1dcfdc",
+      "octets": 5166260,
+      "n_runs": 5,
+      "graines": [
+        27211,
+        27212,
+        27213,
+        27214,
+        27215
+      ]
+    },
+    "nulls-8127-r1-b10": {
+      "fichier_telecharge": "browser-download-20261222T012642.045837223Z-42-nulls-8127-r1-b10.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "662a89b725a7629b8eb840714877ff4f661c142332683fdfd61be25d5839bb07",
+      "octets": 5095487,
+      "n_runs": 5,
+      "graines": [
+        27256,
+        27257,
+        27258,
+        27259,
+        27260
+      ]
+    },
+    "nulls-8127-r1-b11": {
+      "fichier_telecharge": "browser-download-20261222T012652.796446426Z-43-nulls-8127-r1-b11.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "62c562a0ebcdf035597d608fd11384b5ebd2f45b0bbeab0f95b465f206c6c5c2",
+      "octets": 5108040,
+      "n_runs": 5,
+      "graines": [
+        27261,
+        27262,
+        27263,
+        27264,
+        27265
+      ]
+    },
+    "nulls-8127-r1-b12": {
+      "fichier_telecharge": "browser-download-20261222T012703.437799414Z-44-nulls-8127-r1-b12.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "f3a1f27eb3f8acc31c95b13dbf7df827d61b3fb4dc278961b4ed44f0cb291553",
+      "octets": 5112327,
+      "n_runs": 5,
+      "graines": [
+        27266,
+        27267,
+        27268,
+        27269,
+        27270
+      ]
+    },
+    "nulls-8127-r1-b13": {
+      "fichier_telecharge": "browser-download-20261222T012714.723783301Z-45-nulls-8127-r1-b13.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "4fab7883a19e704880dd239d3305b378bf375aa5358a225f49179cb136a33846",
+      "octets": 5173945,
+      "n_runs": 5,
+      "graines": [
+        27271,
+        27272,
+        27273,
+        27274,
+        27275
+      ]
+    },
+    "nulls-8127-r1-b14": {
+      "fichier_telecharge": "browser-download-20261222T012726.504598422Z-46-nulls-8127-r1-b14.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "4f99b24ee1d1532647caf825eaa577cc92bb225eaaee5df6b4f97abe1accf8a6",
+      "octets": 5086076,
+      "n_runs": 5,
+      "graines": [
+        27276,
+        27277,
+        27278,
+        27279,
+        27280
+      ]
+    },
+    "nulls-8127-r1-b15": {
+      "fichier_telecharge": "browser-download-20261222T012736.329377094Z-47-nulls-8127-r1-b15.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "5bb36b6d03e8928ed627b999189dbc7ef7c66694da5f15cfbd9686bc1a419a6d",
+      "octets": 5017278,
+      "n_runs": 5,
+      "graines": [
+        27281,
+        27282,
+        27283,
+        27284,
+        27285
+      ]
+    },
+    "nulls-8127-r1-b16": {
+      "fichier_telecharge": "browser-download-20261222T012746.413254200Z-48-nulls-8127-r1-b16.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "b607020a96872ac6b9fdb06944d0efa1269fe57588dcaad122955624d1547d7a",
+      "octets": 5096043,
+      "n_runs": 5,
+      "graines": [
+        27286,
+        27287,
+        27288,
+        27289,
+        27290
+      ]
+    },
+    "nulls-8127-r1-b17": {
+      "fichier_telecharge": "browser-download-20261222T012757.157216567Z-49-nulls-8127-r1-b17.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "f2065a29824f234f5f3e4c6be45341927759777f63d5f07499babcf8d8ae117f",
+      "octets": 5047712,
+      "n_runs": 5,
+      "graines": [
+        27291,
+        27292,
+        27293,
+        27294,
+        27295
+      ]
+    },
+    "nulls-8127-r1-b18": {
+      "fichier_telecharge": "browser-download-20261222T012810.695767532Z-50-nulls-8127-r1-b18.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "69e3015e7152a34c7a2f0a05b4061ee5f2daaf27e7eeaedc3095444934a82c87",
+      "octets": 5071005,
+      "n_runs": 5,
+      "graines": [
+        27296,
+        27297,
+        27298,
+        27299,
+        27300
+      ]
+    },
+    "nulls-8127-r1-b19": {
+      "fichier_telecharge": "browser-download-20261222T012821.196847098Z-51-nulls-8127-r1-b19.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "78756ab137db98f0b0bad939eb51e564828cde9080f3387fd5b14ddf06a023d8",
+      "octets": 5046725,
+      "n_runs": 5,
+      "graines": [
+        27301,
+        27302,
+        27303,
+        27304,
+        27305
+      ]
+    },
+    "nulls-8127-r1-b2": {
+      "fichier_telecharge": "browser-download-20261222T012831.655344518Z-52-nulls-8127-r1-b2.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "dc265e89b364c9c106fe307272ee1846688389232f788b5f7a0f4511702db277",
+      "octets": 5073221,
+      "n_runs": 5,
+      "graines": [
+        27216,
+        27217,
+        27218,
+        27219,
+        27220
+      ]
+    },
+    "nulls-8127-r1-b20": {
+      "fichier_telecharge": "browser-download-20261222T012842.757547960Z-53-nulls-8127-r1-b20.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "b91e6bb11d64136ff7f0b7129417c50fef87c402400d3671c9baedbe42f04abc",
+      "octets": 5140250,
+      "n_runs": 5,
+      "graines": [
+        27306,
+        27307,
+        27308,
+        27309,
+        27310
+      ]
+    },
+    "nulls-8127-r1-b21": {
+      "fichier_telecharge": "browser-download-20261222T012853.497586814Z-54-nulls-8127-r1-b21.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "e08b6d350895363a781d397b6459fe9f3acbd53a4eba163c3383375ea1b7ce67",
+      "octets": 5054362,
+      "n_runs": 5,
+      "graines": [
+        27311,
+        27312,
+        27313,
+        27314,
+        27315
+      ]
+    },
+    "nulls-8127-r1-b22": {
+      "fichier_telecharge": "browser-download-20261222T012905.964822863Z-55-nulls-8127-r1-b22.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "4f03e9e290f1debd6518486a15e563ca39c53262af419239ab34a0aa8eb9a504",
+      "octets": 5125561,
+      "n_runs": 5,
+      "graines": [
+        27316,
+        27317,
+        27318,
+        27319,
+        27320
+      ]
+    },
+    "nulls-8127-r1-b23": {
+      "fichier_telecharge": "browser-download-20261222T012915.692208017Z-56-nulls-8127-r1-b23.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "1fe59f7a5ecfd773d31f8a247657d200e6aa53531c624e370ca69d8eb597dd87",
+      "octets": 5136652,
+      "n_runs": 5,
+      "graines": [
+        27321,
+        27322,
+        27323,
+        27324,
+        27325
+      ]
+    },
+    "nulls-8127-r1-b24": {
+      "fichier_telecharge": "browser-download-20261222T012927.196655220Z-57-nulls-8127-r1-b24.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "49f0eb3635438fa6cdb7ec61202faeeb93c9e687c28d218201bee8525f3781ae",
+      "octets": 5054910,
+      "n_runs": 5,
+      "graines": [
+        27326,
+        27327,
+        27328,
+        27329,
+        27330
+      ]
+    },
+    "nulls-8127-r1-b25": {
+      "fichier_telecharge": "browser-download-20261222T012937.735118899Z-58-nulls-8127-r1-b25.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "cf3d46b6e7298d0356811a95487a047bd33586820a0743363e034ee906cd5735",
+      "octets": 5092831,
+      "n_runs": 5,
+      "graines": [
+        27331,
+        27332,
+        27333,
+        27334,
+        27335
+      ]
+    },
+    "nulls-8127-r1-b26": {
+      "fichier_telecharge": "browser-download-20261222T012948.937071252Z-59-nulls-8127-r1-b26.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "4a512647e4ead91dba263531d66c519c8ac58265232f36db5c4622a3c5aef106",
+      "octets": 5051086,
+      "n_runs": 5,
+      "graines": [
+        27336,
+        27337,
+        27338,
+        27339,
+        27340
+      ]
+    },
+    "nulls-8127-r1-b27": {
+      "fichier_telecharge": "browser-download-20261222T013000.755089664Z-60-nulls-8127-r1-b27.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "1ac813d554fca21a53a11831cb46f5f9604b955a0e907fd2c8cdec3c2b28d5f8",
+      "octets": 5045839,
+      "n_runs": 5,
+      "graines": [
+        27341,
+        27342,
+        27343,
+        27344,
+        27345
+      ]
+    },
+    "nulls-8127-r1-b28": {
+      "fichier_telecharge": "browser-download-20261222T013017.893854365Z-61-nulls-8127-r1-b28.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "370b9a365570f44ed2f2b76df284d071dedbd2dbfeb2a2cb5be8dd8778becad4",
+      "octets": 5140627,
+      "n_runs": 5,
+      "graines": [
+        27346,
+        27347,
+        27348,
+        27349,
+        27350
+      ]
+    },
+    "nulls-8127-r1-b29": {
+      "fichier_telecharge": "browser-download-20261222T013034.847867776Z-62-nulls-8127-r1-b29.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "d6e6c30e4d85996629f45019556b41ee6fba4706373698cc9aa5b6da3e608766",
+      "octets": 5091761,
+      "n_runs": 5,
+      "graines": [
+        27351,
+        27352,
+        27353,
+        27354,
+        27355
+      ]
+    },
+    "nulls-8127-r1-b3": {
+      "fichier_telecharge": "browser-download-20261222T013050.214574850Z-63-nulls-8127-r1-b3.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "7a61d2e2281ebdb761f7a3cb47787276f1a9c22c26c8b0a906952bc3cd0f7a70",
+      "octets": 5124421,
+      "n_runs": 5,
+      "graines": [
+        27221,
+        27222,
+        27223,
+        27224,
+        27225
+      ]
+    },
+    "nulls-8127-r1-b30": {
+      "fichier_telecharge": "browser-download-20261222T013108.216425074Z-64-nulls-8127-r1-b30.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "53b3e8783d014046c19fc8bbaefbae685ec5dbfd22302ad1e6de769081f58173",
+      "octets": 5088935,
+      "n_runs": 5,
+      "graines": [
+        27356,
+        27357,
+        27358,
+        27359,
+        27360
+      ]
+    },
+    "nulls-8127-r1-b31": {
+      "fichier_telecharge": "browser-download-20261222T013122.496989641Z-65-nulls-8127-r1-b31.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "4e28b8323de5be031b91725ec6adf3d0017ebc6a8577a06d1468554f9da56c72",
+      "octets": 5135809,
+      "n_runs": 5,
+      "graines": [
+        27361,
+        27362,
+        27363,
+        27364,
+        27365
+      ]
+    },
+    "nulls-8127-r1-b32": {
+      "fichier_telecharge": "browser-download-20261222T013136.896409615Z-66-nulls-8127-r1-b32.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "eb232b0dc1a8073911a5245b248706496f0ca413f2da200da1b8731b862ea5d9",
+      "octets": 5068281,
+      "n_runs": 5,
+      "graines": [
+        27366,
+        27367,
+        27368,
+        27369,
+        27370
+      ]
+    },
+    "nulls-8127-r1-b33": {
+      "fichier_telecharge": "browser-download-20261222T013151.850564922Z-67-nulls-8127-r1-b33.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "cb7d6289a741e0a379ec99c6680c95e58d6ebecce7e78dd1acf21c99f610556e",
+      "octets": 5084951,
+      "n_runs": 5,
+      "graines": [
+        27371,
+        27372,
+        27373,
+        27374,
+        27375
+      ]
+    },
+    "nulls-8127-r1-b34": {
+      "fichier_telecharge": "browser-download-20261222T013206.322501345Z-68-nulls-8127-r1-b34.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "283d830fb2461f315b0d4e1c0a59569eb8cb24f487cdf88d6b1be352ca4fa67f",
+      "octets": 5077358,
+      "n_runs": 5,
+      "graines": [
+        27376,
+        27377,
+        27378,
+        27379,
+        27380
+      ]
+    },
+    "nulls-8127-r1-b35": {
+      "fichier_telecharge": "browser-download-20261222T013225.159722729Z-69-nulls-8127-r1-b35.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "7595b35d7ddeb87b889ac538c194b10325f9721b5d2a20a08e26ad8021c64df6",
+      "octets": 5044614,
+      "n_runs": 5,
+      "graines": [
+        27381,
+        27382,
+        27383,
+        27384,
+        27385
+      ]
+    },
+    "nulls-8127-r1-b36": {
+      "fichier_telecharge": "browser-download-20261222T013239.821886142Z-70-nulls-8127-r1-b36.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "784f978b0584bac08ea3085c69bd00d4409cf3a4df229527d95109fb6a1120b7",
+      "octets": 5115588,
+      "n_runs": 5,
+      "graines": [
+        27386,
+        27387,
+        27388,
+        27389,
+        27390
+      ]
+    },
+    "nulls-8127-r1-b37": {
+      "fichier_telecharge": "browser-download-20261222T013253.113134449Z-71-nulls-8127-r1-b37.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "2263544a1e9096725b08b2424099699462135fb31b94a1919e2ddc30bec047a6",
+      "octets": 5109722,
+      "n_runs": 5,
+      "graines": [
+        27391,
+        27392,
+        27393,
+        27394,
+        27395
+      ]
+    },
+    "nulls-8127-r1-b38": {
+      "fichier_telecharge": "browser-download-20261222T013310.895773104Z-72-nulls-8127-r1-b38.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "c5db3503dc355ad9b47c96616595b5cebde737dfc4021eef6cc54492289cacc7",
+      "octets": 5146120,
+      "n_runs": 5,
+      "graines": [
+        27396,
+        27397,
+        27398,
+        27399,
+        27400
+      ]
+    },
+    "nulls-8127-r1-b4": {
+      "fichier_telecharge": "browser-download-20261222T013325.628649142Z-73-nulls-8127-r1-b4.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "671adde8f85ceee876551ed23637b2c96203f09840663d64fe1e20980abab901",
+      "octets": 5084207,
+      "n_runs": 5,
+      "graines": [
+        27226,
+        27227,
+        27228,
+        27229,
+        27230
+      ]
+    },
+    "nulls-8127-r1-b5": {
+      "fichier_telecharge": "browser-download-20261222T013340.356544312Z-74-nulls-8127-r1-b5.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "1332ebaade09953b32e68957264427953bb41b80d78f833e9fcbe273a554017f",
+      "octets": 5044480,
+      "n_runs": 5,
+      "graines": [
+        27231,
+        27232,
+        27233,
+        27234,
+        27235
+      ]
+    },
+    "nulls-8127-r1-b6": {
+      "fichier_telecharge": "browser-download-20261222T013354.519030765Z-75-nulls-8127-r1-b6.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "93011049ad191ddd6fb5eeb4efa042349f5093c766f7f5f840e6ec0c32d0773b",
+      "octets": 5072439,
+      "n_runs": 5,
+      "graines": [
+        27236,
+        27237,
+        27238,
+        27239,
+        27240
+      ]
+    },
+    "nulls-8127-r1-b7": {
+      "fichier_telecharge": "browser-download-20261222T013410.451748047Z-76-nulls-8127-r1-b7.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "2bea4a2f90522beee5c1298e1e9d440e1d4b53165519fff4c36b2b3b2a4f3f78",
+      "octets": 5119931,
+      "n_runs": 5,
+      "graines": [
+        27241,
+        27242,
+        27243,
+        27244,
+        27245
+      ]
+    },
+    "nulls-8127-r1-b8": {
+      "fichier_telecharge": "browser-download-20261222T013423.866869606Z-77-nulls-8127-r1-b8.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "f54ad02abe15e05633dc114d0a04b018ced75122eaf1ba0cdc478de2603852e8",
+      "octets": 5068170,
+      "n_runs": 5,
+      "graines": [
+        27246,
+        27247,
+        27248,
+        27249,
+        27250
+      ]
+    },
+    "nulls-8127-r1-b9": {
+      "fichier_telecharge": "browser-download-20261222T013438.596005986Z-78-nulls-8127-r1-b9.zip",
+      "dossier": "sess-1850062264",
+      "sha256": "75bcc738cffa58cbf2e420471296c2a4176511781726f806d1fc9827483454ae",
+      "octets": 5089576,
+      "n_runs": 5,
+      "graines": [
+        27251,
+        27252,
+        27253,
+        27254,
+        27255
+      ]
+    }
+  }
+}
