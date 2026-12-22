@@ -1,0 +1,125 @@
+{
+  "protocole_sha256": "e437d9b09f23dbcd80a41dbbcf6fcf5475e84bffd495a1a2bdcf9de12649f71a",
+  "methode": "recomputation indépendante depuis zips GitHub + dossiers locaux ; percentile linéaire manuel ; règle §8.93 §4 réimplémentée depuis le texte ; step contre transcription indépendante du protocole §1",
+  "n_scores_verifies": 2010,
+  "couverture": {
+    "github": 1950,
+    "local": 50,
+    "reels": 10
+  },
+  "problemes": [],
+  "ecarts": [],
+  "ecart_zero": true,
+  "verdicts_recalcules": {
+    "r0": {
+      "verdict": "NON",
+      "mediane": 0.19563262493444394,
+      "p95": 0.2687110596653886,
+      "pct": 49.5,
+      "rang": 190,
+      "n_sous": 99,
+      "min": 0.1056842287057146,
+      "max": 0.35198839247996677,
+      "mc_ge": 6
+    },
+    "r1": {
+      "verdict": "SOLIDE",
+      "mediane": 0.1997481413006833,
+      "p95": 0.2705128320238355,
+      "pct": 97.0,
+      "rang": 201,
+      "n_sous": 194,
+      "min": 0.11184809770661105,
+      "max": 0.32760052539266876,
+      "mc_ge": 1
+    },
+    "r2": {
+      "verdict": "FRAGILE",
+      "mediane": 0.20635488578561195,
+      "p95": 0.27968417995422695,
+      "pct": 90.5,
+      "rang": 200,
+      "n_sous": 181,
+      "min": 0.10385307969407533,
+      "max": 0.33597762460222996,
+      "mc_ge": 2
+    },
+    "r3": {
+      "verdict": "NON",
+      "mediane": 0.20678180503356974,
+      "p95": 0.2773309805193213,
+      "pct": 0.0,
+      "rang": 17,
+      "n_sous": 0,
+      "min": 0.09656197517427266,
+      "max": 0.3395260404979847,
+      "mc_ge": 180
+    },
+    "r4": {
+      "verdict": "NON",
+      "mediane": 0.2056263005091039,
+      "p95": 0.2822458827768668,
+      "pct": 0.0,
+      "rang": 62,
+      "n_sous": 0,
+      "min": 0.11141266734654795,
+      "max": 0.3677475886783514,
+      "mc_ge": 133
+    },
+    "r5": {
+      "verdict": "NON",
+      "mediane": 0.20180550780967937,
+      "p95": 0.28656002012814136,
+      "pct": 48.5,
+      "rang": 185,
+      "n_sous": 97,
+      "min": 0.113364643356647,
+      "max": 0.3662249141903436,
+      "mc_ge": 15
+    },
+    "r6": {
+      "verdict": "NON",
+      "mediane": 0.20440922976690623,
+      "p95": 0.2823509755099251,
+      "pct": 8.0,
+      "rang": 124,
+      "n_sous": 16,
+      "min": 0.11357567749814965,
+      "max": 0.32367277443039144,
+      "mc_ge": 92
+    },
+    "r7": {
+      "verdict": "NON",
+      "mediane": 0.20428774958580703,
+      "p95": 0.2775318645373838,
+      "pct": 26.5,
+      "rang": 171,
+      "n_sous": 53,
+      "min": 0.09412226316065482,
+      "max": 0.35907558534146383,
+      "mc_ge": 22
+    },
+    "r8": {
+      "verdict": "NON",
+      "mediane": 0.19935389202815929,
+      "p95": 0.27591460042879545,
+      "pct": 12.0,
+      "rang": 158,
+      "n_sous": 24,
+      "min": 0.09381961179950675,
+      "max": 0.3726721733408626,
+      "mc_ge": 34
+    },
+    "r9": {
+      "verdict": "FRAGILE",
+      "mediane": 0.20342886019153458,
+      "p95": 0.2998256800653069,
+      "pct": 72.0,
+      "rang": 191,
+      "n_sous": 144,
+      "min": 0.09492518828570025,
+      "max": 0.3968302320088975,
+      "mc_ge": 7
+    }
+  }
+}
