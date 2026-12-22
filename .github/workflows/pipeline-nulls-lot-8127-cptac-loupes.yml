@@ -1,0 +1,106 @@
+# §8.127 — CPTAC-3 sous les loupes CLDN18 et REG4.
+# Déclenchement MANUEL UNIQUEMENT (workflow_dispatch) — jamais automatique.
+# Protocole gelé : PROTOCOL_8127_cptac_loupes.md, SHA-256
+# 763f7a831a9208748a57608b31446fcfb9548ce54ccc870d2e69f9bf05341834.
+# 2 rotations (r0 CLDN18 primaire, r1 REG4 couple), 195 graines GitHub
+# par rotation (les 5 premières graines de chaque bloc de 200 sont
+# l'ancre locale). Graines rotation r : 27001+r*200 .. 27200+r*200 ;
+# GitHub : 27006+r*200 .. 27200+r*200. Blocs de 5 graines (leçon r1
+# §8.125 : bloc de 15 = timeout 180 min deux fois ; blocs de 5 mesurés
+# 9-14 min). 39 blocs par rotation, matrice unique de 78 jobs (limite
+# GitHub 256). Porte d'équivalence : SHA du pipeline, du builder et des
+# 2 CSV ; nul r0 s27001 reconstruit sur le runner comparé au SHA local
+# gelé. Artefacts master_results.json.gz, rétention 7 jours.
+name: pipeline-nulls-lot-8127-cptac-loupes
+
+on:
+  workflow_dispatch:
+
+jobs:
+  porte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "d85f4e7b8f3eb27c27d5a6837ad44c3c0144de1f2e8dbf5e74bcd5c0bded7366  data_flux/pdac_8127_cptac_rot_CLDN18.csv" | sha256sum -c -
+          echo "e1a7e4e6ebd763e0390d09b4ccd2e5f29c70e9765d255917bd6cffc021c37fb5  data_flux/pdac_8127_cptac_rot_REG4.csv" | sha256sum -c -
+      - name: Porte d'équivalence — nul r0 s27001 identique octet à octet au local
+        run: |
+          python3 scripts/build_null_894.py --real data_flux/pdac_8127_cptac_rot_CLDN18.csv --seed 27001 --control CLDN18 --out /tmp/nul_8127_r0_s27001.csv
+          echo "d2f23e975afd99fd4675c521dd87056bcefbfc05a37a8721f03f34d65661b42f  /tmp/nul_8127_r0_s27001.csv" | sha256sum -c -
+
+  nulls:
+    needs: porte
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        rotation: [0, 1]
+        block: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+        include:
+          - rotation: 0
+            paire: cptac3
+            controle: CLDN18
+            fichier: pdac_8127_cptac_rot_CLDN18.csv
+            premier_github: 27006
+            sha_csv: d85f4e7b8f3eb27c27d5a6837ad44c3c0144de1f2e8dbf5e74bcd5c0bded7366
+          - rotation: 1
+            paire: cptac3
+            controle: REG4
+            fichier: pdac_8127_cptac_rot_REG4.csv
+            premier_github: 27206
+            sha_csv: e1a7e4e6ebd763e0390d09b4ccd2e5f29c70e9765d255917bd6cffc021c37fb5
+
+    steps:
+      - name: Récupérer main
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances (versions épinglées = versions locales)
+        run: pip install numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3 seaborn==0.13.2
+
+      - name: Vérifier les empreintes SHA-256 des entrées
+        run: |
+          echo "f07567c48a5625060c6c4dd7dbed3dd2df915b5c24c91ed6e8a4b735e5ec3abf  universal_v6.2.0_cohen.py" | sha256sum -c -
+          echo "298a7791b3c91cd4f9f4d49a077d0ffc5ed686fa43124be3168b2195fa3ce683  scripts/build_null_894.py" | sha256sum -c -
+          echo "${{ matrix.sha_csv }}  data_flux/${{ matrix.fichier }}" | sha256sum -c -
+
+      - name: Construire et lancer les nuls du bloc (v6.2 fast)
+        run: |
+          FIRST=$(( ${{ matrix.premier_github }} + ${{ matrix.block }} * 5 ))
+          LAST=$(( FIRST + 4 ))
+          for SEED in $(seq $FIRST $LAST); do
+            python3 scripts/build_null_894.py --real "data_flux/${{ matrix.fichier }}" --seed "$SEED" --control "${{ matrix.controle }}" --out "data_flux/${{ matrix.fichier }}.nul_s${SEED}.csv"
+            python3 universal_v6.2.0_cohen.py --input "data_flux/${{ matrix.fichier }}.nul_s${SEED}.csv" --mode fast --output "results_fast_gha_8127_r${{ matrix.rotation }}_nul_s${SEED}"
+          done
+          COUNT=$(ls results_fast_gha_8127_r${{ matrix.rotation }}_nul_s*/master_results.json | wc -l)
+          echo "master_results: $COUNT/5"
+          test "$COUNT" = "5"
+
+      - name: Compresser les master_results.json
+        run: gzip -k results_fast_gha_8127_r${{ matrix.rotation }}_nul_s*/master_results.json
+
+      - name: Déposer les master_results.json en artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nulls-8127-r${{ matrix.rotation }}-b${{ matrix.block }}
+          path: results_fast_gha_8127_r${{ matrix.rotation }}_nul_s*/master_results.json.gz
+          retention-days: 7
+          if-no-files-found: error
