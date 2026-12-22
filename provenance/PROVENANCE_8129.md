@@ -78,3 +78,36 @@ verdicts, incidents nommés).
   (16/44) bornent ces rotations ; MUCL3 ex-DPCR1 nommé ;
   comparaisons multiples descriptives, aucun claim FWER ;
   registre 8/21 inchangé quel que soit le résultat.
+
+## Complétion après les runs — 22 décembre 2026
+
+Ajoutée après les runs, avant publication combinée §8.128+§8.129
+(go Zackary 22 déc. 2026, 10 h 52 EST). Le texte de lancement
+ci-dessus est conservé tel quel ; cette section le complète.
+
+- Runs : 2 010/2 010. GitHub Actions run 51043557171
+  (https://github.com/FindPrint/tlogNext-cancer-pdac/actions/runs/51043557171),
+  succès 391/391 jobs (porte + 390 blocs), 390 artefacts
+  téléchargés 390/390 ; ancre locale 60/60 (10 réels + 50 ancres),
+  tuée ≥5 fois par redémarrages machine, relancée en reprenable,
+  0 run valide perdu.
+- Extraction : `extraction_8129.json` SHA-256
+  `128c0241215f016f82528d9c85a8566ad75259e52d84dcec3a3e646832965bb5`
+  (2 010 scores) ; vérification indépendante
+  `verification_8129.json` SHA-256
+  `f37fa0d27782aedcf053e9c91724ce4a6a1842f5f7ddaef7004b99140b5dc069`,
+  écart 0 ; diagnostics gelés `diagnostics_8129.json` SHA-256
+  `441d6cd7a02e1e501ea5c36a39dd0226ac060013b460d143df742c36e63fdc68`.
+- Verdicts (règle gelée §8.93 §4) : 1 SOLIDE (MUC17, réel 0,3474,
+  rang 201/201, 194/200 sous plancher), 2 FRAGILE (MUCL3 rang
+  200/201, MUC16 rang 191/201), 7 NON ; bilan 12 loupes
+  1 SOLIDE / 2 FRAGILE / 9 NON ; lecture gelée : GDC rejoint les
+  paires basculées ; registre 8/21 inchangé ; analyse seulement.
+- Section : `section_8.129_gdc_profondeur.md` SHA-256
+  `efbf82c3ca3c85e3bcbef5209b0e495be9556b562e016b859fa347bf3f2491ec`
+  (531 lignes) ; synthèse §8.128 mise à jour avec ce verdict,
+  SHA-256 `4f195f127f393b0960f9bfb029d0b821daf1b0b0a570249aa9a0cd236255fdac`
+  (397 lignes) ; traduction EN vague 21 vérifiée 0 différence.
+- Ce qui manque : fusion livre blanc, PDF, archive checkpoints
+  finale, poussées et Release — au parent, sur le mot de Zackary
+  déjà donné pour la publication combinée.
