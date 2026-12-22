@@ -1,0 +1,58 @@
+{
+  "lot": "8127",
+  "cible": "PGC",
+  "rotations": {
+    "r0": {
+      "paire": "cptac3",
+      "controle": "CLDN18",
+      "n": 161,
+      "source": "pdac_8126_cptac_fluxes.csv",
+      "sha_source": "6755ade8c72c1cb1fe7f82f549808fdc422b5be705f6d986e39d89c8b2ffef73",
+      "csv": "pdac_8127_cptac_rot_CLDN18.csv",
+      "sha_csv": "d85f4e7b8f3eb27c27d5a6837ad44c3c0144de1f2e8dbf5e74bcd5c0bded7366",
+      "distinctes": 161,
+      "valeurs_egales": 0,
+      "lignes_en_egalite": 0,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "REG4",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ]
+    },
+    "r1": {
+      "paire": "cptac3",
+      "controle": "REG4",
+      "n": 161,
+      "source": "pdac_8126_cptac_fluxes.csv",
+      "sha_source": "6755ade8c72c1cb1fe7f82f549808fdc422b5be705f6d986e39d89c8b2ffef73",
+      "csv": "pdac_8127_cptac_rot_REG4.csv",
+      "sha_csv": "e1a7e4e6ebd763e0390d09b4ccd2e5f29c70e9765d255917bd6cffc021c37fb5",
+      "distinctes": 159,
+      "valeurs_egales": 1,
+      "lignes_en_egalite": 3,
+      "cible": "PGC",
+      "flux_analyses": [
+        "PGC",
+        "CLDN18",
+        "MUC17",
+        "MUCL3",
+        "CR2",
+        "KRT20",
+        "MUC2",
+        "GSTM1",
+        "CEACAM5",
+        "CLCA1",
+        "MUC16"
+      ]
+    }
+  }
+}
